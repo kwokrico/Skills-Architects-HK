@@ -1,0 +1,968 @@
+[
+  {
+    "id": "street-court-and-lobby",
+    "topic": "hk-concept-design",
+    "basis": "practice",
+    "aliases": [
+      "Case 6.01 · From the pavement, can you see where to enter?",
+      "個案 6.01 · 從行人路能否一眼看出入口在哪裏？"
+    ],
+    "title": {
+      "en": "From the pavement, can you see where to enter?",
+      "zh": "從行人路能否一眼看出入口在哪裏？"
+    },
+    "objective": {
+      "en": "Draw a public approach, shared court and residential threshold, using the ground floor on each side to explain who uses the space.",
+      "zh": "繪畫公共通道、共用庭院及住宅入口，利用兩側地下空間說明各處的使用者。"
+    },
+    "body": [
+      {
+        "en": "Start the section at a person's eye level on the pavement. A visitor needs to recognise the lobby, a child needs a place to play in sight of the activity room, and a resident needs to open a window without facing a queue. Mark the positions of all three on the plan.",
+        "zh": "從行人路上行人的視線開始構思剖面。訪客要認得大堂，小童要在活動室看得見的地方玩耍，住戶則希望開窗時毋須面對排隊的人。在平面圖標出三者的位置。"
+      },
+      {
+        "en": "Give the walking line and the places to linger their own dimensions. At the court edge draw the actual room and its openings. A planted strip can protect a flat's privacy while a gap in the planting still reveals the common entrance.",
+        "zh": "分別標註通行及停留空間的尺寸。在庭院邊畫出毗鄰房間和門窗。種植帶可保障單位私隱，並可在大堂前留缺口，使入口清晰可見。"
+      }
+    ],
+    "example": {
+      "en": "A 14 m gap between two wings can take a 3 m private planted margin, a 2 m through-route and a 9 m shared strip beside an activity room. Turn the benches towards the activity room and place the lobby door at the end of the walking line. The same section then shows what a seated visitor can see.",
+      "zh": "兩翼之間相距 14 米，可劃出 3 米住戶種植緩衝帶、2 米通道及活動室旁 9 米共用空間。長椅朝向活動室，大堂門設在通道盡端；沿同一位置剖切，即可檢查坐在長椅上的訪客能看見甚麼。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "On a level 60 × 40 m site with a street on the south, place two residential wings, each 24 × 10 m, with a 14 m court between their long faces. Provide an activity room, two lobbies and one ground-floor flat adjoining the court. Keep a 2 m clear step-free walking line and a planted privacy margin at least 3 m deep outside the flat.",
+        "zh": "在 60 × 40 米平地上配置兩幢各 24 × 10 米的住宅，南面臨街，兩幢長邊之間留 14 米闊庭院。庭院旁設活動室、兩個大堂和一個地下單位。無梯級通道須保持 2 米淨闊，單位外的種植緩衝帶須最少 3 米深。"
+      },
+      "deliverable": {
+        "en": "Hand-draw a 1:250 ground-floor and site plan and a 1:100 section across the court. Mark both lobby doors, room uses, bench, tree canopy, two sightlines, the route from the pavement and the section cut.",
+        "zh": "手繪 1:250 地盤連地下平面圖及 1:100 庭院橫剖面。標示兩個大堂門口、房間用途、長椅、樹冠、兩條視線、由行人路起步的路線及剖切位置。"
+      },
+      "review": {
+        "en": "Give one point each if both entrances are legible from the approach, the route fits past an occupied bench, the activity room overlooks play, and the section shows how the flat retains privacy. Redraw the weakest edge and repeat its sightline test.",
+        "zh": "逐項評 1 分：從通道可辨認兩個入口、長椅有人使用時通道仍夠闊、活動室可望見遊樂空間，以及剖面顯示單位私隱如何得到保障。選最弱的一側重畫，再查視線。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "A court in section, from the private sill to the activity room",
+        "zh": "庭院剖面：由住宅窗台到活動室"
+      },
+      "alt": {
+        "en": "A marks a planted strip outside a flat, B a clear walking line beside the planting and C a glazed activity room overlooking a bench and play space.",
+        "zh": "A 為單位外的種植帶，B 為種植帶旁的暢通路線，C 為可望見長椅及遊樂場地的活動室玻璃窗。"
+      },
+      "notes": [
+        {
+          "en": "A · Check the view into a habitable room from a person standing in the court.",
+          "zh": "A · 從站在庭院的人的高度，檢查能否望入住宅房間。"
+        },
+        {
+          "en": "B · Measure the route with the bench occupied and the lobby door in use.",
+          "zh": "B · 以長椅有人坐、大堂門正在使用的情況量度通道。"
+        },
+        {
+          "en": "C · Draw the sill height and eye line to the play space to test supervision.",
+          "zh": "C · 畫出窗台高度及望向遊樂空間的視線，以檢查能否照看小童。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why section the court through a room on each side?",
+      "zh": "為甚麼庭院剖面要切過兩側的房間？"
+    },
+    "recallAnswer": {
+      "en": "The section lets me compare two people looking across the same court. I can lower the activity-room sill to see a child and screen the flat's sitting area. I then check that the screen stays clear of the lobby approach on plan.",
+      "zh": "同一剖面讓我比較兩側使用者的視線。活動室可降低窗台，方便照看小童；單位起居位置則加設遮擋。我再在平面圖核實屏障不會遮住通往大堂的路。"
+    },
+    "followUp": {
+      "en": "If the flat changes to a nursery, which sightlines would you draw again?",
+      "zh": "若該單位改作幼兒中心，你要重畫哪些視線？"
+    },
+    "scenario": {
+      "en": "Residents queue directly in front of the flat window while the activity room faces a service passage. Which revision meets both users' needs?",
+      "zh": "住戶在單位窗前排隊，活動室卻面向後勤通道。怎樣修改才能同時照顧兩方？"
+    },
+    "choices": [
+      {
+        "en": "Increase the height of the boundary wall along the pavement.",
+        "zh": "加高沿行人路的圍牆。"
+      },
+      {
+        "en": "Move the queue beside the visible lobby, buffer the flat and turn the activity room towards play.",
+        "zh": "把輪候位置移到清晰可見的大堂旁，在單位前加設緩衝帶，並把活動室轉向遊樂空間。"
+      },
+      {
+        "en": "Move both entrances behind the refuse room.",
+        "zh": "把兩個入口都移到垃圾房後方。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "The boundary wall leaves the queue at the window and further hides the entrance.",
+        "zh": "圍牆未能移走窗前人龍，還會進一步遮住入口。"
+      },
+      {
+        "en": "The change protects the flat and gives the activity room a view of the court while keeping the lobby identifiable.",
+        "zh": "調整後單位得到遮擋，活動室能望見庭院，大堂亦易於辨認。"
+      },
+      {
+        "en": "The refuse room introduces a service conflict and conceals the entrances.",
+        "zh": "垃圾房會引起後勤交通衝突，並遮住入口。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At B a bench projects 0.7 m into the designated 2 m walking strip. Which dimension proves that the brief is still met after a revision?",
+        "zh": "B 處長椅伸入指定的 2 米通道 0.7 米。修改後哪個尺寸可證明方案符合題設？"
+      },
+      "choices": [
+        {
+          "en": "The full 14 m between the building faces.",
+          "zh": "兩幢外牆之間的 14 米全闊。"
+        },
+        {
+          "en": "A 2 m centre-to-centre dimension between the bench and planting.",
+          "zh": "長椅與種植帶之間 2 米的中心線距離。"
+        },
+        {
+          "en": "A 2 m unobstructed width between occupied seating and the opposite edge.",
+          "zh": "由有人使用的座位至對面邊緣量得 2 米無障礙淨闊。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "The full court width includes private planting and seating.",
+          "zh": "庭院全闊包括住戶種植帶及座位。"
+        },
+        {
+          "en": "Centre lines conceal the depth of the bench and planting.",
+          "zh": "中心線尺寸未計長椅及種植帶所佔的闊度。"
+        },
+        {
+          "en": "The first layout leaves only 1.3 m. Recessing the seating into the shared strip restores the clear width at the pinch point.",
+          "zh": "原方案只餘 1.3 米。把座位退入共用空間，便可在最窄處恢復所需淨闊。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook, July 2025, Appendix D, Paper 6 Site Design, printed p. 39, first objective on internal and external space. Site data, drawing scales and self-marking criteria are teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025 年 7 月），附錄 D，試卷六「地盤設計」，印刷頁碼第 39 頁，第一項目標（室內及室外空間）。地盤資料、圖則比例及自評準則均屬本練習設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "routes-to-three-blocks",
+    "topic": "hk-accessibility-design",
+    "basis": "practice",
+    "aliases": [
+      "Case 6.02 · Can three lobbies share a court while deliveries continue?",
+      "個案 6.02 · 三個大堂共用庭院，送貨時仍能暢通嗎？"
+    ],
+    "title": {
+      "en": "Can three lobbies share a court while deliveries continue?",
+      "zh": "三個大堂共用庭院，送貨時仍能暢通嗎？"
+    },
+    "objective": {
+      "en": "Coordinate five journeys to three blocks and draw the space occupied by vehicles as they turn.",
+      "zh": "在三幢樓宇之間協調五類路線，並畫出車輛轉彎時所佔的範圍。"
+    },
+    "body": [
+      {
+        "en": "Set the destination before drawing the arrow. A resident goes from pavement or drop-off to a lobby, a trolley goes from a loading bay to a store, and a fire appliance needs an approach to its nominated standing position. Show where a person leaves a vehicle and where the accessible route continues.",
+        "zh": "先定目的地，才畫箭嘴。住戶由行人路或落客處前往大堂，手推車由上落貨區前往儲物室，消防車則要駛至指定停靠位置。畫出乘客下車的地方，以及接續的無障礙路線。"
+      },
+      {
+        "en": "A centre line describes the driver's path. Plot the envelope of the turning vehicle and a second outline for a stationary delivery. Where either cuts across the pedestrian route, shift the geometry or draw an alternative route that remains clear for the whole movement.",
+        "zh": "車道中心線只顯示駕駛方向。另畫車輛轉彎所掃過的範圍，以及貨車停泊時的輪廓。若其中之一截斷行人路線，便須調整佈局，或另畫在整個運作過程中均暢通的路線。"
+      }
+    ],
+    "example": {
+      "en": "A 10 × 10 m turn box drawn over a 2 m path cuts off the last lobby whenever the truck turns. Moving the box wholly to the service side leaves the court path intact. Trace the route a second time with the loading bay occupied and a car at the drop-off.",
+      "zh": "10 × 10 米轉車區若壓在 2 米行人道上，貨車轉彎時便會阻斷通往最後一座大堂的路。把轉車區完全移至後勤一側可保留庭院通道；再假設貨車正在卸貨、落客處有車，重行一遍。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use a flat 80 × 55 m site with three 18 × 12 m blocks. Provide pedestrian and car gates on the south street and a service/emergency gate on the east street. Reserve a 2 m step-free spine, 3 × 8 m drop-off, 4 × 10 m loading bay, 10 × 10 m service turning box and one 6 × 12 m appliance stand beside each block. All envelopes are supplied for this exercise.",
+        "zh": "在 80 × 55 米平地配置三幢各 18 × 12 米的樓宇。南面街道設行人及私家車入口，東面街道設後勤及消防車入口。預留 2 米闊無梯級主通道、3 × 8 米落客處、4 × 10 米上落貨區、10 × 10 米貨車轉車區，各座旁設一個 6 × 12 米消防車停靠區。以上尺寸均為題設。"
+      },
+      "deliverable": {
+        "en": "On a 1:250 hand plan use five line styles for pedestrians, step-free users, cars, servicing and fire appliances. Draw a car exit, three lobby doors, service doors, all stands and a before/after inset of one conflict. Show a workable connection from the shared service gate to each stand with the bay occupied.",
+        "zh": "手繪 1:250 平面，以五種線型分別表示行人、無梯級、私家車、後勤及消防車路線。畫出私家車出口、三個大堂門口、後勤門及各停靠區，並以修改前後小圖交代一處衝突。假設上落貨區有車，畫出由共用後勤車閘通往每個消防車停靠區的可行路線。"
+      },
+      "review": {
+        "en": "Trace both starting points for a step-free user to all three lobbies. Give one point each for six continuous traces, a clear truck turn, a separate car exit movement and three reachable appliance stands. Circle any overlapping envelope and revise it.",
+        "zh": "由行人入口及落客處兩個起點，分別追蹤到三個大堂。逐項評 1 分：六條無梯級路線均連續、貨車可轉彎、私家車能獨立駛離，以及三個消防車停靠區均可到達。圈起重疊範圍並修正。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Checking a service turn beside a three-branch lobby route",
+        "zh": "核對三座大堂通道旁的貨車轉彎範圍"
+      },
+      "alt": {
+        "en": "A is the pedestrian starting point of a blue route branching to three lobbies. B shows the original dashed turning box extending across the route. C shows the relocated box reached from the east.",
+        "zh": "A 為藍色行人路線的起點，分支通往三個大堂。B 的虛線方框顯示原有轉車區橫跨通道。C 是改位後可從東面駛入的轉車區。"
+      },
+      "notes": [
+        {
+          "en": "A · Start where the public pavement enters the site and follow every branch.",
+          "zh": "A · 從公眾行人路進入地盤的位置起步，追蹤每條支線。"
+        },
+        {
+          "en": "B · Check the occupied area of the original turn against the path.",
+          "zh": "B · 對照原有轉車區的整個佔用範圍與通道位置。"
+        },
+        {
+          "en": "C · Keep the new box clear when placing a loading bay or an appliance stand.",
+          "zh": "C · 配置上落貨區或消防車停靠區時，須留空新轉車區。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why test the layout with a delivery under way?",
+      "zh": "為甚麼要假設貨車正在上落貨才檢驗佈局？"
+    },
+    "recallAnswer": {
+      "en": "A bay can fit on plan while its occupied position blocks an appliance approach or forces a wheelchair user into the road. I would draw a parked truck, track the turning box and trace each lobby and stand again from its gate.",
+      "zh": "上落貨區即使放得下，貨車停泊時仍可能阻塞消防車通道，或迫使輪椅使用者駛入車路。我會畫出停泊的貨車及轉車範圍，再由入口逐一追蹤往各大堂及停靠區的路線。"
+    },
+    "followUp": {
+      "en": "If the east gate moves to the north-east corner, which journeys need retracing first?",
+      "zh": "若東面車閘移至東北角，應先重查哪些路線？"
+    },
+    "scenario": {
+      "en": "The only step-free path to block 3 crosses a loading bay. A delivery is due during school dismissal. Which change preserves access throughout?",
+      "zh": "通往第 3 座的唯一無梯級路線橫過上落貨區，送貨時間適逢放學。哪項修改能令通道全程暢通？"
+    },
+    "choices": [
+      {
+        "en": "Add a warning light above the same bay.",
+        "zh": "在原有上落貨區上方加設警示燈。"
+      },
+      {
+        "en": "Send wheelchair users up an adjoining stair while loading.",
+        "zh": "上落貨時指示輪椅使用者改走旁邊的樓梯。"
+      },
+      {
+        "en": "Provide a continuous path behind the protected edge of the bay and connect it to all three lobbies.",
+        "zh": "在上落貨區的分隔邊界外另設連續通道，接通三個大堂。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "The warning alerts users to a conflict but the parked truck still occupies their route.",
+        "zh": "警示燈雖提示衝突，停泊貨車仍佔用通道。"
+      },
+      {
+        "en": "The stair breaks the step-free journey.",
+        "zh": "樓梯截斷了無梯級路線。"
+      },
+      {
+        "en": "The bypass stays usable during loading if doors, trolley movements and the turning envelope also clear it.",
+        "zh": "只要門扇、手推車及轉車範圍均不侵入新通道，上落貨時仍可使用。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "In the diagram, what would invalidate the move from B to C?",
+        "zh": "圖中哪種情況會令由 B 移往 C 的修改失效？"
+      },
+      "choices": [
+        {
+          "en": "A new storage cage projects into the turning box at C.",
+          "zh": "新增貯物籠伸入 C 的轉車區內。"
+        },
+        {
+          "en": "The pedestrian spine continues past block 2 to block 3.",
+          "zh": "行人主通道由第 2 座延伸至第 3 座。"
+        },
+        {
+          "en": "A lobby sign is visible from A.",
+          "zh": "由 A 可看見大堂指示牌。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "The exercise requires the full 10 × 10 m operating box. Draw the cage footprint and find a clear location.",
+          "zh": "題設要求留空整個 10 × 10 米操作區。畫出貯物籠的佔地，並另覓合適位置。"
+        },
+        {
+          "en": "Continuity past the middle block is required for the last lobby.",
+          "zh": "主通道須穿過中間一座才能接通最後一個大堂。"
+        },
+        {
+          "en": "A visible sign helps wayfinding and leaves the turning geometry intact.",
+          "zh": "可見的指示牌有助辨認方向，並無侵佔轉車空間。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook, July 2025, Appendix D, Paper 6 Site Design, printed p. 39, second objective on access and circulation. Site data, drawing scales and self-marking criteria are teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025 年 7 月），附錄 D，試卷六「地盤設計」，印刷頁碼第 39 頁，第二項目標（通道及流線）。地盤資料、圖則比例及自評準則均屬本練習設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "breeze-noise-and-afternoon-sun",
+    "topic": "hk-building-sustainability",
+    "basis": "practice",
+    "aliases": [
+      "Case 6.03 · Which gap gives the play court a summer breeze?",
+      "個案 6.03 · 哪個樓宇缺口可讓夏季風進入遊樂庭院？"
+    ],
+    "title": {
+      "en": "Which gap gives the play court a summer breeze?",
+      "zh": "哪個樓宇缺口可讓夏季風進入遊樂庭院？"
+    },
+    "objective": {
+      "en": "Compare the same buildings under one set of wind, noise and sun assumptions and explain the remaining exposure.",
+      "zh": "按相同的風向、噪音和日照條件比較兩種樓宇佈局，並說明仍然存在的環境問題。"
+    },
+    "body": [
+      {
+        "en": "Locate each source and receiver. For this brief, breeze arrives from the south-east, traffic lies to the north and low afternoon sun enters from the west. Trace these separately to the play court. A gap facing the road may also open a direct sound path.",
+        "zh": "先標明各來源及受影響位置。本題設定夏季風來自東南，車流在北，下午低角度陽光來自西。分別追蹤三者至遊樂庭院；面向道路的缺口也可能形成直接傳聲路徑。"
+      },
+      {
+        "en": "Use the same scale, footprint, block height and court area for both options. A wind arrow indicates a design hypothesis. Record where a section, shadow study, acoustic assessment or wind test would help decide the issue.",
+        "zh": "兩個方案須採用相同比例、樓宇佔地、樓高及庭院面積。風向箭嘴代表設計假設；記下可用剖面、日影分析、聲學評估或風環境測試核實的位置。"
+      }
+    ],
+    "example": {
+      "en": "In option X a wing spans the south-east approach. Move it north of the court in option Y and leave a gap to the east of the southern wing. Air has an open approach to the court and the northern wing interrupts the direct road-to-bench line. The west edge still needs afternoon shade.",
+      "zh": "方案 X 的一翼擋住東南來風。方案 Y 把該翼移至庭院北面，南翼東端留缺口。庭院因而有開放的迎風路徑，北翼則截斷道路與長椅間的直接傳聲線。西面仍需處理下午西斜日照。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use a level 72 × 48 m site, a noisy road along its north, two identical 30 × 10 m blocks 12 m high, and an 18 × 14 m play court. Compare a blocked and an open south-east approach. For a separate west–east section use a 30° sun altitude, due-west sun and a proposed 3 m solid screen.",
+        "zh": "在 72 × 48 米平地配置兩幢各 30 × 10 米、高 12 米的樓宇及一個 18 × 14 米遊樂庭院，北面臨繁忙道路。比較封閉及開放東南迎風口的方案。另畫東西向剖面，假設陽光從正西面以 30° 高度角射入，擬設屏障高 3 米。"
+      },
+      "deliverable": {
+        "en": "Draw two 1:500 site plans with identical north and a 1:200 section through the west screen and a bench 6 m east of it. Trace summer airflow and the direct road-to-bench line on each plan, construct the shadow in section and name one unresolved exposure.",
+        "zh": "繪畫兩份同向的 1:500 地盤平面，以及 1:200 剖面穿過西面屏障及其東面 6 米處的長椅。兩份平面均須標示夏季風路徑及道路到長椅的直接傳聲線；在剖面作出日影，並指出一項仍待處理的環境問題。"
+      },
+      "review": {
+        "en": "Score one point each for a fair comparison, a continuous wind path, a traced sound path and a dimensioned shadow reaching or falling short of the bench. Only claim a numerical noise or wind benefit if you have supporting data.",
+        "zh": "逐項評 1 分：兩方案可公平比較、有連續風路、已追蹤傳聲路徑、已標出陰影長度並判斷長椅是否受遮蔽。任何量化的噪音或風速改善均須有數據支持。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Two court layouts and a west-sun section",
+        "zh": "兩個庭院佈局及西斜日照剖面"
+      },
+      "alt": {
+        "en": "A shows a block across the incoming wind, B shows a gap admitting it with a block between road and court, and C shows a low sun ray passing from the top of a screen to the ground short of the bench.",
+        "zh": "A 的樓宇擋住來風，B 的缺口容許風進入且道路與庭院之間有樓宇相隔，C 的低角度陽光線由屏頂到地面，陰影未達長椅。"
+      },
+      "notes": [
+        {
+          "en": "A · Follow the incoming arrow to the first obstruction.",
+          "zh": "A · 沿來風箭嘴找出第一個阻擋物。"
+        },
+        {
+          "en": "B · Trace a line from the northern road towards the court as well as a line through the wind gap.",
+          "zh": "B · 除了穿過迎風缺口的風路，亦要追蹤由北面道路至庭院的傳聲線。"
+        },
+        {
+          "en": "C · Compare the end of the constructed ground shadow with the position of the bench.",
+          "zh": "C · 比較作圖得出的地面陰影終點和長椅位置。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why keep the two plans at the same scale and court size?",
+      "zh": "為甚麼兩份平面要用同一比例及相同大小的庭院？"
+    },
+    "recallAnswer": {
+      "en": "I want to see the consequence of relocating one block. If I widen the court as well, the changed sky exposure and distance to the road may explain the apparent benefit. Matching the brief lets me identify the trade-off and decide what to test next.",
+      "zh": "我要分辨移動一幢樓宇的實際影響。若同時加闊庭院，改善可能源於可見天空範圍或與道路距離的改變。保持其他條件相同，才可判斷取捨及決定下一步測試。"
+    },
+    "followUp": {
+      "en": "What new sound path would you check if a passage were cut through the northern block?",
+      "zh": "若北翼地下增設通道，你會再檢查哪條新的傳聲路徑？"
+    },
+    "scenario": {
+      "en": "A reviewer proposes opening the middle of the northern wing directly opposite the play court. What should be tested before adopting it?",
+      "zh": "有人建議在北翼中央正對庭院的位置開缺口。接納前應先檢驗甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Whether the opening creates a direct road-noise path to the court and whether it helps the stated breeze.",
+        "zh": "缺口是否令道路噪音可直接傳至庭院，以及是否有助引入題設來風。"
+      },
+      {
+        "en": "Whether increasing paving area would make the option look more open.",
+        "zh": "增加鋪地面積會否令方案看來更開揚。"
+      },
+      {
+        "en": "Whether any gap guarantees the same breeze in all seasons.",
+        "zh": "任何缺口能否保證四季都有相同風速。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "An opening changes two source-to-receiver paths. Map both before claiming a gain.",
+        "zh": "缺口改變兩條由來源至使用位置的路徑，須先把兩者畫出才可判斷成效。"
+      },
+      {
+        "en": "A paving change gives no evidence about air or sound reaching the court.",
+        "zh": "改變鋪地不能說明氣流或聲音如何到達庭院。"
+      },
+      {
+        "en": "The brief supplies one seasonal direction. Other conditions require separate evidence.",
+        "zh": "題設只提供一個季節的風向；其他情況須另行檢驗。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At C a 3 m screen casts a ground shadow about 5.2 m long. The bench sits 6 m east of it. Which revision shades the bench under the stated sun?",
+        "zh": "C 的 3 米高屏障在地面投下約 5.2 米長的陰影。長椅在屏障以東 6 米。哪項修改在題設日照下能遮蔭？"
+      },
+      "choices": [
+        {
+          "en": "Move the bench another metre east.",
+          "zh": "把長椅再向東移 1 米。"
+        },
+        {
+          "en": "Move its seating position to 4 m east of the screen and check the shadow at seat height.",
+          "zh": "把座位移至屏障以東 4 米，並在座位高度再作日影。"
+        },
+        {
+          "en": "Rotate the north arrow while keeping the same site and drawing orientation.",
+          "zh": "保持地盤及圖紙方向不變，只旋轉指北針。"
+        }
+      ],
+      "correct": 1,
+      "feedback": [
+        {
+          "en": "At 7 m the bench is further beyond the tip of the ground shadow.",
+          "zh": "移至 7 米處後，長椅與地面陰影盡端相距更遠。"
+        },
+        {
+          "en": "At 4 m the shadow boundary is about 0.69 m above grade (3 − 4 tan 30°), covering a 0.45 m seat. Check head height separately.",
+          "zh": "在 4 米處，陰影界線離地約 0.69 米（3 − 4 tan 30°），可遮蔽高 0.45 米的座面；頭部高度須另行核對。"
+        },
+        {
+          "en": "The true relationship between sun, screen and bench is fixed on the site.",
+          "zh": "實際日照、屏障和長椅的相對位置不會因指北針改動而變。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook, July 2025, Appendix D, Paper 6 Site Design, printed p. 39, third objective on environmental factors. Site data, drawing scales and self-marking criteria are teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025 年 7 月），附錄 D，試卷六「地盤設計」，印刷頁碼第 39 頁，第三項目標（環境因素）。地盤資料、圖則比例及自評準則均屬本練習設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "equal-area-site-massing",
+    "topic": "hk-concept-design",
+    "basis": "practice",
+    "aliases": [
+      "Case 6.04 · How would you distribute the same floor area along a low-rise street?",
+      "個案 6.04 · 面向低層街道，同一樓面面積可怎樣分配？"
+    ],
+    "title": {
+      "en": "How would you distribute the same floor area along a low-rise street?",
+      "zh": "面向低層街道，同一樓面面積可怎樣分配？"
+    },
+    "objective": {
+      "en": "Compare building heights and footprints on a fixed area budget, then use a street section to judge scale at the pavement.",
+      "zh": "按固定樓面面積比較樓高與佔地，並以街道剖面判斷行人路旁的建築尺度。"
+    },
+    "body": [
+      {
+        "en": "Prepare a schedule for each block: footprint multiplied by the number of equal floors gives its floor area in this exercise. Sum both schedules before comparing their drawings. A lower street edge can shift height and shadow towards a neighbour at the back.",
+        "zh": "為每幢樓宇編表，本題按每層面積相同，以佔地乘層數求樓面面積。先計算兩個方案的總面積才比較圖則。降低臨街一側可能把樓高與日影轉移至後方鄰地。"
+      },
+      {
+        "en": "Make sections parallel, with identical ground and roof datums and the same neighbouring building. Dimension clear gaps between building faces. Floor area and coverage cannot tell the reader where a tall face stands in relation to someone on the pavement.",
+        "zh": "兩圖的剖面方向、地面及屋頂標高基準和鄰近建築須相同。標出樓宇外牆間的淨距。單憑樓面面積及覆蓋率，無法看出高牆與行人路上行人的相對位置。"
+      }
+    ],
+    "example": {
+      "en": "On a 6,000 m² site, two 600 m² bars of six floors give 7,200 m² and 20% footprint coverage. A four-floor 900 m² front bar plus an eight-floor 450 m² rear bar also gives 7,200 m², with 22.5% coverage. At 3 m per floor the front roof falls from 18 to 12 m while the rear roof rises to 24 m.",
+      "zh": "在 6,000 平方米地盤上，兩幢佔地各 600 平方米、各六層的樓宇合共提供 7,200 平方米樓面，覆蓋率 20%。臨街樓宇改為佔地 900 平方米、四層，後座佔地 450 平方米、八層，同樣提供 7,200 平方米，覆蓋率為 22.5%。每層高 3 米，前座屋頂由 18 米降至 12 米，後座則升至 24 米。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use a 100 × 60 m level site, a street to the south 12 m wide and a 9 m high opposite frontage. Provide exactly 7,200 m² across two bars. Use 30 × 20 m plates for the six/six option and 45 × 20 m and 30 × 15 m plates for the four/eight option. Keep a 10 m front setback and at least 10 m clear between bars in both schemes.",
+        "zh": "在 100 × 60 米平地配置兩幢長條形樓宇，總樓面須為 7,200 平方米。南面街道闊 12 米，對面樓高 9 米。六層配六層的方案採用 30 × 20 米樓面，四層配八層則分別用 45 × 20 米及 30 × 15 米樓面。兩案均須由臨街地界退入 10 米，樓宇之間淨距最少 10 米。"
+      },
+      "deliverable": {
+        "en": "Draw two 1:500 plans and matching 1:500 sections from the opposite frontage through both bars. Dimension their actual gaps, roof heights and rear clearances. Annotate the footprint and floor-area sums and choose a street edge, stating one effect on the rear boundary.",
+        "zh": "繪畫兩份 1:500 平面及同比例剖面，由對面街道立面切過兩幢樓宇。標出實際樓距、樓高及後方地界距離。列明佔地與樓面總數，選定臨街佈局並說明其對後方地界的一項影響。"
+      },
+      "review": {
+        "en": "Award one point each for two balanced schedules, two correct coverage values, sections matching the plans, and a judgement comparing front and rear edges. A block outside the boundary or a gap below 10 m needs a corrected plan and section.",
+        "zh": "逐項評 1 分：兩案樓面總數相符、兩個覆蓋率均正確、剖面與平面吻合、已比較前後邊界並作出判斷。若樓宇越界或樓距少於 10 米，須一併修改平面及剖面。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "One floor-area budget, two street sections",
+        "zh": "同一樓面面積，兩個街道剖面"
+      },
+      "alt": {
+        "en": "A identifies the pair of six-storey bars, B the four-storey street block beside the opposite nine-metre frontage in the second section, and C its taller eight-storey rear block.",
+        "zh": "A 為兩幢六層樓宇，B 為第二個剖面內面向街對面 9 米高建築的四層前座，C 為較高的八層後座。"
+      },
+      "notes": [
+        {
+          "en": "A · Add both six-floor blocks before comparing the area schedules.",
+          "zh": "A · 把兩幢六層樓宇的樓面相加，才比較面積表。"
+        },
+        {
+          "en": "B · Compare this 12 m roof with the 9 m roof across the street.",
+          "zh": "B · 比較此處 12 米高的屋頂與街對面 9 米高的屋頂。"
+        },
+        {
+          "en": "C · The 24 m rear roof needs its own section check at the boundary.",
+          "zh": "C · 須另以剖面檢視後座 24 米高的屋頂與地界的關係。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why might a lower street block use more of the ground?",
+      "zh": "為甚麼降低前座樓高可能會佔用更多地面？"
+    },
+    "recallAnswer": {
+      "en": "Floor area comes from both footprint and floors. The four-storey bar needs a larger plate to hold 3,600 m². Even with a smaller rear plate, the pair uses 150 m² more ground than the two six-storey bars. I would check what that extra ground displaces.",
+      "zh": "樓面面積由佔地與層數共同決定。四層前座要容納 3,600 平方米，便需要較大樓板。即使後座佔地較小，兩幢合計仍比兩幢六層樓多佔 150 平方米地面；我會檢查被取代的地面用途。"
+    },
+    "followUp": {
+      "en": "If the rear neighbour also has a low frontage, where would you cut a second section?",
+      "zh": "若後方鄰地同樣是低層建築，你會在哪裏加畫第二個剖面？"
+    },
+    "scenario": {
+      "en": "A revised rear bar retains its 450 m² plate but drops from eight floors to seven. What must the designer report?",
+      "zh": "後座維持每層 450 平方米，由八層減至七層。設計者須交代甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Coverage falls by one eighth.",
+        "zh": "覆蓋率減少八分之一。"
+      },
+      {
+        "en": "The front building also becomes shorter.",
+        "zh": "前座也會變矮。"
+      },
+      {
+        "en": "There is a 450 m² floor-area shortfall, while ground coverage is unchanged.",
+        "zh": "樓面面積尚欠 450 平方米，地面覆蓋率維持原值。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "Removing an upper floor leaves the footprint intact.",
+        "zh": "減去上層不會改變佔地。"
+      },
+      {
+        "en": "The front height depends on its own floor count and storey heights.",
+        "zh": "前座高度由其層數及層高決定。"
+      },
+      {
+        "en": "The new total is 3,600 + 3,150 = 6,750 m². Recover 450 m² if the fixed schedule is to be met.",
+        "zh": "新總數為 3,600 + 3,150 = 6,750 平方米。要符合既定總量，須補回 450 平方米。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At B the front bar is 20 m deep and at C the rear bar is 15 m deep. With 10 m at the front and a 10 m gap on a 60 m site, how much remains behind C?",
+        "zh": "B 前座深 20 米，C 後座深 15 米。在 60 米深地盤預留 10 米前院及 10 米樓距後，C 後方還餘多少？"
+      },
+      "choices": [
+        {
+          "en": "15 m.",
+          "zh": "15 米。"
+        },
+        {
+          "en": "5 m.",
+          "zh": "5 米。"
+        },
+        {
+          "en": "10 m.",
+          "zh": "10 米。"
+        }
+      ],
+      "correct": 1,
+      "feedback": [
+        {
+          "en": "This result omits one of the two 10 m clearances.",
+          "zh": "這個答案漏計其中一段 10 米淨距。"
+        },
+        {
+          "en": "60 − 10 − 20 − 10 − 15 = 5 m. Draw that edge beside the 24 m rear face before choosing a layout.",
+          "zh": "60 − 10 − 20 − 10 − 15 = 5 米。選定佈局前，應把這段空地與 24 米高的後牆一併畫出。"
+        },
+        {
+          "en": "A 10 m rear strip would need 65 m total depth with the stated blocks and other clearances.",
+          "zh": "按題設樓深及其餘淨距，後方若留 10 米，地盤深度須為 65 米。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook, July 2025, Appendix D, Paper 6 Site Design, printed p. 39, fourth objective on disposition and three-dimensional massing. Site data, drawing scales and self-marking criteria are teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025 年 7 月），附錄 D，試卷六「地盤設計」，印刷頁碼第 39 頁，第四項目標（樓宇布局及立體量體）。地盤資料、圖則比例及自評準則均屬本練習設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "site-layout-constraint-overlay",
+    "topic": "hk-building-codes",
+    "basis": "practice",
+    "aliases": [
+      "Case 6.05 · What does moving the east block fix, and what does it obstruct?",
+      "個案 6.05 · 東座移位後解決了甚麼，又阻擋了甚麼？"
+    ],
+    "title": {
+      "en": "What does moving the east block fix, and what does it obstruct?",
+      "zh": "東座移位後解決了甚麼，又阻擋了甚麼？"
+    },
+    "objective": {
+      "en": "Use one scaled overlay to check area, window clearance, gates, firefighting approach and escape discharge after moving a block.",
+      "zh": "以同一張比例疊圖，在樓宇移位後核對面積、窗前淨距、出入口、消防車通道及逃生出口通往街道的路線。"
+    },
+    "body": [
+      {
+        "en": "Start by distinguishing the quantities being checked. Coverage measures how much ground the buildings occupy. A window clearance is measured from a particular face. Vehicle and escape routes need clear space from start to finish. A change to one can affect the others.",
+        "zh": "先分清核對對象。覆蓋率按樓宇佔用的地面面積計算；窗前淨距從指定外牆量度；車輛及逃生路線則須由起點至終點均暢通。修訂其中一項可能牽連其餘各項。"
+      },
+      {
+        "en": "This exercise supplies a simple control envelope so the geometry can be checked by hand. Actual prescribed-window provisions, permitted coverage and fire access depend on the project and applicable instruments. Mark each teaching value as a brief assumption on your sheet.",
+        "zh": "本題提供簡化控制範圍，以便手繪核對。實際訂明窗戶規定、准許覆蓋率及消防通道要求，須按個別項目及適用規例核實。在圖面上註明各項練習數值均為題設。"
+      }
+    ],
+    "example": {
+      "en": "A 20 m wide east block standing between x = 38 and 58 on a 60 m site leaves only 2 m outside its east-facing windows. A 4 m move west gives the assumed 6 m clearance but puts its west wall at x = 34, over a reserved approach that ends at x = 36. Moving the approach west as well can solve the second conflict. Trace it to the street again.",
+      "zh": "在 60 米闊地盤上，闊 20 米的東座由 x = 38 至 58，東向窗外僅餘 2 米。向西移 4 米可達題設 6 米淨距，但西牆會移至 x = 34，侵入延伸至 x = 36 的預留通道。把通道亦向西移可處理第二個衝突，其後要重新追蹤通往街道的路線。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Take the south-west corner of a 60 × 50 m site as (0,0), in metres. The south boundary is a street. West block spans x = 5–25, y = 18–33, east block x = 38–58, y = 18–33. Both have doors on their south faces. For this exercise use maximum coverage 25%, a 6 m east window-to-boundary clearance, a 6 m wide fire approach initially at x = 30–36 from y = 0 to 35, and a separate 2 m clear escape path from each door to the south street. Show vehicle entry and exit and keep discharge outside their swept path.",
+        "zh": "以 60 × 50 米地盤的西南角為 (0,0)，單位為米，南面臨街。西座位於 x = 5–25、y = 18–33；東座位於 x = 38–58、y = 18–33。兩座入口均向南。本題假設覆蓋率上限 25%、東向窗至地界淨距 6 米，原有 6 米闊消防通道設於 x = 30–36、由 y = 0 至 35。每個門口須有 2 米淨闊獨立疏散通道通往南面街道。標出車輛進出口，疏散通道須在車輛掃掠範圍以外。"
+      },
+      "deliverable": {
+        "en": "At 1:250 draw the given plan and a corrected overlay. Hatch the footprint, label the prescribed-window face, dimension clearance and the fire approach, and mark separate vehicle and escape movements through the frontage. Include a before/after check table for all five issues.",
+        "zh": "按 1:250 畫出原來平面及修訂疊圖。以陰影表示佔地，標明訂明窗戶所在外牆、窗前淨距及消防通道闊度；在臨街地帶分別標出車輛與疏散路線。用表列出五項修改前後的核對結果。"
+      },
+      "review": {
+        "en": "Give one point each for the 20% coverage calculation, 6 m window clearance, uninterrupted 6 m fire approach, vehicle entry/exit free of discharge, and two clear escape paths reaching the street. Any unresolved item needs a dimension or a redraw.",
+        "zh": "逐項評 1 分：正確計得 20% 覆蓋率、窗前達 6 米淨距、消防通道全程保持 6 米、車輛進出口不佔用疏散通道，以及兩條通往街道的逃生路線均暢通。未解決的項目須補註尺寸或重畫。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Initial window gap and approach conflict after repositioning",
+        "zh": "原有窗前淨距及樓宇移位後的通道衝突"
+      },
+      "alt": {
+        "en": "A marks the 2 m gap to the east boundary in the upper plan. B marks the overlap between the shifted block and original approach below. C marks the westward replacement approach beside the west block.",
+        "zh": "上圖 A 標示東側原有 2 米地界淨距。下圖 B 標示東座西移後與舊通道重疊的部分。C 為改在西座旁的新通道。"
+      },
+      "notes": [
+        {
+          "en": "A · Measure from the actual window face to the east boundary.",
+          "zh": "A · 從設有窗戶的外牆量至東面地界。"
+        },
+        {
+          "en": "B · The old approach shares a 2 m strip with the relocated block.",
+          "zh": "B · 舊通道與移位後的樓宇重疊 2 米。"
+        },
+        {
+          "en": "C · Test x = 27–33 as a replacement approach and carry it through the south gate.",
+          "zh": "C · 嘗試把新通道設於 x = 27–33，並一直畫至南面車閘。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why does a compliant footprint calculation leave the layout unresolved?",
+      "zh": "為甚麼覆蓋率符合題設後，佈局仍須核對？"
+    },
+    "recallAnswer": {
+      "en": "Sliding a block keeps its footprint area constant. It changes its relationship with the boundary, the vehicle approach and each exit. I need a dimension at the critical window and a continuous trace to the street for each route to show the revised arrangement works.",
+      "zh": "平移樓宇不會改變佔地面積，但會改變它與地界、車輛通道及各出口的關係。我須在關鍵窗戶旁標註淨距，並把每條路線追蹤到街道，才能證明修改後可行。"
+    },
+    "followUp": {
+      "en": "If the east exit moves from the south face to the west face, which route might now cross it?",
+      "zh": "若東座出口由南面移至西面，現在哪條路線可能與出口相交？"
+    },
+    "scenario": {
+      "en": "A roofed extension adds 180 m² of counted footprint. Can the designer retain both blocks and meet the exercise coverage limit?",
+      "zh": "一項有蓋擴建增加 180 平方米計入覆蓋率的佔地。保留兩座原樓是否仍符合題設覆蓋率？"
+    },
+    "choices": [
+      {
+        "en": "Yes, since moving the east block recovers 4 m of setback.",
+        "zh": "可以，因東座移位可增加 4 米退距。"
+      },
+      {
+        "en": "No. Reduce the added counted footprint by at least 30 m² and recheck its position.",
+        "zh": "不可以。新增計算佔地須減少最少 30 平方米，並再查其位置。"
+      },
+      {
+        "en": "Yes, because the east-facing windows have sufficient clearance.",
+        "zh": "可以，因東向窗戶已有足夠淨距。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "A changed setback does not reduce either footprint.",
+        "zh": "調整退距不會減少任何一座的佔地。"
+      },
+      {
+        "en": "The two footprints total 600 m². With the extension the total becomes 780 m² against a 750 m² cap on this 3,000 m² site.",
+        "zh": "兩座共佔 600 平方米；加建後總數為 780 平方米，而本題 3,000 平方米地盤的上限為 750 平方米。"
+      },
+      {
+        "en": "Window clearance is an independent check and cannot offset excess coverage.",
+        "zh": "窗前淨距是獨立核對項目，不能抵銷超出的覆蓋率。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At B the east block now starts at x = 34. Which 6 m approach fits between the two blocks?",
+        "zh": "B 處東座現由 x = 34 起。哪個 6 米闊通道可在兩座之間通過？"
+      },
+      "choices": [
+        {
+          "en": "x = 30–36.",
+          "zh": "x = 30–36。"
+        },
+        {
+          "en": "x = 23–29.",
+          "zh": "x = 23–29。"
+        },
+        {
+          "en": "x = 27–33.",
+          "zh": "x = 27–33。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "The last 2 m overlaps the shifted east block.",
+          "zh": "最後 2 米侵入移位後的東座。"
+        },
+        {
+          "en": "The first 2 m overlaps the west block ending at x = 25.",
+          "zh": "首 2 米侵入延伸至 x = 25 的西座。"
+        },
+        {
+          "en": "The strip fits inside the 9 m gap between x = 25 and 34. Carry it to its gate and check both escape paths independently.",
+          "zh": "此通道可放入 x = 25 至 34 之間的 9 米空隙。須接通至車閘，並分別核對兩條逃生路線。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook, July 2025, Appendix D, Paper 6 Site Design, printed p. 39, fifth objective on basic statutory constraints. Site data, drawing scales and self-marking criteria are teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025 年 7 月），附錄 D，試卷六「地盤設計」，印刷頁碼第 39 頁，第五項目標（基本法定限制）。地盤資料、圖則比例及自評準則均屬本練習設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "four-hour-hillside-housing",
+    "topic": "hk-concept-design",
+    "basis": "practice",
+    "aliases": [
+      "Case 6.06 · Four hours to site three housing blocks on a rising site",
+      "個案 6.06 · 四小時內在斜坡地盤配置三幢住宅"
+    ],
+    "title": {
+      "en": "Four hours to site three housing blocks on a rising site",
+      "zh": "四小時內在斜坡地盤配置三幢住宅"
+    },
+    "objective": {
+      "en": "Deliver a coordinated hand-drawn scheme that balances court use, circulation, climate, massing and basic layout controls.",
+      "zh": "以一套互相吻合的手繪圖則，同時處理庭院使用、流線、氣候、樓宇量體及基本佈局限制。"
+    },
+    "body": [
+      {
+        "en": "Use the first 30 minutes for the area schedule, two thumbnail options and a decision about where to terrace. Spend 90 minutes on the site plan, 60 on two sections, 35 on a massing view and 25 checking the drawings against each other. The allocations are suggested practice timings within the four-hour sitting.",
+        "zh": "首 30 分鐘列面積表、畫兩個小草圖及選定平台位置。接着用 90 分鐘畫地盤平面、60 分鐘畫兩個剖面、35 分鐘畫量體圖，最後 25 分鐘對照全套圖則。以上是四小時練習的建議時間分配。"
+      },
+      {
+        "en": "Use the same block names, cut lines and datum on every sheet. A plan arrow up a slope needs sufficient horizontal run in section. A storey added to a rear block changes the area schedule, roof level and massing view. Mark each change on every affected drawing before refining linework.",
+        "zh": "各圖須沿用同一套座號、剖切線及標高基準。平面上的上坡箭嘴，須在剖面有相應的水平距離。後座增加一層會影響面積表、屋頂標高及量體圖；修飾線條前，先同步修改所有受影響圖則。"
+      }
+    ],
+    "example": {
+      "en": "Three 30 × 12 m plates with three, four and five floors give 4,320 m² including ground floors and ancillary rooms. Their total footprint is 1,080 m² on 8,000 m², or 13.5%. From a +10 m street to a +12 m lobby, the brief's 1:25 path needs 50 m of horizontal run. A direct 40 m route needs another 10 m before allowing for level landings.",
+      "zh": "三座均採用 30 × 12 米標準樓面，分別為三、四、五層，連地下及附屬設施合共 4,320 平方米。總佔地 1,080 平方米，佔 8,000 平方米地盤的 13.5%。由 +10 米街道至 +12 米大堂，按題設 1:25 坡度需有 50 米水平長度。直接走 40 米仍欠 10 米，平台的水平長度另計。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Allow four uninterrupted hours. Draw a 100 m east–west by 80 m north–south site. Existing ground rises uniformly from +10 m at the south pedestrian street to +14 m at the busy north road. Admit service and emergency vehicles at the north-east. House three residential blocks with 4,320 m² total enclosed floor area including one 180 m² community room. Storey height is 3 m. Provide an 18 × 14 m shared court, two visitor drop-off spaces and a loading bay. Summer breeze comes from the south-east and low afternoon sun from the west. For this exercise assume a 20% footprint cap, 6 m clear from nominated habitable-room window faces to the facing boundary, a 6 m clear appliance approach to a 6 × 12 m stand at each block, 2 m clear step-free paths no steeper than 1:25 and separate pedestrian discharge to the south street. Select and dimension any additional working spaces.",
+        "zh": "預留連續四小時。地盤東西長 100 米、南北深 80 米，原地面由南面行人街 +10 米均勻升至北面繁忙道路 +14 米。後勤及消防車由東北角進入。設三幢住宅，合共 4,320 平方米室內樓面，當中包括一間 180 平方米社區活動室。層高 3 米。共用庭院須為 18 × 14 米，另設兩個訪客落客位及一個上落貨區。夏季風來自東南，下午西斜日照來自西面。本題假設覆蓋率上限為 20%、指定居住房間的窗牆至所面向地界最少 6 米、消防車通道淨闊 6 米且每座旁有一個 6 × 12 米停靠區。無梯級通道淨闊 2 米、坡度不陡於 1:25，並須另設行人疏散路線通往南面街道。其餘操作空間自行選定並註明尺寸。"
+      },
+      "deliverable": {
+        "en": "Submit a hand-drawn 1:500 site plan showing ground-floor uses, entries, spot levels, all routes, north, climate arrows and cuts. Draw two 1:250 sections, one from street through court to an upper lobby and one across court and community room. Show existing and proposed ground, storey counts and roof levels. Add a hand-drawn axonometric, thumbnail alternatives, area/coverage schedule and a sentence explaining your main trade-off.",
+        "zh": "手繪一張 1:500 地盤平面，標示地下用途、入口、點標高、各類路線、指北針、氣候箭嘴及剖切線。另畫兩張 1:250 剖面，一張由街道經庭院至較高的大堂，另一張橫過庭院及社區活動室。畫出原有與設計地面、層數及屋頂標高。附手繪軸測圖、兩個初步草案、樓面及覆蓋率計算表，並用一句話解釋主要取捨。"
+      },
+      "review": {
+        "en": "Mark six items, 0 if absent, 1 for a labelled intention, 2 for drawn evidence. Check court supervision and privacy in section, continuous access to all lobbies with loading in use, wind/sun/noise at the court, floor-area and height distribution, all stated control envelopes and discharge paths, and agreement of levels, cuts and roofs across the set. Total out of 12. Circle the lowest score and record the precise correction you would make.",
+        "zh": "自評六項，每項欠交得 0 分，只有文字意向得 1 分，有圖面證據得 2 分。核對剖面所示的庭院看顧及私隱、上落貨時前往各大堂的連續通道、庭院風日聲環境、樓面及樓高分配、所有題設控制範圍及疏散通道，以及全套圖則的標高、剖切位置和屋頂是否一致。滿分 12 分；圈出最低分的一項並寫出具體改法。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Reading a terrace from street datum to upper lobby",
+        "zh": "由街道基準面讀至上層平台大堂"
+      },
+      "alt": {
+        "en": "A is the south street at +10 m, B is a proposed court terrace at +11 m, and C is a lobby threshold at +12 m. A dashed line indicates existing sloping ground and a dimension identifies the 40 m direct horizontal distance.",
+        "zh": "A 是 +10 米的南面街道，B 是擬設於 +11 米的庭院平台，C 是 +12 米的大堂門檻。虛線表示原有斜坡，尺寸線標示 40 米直接水平距離。"
+      },
+      "notes": [
+        {
+          "en": "A · Carry the street datum into both sections and the plan.",
+          "zh": "A · 兩張剖面及平面圖均沿用街道標高基準。"
+        },
+        {
+          "en": "B · Show how level activity space is formed across sloping ground.",
+          "zh": "B · 顯示如何在斜坡上形成平坦的活動空間。"
+        },
+        {
+          "en": "C · Trace the actual step-free path length on plan to verify the rise shown in section.",
+          "zh": "C · 在平面量度整條無梯級通道長度，以核對剖面所示的高差。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why would you spend the last 25 minutes checking levels and areas?",
+      "zh": "為甚麼最後 25 分鐘要核對標高與面積？"
+    },
+    "recallAnswer": {
+      "en": "A last-minute level change can put the lobby a step above its path or add a storey in the massing view. I compare each lobby level, floor count and roof datum to the same schedule. Then I retrace the court and service routes on the final plan and correct the drawing where the discrepancy originated.",
+      "zh": "臨時改動標高，可能令大堂門口多出一級，或令量體圖多畫一層。我會按同一張表比對每座大堂標高、層數與屋頂標高，再沿最終平面重查庭院與後勤路線，並修正出現差異的原圖。"
+    },
+    "followUp": {
+      "en": "If you move the community room to the highest terrace, which user journey and section change first?",
+      "zh": "若把社區活動室移至最高平台，首先要改哪條使用者路線及哪張剖面？"
+    },
+    "scenario": {
+      "en": "The area schedule meets 4,320 m². The 180 m² community room is then drawn as an extra freestanding pavilion. What must change?",
+      "zh": "面積表已達 4,320 平方米，其後另畫一座獨立 180 平方米社區活動室。須怎樣處理？"
+    },
+    "choices": [
+      {
+        "en": "Reallocate 180 m² from the scheduled accommodation and check the pavilion footprint, routes and court edge.",
+        "zh": "從已編列的樓面重新分配 180 平方米，核對新設施的佔地、通道及庭院邊界。"
+      },
+      {
+        "en": "Add the pavilion without changing any totals because its use is communal.",
+        "zh": "因屬共用設施，直接加上而毋須更改總數。"
+      },
+      {
+        "en": "Reduce the court by 180 m² and retain the full enclosed schedule.",
+        "zh": "庭院減去 180 平方米，保留全部室內樓面。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "The brief includes the room within the total. The new footprint also changes how the site works at ground level.",
+        "zh": "題設總樓面已包括活動室；獨立設施亦會改變地面佈局。"
+      },
+      {
+        "en": "Communal use is expressly included in this exercise's enclosed area.",
+        "zh": "本題明確把共用房間計入室內樓面。"
+      },
+      {
+        "en": "Outdoor area cannot be deducted from the enclosed floor-area total, and the court has its own brief dimension.",
+        "zh": "室外面積不能從室內總樓面扣除，庭院本身亦有指定尺寸。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Between A and C the plan shows only 40 m of rising path and no level changes at its ends. Which revision satisfies the assumed 1:25 maximum for the 2 m rise?",
+        "zh": "A 至 C 的平面只畫了 40 米上坡通道，兩端標高不變。哪項修改可在 2 米高差下達到題設最陡 1:25？"
+      },
+      "choices": [
+        {
+          "en": "Retain the path and label the section 1:25.",
+          "zh": "保留通道，只在剖面標示 1:25。"
+        },
+        {
+          "en": "Add 10 m of level landing while keeping 40 m of sloping run.",
+          "zh": "維持 40 米坡段，另加 10 米水平平台。"
+        },
+        {
+          "en": "Develop at least 50 m of sloping horizontal run on plan, adding level landings separately and coordinating the section.",
+          "zh": "在平面把上坡段的水平投影延長至最少 50 米，另加水平平台，並相應修改剖面。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "The drawn rise and run give 1:20 irrespective of the label.",
+          "zh": "按已畫高差及長度，實際坡度為 1:20，文字標註不會改變坡度。"
+        },
+        {
+          "en": "The level landing contributes no rise, so the inclined portions still average 1:20.",
+          "zh": "水平平台不會消化高差，原有坡段平均仍為 1:20。"
+        },
+        {
+          "en": "A 2 m rise at 1:25 needs 50 m of inclined run measured horizontally. If the path turns, identify the turn and levels on both drawings.",
+          "zh": "按 1:25 上升 2 米，坡段的水平投影需達 50 米。若路線轉折，須在平面及剖面標明轉位及標高。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook, July 2025, Appendix D, Paper 6 Site Design, printed p. 39, all five objectives, submission form and four-hour format. Site data, drawing scales and self-marking criteria are teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025 年 7 月），附錄 D，試卷六「地盤設計」，印刷頁碼第 39 頁，全部五項目標、提交形式及四小時考核時間。地盤資料、圖則比例及自評準則均屬本練習設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  }
+]

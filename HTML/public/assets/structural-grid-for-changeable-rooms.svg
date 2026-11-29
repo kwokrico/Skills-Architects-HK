@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2e6e5"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#aab6b8" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#215bb1"/></marker>
+  </defs>
+  <style>
+    .solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#e1ecea;stroke:#244952;stroke-width:2}.line{fill:none;stroke:#243d4a;stroke-width:3;stroke-linejoin:round}.fine{fill:none;stroke:#627984;stroke-width:1.6}.flow{fill:none;stroke:#215bb1;stroke-width:3.5;marker-end:url(#arrow)}.water{fill:#d5e9fb;stroke:#215bb1;stroke-width:2}.ghost{fill:none;stroke:#637b86;stroke-width:2;stroke-dasharray:7 5}.lead{fill:none;stroke:#725525;stroke-width:1.6}.pin{fill:#fff5db;stroke:#77541d;stroke-width:1.6}.letter{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <rect x="22" y="60" width="126" height="103" fill="#fffdf5" stroke="#647b85" stroke-width="2"/>
+  <rect class="solid" x="20" y="60" width="5" height="103"/>
+  <rect class="solid" x="83" y="60" width="5" height="103"/>
+  <rect class="solid" x="146" y="60" width="5" height="103"/>
+
+  <rect x="177" y="60" width="126" height="103" fill="#fffdf5" stroke="#647b85" stroke-width="2"/>
+
+
+  <rect x="173" y="56" width="8" height="8" fill="#263f4e"/>
+  <rect x="173" y="107" width="8" height="8" fill="#263f4e"/>
+  <rect x="173" y="158" width="8" height="8" fill="#263f4e"/>
+  <rect x="236" y="56" width="8" height="8" fill="#263f4e"/>
+  <rect x="236" y="107" width="8" height="8" fill="#263f4e"/>
+  <rect x="236" y="158" width="8" height="8" fill="#263f4e"/>
+  <rect x="299" y="56" width="8" height="8" fill="#263f4e"/>
+  <rect x="299" y="107" width="8" height="8" fill="#263f4e"/>
+  <rect x="299" y="158" width="8" height="8" fill="#263f4e"/>
+  <rect x="332" y="60" width="126" height="103" fill="#fffdf5" stroke="#647b85" stroke-width="2"/>
+
+
+  <rect x="328" y="56" width="8" height="8" fill="#263f4e"/>
+  <rect x="328" y="107" width="8" height="8" fill="#263f4e"/>
+  <rect x="328" y="158" width="8" height="8" fill="#263f4e"/>
+  <rect x="454" y="56" width="8" height="8" fill="#263f4e"/>
+  <rect x="454" y="107" width="8" height="8" fill="#263f4e"/>
+  <rect x="454" y="158" width="8" height="8" fill="#263f4e"/>
+  <path class="ghost" d="M180 91h119"/>
+  <path class="lead" d="M85 25L85 58"/><circle class="pin" cx="85" cy="25" r="12"/><text class="letter" x="85" y="30">A</text>
+  <path class="lead" d="M240 25L240 57"/><circle class="pin" cx="240" cy="25" r="12"/><text class="letter" x="240" y="30">B</text>
+  <path class="lead" d="M395 25L455 59"/><circle class="pin" cx="395" cy="25" r="12"/><text class="letter" x="395" y="30">C</text>
+  <text x="85" y="191" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="14">6 + 6 m</text>
+  <text x="240" y="191" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="14">6 + 6 m</text>
+  <text x="395" y="191" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="14">12 m</text>
+</svg>

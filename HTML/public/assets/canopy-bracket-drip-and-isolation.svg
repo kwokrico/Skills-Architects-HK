@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" aria-labelledby="title desc">
+<title id="title">Canopy cleat, insulated bolt section and draining cover</title>
+<desc id="desc">A marks the steel cleat anchored into the structural backing. B marks the insulated interface with sleeves around the bolt. C shows water leaving the sloping cover through an open lower edge.</desc>
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e3e8e7"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#acbabd" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2568aa"/></marker></defs>
+<style>.cut,.part,.glass,.metal,.mortar,.white{stroke:#28454f;stroke-width:1.8;stroke-linejoin:round}.cut{fill:url(#cut)}.part{fill:#d6e7e2}.glass{fill:#d9edfa}.metal{fill:#8fa9b3}.mortar{fill:#eddbb9}.white{fill:#fbfcfb}.line,.fine,.dash,.wet,.flow,.seal,.dim{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#294853;stroke-width:2.8}.fine,.dim{stroke:#627985;stroke-width:1.5}.dash{stroke:#697e87;stroke-width:1.5;stroke-dasharray:5 4}.wet{stroke:#2472ab;stroke-width:4.5}.flow{stroke:#2568aa;stroke-width:2.7;marker-end:url(#arr)}.seal{stroke:#a75d2a;stroke-width:4}.lead{stroke:#755a2b;stroke-width:1.35;fill:none}.pin{fill:#fff4d9;stroke:#7d5e2a;stroke-width:1.5}.letter,.num{font-family:Arial,sans-serif;text-anchor:middle}.letter{font-size:15px;font-weight:bold;fill:#533b18}.num{font-size:13px;fill:#263f4b}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<rect class="cut" x="47" y="40" width="73" height="145"/>
+<path class="metal" d="M124 62h12v63h68v13h-80z"/>
+<path class="line" d="M88 81h44m-44-6v12m-10-12 10 6-10 6"/>
+<path class="line" d="M83 149h45"/>
+<path class="mortar" d="M142 118h59v6h-59z"/>
+<path class="part" d="M142 93l155 8v12l-96-5v10h-59z"/>
+<path class="mortar" d="M164 88h17v56h-17z"/>
+<path class="metal" d="M159 88h27v5h-27z M169 93h7v50h-7z M160 143h25v8h-25z"/>
+<path class="dash" d="M305 39v146"/>
+<path class="part" d="M320 85l108 13v57h-24v-6h14v-43l-98-13z"/>
+<path class="metal" d="M321 146l67 4v6l-67-4z"/>
+<path class="flow" d="M340 132q29 4 48 6t17 16l-3 16"/>
+<path class="lead" d="M47 205 L103 82"/><circle class="pin" cx="47" cy="205" r="12"/><text class="letter" x="47" y="210">A</text>
+<path class="lead" d="M224 49 L178 115"/><circle class="pin" cx="224" cy="49" r="12"/><text class="letter" x="224" y="54">B</text>
+<path class="lead" d="M440 184 L399 150"/><circle class="pin" cx="440" cy="184" r="12"/><text class="letter" x="440" y="189">C</text>
+</svg>

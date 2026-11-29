@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>Three moisture patterns in building section</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="ghost" d="M162 45v151m152-151v151"/>
+<path class="solid" d="M75 65h20v95h39v13H75z"/>
+<rect class="soil" x="33" y="145" width="40" height="26"/>
+<path class="line" d="M73 130h23"/>
+<path class="flow" d="M81 150v-38m7 29v-40"/>
+<path class="water" d="M94 102q13 10 8 24l-6 15z"/>
+<path class="solid" d="M186 63h103v86h-13V76h-90z"/>
+<path class="water" d="M259 94q2-4 4-7 0 7 2 10-4 6-6-3z M260 107q2-4 4-7 0 7 2 10-4 6-6-3z"/>
+<text class="dim" x="220" y="137">17°C</text>
+<text class="dim" x="220" y="158">Tdp = 19°C</text>
+<path class="fine" d="M238 131l33-35"/>
+<rect class="solid" x="350" y="62" width="19" height="36"/>
+<rect class="solid" x="350" y="144" width="19" height="33"/>
+<rect class="part" x="354" y="99" width="11" height="43"/>
+<path class="line" d="M348 98h27m-27 46h28"/>
+<path class="flow" d="M420 75l-34 21m51-3-41 24m34 2-36 21"/>
+<path class="water" d="M348 102q-6 0-9 10l5 9 3-6z"/>
+<path class="lead" d="M42 57L82 116"/><circle class="pin" cx="42" cy="57" r="12"/><text class="letter" x="42" y="62">A</text>
+<path class="lead" d="M225 43L260 94"/><circle class="pin" cx="225" cy="43" r="12"/><text class="letter" x="225" y="48">B</text>
+<path class="lead" d="M401 173L349 114"/><circle class="pin" cx="401" cy="173" r="12"/><text class="letter" x="401" y="178">C</text>
+</svg>

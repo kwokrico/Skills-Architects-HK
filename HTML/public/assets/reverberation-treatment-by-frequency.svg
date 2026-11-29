@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2e6e5"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#aab6b8" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#215bb1"/></marker>
+  </defs>
+  <style>
+    .solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#e1ecea;stroke:#244952;stroke-width:2}.line{fill:none;stroke:#243d4a;stroke-width:3;stroke-linejoin:round}.fine{fill:none;stroke:#627984;stroke-width:1.6}.flow{fill:none;stroke:#215bb1;stroke-width:3.5;marker-end:url(#arrow)}.water{fill:#d5e9fb;stroke:#215bb1;stroke-width:2}.ghost{fill:none;stroke:#637b86;stroke-width:2;stroke-dasharray:7 5}.lead{fill:none;stroke:#725525;stroke-width:1.6}.pin{fill:#fff5db;stroke:#77541d;stroke-width:1.6}.letter{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <rect class="solid" x="21" y="65" width="163" height="10"/>
+  <rect class="water" x="30" y="75" width="144" height="8"/>
+  <path class="line" d="M23 76v95h159V76"/>
+  <text x="103" y="104" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="13">40 m²</text>
+  <text x="103" y="128" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="13">V = 300 m³</text>
+  <path class="fine" d="M43 141v17h17m-16 0v11m15-11v11"/>
+  <path class="fine" d="M94 141v17h17m-16 0v11m15-11v11"/>
+  <path class="fine" d="M144 141v17h17m-16 0v11m15-11v11"/>
+  <path class="fine" d="M239 51v126h221"/>
+  <path class="fine" d="M235 51h5m-5 63h5"/>
+  <text x="225" y="34" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="15">α</text>
+  <text x="227" y="56" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">1</text>
+  <text x="227" y="181" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">0</text>
+  <rect class="water" x="260" y="158.1" width="22" height="18.9"/>
+  <text x="271" y="150.1" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">0.15</text>
+  <text x="271" y="193" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">X</text>
+  <rect class="solid" x="296" y="107.69999999999999" width="22" height="69.30000000000001"/>
+  <text x="307" y="99.69999999999999" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">0.55</text>
+  <text x="307" y="193" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">Y</text>
+  <rect class="water" x="373" y="76.19999999999999" width="22" height="100.80000000000001"/>
+  <text x="384" y="68.19999999999999" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">0.80</text>
+  <text x="384" y="193" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">X</text>
+  <rect class="solid" x="410" y="76.19999999999999" width="22" height="100.80000000000001"/>
+  <text x="421" y="68.19999999999999" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">0.80</text>
+  <text x="421" y="193" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="12">Y</text>
+  <text x="289" y="213" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="14">125 Hz</text>
+  <text x="400" y="213" text-anchor="middle" fill="#233c4c" font-family="Arial,sans-serif" font-size="14">500 Hz</text>
+  <path class="lead" d="M75 36L96 77"/><circle class="pin" cx="75" cy="36" r="12"/><text class="letter" x="75" y="41">A</text>
+  <path class="lead" d="M282 43L309 91"/><circle class="pin" cx="282" cy="43" r="12"/><text class="letter" x="282" y="48">B</text>
+  <path class="lead" d="M419 39L424 63"/><circle class="pin" cx="419" cy="39" r="12"/><text class="letter" x="419" y="44">C</text>
+</svg>

@@ -1,0 +1,47 @@
+#integrated-mock .mock-status,
+#integrated-mock .mock-controls,
+#integrated-mock .mock-scores {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem 2rem;
+  max-width: 48rem;
+}
+
+#integrated-mock .mock-status {
+  justify-content: space-between;
+  padding: .8rem 1rem;
+  background: var(--blue-soft);
+  border-top: 2px solid var(--blue);
+}
+
+#integrated-mock [data-mock-timer] {
+  margin-inline-start: .4rem;
+  font-variant-numeric: tabular-nums;
+}
+
+#integrated-mock .mock-controls {
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-block: .8rem 1.4rem;
+}
+
+#integrated-mock .mock-controls .filters { margin: 0; }
+#integrated-mock .mock-brief p { white-space: pre-line; }
+#integrated-mock .mock-brief p:last-child { margin-bottom: 0; }
+#integrated-mock article h2 { margin-top: .4rem; }
+#integrated-mock .choice input { flex-shrink: 0; }
+#integrated-mock .mock-scores {
+  gap: 1.1rem 2.5rem;
+  padding: 1rem 1.3rem;
+  background: var(--sage);
+  border-top: 2px solid var(--green);
+}
+
+#integrated-mock .mock-scores strong {
+  display: block;
+  font: 600 1.5rem/1.35 Georgia, serif;
+  font-variant-numeric: tabular-nums;
+}
+
+#integrated-mock #mock-review summary { padding-block: .25rem; }

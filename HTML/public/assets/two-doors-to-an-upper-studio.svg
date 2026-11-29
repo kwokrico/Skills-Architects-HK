@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-labelledby="title">
+<title id="title">Two routes between an entrance floor and a teaching floor</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#e1e7e6"/><path d="M-1 1l2-2m-2 8 8-8m-2 8 2-2" stroke="#809797" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0l8 4-8 4z" fill="#176b82"/></marker></defs>
+<style>.room{fill:#fffefa;stroke:#334c56;stroke-width:2}.pale{fill:#e2eeea;stroke:#34545c;stroke-width:2}.stair{fill:#edf2ed;stroke:#34545c;stroke-width:2}.solid{fill:url(#hatch);stroke:#334c56;stroke-width:2}.chair{fill:#b7c9c4;stroke:#39565a;stroke-width:1}.wall,.thin,.leader,.flow,.ghost,.bad,.window,.dim,.sun{fill:none}.wall{stroke:#354b54;stroke-width:3}.thin,.dim{stroke:#71868a;stroke-width:1.4}.window{stroke:#3991a4;stroke-width:5}.flow{stroke:#176b82;stroke-width:3;marker-end:url(#arr)}.ghost{stroke:#396a78;stroke-width:2;stroke-dasharray:5 4}.bad{stroke:#a84633;stroke-width:3;stroke-dasharray:6 3}.sun{stroke:#b28228;stroke-width:2.4}.leader{stroke:#7b582c;stroke-width:1.6}.pin{fill:#fff0cd;stroke:#7b582c;stroke-width:1.6}.letter,.txt,.sub{font:15px Arial,sans-serif;fill:#233e49;text-anchor:middle}.letter{font-weight:bold;fill:#593e1e}.sub{font-size:13px}</style>
+<rect width="600" height="270" rx="5" fill="#f5f7f5"/>
+<rect class="room" x="44" y="65" width="229" height="138"/>
+<rect class="pale" x="117" y="83" width="33" height="33"/>
+<rect class="pale" x="203" y="83" width="33" height="33"/>
+<rect class="stair" x="51" y="75" width="35" height="60"/>
+<path class="thin" d="M51 82.5h35"/>
+<path class="thin" d="M51 90h35"/>
+<path class="thin" d="M51 97.5h35"/>
+<path class="thin" d="M51 105h35"/>
+<path class="thin" d="M51 112.5h35"/>
+<path class="thin" d="M51 120h35"/>
+<path class="thin" d="M51 127.5h35"/>
+<path class="wall" d="M171 65v61m0 18v59"/>
+<text class="sub" x="133" y="105">P</text>
+<text class="sub" x="219" y="105">G</text>
+<rect class="room" x="330" y="65" width="229" height="138"/>
+<rect class="pale" x="403" y="83" width="33" height="33"/>
+<rect class="pale" x="489" y="83" width="33" height="33"/>
+<rect class="stair" x="337" y="75" width="35" height="60"/>
+<path class="thin" d="M337 82.5h35"/>
+<path class="thin" d="M337 90h35"/>
+<path class="thin" d="M337 97.5h35"/>
+<path class="thin" d="M337 105h35"/>
+<path class="thin" d="M337 112.5h35"/>
+<path class="thin" d="M337 120h35"/>
+<path class="thin" d="M337 127.5h35"/>
+<path class="wall" d="M457 65v61m0 18v59"/>
+<text class="sub" x="419" y="105">P</text>
+<text class="sub" x="505" y="105">G</text>
+<text class="txt" x="156" y="35">+0.0 m</text>
+<text class="txt" x="448" y="35">+3.6 m</text>
+<path class="flow" d="M128 221v-66l5-36"/>
+<path class="flow" d="M287 151h-67v-32"/>
+<path class="ghost" d="M436 145h-34v-28h34z"/>
+<path class="thin" d="M448 145h-30v-27m0 0a27 27 0 0 1 27 27"/>
+<path class="wall" d="M479 165v-36h44"/>
+<path class="flow" d="M505 119v27h30"/>
+<text class="sub" x="419" y="173">1.5 × 1.5 m</text>
+<text class="txt" x="156" y="250">G/F</text>
+<text class="txt" x="448" y="250">1/F</text>
+<path class="leader" d="M63 221L128 195"/>
+<circle class="pin" cx="63" cy="221" r="13"/>
+<text class="letter" x="63" y="226">A</text>
+<path class="leader" d="M285 76L220 100"/>
+<circle class="pin" cx="285" cy="76" r="13"/>
+<text class="letter" x="285" y="81">B</text>
+<path class="leader" d="M570 208L429 140"/>
+<circle class="pin" cx="570" cy="208" r="13"/>
+<text class="letter" x="570" y="213">C</text>
+</svg>

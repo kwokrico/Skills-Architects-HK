@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>MiC delivery, lift and joint inspection</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="ghost" d="M159 37v151m161-151v151"/>
+<rect class="part" x="28" y="94" width="65" height="49"/>
+<rect class="part" x="35" y="102" width="19" height="18"/>
+<rect class="part" x="62" y="103" width="22" height="36"/>
+<path class="line" d="M21 147h77v-19h21l15 13v14H22z"/>
+<circle class="part" cx="39" cy="158" r="8"/>
+<circle class="part" cx="84" cy="158" r="8"/>
+<circle class="part" cx="119" cy="158" r="8"/>
+<path class="fine" d="M29 91l61 54m-62 0 61-54"/>
+<path class="fine" d="M17 168h125"/>
+<path class="line" d="M238 32v22q-7 8-12 0"/>
+<path class="fine" d="M231 58l-44 38m45-38 44 38"/>
+<rect class="part" x="183" y="97" width="97" height="51"/>
+<rect class="part" x="192" y="105" width="28" height="22"/>
+<rect class="part" x="237" y="105" width="25" height="40"/>
+<rect class="solid" x="177" y="179" width="113" height="10"/>
+<rect class="part" x="184" y="170" width="11" height="8"/>
+<rect class="part" x="267" y="170" width="11" height="8"/>
+<path class="flow" d="M232 150v18"/>
+<rect class="solid" x="336" y="78" width="48" height="87"/>
+<rect class="solid" x="400" y="78" width="48" height="87"/>
+<path class="fine" d="M383 98h18m-18-3v7m18-7v7"/>
+<path class="part" d="M368 119h16v6h-9v17h-7z M403 119h16v23h-7v-17h-9z"/>
+<path class="line" d="M377 134h32"/>
+<text class="dim" x="391" y="65">30 mm</text>
+<path class="fine" d="M383 73v-5m17 5v-5"/>
+<path class="lead" d="M46 56L54 103"/><circle class="pin" cx="46" cy="56" r="12"/><text class="letter" x="46" y="61">A</text>
+<path class="lead" d="M291 58L265 88"/><circle class="pin" cx="291" cy="58" r="12"/><text class="letter" x="291" y="63">B</text>
+<path class="lead" d="M443 189L393 133"/><circle class="pin" cx="443" cy="189" r="12"/><text class="letter" x="443" y="194">C</text>
+</svg>

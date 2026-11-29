@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-labelledby="title desc">
+<title id="title">Reading a terrace from street datum to upper lobby</title>
+<desc id="desc">A is the south street at +10 m, B is a proposed court terrace at +11 m, and C is a lobby threshold at +12 m. A dashed line indicates existing sloping ground and a dimension identifies the 40 m direct horizontal distance.</desc>
+<defs><pattern id="earth" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ebdfca"/><path d="M0 8L8 0" stroke="#ccb899"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#196a7a"/></marker></defs>
+<style>.block{fill:#dae4e4;stroke:#304e5c;stroke-width:2}.fill{fill:#e5eedf;stroke:#66865b;stroke-width:1.5}.sheet{fill:#fffdf7;stroke:#84948f;stroke-width:1.5}.ground{fill:url(#earth);stroke:#73674f;stroke-width:1.5}.water{fill:#e2f0f1;stroke:#347e8a;stroke-width:1.5}.warn{fill:#f7daca;stroke:#9a553f;stroke-width:2}.dash{fill:none;stroke:#a1583d;stroke-width:2;stroke-dasharray:6 4}.thin{fill:none;stroke:#4b6470;stroke-width:1.4}.edge{fill:none;stroke:#304e5c;stroke-width:3;stroke-linejoin:round}.flow{fill:none;stroke:#196a7a;stroke-width:3;marker-end:url(#arr);stroke-linejoin:round}.sight{fill:none;stroke:#598645;stroke-width:2;stroke-dasharray:4 4}.sun{fill:none;stroke:#b76c25;stroke-width:2.5}.leader{fill:none;stroke:#735a2c;stroke-width:1.5}.pin{fill:#fff2c9;stroke:#735a2c;stroke-width:1.7}.letter,.label,.measure{font:600 15px Arial,sans-serif;fill:#263f4b}.measure,.letter{text-anchor:middle}.letter{font-weight:bold;fill:#59411c}.label{stroke:none}.measure{font-size:14px}</style>
+<rect width="640" height="290" fill="#f6f8f5"/>
+<rect class="sheet" x="22" y="24" width="596" height="209"/>
+<path class="ground" d="M39 213H147V189H319V165H520V144H604V230H39Z"/>
+<path class="dash" d="M39 213L601 130"/>
+<rect class="block" x="376" y="63" width="103" height="102"/><path class="thin" d="M376 131h103"/><path class="thin" d="M376 97h103"/>
+<path class="thin" d="M383 165v-25h17v25"/>
+<path class="edge" d="M204 182h35m-31 0v7m26-7v7"/>
+<path class="edge" d="M257 189v-21"/>
+<circle class="fill" cx="257" cy="157" r="15"/>
+<path class="thin" d="M39 217v33m337-84v84"/>
+<path class="thin" d="M39 254v10m0 -5H376m0 -5v10"/><text class="measure" x="207.5" y="253">40 m</text>
+<text class="label" x="43" y="204">+10 m</text>
+<text class="label" x="158" y="177">+11 m</text>
+<text class="label" x="312" y="154">+12 m</text>
+<path class="leader" d="M71 143L70 213"/><circle class="pin" cx="71" cy="143" r="14"/><text class="letter" x="71" y="148">A</text>
+<path class="leader" d="M203 110L213 187"/><circle class="pin" cx="203" cy="110" r="14"/><text class="letter" x="203" y="115">B</text>
+<path class="leader" d="M513 96L394 163"/><circle class="pin" cx="513" cy="96" r="14"/><text class="letter" x="513" y="101">C</text>
+</svg>

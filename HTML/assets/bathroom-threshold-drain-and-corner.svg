@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" aria-labelledby="title desc">
+<title id="title">Wet-room section from shower wall to drain and flush entrance</title>
+<desc id="desc">A shows the sheet turning up the shower wall. B marks the drain flange below the grate. C marks the concealed threshold strip under the flush entrance. A small plan shows its two jamb returns.</desc>
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e3e8e7"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#acbabd" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2568aa"/></marker></defs>
+<style>.cut,.part,.glass,.metal,.mortar,.white{stroke:#28454f;stroke-width:1.8;stroke-linejoin:round}.cut{fill:url(#cut)}.part{fill:#d6e7e2}.glass{fill:#d9edfa}.metal{fill:#8fa9b3}.mortar{fill:#eddbb9}.white{fill:#fbfcfb}.line,.fine,.dash,.wet,.flow,.seal,.dim{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#294853;stroke-width:2.8}.fine,.dim{stroke:#627985;stroke-width:1.5}.dash{stroke:#697e87;stroke-width:1.5;stroke-dasharray:5 4}.wet{stroke:#2472ab;stroke-width:4.5}.flow{stroke:#2568aa;stroke-width:2.7;marker-end:url(#arr)}.seal{stroke:#a75d2a;stroke-width:4}.lead{stroke:#755a2b;stroke-width:1.35;fill:none}.pin{fill:#fff4d9;stroke:#7d5e2a;stroke-width:1.5}.letter,.num{font-family:Arial,sans-serif;text-anchor:middle}.letter{font-size:15px;font-weight:bold;fill:#533b18}.num{font-size:13px;fill:#263f4b}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<rect class="cut" x="43" y="42" width="27" height="117"/>
+<path class="cut" d="M43 162h139v25H43z M214 162h121v-36h96v61H214z"/>
+<path class="part" d="M72 115l106 12v21L72 137z M214 127l114-14h9v18l-123 17z"/>
+<path class="part" d="M341 112h89v13h-89z"/>
+<path class="wet" d="M75 54v80q0 3 4 4l101 13h5m25 0h7l110-17q5 0 5-5v-14"/>
+<path class="line" d="M71 56v64m5 0 101 9m40 0 114-13"/>
+<path class="metal" d="M174 143h15v30h-6v-24h-9z M207 143h16v6h-10v24h-6z"/>
+<path class="line" d="M181 128h33m-28-4v7m7-7v7m7-7v7m7-7v7"/>
+<path class="seal" d="M337 114v20h-7"/>
+<path class="flow" d="M106 109l54 7"/>
+<path class="flow" d="M290 107l-54 8"/>
+<path class="flow" d="M198 137v32"/>
+<path class="white" d="M341 27h85v46h-85z"/>
+<path class="fine" d="M345 31v32h13m51-32v32h13"/>
+<path class="wet" d="M355 52v7h55v-7"/>
+<path class="lead" d="M28 86 L76 135"/><circle class="pin" cx="28" cy="86" r="12"/><text class="letter" x="28" y="91">A</text>
+<path class="lead" d="M240 209 L210 150"/><circle class="pin" cx="240" cy="209" r="12"/><text class="letter" x="240" y="214">B</text>
+<path class="lead" d="M382 90 L337 116"/><circle class="pin" cx="382" cy="90" r="12"/><text class="letter" x="382" y="95">C</text>
+</svg>

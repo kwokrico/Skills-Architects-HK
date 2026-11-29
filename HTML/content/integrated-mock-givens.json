@@ -1,0 +1,274 @@
+{
+  "structural-grid-for-changeable-rooms": {
+    "en": "A teaching floor must allow rooms to join across the centreline. Isolated columns at fixed furniture positions are acceptable. A is a central bearing wall. B is a 0.65 m deep two-span frame. C is a 1.10 m deep perimeter-only frame. Structure has 0.75 m of clear depth.",
+    "zh": "教學樓層的房間須可跨越中線合併。固定家具位置可設獨立柱。A 為中央承重牆，B 為深 0.65 米的雙跨框架，C 為深 1.10 米、只在周邊支承的框架。可供結構使用的深度為 0.75 米。"
+  },
+  "thermal-comfort-psychrometric-chart": {
+    "en": "At sea-level pressure, B is about 26°C and 75% relative humidity. C is about 26°C and 57% relative humidity. Read humidity ratio against the g/kg scale.",
+    "zh": "在海平面氣壓下，B 約為 26°C、相對濕度 75%，C 約為 26°C、相對濕度 57%。沿 g/kg 刻度讀取含濕量。"
+  },
+  "facade-water-test-specification": {
+    "en": "Test schedule W1 covers the full façade bay and window-to-wall joint. Water is permitted in the drained outer chamber. The inner seal must remain watertight. The supplier submits a passing test for the glazing alone.",
+    "zh": "測試表 W1 涵蓋整幅外牆樣板及窗框與牆身的接縫。外層排水腔容許進水，內層密封須保持水密。供應商只提交了玻璃部分的合格報告。"
+  },
+  "offset-column-load-path": {
+    "en": "A tower column ends on a transfer member B above an open lobby. A supply duct crosses B.",
+    "zh": "塔樓柱在開放式大堂上方由轉換構件 B 承托。送風管橫越 B。"
+  },
+  "envelope-conduction-and-solar-gain": {
+    "en": "The opaque wall has an area of 10 m². Outside is 8 K warmer than inside. Its U-value falls from 1.8 to 0.9 W/(m²·K).",
+    "zh": "不透光外牆的面積為 10 平方米，室外比室內高 8 K。外牆傳熱系數 U 由 1.8 降至 0.9 W/(m²·K)。"
+  },
+  "site-boundary-and-level-control": {
+    "en": "The grid should be 2.000 m inside the verified boundary. The crew measured 2.000 m in from a fence already 0.300 m inside that boundary. The benchmark is +6.400 mPD and the design slab is +6.850 mPD.",
+    "zh": "軸線應在已核實界線內側 2.000 米。圍欄本身已在界內 0.300 米，工人卻由圍欄再向內量度 2.000 米。基準點與設計樓板標高分別為 +6.400 mPD 及 +6.850 mPD。"
+  },
+  "repeat-bays-and-erection-cost": {
+    "en": "Steel costs HK$10,000/t in both schemes. The repeat layout uses 24 t and three erection days. The mixed layout uses 21 t and five days.",
+    "zh": "兩個方案的鋼材均為每噸 10,000 港元。重複柱跨方案需 24 噸鋼材及三天吊裝，混合柱跨方案需 21 噸及五天。"
+  },
+  "cross-ventilation-occupied-plan": {
+    "en": "One classroom has windows in its east and west walls. The full-height partition between the two occupied areas has a central opening B.",
+    "zh": "課室的東、西兩面外牆均設有窗戶。兩個使用區之間有一幅到頂間隔牆，中央設開口 B。"
+  },
+  "hoarding-gate-and-pedestrian-route": {
+    "en": "The agreed footway A is 1.5 m wide. The gate at B swings 0.6 m into it. The track for sliding option C lies wholly inside the hoarding. Vehicles still cross the footway to enter.",
+    "zh": "議定的行人路 A 闊 1.5 米。B 處的閘門打開時佔用行人路 0.6 米。趟閘方案 C 的路軌完全位於圍板內，車輛進場時仍須橫過行人路。"
+  },
+  "wind-suction-and-floor-inertia": {
+    "en": "One floor receives wind from two opposite façades, each with a tributary area of 30 m². The left face is under 0.8 kPa inward pressure. The right face experiences 0.4 kPa outward suction at the same time.",
+    "zh": "一個樓層承受兩個相對外牆面的風作用，各面的分擔面積為 30 平方米。左側外牆受向內的 0.8 千帕風壓，右側外牆同時受向外的 0.4 千帕風吸力。"
+  },
+  "plant-noise-transmission-paths": {
+    "en": "An air-handling plant and a consultation room share a partition. B marks the gap above the partition head at the ceiling void.",
+    "zh": "空調機房與診症室之間設有間隔牆。B 是天花空間內間隔牆頂的縫隙。"
+  },
+  "demolition-beside-an-occupied-shop": {
+    "en": "A floor at A formerly restrained a wall beside an occupied shop. B is a temporary shore. C is the replacement edge frame.",
+    "zh": "A 處的樓板原為鄰近營業中商舖的牆提供約束。B 是臨時支撐，C 是接替該功能的邊框架。"
+  },
+  "pin-and-roller-beam-reactions": {
+    "en": "A 6 m simply supported beam has a pin at the left and a roller at C on the right. The original 12 kN downward load is 2 m from the pin. A separate 3 kN horizontal force acts along the support line.",
+    "zh": "一條 6 米長的簡支樑，左端為鉸支座，右端 C 為滾支座。原有的 12 千牛向下荷載距左端 2 米。另有 3 千牛水平力沿兩支座的連線作用。"
+  },
+  "beam-plus-fit-out-evidence": {
+    "en": "For the fit-out handover, the project TVOC limit is 300 µg/m³ at each test point. Under the agreed conditions, P at B reads 260 µg/m³ and Q at C reads 360 µg/m³.",
+    "zh": "這項裝修工程的移交要求訂明，每個測點的總揮發性有機化合物上限為 300 µg/m³。在議定測試條件下，B 處的 P 點為 260 µg/m³，C 處的 Q 點為 360 µg/m³。"
+  },
+  "concrete-floor-cycle-and-prop-release": {
+    "en": "A contractor is preparing a reinforced-concrete floor bay with formwork, reinforcement and embedded services.",
+    "zh": "承建商正準備澆築一跨鋼筋混凝土樓板，涉及模板、鋼筋及預埋裝備。"
+  },
+  "beam-profile-stress-deflection-restraint": {
+    "en": "Both beams have the same material, span, supports and load. The moment is 60 kN·m. X has I = 4,000 cm⁴ and deflects 18 mm. Y has I = 9,000 cm⁴ and Z = 600 cm³. Compare Y’s bending stress and deflection.",
+    "zh": "兩樑的材料、跨度、支承及荷載均相同，彎矩為 60 千牛米。X 的截面二次矩 I 為 4,000 cm⁴，撓度為 18 毫米。Y 的 I 為 9,000 cm⁴，截面模量 Z 為 600 cm³。比較 Y 的彎曲應力及撓度。"
+  },
+  "refrigeration-cycle-and-cooling-source": {
+    "en": "The schematic follows refrigerant around the evaporator A, compressor B and condenser C.",
+    "zh": "系統示意圖沿製冷劑迴路標出蒸發器 A、壓縮機 B 及冷凝器 C。"
+  },
+  "block-partition-return-head-and-opening": {
+    "en": "A non-loadbearing block partition stands under a slab that will deflect after fit-out. The proposed top course is wedged hard against the slab.",
+    "zh": "非承重砌塊間隔牆上方的樓板在裝修後會出現撓度。擬議詳圖把頂層砌塊楔緊於樓板底。"
+  },
+  "column-buckling-restraint": {
+    "en": "B is a potential intermediate lateral restraint to a column carrying compression.",
+    "zh": "B 位於受壓柱的中段，擬作柱的側向約束。"
+  },
+  "air-conditioning-zones-and-hours": {
+    "en": "The office core and perimeter have different cooling loads but share a central air-handling unit. It and the chilled-water supply shut down at 18:00. An enclosed seminar room is occupied until 22:00. A ventilated outdoor-unit bay and an independently timed outdoor-air supply are available.",
+    "zh": "辦公室的核心及周邊區有不同冷卻負荷，但共用中央空氣處理機組。機組與冷凍水供應均於 18:00 停止。獨立研討室使用至 22:00，設有通風的室外機位置，並可獨立安排新風供應時段。"
+  },
+  "basement-tanking-turn-and-sleeve": {
+    "en": "A service pipe crosses an externally tanked basement wall inside a sleeve. At C the waterproofing sheet meets a collar on the sleeve.",
+    "zh": "一條設施管道經套管穿越外側設有防水膜的地庫牆。C 處的防水膜接駁至套管上的止水環。"
+  },
+  "steel-joint-shear-and-moment-paths": {
+    "en": "A moment joint carries an end moment of 90 kN·m. The tension and compression resultants at C are 0.45 m apart.",
+    "zh": "一個抗彎接頭承受 90 千牛米的端彎矩。C 處的拉力合力與壓力合力相距 0.45 米。"
+  },
+  "ventilation-flow-and-fan-duty": {
+    "en": "A 180 m³ room seats 30 people. The client requires at least 8 L/s of outdoor air per person and at least six outdoor air changes per hour. The supply is entirely outdoor air.",
+    "zh": "一間 180 立方米的房間可容納 30 人。客戶要求每人最少每秒 8 公升新風，每小時新風換氣最少六次。送風全為室外空氣。"
+  },
+  "roof-pipe-outlet-and-overflow": {
+    "en": "On an enclosed roof, the vulnerable door entry is +120 mm. At design flow, water stands 20 mm above the overflow invert. All levels use the main outlet as datum.",
+    "zh": "圍封屋頂的門口入水標高為 +120 毫米。設計流量下，水位高於溢流口底 20 毫米。所有標高均以主出水口為基準。"
+  },
+  "prestress-transfer-and-slab-anchorages": {
+    "en": "A precast beam is made on a pre-tensioning bed. The concrete has reached the specified transfer strength.",
+    "zh": "一條預製樑在先張法台座上製作。混凝土已達到規定的放張強度。"
+  },
+  "radiant-cooling-humidity-and-storage": {
+    "en": "The evening cooling demand is a constant 40 kW for three hours. The tank has 120 kWh of usable cooling, and its heat exchanger is rated at 30 kW.",
+    "zh": "晚間冷卻負荷維持 40 千瓦，為期三小時。水缸可用蓄冷量為 120 千瓦時，熱交換器額定供冷功率為 30 千瓦。"
+  },
+  "trolley-store-door-set-and-hardware": {
+    "en": "At 90° opening the trolley route needs 900 mm effective clear width. The surveyed frame opening is 970 mm, and the open leaf and hardware together project 85 mm into it.",
+    "zh": "門開至 90° 時，手推車通道的實際淨闊須有 900 毫米。實測門框開口闊 970 毫米，門扇及五金合共凸入開口 85 毫米。"
+  },
+  "composite-floor-over-an-open-hall": {
+    "en": "The steel beams and deck span an unpropped hall. The interior beam at A carries a 3 m tributary width of deck. B is the pour stage, with the topping still wet.",
+    "zh": "鋼樑與樓承板橫跨沒有臨時支柱的大廳。A 處內樑的樓承板分擔闊度為 3 米。B 為澆築階段，面層混凝土尚未硬化。"
+  },
+  "steel-erection-fit-and-coating": {
+    "en": "The survey mark at steel support C is 8 mm east of the set-out position. The erection drawing allows a deviation of ±5 mm.",
+    "zh": "鋼支座 C 的實測中心點偏離放線位置向東 8 毫米，安裝圖容許偏差為 ±5 毫米。"
+  },
+  "timber-bamboo-pavilion-joints": {
+    "en": "Both glulam details pass the bearing check. Their verified uplift resistances are 8 kN and 12 kN respectively. The bamboo supplier provides bending data only.",
+    "zh": "兩個膠合木節點均通過承壓核對，經驗證的抗上拔力分別為 8 千牛及 12 千牛。竹材供應商只提供了抗彎數據。"
+  },
+  "hydrant-hose-reel-zones": {
+    "en": "A new floor is proposed above the highest hydrant outlet in the existing pump zone. The street-level inlet and the existing pump remain in their original positions.",
+    "zh": "擬在現有消防泵分區的最高消防栓之上加建一層。街道層消防入水掣和現有消防泵的位置維持不變。"
+  },
+  "unitised-curtain-wall-stack-joint": {
+    "en": "The curtain-wall trial bay has a moving stack joint at B and external drainage ports at C. The proposed screw spans the two halves of the joint, and an external sealant bead covers the ports.",
+    "zh": "幕牆試裝單元的 B 處是可活動的單元接縫，C 處為向外排水孔。擬加螺絲跨過接縫兩半，外側密封膠條蓋住排水孔。"
+  },
+  "glass-floor-after-one-ply-breaks": {
+    "en": "A laminated gallery floor panel bears on ledges along its two long edges. The short edges have metal trims. The brief requires the specified characteristic loads to be carried after loss of any one ply.",
+    "zh": "展廊的夾層玻璃地板以兩條長邊支承於托座，短邊設金屬飾條。設計綱要要求任何一層玻璃破裂後仍可承受指定的特徵荷載。"
+  },
+  "smoke-reservoir-and-stair": {
+    "en": "A hall has a smoke reservoir and a mechanical smoke extract. The adjacent protected stair has a separate pressurisation supply at C.",
+    "zh": "大廳設有蓄煙區及機械排煙。相鄰的受保護樓梯在 C 處設有獨立加壓送風。"
+  },
+  "window-mark-sash-and-water-test": {
+    "en": "Viewed from outside, W07 must have an opening light on the left and a fixed lower pane on the right beside a bench. That low pane requires impact-rated laminated safety glass. The submitted schedule reverses the lights and specifies ordinary annealed glass below.",
+    "zh": "由外望入，W07 左側須為開啟窗扇，右側長凳旁的低位為固定玻璃。低位部分須使用具抗撞擊等級的夾層安全玻璃。呈交的窗表把左右對調，並在低位指定普通退火玻璃。"
+  },
+  "clay-samples-and-settlement": {
+    "en": "The west borehole BH1 encounters 2 m of soft clay. The east borehole BH2 encounters 5 m. Use the same average vertical strain for both layers.",
+    "zh": "西翼鑽孔 BH1 的軟黏土厚 2 米，東翼鑽孔 BH2 的軟黏土厚 5 米。兩層土採用相同的平均垂直應變。"
+  },
+  "pad-strip-or-raft": {
+    "en": "The preliminary allowable bearing pressure is 150 kPa. At foundation level, each isolated column carries 600 kN and the continuous wall carries 180 kN/m. Loads include footing weight and are centred. Assume uniform contact pressure.",
+    "zh": "初步容許承載壓力為 150 千帕。基礎層每條獨立柱承受 600 千牛，連續牆每米承受 180 千牛。荷載包括基腳自重，並作用於中心。假設接觸壓力均勻。"
+  },
+  "sanitary-branch-stack-vent": {
+    "en": "A bathroom refurbishment adds a full-height lining over the drainage stack and its existing cleaning eye.",
+    "zh": "浴室翻新工程擬以到頂內襯板圍封排水立管及其原有清掃口。"
+  },
+  "stair-rail-and-landing-build-up": {
+    "en": "All stair treads keep their original finish. The landing guard top stays at its original level.",
+    "zh": "各級踏面的飾面維持原有高度，平台護欄頂部的標高亦不變。"
+  },
+  "pile-selection-beside-a-clinic": {
+    "en": "A clinic will stay open. The project excludes impact driving. Boreholes show fill and sand over dense founding material. The site can accommodate a boring rig, bore support and spoil removal.",
+    "zh": "診所在施工期間繼續營業，工程不容許以撞擊方式打樁。鑽孔顯示填土及砂層下有密實持力層。地盤可容納鑽機、設置護壁及運走鑽挖物。"
+  },
+  "drain-inverts-terminal-manhole": {
+    "en": "The outgoing drain invert is +12.40 m and the downstream incoming invert is +12.16 m. Both levels stay fixed.",
+    "zh": "上游出水渠底標高為 +12.40 米，下游入水渠底為 +12.16 米，兩端標高固定。"
+  },
+  "accessible-entrance-ramp-and-drain": {
+    "en": "The project specifies a ramp gradient of 1 in 15, measured as rise to horizontal run.",
+    "zh": "本項目指定坡道斜度為 1 比 15，按升幅與水平長度的比例計算。"
+  },
+  "strutting-a-basement-beside-a-shop": {
+    "en": "The readings measure inward movement of a basement retaining wall beside an occupied shop. All readings use the same datum.",
+    "zh": "讀數量度鄰近營業中商舖的地庫擋土牆向坑內的位移，所有讀數採用同一基準。"
+  },
+  "circuit-earthing-and-lightning": {
+    "en": "The maintenance socket circuit requires overcurrent and residual-current protection.",
+    "zh": "維修插座電路須具備過電流及剩餘電流保護。"
+  },
+  "fire-doorset-at-lined-opening": {
+    "en": "The fire door supplier’s report covers a leaf tested in a masonry opening. The installed opening is in a lightweight framed partition.",
+    "zh": "防火門供應商的報告涵蓋一扇在砌體洞口測試的門扇，但現場洞口位於輕型框架間隔牆內。"
+  },
+  "truss-panel-load-and-chord-restraint": {
+    "en": "Roof purlins normally deliver gravity loads at the nodes of a truss. A rooflight moves one purlin seat to mid-panel on the top chord.",
+    "zh": "屋頂檁條原將重力荷載傳至桁架節點。增設天窗後，一個檁條支座移至上弦節間中部。"
+  },
+  "essential-power-transfer": {
+    "en": "A is an emergency luminaire with a local battery. B is a server with a UPS. C is an essential fan on the transfer board. The generator has received its start signal.",
+    "zh": "A 是附有獨立電池的應急燈具，B 是接駁不間斷電源的伺服器，C 是接駁切換配電板的必要風機。發電機已收到啟動訊號。"
+  },
+  "arch-hinges-under-an-offset-load": {
+    "en": "B represents a three-hinged arch. C has the same span and external loads but fixed springings and no crown hinge.",
+    "zh": "B 是三鉸拱。C 的跨度和外荷載相同，但拱腳固定，拱頂沒有鉸接。"
+  },
+  "daylight-factor-and-glare": {
+    "en": "Under an overcast sky, simultaneous daylight-only readings are 15,000 lx at the unobstructed outdoor reference and 300 lx on the indoor work plane at B.",
+    "zh": "在陰天下同步量度天然光，無遮擋的室外參考點錄得 15,000 勒克斯，B 處的室內工作面錄得 300 勒克斯。"
+  },
+  "lift-pit-and-escalator-openings": {
+    "en": "The escalator opening is 1,700 mm before finishing. Linings are 50 mm thick on each side. The specialist requires a clear installation envelope of 1,650 mm.",
+    "zh": "自動梯洞口在裝飾前闊 1,700 毫米，兩側內襯各厚 50 毫米。專門承建商要求安裝淨闊為 1,650 毫米。"
+  },
+  "saddle-canopy-prestress-and-drainage": {
+    "en": "The only drainage path on a membrane canopy passes an interior pocket at 2.90 m before reaching an outlet lip at 3.00 m. The upstream surface is at 3.10 m. The rain-loaded levels use one datum.",
+    "zh": "張拉膜上蓋只有一條排水路徑，由標高 3.10 米的上游流經 2.90 米的內部凹位，再到達 3.00 米的出水口口緣。各標高均為雨荷載下的數值，採用同一基準。"
+  },
+  "emergency-lighting-escape-route": {
+    "en": "A new full-height screen redirects the escape route around a corner at B before it reaches the final leg to the stair.",
+    "zh": "新增的到頂屏風使逃生路線須在 B 處轉彎，然後才進入通往樓梯的最後一段。"
+  },
+  "generator-isolation-and-service-opening": {
+    "en": "The generator is supported on vibration isolators, and its pipework passes close to the wall.",
+    "zh": "發電機安裝於隔振座上，接駁的管道靠近牆身。"
+  },
+  "two-way-floors-and-space-frame-roofs": {
+    "en": "A needs a flat soffit on a 6 m square column grid. B spans 12 m between four corner columns and can expose a deep two-way beam grid. C needs a lightweight 24 m hall roof, no interior columns, perimeter bearings at lattice nodes and sufficient depth for a double layer.",
+    "zh": "A 為 6 米方形柱網，須有平整板底。B 的四角設柱，跨度 12 米，可外露較深的雙向樑格。C 須設輕型的 24 米大廳屋頂，不設內柱，周邊支座位於網格節點，深度可容納雙層結構。"
+  },
+  "lift-interval-and-capacity": {
+    "en": "The brief requires at least 85 people per five minutes and a departure interval of at most 35 seconds. Each car has a 120-second round trip. X has three cars boarding 12 people each, and Y has four cars boarding nine each. Assume evenly spaced departures.",
+    "zh": "綱要要求每五分鐘最少運送 85 人，發車間隔不超過 35 秒。每部升降機的往返時間均為 120 秒。X 有三部，每次各載 12 人；Y 有四部，每次各載 9 人。假設各車等距發車。"
+  },
+  "tank-hatch-ladder-and-withdrawal": {
+    "en": "The tank detail requires 900 mm clear above the inspection hatch and 720 mm for vertical withdrawal of the valve. C measures the clearance from the hatch to the cable tray.",
+    "zh": "水缸詳圖要求檢查口上方淨高 900 毫米，閥組垂直抽出需 720 毫米。C 是檢查口至電纜托盤的淨距。"
+  },
+  "dome-thrust-and-edge-ring": {
+    "en": "Assume a circular edge ring taking the dome’s outward thrust in uniform tension. Consider equilibrium of half the ring.",
+    "zh": "假設穹頂的向外推力全由圓形邊環均勻受拉承擔。考慮半個圓環的平衡。"
+  },
+  "refuse-storage-and-collection-route": {
+    "en": "An office produces 360 L of residual refuse daily. Each residual bin holds 240 L of usable volume. Recyclables use separate storage.",
+    "zh": "辦公室每日產生 360 公升剩餘垃圾，每個垃圾桶的可用容量為 240 公升。可回收物另行存放。"
+  },
+  "refuse-chamber-door-and-washdown": {
+    "en": "The refuse chamber entrance has a finished floor level of +5.000 m. The floor falls inwards at 1 in 80 for 2 m from the entrance to outlet B.",
+    "zh": "垃圾房入口的完成地面標高為 +5.000 米。由入口至地漏 B 相距 2 米，地面按 1 比 80 的斜度向內下降。"
+  },
+  "choosing-a-tower-lateral-system": {
+    "en": "The limit for roof displacement is 300 mm. Façade openings must be at least 4.0 m clear. Under the same service wind, core-only A gives 420 mm displacement and 6 m openings, framed-tube B gives 270 mm and 2 m, and outrigger C gives 290 mm and 6 m.",
+    "zh": "屋頂位移上限為 300 毫米，外牆開口淨闊至少 4.0 米。同一使用風荷載下，僅設核心筒的 A 位移為 420 毫米、淨闊 6 米；框筒 B 為 270 毫米、2 米；伸臂方案 C 為 290 毫米、6 米。"
+  },
+  "services-capital-and-running-cost": {
+    "en": "Both fans meet the same duty. X costs HK$180,000 installed, plus HK$45,000 for electricity and HK$15,000 for maintenance each year. Y costs HK$240,000 installed, plus HK$24,000 and HK$16,000 annually. Use constant undiscounted costs.",
+    "zh": "兩套風機均符合工況。X 的安裝總價為 180,000 港元，每年電費 45,000 港元、保養費 15,000 港元。Y 的安裝總價為 240,000 港元，每年電費 24,000 港元、保養費 16,000 港元。假設費用不變，不作折現。"
+  },
+  "curtain-wall-anchors-and-storey-drift": {
+    "en": "After installation, the curtain-wall guide clears the left stop by 16 mm and the right stop by 8 mm.",
+    "zh": "幕牆導向件安裝後，距左限位有 16 毫米淨空，距右限位有 8 毫米。"
+  },
+  "bms-cooling-loop-feedback": {
+    "en": "A cooling valve has a 14°C supply-air setpoint. At 09:00 the air is 17°C, and valve command and measured position are both 30%. At 09:02 the command rises to 70%. At 09:10 the command is still 70%, position is 31%, and the air is 17°C.",
+    "zh": "冷卻閥的送風溫度設定值為 14°C。09:00 送風為 17°C，閥門指令及量得的閥位均為 30%。09:02 指令升至 70%。09:10 指令仍為 70%，閥位為 31%，送風為 17°C。"
+  },
+  "assembly-gallery-barrier-selection": {
+    "en": "Use a 3.0 kN/m horizontal rail load, a 1.2 m tributary width and a 1.1 m lever arm. Comparable service moment limits for the complete post and anchorage are 3.2 kN·m for X and 4.5 kN·m for Y. Infill checks are outstanding.",
+    "zh": "採用每米 3.0 千牛的水平扶手線荷載、1.2 米分擔闊度及 1.1 米力臂。整套立柱及錨固的使用彎矩限值，X 為 3.2 千牛米，Y 為 4.5 千牛米。欄板填充部分尚待核對。"
+  },
+  "environmental-measurement-methods": {
+    "en": "Readers near the west window feel hot and have trouble reading at 15:30 with the blind lowered. Interior seats are comfortable. The wall thermostat read 24°C at 09:00.",
+    "zh": "西窗旁的讀者在 15:30 放下窗簾後仍感到炎熱，閱讀亦有困難。內區座位舒適，牆上恆溫器在 09:00 顯示 24°C。"
+  },
+  "damp-patterns-and-competing-causes": {
+    "en": "B is an internal corner with surface droplets on a dry night. The air dew point and surface temperature were measured at the same time.",
+    "zh": "B 處是室內牆角，在無雨的晚上出現水珠。空氣露點與表面溫度在同一時間量度。"
+  },
+  "opening-an-existing-bearing-wall": {
+    "en": "A new simply supported beam carries 300 kN of service load symmetrically. Spare support capacities for the extra reactions are 120 kN at the left and 210 kN at the right. The temporary props would stand on a suspended floor.",
+    "zh": "一條新設簡支樑對稱承受 300 千牛使用荷載。兩端支承可額外承受的荷載分別為左端 120 千牛、右端 210 千牛。臨時支柱擬設於架空樓板上。"
+  },
+  "pv-roof-daily-yield": {
+    "en": "The roof array is rated at 10 kWp. It receives four equivalent peak-sun hours on the study day. Use a performance ratio of 0.80.",
+    "zh": "天台光伏陣列的額定峰值功率為 10 kWp。研究日的等效峰值日照為四小時，採用 0.80 的性能比。"
+  }
+}

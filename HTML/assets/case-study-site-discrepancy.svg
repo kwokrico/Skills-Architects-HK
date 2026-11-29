@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" role="img" aria-labelledby="title desc">
+<title id="title">Door-bottom sections before and after the repair</title>
+<desc id="desc">A shows the approved 6 mm gap, B a depressed tile bed and 12 mm gap, C a restored flush floor and three witnessed closures.</desc>
+<style>text{font-family:Arial,"Microsoft JhengHei",sans-serif;fill:#213e4b}.head,.value{font-size:16px;font-weight:700}.label{font-size:15px}.small,.sub{font-size:13px}.letter{font-size:15px;font-weight:700;fill:#593d0e}.pin{fill:#fff0c9;stroke:#8c6724;stroke-width:1.4}.pale{fill:#e1edea;stroke:#2a6065;stroke-width:2}.solid{fill:#3d707b;stroke:#2c515b;stroke-width:1.5}.blue{fill:#d9e7f8;stroke:#275d9a;stroke-width:2}.alert{fill:#ffdfbf;stroke:#a4512a;stroke-width:2}.line,.fine,.dash,.dim,.warm{fill:none;stroke:#284854;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.5}.dash{stroke:#748c92;stroke-width:1.6;stroke-dasharray:5 4}.dim{stroke:#275d9a;stroke-width:2}.warm{stroke:#a4512a;stroke-width:2.7}.marker{fill:#275d9a}.white{fill:white;stroke:#395b66;stroke-width:1.6}</style>
+<rect width="600" height="252" rx="5" fill="#f5f8f7"/>
+<path d="M201 12v229m198-229v229" stroke="#cedad9"/>
+<g transform="translate(4 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">A</text><text x="39" y="26" class="head" text-anchor="start">D08 · sample</text><text x="39" y="46" class="sub" text-anchor="start">核准樣板</text>
+<rect x="83" y="69" width="31" height="57" class="pale"/><rect x="87" y="122" width="23" height="5" class="blue"/><path d="M19 141h157m-149 0-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9" class="line"/><path d="M121 127h29m-29 14h29m-7-14v14" class="dim"/><text x="96" y="188" class="value" text-anchor="middle">6 mm</text><text x="98" y="216" class="value" text-anchor="middle">Seal retracted</text><text x="98" y="239" class="small" text-anchor="middle">密封條收起</text>
+</g>
+<g transform="translate(202 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">B</text><text x="39" y="26" class="head" text-anchor="start">N12 · found</text><text x="39" y="46" class="sub" text-anchor="start">現場偏差</text>
+<rect x="83" y="69" width="31" height="57" class="pale"/><rect x="87" y="122" width="23" height="5" class="blue"/><path d="M19 155h157m-149 0-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9" class="line"/><path d="M121 127h29m-29 28h29m-7-28v28" class="dim"/><text x="96" y="188" class="value" text-anchor="middle">12 mm</text><path d="M18 141h55m52 0h51" class="dash"/><text x="98" y="216" class="value" text-anchor="middle">10 MAR 2025</text><text x="98" y="239" class="small" text-anchor="middle">墊層低於設計標高</text>
+</g>
+<g transform="translate(400 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">C</text><text x="39" y="26" class="head" text-anchor="start">W13 · repaired</text><text x="39" y="46" class="sub" text-anchor="start">修補後驗收</text>
+<rect x="83" y="69" width="31" height="57" class="pale"/><rect x="87" y="122" width="23" height="19" class="solid"/><path d="M19 141h157m-149 0-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9m28-9-8 9" class="line"/><path d="M121 127h29m-29 14h29m-7-14v14" class="dim"/><text x="96" y="188" class="value" text-anchor="middle">3 × ✓</text><text x="98" y="216" class="value" text-anchor="middle">13 MAR 2025</text><text x="98" y="239" class="small" text-anchor="middle">三次關門均貼地</text>
+</g>
+</svg>

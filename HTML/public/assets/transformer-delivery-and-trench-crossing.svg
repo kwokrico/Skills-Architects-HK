@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>Transformer delivery plan</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<rect class="solid" x="139" y="33" width="21" height="43"/>
+<rect class="solid" x="139" y="166" width="21" height="38"/>
+<path class="line" d="M139 76H91 M139 166H91"/>
+<path class="ghost" d="M91 76A48 48 0 0 0 139 124 M91 166A48 48 0 0 1 139 118"/>
+<path class="fine" d="M124 79v84m-4-84h8m-8 84h8"/>
+<text class="dim" x="69" y="125">3.05 m</text>
+<rect class="part" x="187" y="89" width="86" height="61"/>
+<rect class="line" x="193" y="84" width="12" height="5"/>
+<rect class="line" x="255" y="84" width="12" height="5"/>
+<rect class="line" x="193" y="150" width="12" height="5"/>
+<rect class="line" x="255" y="150" width="12" height="5"/>
+<path class="fine" d="M201 99v40m8-40v40m8-40v40m8-40v40m8-40v40m8-40v40m8-40v40"/>
+<rect class="ghost" x="179" y="78" width="102" height="83"/>
+<path class="flow" d="M277 120H415"/>
+<rect class="solid" x="331" y="43" width="42" height="151"/>
+<path class="line" d="M330 73h45m-45 28h45m-45 29h45m-45 29h45"/>
+<path class="fine" d="M347 57h9m-9 29h9m-9 29h9m-9 29h9m-9 29h9"/>
+<path class="lead" d="M71 37L124 80"/><circle class="pin" cx="71" cy="37" r="12"/><text class="letter" x="71" y="42">A</text>
+<path class="lead" d="M219 199L224 160"/><circle class="pin" cx="219" cy="199" r="12"/><text class="letter" x="219" y="204">B</text>
+<path class="lead" d="M412 47L367 73"/><circle class="pin" cx="412" cy="47" r="12"/><text class="letter" x="412" y="52">C</text>
+</svg>

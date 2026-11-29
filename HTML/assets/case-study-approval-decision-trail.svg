@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" role="img" aria-labelledby="title desc">
+<title id="title">The gate post, the right of passage and the closeout survey</title>
+<desc id="desc">A shows G01 encroaching by 0.4 m. B shows G02 clearing a 3 m strip. C shows R11’s field measurement of 3.02 m followed by P05.</desc>
+<style>text{font-family:Arial,"Microsoft JhengHei",sans-serif;fill:#213e4b}.head,.value{font-size:16px;font-weight:700}.label{font-size:15px}.small,.sub{font-size:13px}.letter{font-size:15px;font-weight:700;fill:#593d0e}.pin{fill:#fff0c9;stroke:#8c6724;stroke-width:1.4}.pale{fill:#e1edea;stroke:#2a6065;stroke-width:2}.solid{fill:#3d707b;stroke:#2c515b;stroke-width:1.5}.blue{fill:#d9e7f8;stroke:#275d9a;stroke-width:2}.alert{fill:#ffdfbf;stroke:#a4512a;stroke-width:2}.line,.fine,.dash,.dim,.warm{fill:none;stroke:#284854;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.5}.dash{stroke:#748c92;stroke-width:1.6;stroke-dasharray:5 4}.dim{stroke:#275d9a;stroke-width:2}.warm{stroke:#a4512a;stroke-width:2.7}.marker{fill:#275d9a}.white{fill:white;stroke:#395b66;stroke-width:1.6}</style>
+<rect width="600" height="252" rx="5" fill="#f5f8f7"/>
+<path d="M201 12v229m198-229v229" stroke="#cedad9"/>
+<g transform="translate(4 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">A</text><text x="39" y="26" class="head" text-anchor="start">G01 · original</text><text x="39" y="46" class="sub" text-anchor="start">原有柱位</text>
+<rect x="32" y="70" width="122" height="104" class="pale"/><path d="M32 69v110m122-110v110" class="line"/><rect x="132" y="98" width="17" height="28" class="solid"/><path d="M33 135h98m-92-5-6 5 6 5m86-10 6 5-6 5" class="dim"/><text x="88" y="160" class="value" text-anchor="middle">2.60 m</text><text x="98" y="216" class="value" text-anchor="middle">L01 · 3.00 m</text><text x="98" y="239" class="small" text-anchor="middle">侵入通行權範圍</text>
+</g>
+<g transform="translate(202 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">B</text><text x="39" y="26" class="head" text-anchor="start">G02 · revised</text><text x="39" y="46" class="sub" text-anchor="start">修訂柱位</text>
+<rect x="32" y="70" width="122" height="104" class="pale"/><path d="M32 69v110m122-110v110" class="line"/><rect x="154" y="98" width="17" height="28" class="solid"/><path d="M33 135h120m-114-5-6 5 6 5m108-10 6 5-6 5" class="dim"/><text x="88" y="160" class="value" text-anchor="middle">3.00 m</text><text x="98" y="216" class="value" text-anchor="middle">08 MAY 2023</text><text x="98" y="239" class="small" text-anchor="middle">移開閘柱 0.40 m</text>
+</g>
+<g transform="translate(400 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">C</text><text x="39" y="26" class="head" text-anchor="start">R11 → P05</text><text x="39" y="46" class="sub" text-anchor="start">現場核實及確認</text>
+<rect x="24" y="76" width="146" height="63" class="white"/><text x="97" y="98" class="small" text-anchor="middle">03 APR 2025</text><text x="97" y="124" class="value" text-anchor="middle">3.02 m</text><path d="M97 140v21m-6-7 6 7 6-7" class="dim"/><text x="97" y="182" class="head" text-anchor="middle">11 APR · P05</text><text x="98" y="216" class="value" text-anchor="middle">R11 → P05</text><text x="98" y="239" class="small" text-anchor="middle">實測淨闊 → 履行條件</text>
+</g>
+</svg>

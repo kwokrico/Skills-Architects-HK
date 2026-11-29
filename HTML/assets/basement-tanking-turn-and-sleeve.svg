@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" aria-labelledby="title desc">
+<title id="title">External sheet tanking at a basement corner and service penetration</title>
+<desc id="desc">A traces the sheet below the base slab. B marks the turned and lapped sheet at the toe. C points to the collar against the wall and the pipe passing through its sleeve.</desc>
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e3e8e7"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#acbabd" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2568aa"/></marker></defs>
+<style>.cut,.part,.glass,.metal,.mortar,.white{stroke:#28454f;stroke-width:1.8;stroke-linejoin:round}.cut{fill:url(#cut)}.part{fill:#d6e7e2}.glass{fill:#d9edfa}.metal{fill:#8fa9b3}.mortar{fill:#eddbb9}.white{fill:#fbfcfb}.line,.fine,.dash,.wet,.flow,.seal,.dim{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#294853;stroke-width:2.8}.fine,.dim{stroke:#627985;stroke-width:1.5}.dash{stroke:#697e87;stroke-width:1.5;stroke-dasharray:5 4}.wet{stroke:#2472ab;stroke-width:4.5}.flow{stroke:#2568aa;stroke-width:2.7;marker-end:url(#arr)}.seal{stroke:#a75d2a;stroke-width:4}.lead{stroke:#755a2b;stroke-width:1.35;fill:none}.pin{fill:#fff4d9;stroke:#7d5e2a;stroke-width:1.5}.letter,.num{font-family:Arial,sans-serif;text-anchor:middle}.letter{font-size:15px;font-weight:bold;fill:#533b18}.num{font-size:13px;fill:#263f4b}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="cut" d="M204 35h57v105h106v31H177v-31h27z"/>
+<path class="dash" d="M205 139h56"/>
+<path class="metal" d="M129 76h171v27H129z"/>
+<path class="white" d="M129 80h171v19H129z"/>
+<path class="part" d="M126 84h178v11H126z"/>
+<path class="seal" d="M245 80v4m0 11v5"/>
+<path class="wet" d="M367 176H174v-41h24V106m0-31V36"/>
+<path class="wet" d="M188 132v-19q0-8 10-8h8m-18-43v8q0 4 10 4h8"/>
+<path class="line" d="M162 132v49h209"/>
+<path class="flow" d="M108 119h55"/>
+<path class="flow" d="M85 55h86"/>
+<path class="dash" d="M313 155h24"/>
+<path class="lead" d="M346 208 L290 176"/><circle class="pin" cx="346" cy="208" r="12"/><text class="letter" x="346" y="213">A</text>
+<path class="lead" d="M117 179 L181 135"/><circle class="pin" cx="117" cy="179" r="12"/><text class="letter" x="117" y="184">B</text>
+<path class="lead" d="M265 17 L199 72"/><circle class="pin" cx="265" cy="17" r="12"/><text class="letter" x="265" y="22">C</text>
+</svg>

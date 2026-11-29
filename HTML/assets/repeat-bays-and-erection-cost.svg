@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2e6e5"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#aab6b8" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#215bb1"/></marker>
+  </defs>
+  <style>
+    .solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#e1ecea;stroke:#244952;stroke-width:2}.line{fill:none;stroke:#243d4a;stroke-width:3;stroke-linejoin:round}.fine{fill:none;stroke:#627984;stroke-width:1.6}.flow{fill:none;stroke:#215bb1;stroke-width:3.5;marker-end:url(#arrow)}.water{fill:#d5e9fb;stroke:#215bb1;stroke-width:2}.ghost{fill:none;stroke:#637b86;stroke-width:2;stroke-dasharray:7 5}.lead{fill:none;stroke:#725525;stroke-width:1.6}.pin{fill:#fff5db;stroke:#77541d;stroke-width:1.6}.letter{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <rect x="219" y="124" width="88" height="40" fill="#f7eddb"/>
+  <path class="line" d="M43 59h264"/>
+  <path class="line" d="M43 59v32"/>
+  <text x="65" y="80" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M87 59v32"/>
+  <text x="109" y="80" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M131 59v32"/>
+  <text x="153" y="80" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M175 59v32"/>
+  <text x="197" y="80" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M219 59v32"/>
+  <text x="241" y="80" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M263 59v32"/>
+  <text x="285" y="80" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M307 59v32"/>
+  <path class="line" d="M43 128h264"/>
+  <path class="line" d="M43 128v32"/>
+  <text x="65" y="149" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M87 128v32"/>
+  <text x="109" y="149" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M131 128v32"/>
+  <text x="153" y="149" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M175 128v32"/>
+  <text x="197" y="149" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">4</text>
+  <path class="line" d="M219 128v32"/>
+  <text x="235.5" y="149" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">3</text>
+  <path class="line" d="M252 128v32"/>
+  <text x="279.5" y="149" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="13">5</text>
+  <path class="line" d="M307 128v32"/>
+
+  <path class="fine" d="M43 180h264m-264-5v10m264-10v10"/>
+  <text x="176" y="203" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="14">24 m</text>
+  <text x="24" y="80" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="12">m</text>
+  <text x="24" y="149" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="12">m</text>
+  <rect class="part" x="328" y="49" width="131" height="36" rx="3"/>
+  <rect class="part" x="328" y="120" width="131" height="36" rx="3"/>
+  <text x="393" y="72" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="14">24 t  ·  3 d</text>
+  <text x="393" y="143" text-anchor="middle" fill="#233e50" font-family="Arial,sans-serif" font-size="14">21 t  ·  5 d</text>
+  <path class="lead" d="M95 26L110 59"/><circle class="pin" cx="95" cy="26" r="12"/><text class="letter" x="95" y="31">A</text>
+  <path class="lead" d="M279 101L287 130"/><circle class="pin" cx="279" cy="101" r="12"/><text class="letter" x="279" y="106">B</text>
+  <path class="lead" d="M404 190L415 156"/><circle class="pin" cx="404" cy="190" r="12"/><text class="letter" x="404" y="195">C</text>
+</svg>

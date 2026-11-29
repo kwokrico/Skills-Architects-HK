@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>Footway to car park channel and movement joint</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="solid" d="M44 126l134 8v28L44 154z"/>
+<path class="soil" d="M44 110l134 7v17l-134-8z"/>
+<path class="part" d="M44 98l25 1.4v12l-25-1.4z"/>
+<path class="part" d="M70 99.4l25 1.4v12l-25-1.4z"/>
+<path class="part" d="M96 100.8l25 1.4v12l-25-1.4z"/>
+<path class="part" d="M122 102.2l25 1.4v12l-25-1.4z"/>
+<path class="part" d="M148 103.6l25 1.4v12l-25-1.4z"/>
+<rect class="solid" x="175" y="100" width="12" height="59"/>
+<path class="solid" d="M187 104h8v37h40v-37h8v52h-56z"/>
+<rect class="part" x="187" y="102" width="56" height="6"/>
+<path class="fine" d="M193 103v4m7-4v4m7-4v4m7-4v4m7-4v4m7-4v4m7-4v4"/>
+<path class="solid" d="M243 111l85-8v46l-85 7z M339 102l94-8v45l-94 9z"/>
+<path class="part" d="M243 104l85-8v7l-85 8z M339 95l94-8v7l-94 8z"/>
+<path class="line" d="M326 99l3-3 3 4 3-4 5 2"/>
+<path class="ghost" d="M333 107v42"/>
+<path class="flow" d="M94 79l60 5m136 0-35 4"/>
+<path class="flow" d="M215 123v13"/>
+<path class="lead" d="M75 48L104 105"/><circle class="pin" cx="75" cy="48" r="12"/><text class="letter" x="75" y="53">A</text>
+<path class="lead" d="M170 190L210 142"/><circle class="pin" cx="170" cy="190" r="12"/><text class="letter" x="170" y="195">B</text>
+<path class="lead" d="M377 54L333 98"/><circle class="pin" cx="377" cy="54" r="12"/><text class="letter" x="377" y="59">C</text>
+</svg>

@@ -1,0 +1,215 @@
+[
+  {
+    "id": "rooftop-plant-replacement",
+    "title": {"en": "Replacing a rooftop chiller above a clinic", "zh": "診所上方的天台冷水機組更換工程"},
+    "brief": {
+      "en": "A clinic stays open while its rooftop chiller is replaced. A steel grillage spans two roof beams. The delivery route crosses a waterproofed roof, and two chilled-water pipes run to the clinic below. The engineer has issued separate limits for the completed installation and the delivery stage. All factors, models and acceptance limits in this exercise are project assumptions.",
+      "zh": "診所於天台冷水機組更換期間照常應診。機組的鋼樑底架橫跨兩條天台樑，運送路線經過已鋪防水層的屋面，兩條冷凍水管通往下層診所。工程師分別為安裝完成及運送兩個階段訂出限值。本題所列系數、模型及驗收限值均為項目假設。"
+    },
+    "lessons": ["floor-build-up-and-occupancy-load-cases", "plant-noise-transmission-paths", "roof-pipe-outlet-and-overflow"],
+    "questions": [
+      {
+        "id": "roof-load-combinations",
+        "scenario": {"en": "At the more heavily loaded bearing, the unfactored downward reactions are G = 42 kN from permanent loads, Q = 18 kN from maintenance and W = 12 kN from wind downforce. Compare the two specified downward combinations, A = 1.35G + 1.5Q and B = 1.2G + 1.2Q + 1.4W. The bearing resistance on the same design basis is 86 kN. Which review note is correct?", "zh": "較重載支座的未乘系數向下反力為永久荷載 G = 42 kN、維修荷載 Q = 18 kN 及風下壓力 W = 12 kN。兩個指定向下組合為 A = 1.35G + 1.5Q 及 B = 1.2G + 1.2Q + 1.4W。按同一設計基準，支座承載力為 86 kN。哪項審核意見正確？"},
+        "choices": [
+          {"en": "A governs at 83.7 kN. Retain the bearing.", "zh": "A 控制，反力為 83.7 kN，可保留支座。"},
+          {"en": "B governs at 88.8 kN. Revise the bearing or redistribute its load.", "zh": "B 控制，反力為 88.8 kN，須修改支座或重新分配荷載。"},
+          {"en": "B governs at 72.0 kN. Retain the bearing.", "zh": "B 控制，反力為 72.0 kN，可保留支座。"},
+          {"en": "A governs at 101.7 kN. Increase the bearing resistance to this value.", "zh": "A 控制，反力為 101.7 kN，須將支座承載力提高至此數值。"}
+        ],
+        "correct": 1,
+        "explanation": {"en": "A gives 56.7 + 27 = 83.7 kN. B gives 50.4 + 21.6 + 16.8 = 88.8 kN. The wind-inclusive case exceeds the resistance by 2.8 kN at this bearing.", "zh": "A 的反力為 56.7 + 27 = 83.7 kN；B 則為 50.4 + 21.6 + 16.8 = 88.8 kN。計入風力的組合令此支座的反力超出承載力 2.8 kN。"}
+      },
+      {
+        "id": "roof-dynamic-response",
+        "scenario": {"en": "At normal speed the compressor excites the support at f = 20 Hz. Its natural frequency is fₙ = 25 Hz. For this preliminary check use the supplied undamped single-mode model, peak displacement x = xₛ / |1 − (f/fₙ)²|. The excitation-force amplitude would cause a static deflection xₛ = 0.12 mm. The project peak limit at the support is 0.20 mm. What follows?", "zh": "壓縮機在正常轉速下的激振頻率 f = 20 Hz，支承系統的固有頻率 fₙ = 25 Hz。初步核算採用題設的無阻尼單模態模型，峰值位移 x = xₛ / |1 − (f/fₙ)²|。激振力幅值若靜態施加，會產生撓度 xₛ = 0.12 mm。項目訂明支承位置的峰值上限為 0.20 mm。應如何處理？"},
+        "choices": [
+          {"en": "0.12 mm. Accept because the static deflection is within the limit.", "zh": "0.12 mm。靜態撓度低於上限，可以接納。"},
+          {"en": "0.043 mm. Accept because the support attenuates the movement.", "zh": "0.043 mm。支承系統可減少振動，可以接納。"},
+          {"en": "0.60 mm. Specify the same support with thicker roof insulation.", "zh": "0.60 mm。沿用支承，並加厚屋面隔熱層。"},
+          {"en": "0.33 mm. Review the support or isolation design and recheck the response.", "zh": "0.33 mm。檢討支承或隔振設計，並重新核算振動反應。"}
+        ],
+        "correct": 3,
+        "explanation": {"en": "The frequency ratio is 0.8, so the displacement multiplier is 1/(1 − 0.64) = 2.78. The predicted peak is about 0.33 mm, above 0.20 mm. A revised support or isolator changes the system response and needs its own check.", "zh": "頻率比為 0.8，位移放大倍數為 1/(1 − 0.64) = 2.78。預測峰值約為 0.33 mm，超出 0.20 mm。改動支承或隔振器會改變系統的振動反應，須按新設計核算。"}
+      },
+      {
+        "id": "roof-delivery-crossing",
+        "scenario": {"en": "During delivery the most heavily loaded trolley wheel carries 11 kN. The roof assessment permits 8 kN per wheel on a protection mat. At one crossing an engineer has verified a temporary track spanning beam to beam for 14 kN per wheel. Which method meets both structural and membrane requirements?", "zh": "運送時，手推車受力最大的車輪承受 11 kN。屋面評估容許在保護墊上施加每輪 8 kN。工程師已核實，其中一處可設置從一條樑跨至另一條樑的臨時路軌，每輪可承受 14 kN。哪個方案兼顧承載及防水層保護要求？"},
+        "choices": [
+          {"en": "Use the verified track at that crossing, with its seats over the beams and the specified membrane protection under them.", "zh": "在該處採用已核實的路軌，將支座置於樑位，並在支座底按規定保護防水層。"},
+          {"en": "Lay two protection mats directly on the slab and count twice the stated wheel allowance.", "zh": "直接在樓板上疊放兩層保護墊，按兩倍容許輪載計算。"},
+          {"en": "Move onto the mat slowly and compare the average of all wheel loads with 8 kN.", "zh": "慢速駛上保護墊，將所有車輪的平均荷載與 8 kN 比較。"},
+          {"en": "Use the verified track across the slab with both seats at midspan to avoid the beam upstands.", "zh": "沿樓板鋪設已核實的路軌，將兩端支座放在板跨中，以避開向上凸出的樑。"}
+        ],
+        "correct": 0,
+        "explanation": {"en": "The 11 kN wheel exceeds the mat allowance and falls within the track allowance. The track check assumes seats over the beams. The protection beneath those seats deals with contact damage to the membrane.", "zh": "11 kN 超出保護墊容許輪載，但低於路軌限值。路軌的核算以支座位於樑上為前提，座底的保護層則防止接觸位置損傷防水層。"}
+      },
+      {
+        "id": "roof-pipe-vibration",
+        "scenario": {"en": "After a support redesign, measurements on the isolated base meet the target. A tone still reaches the treatment room. At that frequency, vibration peaks at a rigid pipe hanger fixed to the slab just beyond the chiller's rigid water outlet connection. Which trial best targets the measured path?", "zh": "修改支承設計後，隔振底座的量測結果達標，但診療室仍聽到單頻噪音。該頻率的振動在機組剛性出水接頭旁、固定於樓板的剛性管吊架處最強。哪項試改最能針對量得的傳遞路徑？"},
+        "choices": [
+          {"en": "Increase the acoustic lining inside the clinic ceiling and repeat the room reading.", "zh": "加厚診所假天花內的吸音襯層，再在室內量度。"},
+          {"en": "Add a sheet-metal screen around the plant and measure sound outside the screen.", "zh": "在機組外加設金屬板屏障，並在屏障外量度噪音。"},
+          {"en": "Fit a pressure-rated flexible pipe connector and suitable resilient supports, then remeasure the hanger and treatment room.", "zh": "裝設符合工作壓力的柔性管接頭及合適的彈性支承，再於吊架及診療室量度。"},
+          {"en": "Add rigid clamps upstream of the hanger to reduce visible pipe movement, then recheck the base.", "zh": "在吊架上游加裝剛性管夾，減少可見的管道移動，再檢查底座。"}
+        ],
+        "correct": 2,
+        "explanation": {"en": "The pipe and hanger bridge the isolated base and transmit vibration into the clinic slab. A flexible connection and resilient supports interrupt that path. Repeat measurements at the same operating speed test the effect.", "zh": "水管與吊架繞過隔振底座，把振動傳至診所樓板。柔性接頭配合彈性支承可減少沿此路徑傳遞的振動。以相同轉速複測，便可比較改裝前後的效果。"}
+      },
+      {
+        "id": "roof-outlet-access",
+        "scenario": {"en": "The proposed pipe curb would cross the roof fall and leave the only low-point outlet under a fixed chiller panel. On the beam-supported layout the curb can instead run parallel to the fall with space beside the unit. Which revision should go on the coordinated drawing?", "zh": "擬建的管道圍壆會橫斷屋面排水坡向，唯一的低位雨水口亦會被機組的固定面板遮蓋。按樑位承托的佈置，圍壆可改為順坡設置，機組旁亦有空間。綜合施工圖應採納哪項修改？"},
+        "choices": [
+          {"en": "Keep the transverse curb and drill weep holes through the finished waterproofing at its foot.", "zh": "保留橫向圍壆，在壆腳已完成的防水層上鑽排水孔。"},
+          {"en": "Run the curb along the fall, detail the membrane upturn and flashing, and leave the outlet accessible for clearing.", "zh": "將圍壆順坡佈置，繪明防水層上翻及泛水收口，並在雨水口旁預留清理空間。"},
+          {"en": "Raise the existing outlet grating to the top of the curb and retain the fixed panel over it.", "zh": "把現有雨水口格柵升至壆頂高度，並保留上方的固定面板。"},
+          {"en": "Keep the outlet beneath the fixed panel and add an access hatch at the high point of the roof.", "zh": "保留固定面板下的雨水口，並在屋面高位增設檢修口。"}
+        ],
+        "correct": 1,
+        "explanation": {"en": "Turning the curb preserves the flow path to the low point. The membrane and flashing protect the service penetration. Access beside the unit lets maintenance staff clear the outlet without dismantling the plant.", "zh": "圍壆轉向後，雨水可沿原有坡向流至低位。防水層及泛水收口保護穿屋面的管道位置，機組旁的空間則讓維修人員毋須拆卸機組即可清理雨水口。"}
+      }
+    ]
+  },
+  {
+    "id": "smoke-duct-transfer-floor",
+    "title": {"en": "Routing a smoke extract duct through a transfer floor", "zh": "排煙風管穿越轉換層"},
+    "brief": {
+      "en": "A podium smoke extract riser passes through a compartment floor at the tower transfer level. The coordinated drawings mark a deep transfer girder under the tower columns and a framed slab opening beside it. The project fire strategy requires extract from the affected zone with replacement air admitted at low level. All dimensions, fan duties and control settings below are project data.",
+      "zh": "平台的排煙風管須在大樓轉換層穿過防火分隔樓板。綜合圖則標示塔樓柱下的一條深轉換樑，樑旁另有已設邊樑的樓板預留孔。項目消防策略要求從起火分區排煙，並在低位引入補風。下列尺寸、風機工況及控制設定均為項目資料。"
+    },
+    "lessons": ["offset-column-load-path", "ventilation-flow-and-fan-duty", "smoke-reservoir-and-stair"],
+    "questions": [
+      {
+        "id": "smoke-opening-route",
+        "scenario": {"en": "The straight duct run intersects the transfer girder. The offset to the framed opening fits within the reserved ceiling zone, and the structural engineer has released that opening for this duct. What should the team develop for the next coordination issue?", "zh": "風管直上會與轉換樑相交。風管可在預留的天花空間內轉往樓板預留孔，結構工程師已確認此孔可供該風管使用。下一輪綜合圖則應深化哪個方案？"},
+        "choices": [
+          {"en": "Keep the straight route and show a core hole on the girder centreline, clear of the outer bars.", "zh": "保留直線走向，在避開外層鋼筋的轉換樑中心線位置標示鑽孔。"},
+          {"en": "Split the duct into smaller branches that pass through separate holes in the girder.", "zh": "將風管拆成較小支管，分別穿過轉換樑上的多個孔洞。"},
+          {"en": "Use the released opening and coordinate the offset bends, fan pressure and protected penetration detail.", "zh": "採用已確認的預留孔，並協調偏移段彎頭、風機壓力及貫穿位置的防火構造。"},
+          {"en": "Move the hole into the adjacent slab strip and retain the short straight riser above.", "zh": "將孔洞移至相鄰的樓板帶，上方保留較短的直立風管。"}
+        ],
+        "correct": 2,
+        "explanation": {"en": "The released opening has a verified load path around the duct. The offset introduces extra pressure loss and changes how the duct meets the compartment floor. Both changes belong on the same coordinated issue.", "zh": "結構工程師已核實預留孔周邊的荷載傳遞路徑。偏移段增加壓力損失，亦改變風管與防火分隔樓板的交接做法，兩者均須反映在同一版綜合圖則。"}
+      },
+      {
+        "id": "smoke-fan-pressure",
+        "scenario": {"en": "At the required 6 m³/s the original system needs 210 Pa. The offset adds two bends at 35 Pa each and one transition at 25 Pa. The selected fan can deliver 300 Pa at 6 m³/s. What should the review record?", "zh": "在所需風量 6 m³/s 下，原系統需要 210 Pa。偏移段新增兩個各損失 35 Pa 的彎頭，另有一個損失 25 Pa 的變徑段。所選風機在 6 m³/s 時可提供 300 Pa。審核紀錄應怎樣寫？"},
+        "choices": [
+          {"en": "305 Pa is required. Reduce the route losses or reselect the fan at the required flow.", "zh": "所需壓力為 305 Pa。須減少路線阻力或按所需風量重選風機。"},
+          {"en": "270 Pa is required. Retain the fan with 30 Pa available.", "zh": "所需壓力為 270 Pa。可保留風機，餘量為 30 Pa。"},
+          {"en": "280 Pa is required. Retain the fan with 20 Pa available.", "zh": "所需壓力為 280 Pa。可保留風機，餘量為 20 Pa。"},
+          {"en": "305 Pa is required. Accept the fan if its shut-off pressure exceeds 305 Pa.", "zh": "所需壓力為 305 Pa。若風機在零流量時的壓力超過 305 Pa，即可接納。"}
+        ],
+        "correct": 0,
+        "explanation": {"en": "The series losses give 210 + 2 × 35 + 25 = 305 Pa. The fan is 5 Pa short at the required flow. Shut-off pressure is measured at zero flow and cannot establish this duty.", "zh": "沿程各項損失相加為 210 + 2 × 35 + 25 = 305 Pa。在所需風量下，風機尚欠 5 Pa。零流量壓力所對應的工況無法證明風機可達設計風量。"}
+      },
+      {
+        "id": "smoke-penetration-gap",
+        "scenario": {"en": "The project's tested floor-penetration assembly permits a gap of 20–40 mm on every side of the duct casing. The released opening measures 1,000 × 700 mm and the casing measures 940 × 640 mm. It is centred vertically but shifted 15 mm sideways from centre. What should happen before installing the seal?", "zh": "項目採用的樓板貫穿防火組件已經測試，風管外殼四邊各容許留縫 20–40 mm。已確認的預留孔為 1,000 × 700 mm，外殼為 940 × 640 mm。外殼上下置中，但橫向偏離中心 15 mm。安裝封堵前應如何處理？"},
+        "choices": [
+          {"en": "Accept the offset because the average horizontal gap is 30 mm.", "zh": "兩側平均縫寬為 30 mm，可接納偏移。"},
+          {"en": "Fill the wider side with an extra layer of sealant and retain the duct position.", "zh": "在較闊一邊多加一層密封膠，保留風管位置。"},
+          {"en": "Enlarge the opening symmetrically by 30 mm in width and retain the offset.", "zh": "將預留孔左右對稱擴闊合共 30 mm，保留偏移位置。"},
+          {"en": "Re-centre the casing horizontally and verify the four 30 mm gaps against the tested detail.", "zh": "將外殼橫向移回中心，核實四邊各 30 mm 的縫寬符合經測試的構造。"}
+        ],
+        "correct": 3,
+        "explanation": {"en": "The horizontal clearance totals 60 mm. Off centre, the side gaps are 15 and 45 mm, both outside the tested range. Centring gives 30 mm on each side and preserves the released opening.", "zh": "左右空隙合共 60 mm。偏心時兩側分別為 15 及 45 mm，均超出已測試的範圍。移回中心後四邊各留 30 mm，毋須更改已確認的預留孔。"}
+      },
+      {
+        "id": "smoke-access-panel",
+        "scenario": {"en": "A motorised smoke-control damper beside the opening must remain accessible for actuator replacement. The supplier's withdrawal envelope is 450 mm straight out from the access face. An installed cable tray crosses this space at 250 mm. Which change resolves the handover issue?", "zh": "預留孔旁的電動排煙控制風閘須預留更換致動器的空間。供應商要求從檢修面向外直線抽出 450 mm。已裝電纜托盤在距檢修面 250 mm 處橫越該空間。哪項修改可解決移交問題？"},
+        "choices": [
+          {"en": "Enlarge the ceiling hatch and leave the cable tray at its present height and position.", "zh": "擴大天花檢修口，保留電纜托盤的高度及位置。"},
+          {"en": "Divert the tray clear of the full withdrawal envelope and align a reachable hatch with the access face.", "zh": "改道鋪設托盤，騰出整段抽出空間，並在檢修面前設置可到達的檢修口。"},
+          {"en": "Fit a remote position indicator and retain a small hatch for visual inspection.", "zh": "加裝遙距位置顯示器，保留小型檢修口作目測檢查。"},
+          {"en": "Put a second hatch on the opposite duct face and retain the tray in the withdrawal path.", "zh": "在風管另一側增設檢修口，保留抽出路徑內的托盤。"}
+        ],
+        "correct": 1,
+        "explanation": {"en": "The tray obstructs the last 200 mm of the actuator's withdrawal travel. The revised layout must provide both a reachable opening and a clear physical route for the component.", "zh": "托盤阻礙致動器抽出行程的最後 200 mm。修改後既須讓人員到達檢修面，也須確保組件可沿指定方向完整抽出。"}
+      },
+      {
+        "id": "smoke-system-test",
+        "scenario": {"en": "The amended fan selection is approved. On a zone alarm the control panel indicates 'fan running', but the replacement-air louvre remains shut. The project sequence requires it to open on that alarm. What evidence should close out commissioning?", "zh": "修改後的風機選型已獲確認。分區警報觸發時，控制屏顯示「風機運行」，補風百葉卻仍然關閉。項目控制程序要求該百葉在此警報發出時開啟。哪項證據足以完成這項調試？"},
+        "choices": [
+          {"en": "Record the fan motor current on a manual start and accept the alarm test.", "zh": "記錄手動啟動時的風機電流，並接納警報測試。"},
+          {"en": "Prop the louvre open, measure the extract flow and leave the controller as found.", "zh": "把百葉撐開，量度排煙風量，保留原來的控制設定。"},
+          {"en": "Correct the fault and repeat the zone-alarm test, recording actual louvre and damper positions and extract flow at the affected zone.", "zh": "修妥故障後重做分區警報測試，記錄百葉及風閘的實際位置，以及該分區的實測排煙風量。"},
+          {"en": "Record the louvre manufacturer's factory test and the fan duty shown on the selection sheet.", "zh": "記錄百葉的出廠測試結果及選型表所列風機工況。"}
+        ],
+        "correct": 2,
+        "explanation": {"en": "The specified sequence depends on an open replacement-air path as well as the extract fan. Repeating the actual initiating event demonstrates the controls and allows delivered flow to be checked in that operating state.", "zh": "指定程序須同時啟動排煙風機及開通補風路徑。以同一警報重新觸發，可核實控制聯動是否正確，並在該運作狀態下核對實際排煙風量。"}
+      }
+    ]
+  },
+  {
+    "id": "occupied-facade-repair",
+    "title": {"en": "Repairing the façade of an occupied day centre", "zh": "日間中心營運期間的外牆維修"},
+    "brief": {
+      "en": "A day centre remains open while stone panels beside its outdoor-air louvres are repaired. Each panel has two gravity seats and separate lateral restraints. Rust staining and water entry occur in one bay. The manager can open an alternative accessible entrance and change which air intake serves the centre. The dimensions, air duties and test criteria in this exercise come from the project brief.",
+      "zh": "日間中心在新風百葉旁的石材外牆板維修期間維持服務。每塊石板由兩個承重托座承托，另設側向固定件。其中一跨出現鏽漬及滲水。管理人員可啟用另一個無障礙入口，並切換中心使用的新風口。本題的尺寸、風量及測試準則均來自項目要求。"
+    },
+    "lessons": ["facade-debonding-and-corroded-fixings", "hoarding-gate-and-pedestrian-route", "ventilation-flow-and-fan-duty"],
+    "questions": [
+      {
+        "id": "facade-access-sequence",
+        "scenario": {"en": "The normal entrance lies directly below the suspect panel. Inspection will require an exclusion zone across that entrance. The alternative entrance and its accessible approach lie outside the work zone. Which sequence allows the centre to stay open?", "zh": "懷疑有問題的石板正下方便是日常入口，檢查時須把該入口納入禁區。另一個入口及其無障礙通道均位於施工區外。中心要維持開放，應採用哪個次序？"},
+        "choices": [
+          {"en": "Open and sign the alternative route, confirm it can serve arrivals and escape, isolate the original entrance and then begin inspection.", "zh": "開放替代通道並設置指示，確認可供進入及逃生後，圍封原有入口，再開始檢查。"},
+          {"en": "Keep the normal entrance in operation with a marshal while the panel fixings are first exposed.", "zh": "先鑿開固定件作檢查，期間保留日常入口並派員指揮。"},
+          {"en": "Close both entrances during the first inspection and direct occupants to await instructions inside.", "zh": "首次檢查時同時關閉兩個入口，指示使用者在室內等候。"},
+          {"en": "Open the alternative route for deliveries and escort visitors through the original exclusion zone.", "zh": "開放替代通道供送貨使用，陪同訪客穿過原有入口的禁區。"}
+        ],
+        "correct": 0,
+        "explanation": {"en": "The alternative route must be usable before the original entrance closes. Separating centre users from the inspection area maintains access and escape throughout the changeover.", "zh": "關閉原有入口前，替代通道須已可使用。先將中心使用者與檢查範圍分開，方能在轉換期間維持進出及逃生。"}
+      },
+      {
+        "id": "facade-seat-replacement",
+        "scenario": {"en": "Opening-up exposes section loss at one gravity seat. The panel weighs 6 kN. The remaining seat's capacity is unverified, and the lateral restraints were designed for wind only. Which instruction permits removal of the damaged seat?", "zh": "局部拆開後發現其中一個承重托座因鏽蝕而截面減少。石板重 6 kN，餘下托座的承載力尚待核實，側向固定件原設計只承受風荷載。應發出哪項指示，才可拆除受損托座？"},
+        "choices": [
+          {"en": "Transfer the panel to the remaining seat because each originally carried half the weight.", "zh": "每個托座原本各承受一半板重，可將整塊石板轉由餘下托座承托。"},
+          {"en": "Tighten the lateral restraints until they grip the stone and then release the damaged seat.", "zh": "收緊側向固定件直至夾緊石板，然後鬆開受損托座。"},
+          {"en": "Bond the panel joints temporarily and use the neighbouring stone as the gravity support.", "zh": "用黏結劑暫時封合板縫，由相鄰石板承托其自重。"},
+          {"en": "Install checked temporary support for the full panel weight, maintain lateral stability and verify load transfer before releasing the seat.", "zh": "設置經核算可承托整塊石板的臨時支承，維持側向穩定，確認荷載已轉移後才鬆開托座。"}
+        ],
+        "correct": 3,
+        "explanation": {"en": "Removing a seat changes the gravity load path. Neither the remaining seat nor the lateral restraints have demonstrated capacity for the full 6 kN. The temporary arrangement must support the panel and keep it stable during replacement.", "zh": "拆去托座會改變自重的傳遞路徑。餘下托座及側向固定件均未證實可承受全部 6 kN。更換期間，臨時裝置須承托石板並維持其穩定。"}
+      },
+      {
+        "id": "facade-intake-staging",
+        "scenario": {"en": "The bay's intake must close during dusty work. The centre needs 0.90 m³/s of outdoor air. The alternative intake in a clean area has 0.40 m² of free area and a project maximum face velocity of 2.5 m/s based on free area. The grille has no certified flow measurement. Which plan meets the operating brief?", "zh": "進行產生粉塵的工序時，須關閉施工跨的新風口。中心需要新風量 0.90 m³/s。清潔區的備用新風口有效通風面積為 0.40 m²，按此面積計算的項目面風速上限為 2.5 m/s。該百葉暫無經核實的實測風量。哪個方案符合營運要求？"},
+        "choices": [
+          {"en": "Close both intakes and run the recirculation fan at 0.90 m³/s during the work.", "zh": "關閉兩個新風口，施工期間以 0.90 m³/s 運行回風風機。"},
+          {"en": "Switch to the clean intake, isolate the affected intake and verify 0.90–1.00 m³/s before dusty work. At the required flow the face velocity is 2.25 m/s.", "zh": "切換至清潔區新風口並隔離施工跨的新風口，在產塵工序前確認新風量為 0.90–1.00 m³/s。所需風量對應面風速為 2.25 m/s。"},
+          {"en": "Accept 1.00 m³/s as the measured supply because free area multiplied by the maximum velocity gives that value.", "zh": "有效通風面積乘以風速上限為 1.00 m³/s，可將此值當作實測送風量。"},
+          {"en": "Keep both intakes half open and verify only their combined flow, leaving the work-bay louvre in service.", "zh": "兩個新風口均維持半開，只核實總風量，施工跨的百葉繼續運作。"}
+        ],
+        "correct": 1,
+        "explanation": {"en": "At design flow, 0.90/0.40 = 2.25 m/s, within the project limit. The area check establishes feasibility. Measuring outdoor airflow in the switched configuration confirms delivery while the dusty intake is isolated.", "zh": "設計風量下的面風速為 0.90/0.40 = 2.25 m/s，符合項目限值。面積核算顯示方案可行，切換並隔離施工跨的新風口後，仍須量度實際新風量。"}
+      },
+      {
+        "id": "facade-water-path",
+        "scenario": {"en": "A controlled water test traces runoff behind the louvre jamb onto the replacement seat location. The sill tray has no end dam and its discharge slot is blocked. The detail calls for a drained cavity. Which repair should be tested on the first bay?", "zh": "受控淋水測試發現，水沿百葉側框背後流至準備更換托座的位置。窗台接水盤沒有端部擋水，排水口亦被堵塞。設計要求空腔可排水。首跨應試做及測試哪項修繕？"},
+        "choices": [
+          {"en": "Coat the replacement seat and seal the discharge slot to keep wind-driven rain out.", "zh": "在新托座髹上保護塗層，並封閉排水口以阻擋風雨。"},
+          {"en": "Renew the visible face seal and pack the cavity beneath the louvre with mortar.", "zh": "重做外露表面密封膠，並用砂漿填實百葉底的空腔。"},
+          {"en": "Link the jamb flashing to a tray with end dams, restore its outward discharge and detail the replacement seat clear of that drainage path.", "zh": "將側框泛水接駁至設有端部擋水的接水盤，恢復向外排水，並使新托座避開該排水路徑。"},
+          {"en": "Drill a drain into the air-intake plenum and retain the existing tray and jamb detail.", "zh": "鑽孔將積水排入新風靜壓箱，保留原有接水盤及側框構造。"}
+        ],
+        "correct": 2,
+        "explanation": {"en": "The water test identified both the entry path at the jamb and the blocked outlet. End dams direct collected water to the exterior discharge. Keeping the seat out of that path limits repeated wetting.", "zh": "測試找出側框的來水路徑及堵塞的排水口。兩端擋水可把收集到的水引往室外排水口。托座避開該路徑，可減少反覆受濕。"}
+      },
+      {
+        "id": "facade-handover",
+        "scenario": {"en": "The first repaired bay passes the specified field water test. Its replacement seat anchors will be covered by a demountable lining. The agreed inspection plan calls for anchor installation records before concealment and a check of intake operation after reinstatement. What should trigger release of the bay?", "zh": "首個修妥的開間已通過指定現場淋水測試。新托座的錨栓將由可拆卸襯板遮蓋。議定的檢查計劃要求在遮蔽前記錄錨栓安裝情況，並於復修後檢查新風口運作。應在甚麼條件下交回該開間？"},
+        "choices": [
+          {"en": "Record the exposed anchors against the approved detail, retain the water-test result and verify the reinstated intake in operation.", "zh": "在錨栓外露時按核准詳圖核對及記錄，保存淋水測試結果，並核實復修後新風口的實際運作。"},
+          {"en": "Use the field water-test result to sign off the anchors and intake together.", "zh": "以現場淋水測試結果一併確認錨栓及新風口可獲接納。"},
+          {"en": "Close the lining now and use the anchor delivery note as the installation record.", "zh": "即時裝上襯板，以錨栓送貨單作為安裝紀錄。"},
+          {"en": "Verify normal intake airflow and defer inspection of the anchors until the next maintenance visit.", "zh": "確認新風量正常，留待下次維修才檢查錨栓。"}
+        ],
+        "correct": 0,
+        "explanation": {"en": "Each record answers a different handover question. The exposed-anchor check establishes what was installed, the water test checks the repaired envelope, and operation after reinstatement confirms that the centre has its intake back.", "zh": "三項紀錄各有用途。錨栓外露時的檢查可確認實際安裝情況，淋水測試核實外牆的防水表現，而復修後的運作檢查則確認中心的新風口已恢復服務。"}
+      }
+    ]
+  }
+]

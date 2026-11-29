@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2e6e5"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#aab6b8" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#215bb1"/></marker>
+  </defs>
+  <style>
+    .solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#e1ecea;stroke:#244952;stroke-width:2}.line{fill:none;stroke:#243d4a;stroke-width:3;stroke-linejoin:round}.fine{fill:none;stroke:#627984;stroke-width:1.6}.flow{fill:none;stroke:#215bb1;stroke-width:3.5;marker-end:url(#arrow)}.water{fill:#d5e9fb;stroke:#215bb1;stroke-width:2}.ghost{fill:none;stroke:#637b86;stroke-width:2;stroke-dasharray:7 5}.lead{fill:none;stroke:#725525;stroke-width:1.6}.pin{fill:#fff5db;stroke:#77541d;stroke-width:1.6}.letter{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <path class="line" d="M23 72h58v15"/>
+  <path class="flow" d="M33 72h29"/>
+  <path class="line" d="M49 102v62h87v-62"/>
+  <rect class="water" x="51" y="123" width="83" height="39"/>
+  <path class="fine" d="M49 113h-9v10"/>
+  <path class="ghost" d="M81 91v14"/>
+  <path class="line" d="M136 153h41m39 0h145V58h46"/>
+  <path class="flow" d="M142 153h22"/>
+  <circle class="part" cx="196" cy="153" r="18"/>
+  <path class="line" d="M187 144l21 9-21 9z"/>
+  <path class="flow" d="M314 153h30"/>
+  <path class="flow" d="M361 115V93"/>
+  <path class="line" d="M260 153v-33"/>
+  <rect class="part" x="238" y="55" width="44" height="66" rx="20"/>
+  <path class="fine" d="M241 91q18-10 38 0"/>
+  <path class="line" d="M409 58h18q8 0 8 7v6m-24-20h12m-6 0v7"/>
+  <path class="lead" d="M107 45 L82 99"/><circle class="pin" cx="107" cy="45" r="12"/><text class="letter" x="107" y="50">A</text>
+  <path class="lead" d="M158 201 L189 169"/><circle class="pin" cx="158" cy="201" r="12"/><text class="letter" x="158" y="206">B</text>
+  <path class="lead" d="M311 37 L279 67"/><circle class="pin" cx="311" cy="37" r="12"/><text class="letter" x="311" y="42">C</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-labelledby="title">
+<title id="title">South window section and a plan through the reading desks</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#e1e7e6"/><path d="M-1 1l2-2m-2 8 8-8m-2 8 2-2" stroke="#809797" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0l8 4-8 4z" fill="#176b82"/></marker></defs>
+<style>.room{fill:#fffefa;stroke:#334c56;stroke-width:2}.pale{fill:#e2eeea;stroke:#34545c;stroke-width:2}.stair{fill:#edf2ed;stroke:#34545c;stroke-width:2}.solid{fill:url(#hatch);stroke:#334c56;stroke-width:2}.chair{fill:#b7c9c4;stroke:#39565a;stroke-width:1}.wall,.thin,.leader,.flow,.ghost,.bad,.window,.dim,.sun{fill:none}.wall{stroke:#354b54;stroke-width:3}.thin,.dim{stroke:#71868a;stroke-width:1.4}.window{stroke:#3991a4;stroke-width:5}.flow{stroke:#176b82;stroke-width:3;marker-end:url(#arr)}.ghost{stroke:#396a78;stroke-width:2;stroke-dasharray:5 4}.bad{stroke:#a84633;stroke-width:3;stroke-dasharray:6 3}.sun{stroke:#b28228;stroke-width:2.4}.leader{stroke:#7b582c;stroke-width:1.6}.pin{fill:#fff0cd;stroke:#7b582c;stroke-width:1.6}.letter,.txt,.sub{font:15px Arial,sans-serif;fill:#233e49;text-anchor:middle}.letter{font-weight:bold;fill:#593e1e}.sub{font-size:13px}</style>
+<rect width="600" height="270" rx="5" fill="#f5f7f5"/>
+<path class="wall" d="M25 211h281M158 211v-52m0-108v-16h133"/>
+<path class="window" d="M158 159V53"/>
+<rect class="solid" x="106" y="44" width="55" height="8"/>
+<path class="sun" d="M83 12l23 40 52 90 33 57"/>
+<path class="bad" d="M158 142v17"/>
+<path class="dim" d="M106 39v-9m52 9v-9m-52 4h52"/>
+<text class="sub" x="133" y="24">0.9 m</text>
+<text class="txt" x="104" y="109">60°</text>
+<path class="thin" d="M237 164h41m-33 0v46m25-46v46"/>
+<text class="sub" x="107" y="194">+0.90</text>
+<text class="sub" x="232" y="53">+2.70</text>
+<text class="sub" x="237" y="145">+1.14</text>
+<path class="thin" d="M189 142h-28"/>
+<path class="dim" d="M314 35v191"/>
+<rect class="room" x="357" y="70" width="205" height="137"/>
+<path class="window" d="M445 70h47m69 92v36"/>
+<rect class="pale" x="379" y="119" width="20" height="42"/>
+<circle class="chair" cx="389" cy="112" r="4"/>
+<circle class="chair" cx="389" cy="169" r="4"/>
+<rect class="pale" x="447" y="119" width="20" height="42"/>
+<circle class="chair" cx="457" cy="112" r="4"/>
+<circle class="chair" cx="457" cy="169" r="4"/>
+<rect class="pale" x="508" y="119" width="20" height="42"/>
+<circle class="chair" cx="518" cy="112" r="4"/>
+<circle class="chair" cx="518" cy="169" r="4"/>
+<path class="flow" d="M575 201q-35-35-77-26t-69-8q-18-29 23-53 16-11 16-50"/>
+<text class="txt" x="453" y="44">N ↑</text>
+<text class="txt" x="457" y="238">9 × 6 m</text>
+<path class="leader" d="M43 51L114 48"/>
+<circle class="pin" cx="43" cy="51" r="13"/>
+<text class="letter" x="43" y="56">A</text>
+<path class="leader" d="M30 142L156 143"/>
+<circle class="pin" cx="30" cy="142" r="13"/>
+<text class="letter" x="30" y="147">B</text>
+<path class="leader" d="M584 91L471 100"/>
+<circle class="pin" cx="584" cy="91" r="13"/>
+<text class="letter" x="584" y="96">C</text>
+</svg>

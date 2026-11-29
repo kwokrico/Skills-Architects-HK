@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2e6e5"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#aab6b8" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#215bb1"/></marker>
+  </defs>
+  <style>
+    .solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#e1ecea;stroke:#244952;stroke-width:2}.line{fill:none;stroke:#243d4a;stroke-width:3;stroke-linejoin:round}.fine{fill:none;stroke:#627984;stroke-width:1.6}.flow{fill:none;stroke:#215bb1;stroke-width:3.5;marker-end:url(#arrow)}.water{fill:#d5e9fb;stroke:#215bb1;stroke-width:2}.ghost{fill:none;stroke:#637b86;stroke-width:2;stroke-dasharray:7 5}.lead{fill:none;stroke:#725525;stroke-width:1.6}.pin{fill:#fff5db;stroke:#77541d;stroke-width:1.6}.letter{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <path class="line" d="M105 31v51h108V31"/>
+  <path class="water" d="M108 53h102v26H108z"/>
+  <path class="line" d="M156 82v107h139m-139-67h139"/>
+  <path class="fine" d="M277 114v16m5-16v16m-5 51v15m5-15v15"/>
+  <path class="ghost" d="M219 53h41"/>
+  <path class="lead" d="M75 31L128 53"/>
+  <circle class="pin" cx="75" cy="31" r="13"/>
+  <text class="letter" x="75" y="36">A</text>
+  <path class="lead" d="M346 103L295 122"/>
+  <circle class="pin" cx="346" cy="103" r="13"/>
+  <text class="letter" x="346" y="108">B</text>
+  <path class="lead" d="M348 186L295 189"/>
+  <circle class="pin" cx="348" cy="186" r="13"/>
+  <text class="letter" x="348" y="191">C</text>
+</svg>

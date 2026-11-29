@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" aria-labelledby="title desc">
+<title id="title">Coping cross-section and elevation across the wall joint</title>
+<desc id="desc">A marks a sloping coping with an underside drip beyond the wall. B points to the full mortar bed. C shows an open movement joint aligned vertically through coping and masonry.</desc>
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e3e8e7"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#acbabd" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2568aa"/></marker></defs>
+<style>.cut,.part,.glass,.metal,.mortar,.white{stroke:#28454f;stroke-width:1.8;stroke-linejoin:round}.cut{fill:url(#cut)}.part{fill:#d6e7e2}.glass{fill:#d9edfa}.metal{fill:#8fa9b3}.mortar{fill:#eddbb9}.white{fill:#fbfcfb}.line,.fine,.dash,.wet,.flow,.seal,.dim{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#294853;stroke-width:2.8}.fine,.dim{stroke:#627985;stroke-width:1.5}.dash{stroke:#697e87;stroke-width:1.5;stroke-dasharray:5 4}.wet{stroke:#2472ab;stroke-width:4.5}.flow{stroke:#2568aa;stroke-width:2.7;marker-end:url(#arr)}.seal{stroke:#a75d2a;stroke-width:4}.lead{stroke:#755a2b;stroke-width:1.35;fill:none}.pin{fill:#fff4d9;stroke:#7d5e2a;stroke-width:1.5}.letter,.num{font-family:Arial,sans-serif;text-anchor:middle}.letter{font-size:15px;font-weight:bold;fill:#533b18}.num{font-size:13px;fill:#263f4b}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<rect class="cut" x="67" y="105" width="103" height="83"/>
+<rect class="mortar" x="67" y="95" width="103" height="10"/>
+<path class="part" d="M39 50l159 24v18h-12l-2-7h-5l-2 8H39z"/>
+<path class="flow" d="M52 46l99 15"/>
+<path class="flow" d="M194 97q4 10 2 25"/>
+<path class="dash" d="M218 34v162"/>
+<path class="cut" d="M240 112h93v75h-93z M346 112h95v75h-95z"/>
+<path class="fine" d="M240 139h93m13 0h95m-201 26h93m13 0h95m-163-53v27m108-27v27m-125 0v26m150-26v26"/>
+<rect class="mortar" x="240" y="102" width="93" height="10"/>
+<rect class="mortar" x="346" y="102" width="95" height="10"/>
+<rect class="part" x="234" y="69" width="99" height="32"/>
+<rect class="part" x="346" y="69" width="100" height="32"/>
+<path class="seal" d="M335 74q4 2 8 0"/>
+<path class="fine" d="M336 81q4-5 7 0q-2 6-7 0"/>
+<path class="lead" d="M29 122 L183 88"/><circle class="pin" cx="29" cy="122" r="12"/><text class="letter" x="29" y="127">A</text>
+<path class="lead" d="M84 28 L100 100"/><circle class="pin" cx="84" cy="28" r="12"/><text class="letter" x="84" y="33">B</text>
+<path class="lead" d="M391 35 L340 75"/><circle class="pin" cx="391" cy="35" r="12"/><text class="letter" x="391" y="40">C</text>
+</svg>

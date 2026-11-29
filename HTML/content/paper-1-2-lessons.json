@@ -1,0 +1,4019 @@
+[
+  {
+    "id": "minor-works-route",
+    "topic": "hk-minor-works",
+    "correct": 1,
+    "basis": "stated",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/MW/TG_e/TGe_ch01.pdf",
+    "aliases": [
+      "MWCS",
+      "小型工程監管制度",
+      "minor works"
+    ],
+    "title": {
+      "en": "Choosing the minor works route",
+      "zh": "選擇小型工程途徑"
+    },
+    "objective": {
+      "en": "Decide what evidence you need before classifying a small alteration.",
+      "zh": "判斷在為小規模改動分類前需要取得哪些資料。"
+    },
+    "body": [
+      {
+        "en": "When the Buildings Department announced full implementation in December 2010, it described a gap between the ordinary approval process and the small works owners routinely needed. The new route made specified work easier to carry out lawfully while retaining safety controls.",
+        "zh": "屋宇署於 2010 年 12 月宣布全面實施制度時，指出業主日常需要進行小規模工程，而原有法定程序較為繁複。新途徑簡化指定工程的合法施工程序，同時保留安全監管。"
+      },
+      {
+        "en": "Start with the proposed work and the existing construction. Identify what is being altered, its dimensions, its structural function and any fire separation affected. A quotation describes what the contractor priced; it seldom establishes all of these facts.",
+        "zh": "先查明擬議工程及原有構造，記錄改動對象、尺寸、結構作用和受影響的防火分隔。報價單列出的施工範圍，通常不足以確定上述資料。"
+      },
+      {
+        "en": "Compare the verified scope with the current prescribed item and its limits. If it matches, the class determines the appointments and submission steps. An unresolved structural question goes to the appropriate professional before a start date is agreed.",
+        "zh": "把已核實的工程範圍與現行訂明項目的描述及限值逐一對照。如屬小型工程，須按級別安排委任及呈交文件。結構作用如有疑問，應先交由合適的專業人士評估，再議定開工日期。"
+      }
+    ],
+    "example": {
+      "en": "A shop proposes to remove part of a wall. The fit-out sketch shows its length but says nothing about its structural or fire-separating function.",
+      "zh": "店舖擬拆去部分牆身。裝修草圖標示了長度，卻未交代牆身是否承重或用作防火分隔。"
+    },
+    "recall": {
+      "en": "Why introduce a simplified route for minor works if building safety is the objective?",
+      "zh": "既然目標是保障樓宇安全，為甚麼還要為小型工程設立簡化途徑？"
+    },
+    "recallAnswer": {
+      "en": "BD explains that owners needed a practicable, lawful way to carry out specified smaller, lower-risk works. Matching the work to a prescribed item keeps professional involvement and records proportionate to the risk. For the shop wall, I would establish its function and dimensions before choosing that route.",
+      "zh": "屋宇署指出，業主需要可行而合法的途徑處理指定的小規模、較低風險工程。按訂明項目分類，可因應風險安排專業參與及紀錄。就店內牆身而言，我會先核實其作用和尺寸，才決定可否採用簡化途徑。"
+    },
+    "scenario": {
+      "en": "The contractor offers to start tomorrow because the quoted price is low. What is the architect’s next step?",
+      "zh": "承建商因報價低而提議明天開工。建築師下一步應怎樣做？"
+    },
+    "choices": [
+      {
+        "en": "Select the lowest class using the quotation.",
+        "zh": "按報價選擇最低級別。"
+      },
+      {
+        "en": "Check approved records and site evidence against the proposed item.",
+        "zh": "核對核准紀錄及現場證據，再對照擬採用的項目。"
+      },
+      {
+        "en": "File a completion record first and classify the wall later.",
+        "zh": "先提交完工紀錄，稍後才確定牆身類別。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Cost does not establish structural function or the limits of an item. The proposed classification still lacks evidence.",
+        "zh": "造價不能證明結構作用或符合項目限值，分類仍欠依據。"
+      },
+      {
+        "en": "This establishes what will actually change. Seek structural input if the records leave the wall’s role unresolved.",
+        "zh": "這樣才能確定實際改動內容。如紀錄未能釐清牆身作用，須徵詢結構專業意見。"
+      },
+      {
+        "en": "The class determines the required appointments and timing. A completion record cannot settle those decisions in advance.",
+        "zh": "委任及呈交時序取決於級別，完工紀錄無法代替施工前的判斷。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "HK minor works",
+      "zh": "香港小型工程"
+    },
+    "sourceLocator": {
+      "en": "Suite §§2–3, classification and submissions. BD Technical Guidelines, chapter 1 §1.1.3, explains the scheme’s aim.",
+      "zh": "知識庫第 2 至 3 節：分類及文件呈交。屋宇署《技術指引》第一章第 1.1.3 段說明制度目的。"
+    },
+    "followUp": {
+      "en": "What evidence would make you reconsider the proposed item?",
+      "zh": "甚麼證據會令你重新考慮原擬採用的項目？"
+    },
+    "reviewed": "2026-11-28",
+    "purposeUrl": "https://www.bd.gov.hk/en/whats-new/press-releases/2010/1230-minor-works-control-system-fully-implemented-tomorrow.html",
+    "sourceFile": "hk-architect-master/subskills/hk-minor-works/hk-minor-works.md",
+    "sourceHash": "f5b8e69d9be3cbff6810dbf0d9d8807831674a28576d369d7ccad804e1c79843"
+  },
+  {
+    "id": "mandatory-building-inspection",
+    "topic": "hk-mandatory-inspection",
+    "correct": 2,
+    "basis": "stated",
+    "officialUrl": "https://www.bd.gov.hk/en/safety-inspection/mbis/scope-and-standards/index.html",
+    "purposeUrl": "https://www.info.gov.hk/gia/general/201503/18/P201503180333.htm",
+    "aliases": [
+      "MBIS",
+      "RI",
+      "強制驗樓",
+      "building neglect"
+    ],
+    "title": {
+      "en": "Acting on a mandatory building inspection notice",
+      "zh": "跟進強制驗樓通知"
+    },
+    "objective": {
+      "en": "Connect a notice, a registered inspector’s findings and the repairs those findings require.",
+      "zh": "掌握法定通知、註冊檢驗人員的勘察結果與所需修葺工程之間的關係。"
+    },
+    "body": [
+      {
+        "en": "The scheme was fully implemented on 30 June 2012. In a 2015 Legislative Council reply, the Government identified building neglect as the problem and regular inspection and repair by owners as the preventive response.",
+        "zh": "計劃於 2012 年 6 月 30 日全面實施。政府在 2015 年的立法會答覆中指出，計劃所針對的是樓宇失修，透過要求業主定期檢驗及修葺，從源頭預防問題。"
+      },
+      {
+        "en": "Read the notice to identify the building, scope and deadline. Under MBIS the owners appoint a registered inspector to inspect the prescribed elements. These can include common parts, external walls and projections.",
+        "zh": "先從通知查明樓宇、涵蓋範圍及限期。在強制驗樓計劃下，業主委任註冊檢驗人員檢驗訂明構件，可涉及公用部分、外牆及伸出物。"
+      },
+      {
+        "en": "Where prescribed repairs are necessary, the owners appoint a registered contractor to carry them out under the inspector’s supervision. Link each finding to its location, the repair decision and evidence of completion.",
+        "zh": "如須進行訂明修葺，業主須委任註冊承建商，在註冊檢驗人員監督下施工。應將每項發現與位置、修葺決定及完工證據連繫起來。"
+      }
+    ],
+    "example": {
+      "en": "An owners’ corporation has received a notice. A recent repainting invoice covers the street-facing elevation. Residents report loose material on the rear elevation.",
+      "zh": "業主立案法團收到通知，手上一張翻新單據只涉及臨街外牆；住戶則報稱後方外牆有物料鬆脫。"
+    },
+    "recall": {
+      "en": "Why require inspection before occupants can see an obvious failure?",
+      "zh": "為甚麼要在住戶看見明顯損壞前，便要求檢驗樓宇？"
+    },
+    "recallAnswer": {
+      "en": "The Government explained that the scheme tackles building neglect through preventive inspection and repair. Waiting for complaints can leave deterioration undiscovered and expose passers-by to risk. I would use the notice to define the inspection and follow the inspector’s findings through to repair.",
+      "zh": "政府解釋，計劃透過預防性檢驗及修葺處理樓宇失修。單靠投訴或會遺漏劣化情況，令途人面對危險。我會按通知界定檢驗範圍，並根據檢驗結果跟進所需修葺。"
+    },
+    "scenario": {
+      "en": "The corporation asks which record will establish how to respond to the notice. Which is the best starting point?",
+      "zh": "法團問應依據哪份資料決定如何跟進通知。哪項最合適？"
+    },
+    "choices": [
+      {
+        "en": "The repainting contractor’s invoice.",
+        "zh": "翻新承建商的單據。"
+      },
+      {
+        "en": "A survey of residents who have seen cracks.",
+        "zh": "向見過裂縫的住戶進行問卷調查。"
+      },
+      {
+        "en": "The notice and the registered inspector’s assessment of its scope.",
+        "zh": "通知及註冊檢驗人員就其範圍作出的評估。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "An invoice records one contract. It cannot establish the condition of every element covered by the notice.",
+        "zh": "單據只反映一項合約，不能證明通知涵蓋的所有構件狀況。"
+      },
+      {
+        "en": "Reports help identify concerns. A prescribed inspection still needs the appointed registered inspector.",
+        "zh": "住戶報告有助找出問題，但訂明檢驗仍須由獲委任的註冊檢驗人員進行。"
+      },
+      {
+        "en": "Match the inspector’s findings to the notice, then arrange any necessary prescribed repairs and supervision.",
+        "zh": "將檢驗結果與通知核對，再安排所需的訂明修葺及監督。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Mandatory inspection",
+      "zh": "強制驗樓"
+    },
+    "sourceLocator": {
+      "en": "Suite §§1–2 and 5, inspection scope and reports. Government reply to LegCo, 18 March 2015, opening paragraph of the reply, explains the preventive purpose.",
+      "zh": "知識庫第 1、2 及 5 節：檢驗範圍及報告。政府於 2015 年 3 月 18 日的立法會答覆首段闡明預防失修的目的。"
+    },
+    "followUp": {
+      "en": "What could a freshly painted wall conceal, and who should assess it?",
+      "zh": "新髹油漆的牆身可能掩蓋甚麼問題？應由誰評估？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-mandatory-inspection/hk-mandatory-inspection.md",
+    "sourceHash": "d79027e0b638de9dd623182dfbd4b5eaead77a1bd0cb8b40fb39c2b70610e649"
+  },
+  {
+    "id": "continuous-access-route",
+    "topic": "hk-accessibility-design",
+    "correct": 0,
+    "basis": "stated",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/BFA2008_e.pdf",
+    "aliases": [
+      "barrier-free",
+      "accessibility",
+      "暢通易達",
+      "無障礙",
+      "DMBA"
+    ],
+    "title": {
+      "en": "Tracing an accessible route",
+      "zh": "追查無障礙通道的連續性"
+    },
+    "objective": {
+      "en": "Test whether a visitor can reach a facility independently from the approach to the building.",
+      "zh": "檢視訪客能否由樓宇入口前的通道獨立抵達設施。"
+    },
+    "body": [
+      {
+        "en": "On the site and floor plans, trace a visitor’s journey from the accessible approach through an entrance to the lift and the intended facility. Look at changes of level, doors and obstructions at the joins between drawings.",
+        "zh": "沿總平面圖及樓層圖，從可達的進場路徑經入口、升降機一直追查至目標設施。在圖則交接處特別核對高差、門扇及障礙物。"
+      },
+      {
+        "en": "Check sections wherever plan information cannot establish levels. A compliant-looking ramp inside a lobby is only one part of the journey. Record the unresolved interface and the drawing needed to resolve it.",
+        "zh": "平面資料不足以確定標高時，應核對剖面。大堂內看似合適的斜道只屬其中一段。應記下未解決的交接位置及所需圖則。"
+      }
+    ],
+    "example": {
+      "en": "The lift lobby and accessible toilet are on the same level. A landscape section shows a kerb between the pavement approach and entrance forecourt.",
+      "zh": "升降機大堂與暢通易達洗手間位於同一標高，但園景剖面顯示行人路與入口前庭之間有路壆。"
+    },
+    "recall": {
+      "en": "Why does the manual assess a continuous access route when the destination already has accessible facilities?",
+      "zh": "目的地已有無障礙設施，為甚麼手冊仍要求檢視整條通道？"
+    },
+    "recallAnswer": {
+      "en": "Division 4 aims for people to approach, enter, move through and leave a building independently. A single barrier can make every accessible facility beyond it unusable. I would trace the route from the street and resolve the kerb with coordinated levels and a section.",
+      "zh": "第 4 分部旨在讓使用者能獨立到達、進入、使用及離開樓宇。即使只得一處障礙，下游設施也可能無法使用。我會從街道追查整條路徑，並以協調後的標高及剖面處理路壆。"
+    },
+    "scenario": {
+      "en": "Which drawing review would best test whether the toilet is independently reachable?",
+      "zh": "哪項圖則審查最能核實使用者能否獨立前往洗手間？"
+    },
+    "choices": [
+      {
+        "en": "Trace the full route and check the kerb transition in section.",
+        "zh": "追查全程，並以剖面核對路壆交接位。"
+      },
+      {
+        "en": "Review the toilet layout alone.",
+        "zh": "只審閱洗手間布局。"
+      },
+      {
+        "en": "Locate the reception desk and assume staff can lift a wheelchair.",
+        "zh": "找出接待處位置，假設職員可協助抬起輪椅。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This checks the missing link between the approach and the facilities and identifies the design decision needed.",
+        "zh": "這可找出入口路徑與設施之間的斷點，並確定需要修改的設計。"
+      },
+      {
+        "en": "The room layout provides no evidence that a visitor can reach its door.",
+        "zh": "室內布局無法證明訪客能抵達門口。"
+      },
+      {
+        "en": "Depending on staff to negotiate a barrier defeats independent access. Resolve the physical route.",
+        "zh": "若須依賴職員越過障礙，使用者便無法獨立通行，應處理實際路徑。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Accessibility design",
+      "zh": "暢通易達設計"
+    },
+    "sourceLocator": {
+      "en": "Suite §§1 and 3, accessible design and submission drawings. BD Design Manual: Barrier Free Access 2008 (2025 edition), division 4, access route objective and paragraph 11.",
+      "zh": "知識庫第 1 及 3 節：無障礙設計及呈交圖則。屋宇署《設計手冊：暢通無阻的通道 2008》（2025 年版）第 4 分部通道目標及第 11 段。"
+    },
+    "followUp": {
+      "en": "At which drawing interface would you first look for a break in the route?",
+      "zh": "你會先在哪兩份圖則的交接處尋找路徑中斷的位置？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-accessibility-design/hk-accessibility-design.md",
+    "sourceHash": "fcabe3ecbcd51bb7c0fcb364d5f3f307423c25d747ca8eaeb1618254d1cdd562"
+  },
+  {
+    "id": "approval-and-consent",
+    "topic": "hk-consent-scheduling",
+    "correct": 2,
+    "basis": "application",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP047.pdf",
+    "aliases": [
+      "consent to commence",
+      "approval",
+      "section 14",
+      "開工同意"
+    ],
+    "title": {
+      "en": "Approval of plans and consent to commence",
+      "zh": "圖則批准與開工同意"
+    },
+    "objective": {
+      "en": "Read the two decisions against the exact package of works about to start.",
+      "zh": "按擬展開的工程範圍核對兩項決定。"
+    },
+    "body": [
+      {
+        "en": "For works on the ordinary approval route, identify the approved plans, their revisions and the works they cover. Then locate the Building Authority’s consent for commencement of that package and check its conditions.",
+        "zh": "對按一般審批途徑進行的工程，先確定核准圖則、版本及涵蓋範圍，再查閱建築事務監督就該部分工程發出的開工同意及所附條件。"
+      },
+      {
+        "en": "A programme date or tender award records a commercial decision. Before advising on site start, check the statutory record against the contractor’s intended work. Exempted works and works under the minor works system require their own route assessment.",
+        "zh": "進度表日期或批出標書屬商業決定。就開工提供意見前，應將法定文件與承建商擬展開的工程核對。豁免工程及小型工程須另行判斷適用程序。"
+      }
+    ],
+    "example": {
+      "en": "The client forwards a stamped plan. Tomorrow’s programme shows commencement of the corresponding controlled works, but the project file contains only the application for consent.",
+      "zh": "業主轉來一份已蓋印的圖則，進度表顯示明天展開相應的受管制工程，但檔案中只有開工同意申請。"
+    },
+    "recall": {
+      "en": "Why ask for separate evidence of consent when the plans have been approved?",
+      "zh": "圖則已獲批准，為甚麼仍要查核開工同意？"
+    },
+    "recallAnswer": {
+      "en": "Plan approval establishes the accepted design for the package. Consent lets the team check that the particular works may commence and identify any conditions before work starts. I would check the issued decisions, their scope and conditions against tomorrow’s activity.",
+      "zh": "圖則批准確定該部分工程獲接納的設計。開工同意讓團隊核實該工程可否展開，並在施工前確認附帶條件。我會把已發出的決定、適用範圍及條件與明日工序核對。"
+    },
+    "scenario": {
+      "en": "Which record is missing from the decision to release the work?",
+      "zh": "決定可否放行施工時，尚欠哪項紀錄？"
+    },
+    "choices": [
+      {
+        "en": "A copy of the accepted tender.",
+        "zh": "獲接納的標書副本。"
+      },
+      {
+        "en": "The architect’s projected commencement date.",
+        "zh": "建築師預計的開工日期。"
+      },
+      {
+        "en": "Issued consent covering the proposed work and its conditions.",
+        "zh": "涵蓋擬建工程的已發出同意書及其條件。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The tender helps define the contract. It does not establish statutory consent.",
+        "zh": "標書有助確定合約內容，卻不能證明已取得法定同意。"
+      },
+      {
+        "en": "A forecast is useful for sequencing. It cannot establish whether the authority granted consent.",
+        "zh": "預計日期可供編排工序，但無法證明當局已同意開工。"
+      },
+      {
+        "en": "Check that the consent covers the package and resolve outstanding conditions before advising commencement.",
+        "zh": "先核實同意範圍，並處理尚未符合的條件，才建議開工。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Consent scheduling",
+      "zh": "開工同意與工程時序"
+    },
+    "sourceLocator": {
+      "en": "Suite §2, including §2.2 on concurrent applications. BD APP-47 paragraph 2 explains the prior approval and consent requirement and exceptions.",
+      "zh": "知識庫第 2 節及第 2.2 節的同步申請說明。屋宇署 APP-47 第 2 段說明事先批准、同意及例外情況。"
+    },
+    "followUp": {
+      "en": "If approval and consent are applied for together, which evidence would you still ask to see?",
+      "zh": "如同時申請批准及開工同意，你仍會要求查閱哪些證據？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-consent-scheduling/hk-consent-scheduling.md",
+    "sourceHash": "c13380ca78612dd9a07373fe6f465e0983cf45773c62b19b719c553a81028823"
+  },
+  {
+    "id": "planning-permission",
+    "topic": "hk-spatial-planning",
+    "correct": 1,
+    "basis": "application",
+    "officialUrl": "https://www.tpb.gov.hk/en/forms/Guidance_Notes/S16_GN_Eng_final_2026.pdf",
+    "aliases": [
+      "OZP",
+      "Column 2",
+      "section 16",
+      "分區計劃大綱圖",
+      "第二欄"
+    ],
+    "title": {
+      "en": "Reading the zoning Notes for a proposed use",
+      "zh": "從圖則《註釋》判斷擬議用途"
+    },
+    "objective": {
+      "en": "Determine when a use requires a planning application and explain why a zoning colour is insufficient.",
+      "zh": "判斷何時需要申請規劃許可，並解釋只看土地用途顏色為何不足。"
+    },
+    "body": [
+      {
+        "en": "Locate the premises on the relevant statutory plan. Read the covering Notes, the use columns and the Remarks for the zone. The Explanatory Statement describes the planning intention and helps frame the case for a proposal.",
+        "zh": "先在相關法定圖則上找出處所位置，閱讀《註釋》總表、分區用途欄及「備註」。圖則的《說明書》載有規劃意向，可用以說明建議用途是否合適。"
+      },
+      {
+        "en": "For a new use listed under Column 2, identify the permission required under section 16 and the characteristics of the proposal that the Board will need to assess. Lease restrictions and building approvals remain separate checks.",
+        "zh": "若新用途屬第二欄，應指出須按第 16 條申請的許可，以及城規會評估時需要了解的方案特點。地契限制及建築圖則批准亦須分別核對。"
+      }
+    ],
+    "example": {
+      "en": "A client wants to introduce a new use into an existing building. The proposed use falls in Column 2 of the applicable Notes. A business of the same type already operates across the road.",
+      "zh": "業主擬在現有樓宇引入新用途，屬適用《註釋》第二欄。對面街已有同類業務經營。"
+    },
+    "recall": {
+      "en": "Why might a plan allow the Board to consider a use case by case?",
+      "zh": "為甚麼圖則會讓城規會逐宗審議某類用途？"
+    },
+    "recallAnswer": {
+      "en": "The Notes distinguish uses generally permitted in the zone from uses needing permission. A proposal’s scale or effect on neighbours may change whether it fits the planning intention. I would show the Board the actual use, its location and the relevant impacts.",
+      "zh": "《註釋》區分經常准許與須申請許可的用途。項目規模或對鄰近使用者的影響，會影響其是否符合規劃意向。我會交代實際用途、位置及相關影響，供城規會評估。"
+    },
+    "scenario": {
+      "en": "What advice follows from the Column 2 entry in this case?",
+      "zh": "就本例的第二欄用途，應向業主提供甚麼意見？"
+    },
+    "choices": [
+      {
+        "en": "Rely on the similar business across the road.",
+        "zh": "以對面街的同類業務作為許可依據。"
+      },
+      {
+        "en": "Check the applicable Notes and pursue the section 16 permission for this site.",
+        "zh": "核實適用《註釋》，並為此用地申請第 16 條規劃許可。"
+      },
+      {
+        "en": "Treat the building’s occupation permit as planning permission for the new use.",
+        "zh": "把樓宇的佔用許可證視作新用途的規劃許可。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The other premises may have different zoning, approvals or circumstances.",
+        "zh": "另一處所的分區、許可或實際情況可能不同。"
+      },
+      {
+        "en": "The application is site-specific. Use the Notes, Remarks and planning intention to frame the submission.",
+        "zh": "規劃申請針對指定用地，應按《註釋》、「備註」及規劃意向準備資料。"
+      },
+      {
+        "en": "The occupation record and the Board’s decision address different questions. Verify the planning position separately.",
+        "zh": "佔用文件與城規會決定所處理的事宜不同，應另行核實規劃狀況。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Spatial planning",
+      "zh": "空間規劃"
+    },
+    "sourceLocator": {
+      "en": "Suite §§1 and 3.1. TPB section 16 guidance, paragraphs 3–7, on covering Notes, columns, Remarks and the Explanatory Statement.",
+      "zh": "知識庫第 1 及 3.1 節。城規會第 16 條申請指引第 3 至 7 段：《註釋》總表、用途欄、「備註」及《說明書》。"
+    },
+    "followUp": {
+      "en": "What would you ask the client about operations before making the application?",
+      "zh": "準備申請前，你會向業主查問哪些營運詳情？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-spatial-planning/hk-spatial-planning.md",
+    "sourceHash": "319568eed39352a683be34c8714055f00ff81fbe0ec48512ce245a8958f828b2"
+  },
+  {
+    "id": "means-of-escape",
+    "topic": "hk-fire-life-safety",
+    "correct": 0,
+    "basis": "stated",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/fs_code2011.pdf",
+    "aliases": [
+      "MOE",
+      "egress",
+      "means of escape",
+      "逃生途徑"
+    ],
+    "title": {
+      "en": "Means of escape through an altered layout",
+      "zh": "改動布局後的逃生途徑"
+    },
+    "objective": {
+      "en": "Trace an occupant’s route to safety and identify what changes when the layout moves.",
+      "zh": "追查使用者的逃生路線，找出改動布局會影響的環節。"
+    },
+    "body": [
+      {
+        "en": "Start with the actual use and occupants. Trace the escape path on the proposed layout, including doors, changes of direction and the approach to exits. Record which assumptions came from an earlier layout.",
+        "zh": "先確定實際用途及使用人數，在擬議布局上追查逃生路線，包括門口、轉向位置及通往出口的路段。記下哪些假設沿用自舊布局。"
+      },
+      {
+        "en": "Read the performance requirements alongside the applicable provisions in Part B. Check the route as a whole before concluding whether its arrangement, capacity and travel distances suit the specific design.",
+        "zh": "把性能要求與 B 部的適用條文一併閱讀，核對整條路線，再判斷配置、通行容量及行走距離是否適用於具體設計。"
+      }
+    ],
+    "example": {
+      "en": "A retail tenant keeps both existing exit doors but adds full-height partitions. Shoppers now have to walk around a stockroom to reach either exit.",
+      "zh": "零售租戶保留兩道原有出口，但加設到頂間隔。顧客現須繞過貨倉才能抵達任何一個出口。"
+    },
+    "recall": {
+      "en": "Why examine the escape path when the number of exits has stayed the same?",
+      "zh": "出口數目不變，為何仍須重新審視逃生途徑？"
+    },
+    "recallAnswer": {
+      "en": "The Fire Safety Code sets a performance objective of allowing occupants to evacuate safely despite the effects of fire. Counting doors overlooks whether people can reach and identify them. I would trace the revised routes from occupied areas and check the applicable escape provisions.",
+      "zh": "《消防安全守則》的性能目標是讓使用者在火警影響下仍能安全撤離。只數門口會忽略使用者能否到達及辨認出口。我會從有人使用的區域追查新路線，核對適用的逃生規定。"
+    },
+    "scenario": {
+      "en": "What is the strongest next check before accepting the tenant’s layout?",
+      "zh": "接納租戶布局前，最有根據的下一步是甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Trace and assess the revised escape routes against the use and occupancy.",
+        "zh": "按用途及使用人數追查並評估改動後的逃生路線。"
+      },
+      {
+        "en": "Copy the earlier escape-distance annotation onto the new drawing.",
+        "zh": "把舊圖的逃生距離標註複製到新圖。"
+      },
+      {
+        "en": "Count the exit signs on the reflected ceiling plan.",
+        "zh": "點算天花平面圖上的出口指示牌。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The altered path is the issue. Use the actual geometry and identify the applicable checks.",
+        "zh": "問題在於路線已改動，須按實際幾何布局找出適用的核對項目。"
+      },
+      {
+        "en": "The old annotation measured a different path. Reassess it against the revised plan.",
+        "zh": "原有標註量度的是另一條路徑，須按新圖重新評估。"
+      },
+      {
+        "en": "Signs support wayfinding. Their number alone gives no evidence of route length or capacity.",
+        "zh": "指示牌有助辨認方向，但單憑數量無法確定路線長度或容量。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Fire and life safety",
+      "zh": "消防與生命安全"
+    },
+    "sourceLocator": {
+      "en": "Suite §§1–2, means of escape and stairs. BD Fire Safety Code, Part A, subsection A8, performance requirements B1–B6; Part B for design provisions.",
+      "zh": "知識庫第 1 至 2 節：逃生途徑及樓梯。屋宇署《消防安全守則》A 部 A8 分節性能要求 B1 至 B6；設計條文見 B 部。"
+    },
+    "followUp": {
+      "en": "Which assumption on the old escape plan would you challenge first?",
+      "zh": "舊逃生圖上的哪項假設最值得先行核實？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-fire-life-safety/hk-fire-life-safety.md",
+    "sourceHash": "ec682a042f59e77b4172e2c53620c1b9f971af460873003a01387d529ee16bb4"
+  },
+  {
+    "id": "site-supervision-records",
+    "topic": "hk-site-supervision",
+    "correct": 1,
+    "basis": "stated",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/circular/CL_ACOPSS2020e.pdf",
+    "aliases": [
+      "site supervision",
+      "TCP",
+      "地盤監督",
+      "監工紀錄"
+    ],
+    "title": {
+      "en": "Inspecting work before it is covered",
+      "zh": "在工程被覆蓋前進行檢查"
+    },
+    "objective": {
+      "en": "Relate a site observation to the approved detail, the responsible supervisor and the closeout record.",
+      "zh": "把現場觀察與核准詳圖、負責監督的人員及跟進紀錄連繫起來。"
+    },
+    "body": [
+      {
+        "en": "Use the supervision plan and relevant approved details to identify who checks the operation and when. A visit record should locate the work, state what was checked and identify the drawing revision used.",
+        "zh": "按監工計劃及相關核准詳圖，確定由誰在甚麼階段檢查工序。巡查紀錄應列明位置、檢查內容及所採用的圖則版本。"
+      },
+      {
+        "en": "Where the work differs, record the finding and refer it to the responsible personnel. Arrange verification of the agreed action while the work remains accessible. A meeting minute on its own may leave closure uncertain.",
+        "zh": "如有偏差，應記錄發現並轉交負責人員。在工程仍可檢視時，安排核實已議定的跟進措施。單憑會議紀錄未必能證明問題已處理。"
+      }
+    ],
+    "example": {
+      "en": "The team is about to close a ceiling. A supervisor sees an opening detail that differs from the drawing cited on the inspection sheet.",
+      "zh": "團隊即將封閉天花。監督人員發現一處開口詳情與檢查表所列圖則不符。"
+    },
+    "recall": {
+      "en": "Why does the timing of supervision matter for concealed works?",
+      "zh": "為何隱蔽工程的監督時機如此重要？"
+    },
+    "recallAnswer": {
+      "en": "BD’s supervision guidance calls for problems to be resolved before work is covered or the next stage proceeds. Once the ceiling is closed, the team loses direct access to the detail. I would identify the discrepancy, refer it and obtain verification before concealment.",
+      "zh": "屋宇署的地盤監督指引要求在工程被覆蓋或進入下一工序前及時解決問題。封上天花後便難以直接檢視詳情。我會標明偏差、交由負責人跟進，並在覆蓋前取得核實紀錄。"
+    },
+    "scenario": {
+      "en": "What record would best support closing the ceiling at this location?",
+      "zh": "哪項紀錄最能支持在該位置封閉天花的決定？"
+    },
+    "choices": [
+      {
+        "en": "A general statement that the site is on schedule.",
+        "zh": "一項說明整體工程進度正常的紀錄。"
+      },
+      {
+        "en": "A location-specific inspection and verified resolution against the applicable detail.",
+        "zh": "列明位置的檢查紀錄，以及按適用詳圖核實的跟進結果。"
+      },
+      {
+        "en": "A photograph of the finished ceiling only.",
+        "zh": "只有已完工天花表面的照片。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Programme status does not establish whether the opening detail was checked or corrected.",
+        "zh": "工程進度無法證明該開口詳情已核對或修正。"
+      },
+      {
+        "en": "This links the observed issue, decision and verification to a location that will soon be inaccessible.",
+        "zh": "此紀錄將問題、處理決定及核實結果連繫至即將無法直接檢視的位置。"
+      },
+      {
+        "en": "The finished surface conceals the feature that required verification.",
+        "zh": "完工表面會遮蓋需要核實的部分。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Site supervision",
+      "zh": "地盤監督"
+    },
+    "sourceLocator": {
+      "en": "Suite §§2–4, supervision plan, records and deviations. BD circular on the supervision code, amended provisions on continuous supervision and resolving problems before cover-up.",
+      "zh": "知識庫第 2 至 4 節：監工計劃、紀錄及偏差。屋宇署地盤監督守則修訂通函中有關持續監督及覆蓋前解決問題的條文。"
+    },
+    "followUp": {
+      "en": "Which details would let a colleague find the same item during a later audit?",
+      "zh": "日後審核時，哪些紀錄資料可讓同事準確找到同一項目？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-site-supervision/hk-site-supervision.md",
+    "sourceHash": "377c4e73710854dc5be128beec9e62985b6f4ad3c873c0e49893ba31e7e84382"
+  },
+  {
+    "id": "procurement-responsibility",
+    "topic": "hk-procurement-strategy",
+    "correct": 2,
+    "basis": "practice",
+    "officialUrl": "https://www.devb.gov.hk/filemanager/technicalcirculars/en/upload/49/2/C-2004-01-32-2.pdf",
+    "aliases": [
+      "D&B",
+      "design and build",
+      "Employer's Requirements",
+      "設計及建造",
+      "採購"
+    ],
+    "title": {
+      "en": "Choosing who controls the design",
+      "zh": "選擇設計責任的分配方式"
+    },
+    "objective": {
+      "en": "Explain how the procurement route changes the client’s design brief and decision points.",
+      "zh": "解釋採購方式如何影響業主的設計綱要及決策時點。"
+    },
+    "body": [
+      {
+        "en": "In a designer-led route, the client’s consultants usually develop the tender design. In design and build, the employer sets requirements and engages a contractor to complete the design and construction within the agreed allocation of duties.",
+        "zh": "在設計顧問主導的模式下，招標設計通常由業主的顧問編製。在設計及建造模式下，業主訂明要求，再委聘承建商按議定的責任分工完成設計和施工。"
+      },
+      {
+        "en": "Ask which decisions the client wants to retain. Translate non-negotiable outcomes into the employer’s requirements, define the evidence for acceptance, and record who resolves design interfaces. Read the actual contract and appointments for the final allocation.",
+        "zh": "先了解業主想保留哪些決定。把必須達到的成果寫入僱主要求，訂明驗收證據，並記錄由誰協調設計接口。最終責任分工須以實際合約及委任文件為準。"
+      }
+    ],
+    "example": {
+      "en": "A client wants a design-and-build façade package but cares strongly about appearance, cleanability and replacement access. The draft brief asks only for a “high-quality façade”.",
+      "zh": "業主想以設計及建造方式採購外牆工程，尤其重視外觀、清潔及更換構件的通道。綱要草稿只要求「優質外牆」。"
+    },
+    "recall": {
+      "en": "Why define performance and acceptance evidence before tendering a design-and-build package?",
+      "zh": "為甚麼設計及建造項目須在招標前訂明性能及驗收依據？"
+    },
+    "recallAnswer": {
+      "en": "The contractor develops the solution against the employer’s requirements. Bidders can price different interpretations of “high quality”, leaving the client unable to compare offers or assess the delivered façade. I would specify the required outcomes and agree how samples or mock-ups will be assessed.",
+      "zh": "承建商按僱主要求擬定方案。「優質」可有不同理解，各投標者便可能按不同標準報價，業主亦難以比較或驗收。我會列明所需成果，並議定評核樣板或實物模型的方法。"
+    },
+    "scenario": {
+      "en": "Which change makes the tender brief more useful to both sides?",
+      "zh": "哪項修改最能令招標綱要對雙方更有用？"
+    },
+    "choices": [
+      {
+        "en": "Leave all finish decisions until after award.",
+        "zh": "待批出合約後才決定所有飾面。"
+      },
+      {
+        "en": "Treat the contractor’s involvement as replacing the statutory appointments.",
+        "zh": "把承建商參與視為已取代法定委任。"
+      },
+      {
+        "en": "Specify required performance, review stages and evidence for acceptance.",
+        "zh": "訂明性能要求、審閱階段及驗收證據。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Late decisions may change the price or proposal. Identify the client’s essential outcomes before bidders commit.",
+        "zh": "太遲決定可能影響造價或方案，應在投標者作出承諾前確定必要成果。"
+      },
+      {
+        "en": "Commercial design responsibility and statutory appointments must each be checked in their own documents.",
+        "zh": "商業設計責任與法定委任各有依據，應分別查核。"
+      },
+      {
+        "en": "The tenderers can price the same outcomes, and both parties know how the proposed solution will be assessed.",
+        "zh": "各投標者可按相同成果報價，雙方亦清楚評核方案的方法。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Procurement strategy",
+      "zh": "採購策略"
+    },
+    "sourceLocator": {
+      "en": "Suite §§2–4, route selection and responsibility. Government procurement reference guide, Appendix A paragraphs 1–4, designer-led and design-and-construct categories.",
+      "zh": "知識庫第 2 至 4 節：模式選擇及分工。政府採購參考指引附錄 A 第 1 至 4 段：設計顧問主導與設計及建造模式。"
+    },
+    "followUp": {
+      "en": "Which design decision would you ask this client to retain, and how would you record it?",
+      "zh": "你會建議這位業主保留哪項設計決定？如何記錄？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-procurement-strategy/hk-procurement-strategy.md",
+    "sourceHash": "a5549732d45ac81274877c427e25a1bf9b46f0c477bae72ea373c4174cf20f5c"
+  },
+  {
+    "id": "appointment-scope-and-fees",
+    "topic": "hk-fee-proposal-strategy",
+    "correct": 0,
+    "basis": "application",
+    "officialUrl": "https://www.hkia.net/pdf/code_of_professional_conduct.pdf",
+    "aliases": [
+      "fees",
+      "appointment",
+      "scope",
+      "additional services",
+      "服務費",
+      "委任",
+      "額外服務"
+    ],
+    "title": {
+      "en": "Agreeing services and fees in writing",
+      "zh": "以書面議定服務範圍及費用"
+    },
+    "objective": {
+      "en": "Use the appointment to check whether a changed brief falls within the agreed services.",
+      "zh": "以委任文件為依據，核對修改後的綱要是否仍屬議定服務範圍。"
+    },
+    "body": [
+      {
+        "en": "Record the stages, deliverables, consultant interfaces, assumptions and fee basis in the appointment. HKIA’s conduct rules require members to set out the terms and scope in writing and review stage services with the client in advance.",
+        "zh": "在委任文件列明服務階段、交付成果、顧問分工、假設及收費基準。香港建築師學會的操守守則要求會員以書面訂明條款及範圍，並預先與委託人檢視各階段的服務。"
+      },
+      {
+        "en": "When the brief changes, compare the new instruction with that baseline. Explain the additional design work, effects on programme and proposed fee, then seek agreement under the appointment. The fee follows the agreed terms and circumstances.",
+        "zh": "如綱要有變，應與原委任基準對照，說明額外設計工作、時間影響及建議收費，再按委任條款尋求協議。實際費用取決於雙方約定及個案情況。"
+      }
+    ],
+    "example": {
+      "en": "After a concept is accepted, the client asks for a second option with a different use mix. The original fee included one concept option.",
+      "zh": "概念方案獲接納後，委託人要求增加另一個用途組合不同的方案。原服務費只包括一個概念方案。"
+    },
+    "recall": {
+      "en": "Why does a written scope protect the client as well as the architect when the brief changes?",
+      "zh": "綱要改變時，書面服務範圍為何能同時保障委託人與建築師？"
+    },
+    "recallAnswer": {
+      "en": "It gives both parties the same baseline for what was commissioned. The client can see which work and decisions the new option adds, and the architect can explain the fee and time consequences before costs are incurred. I would compare the requested option with the agreed deliverables and record the agreed change.",
+      "zh": "書面範圍讓雙方以同一基準理解委託內容。委託人可清楚看到新增的工作及決定，建築師亦能在產生費用前解釋對收費和時間的影響。我會對照原定成果，並記錄雙方議定的更改。"
+    },
+    "scenario": {
+      "en": "Which response gives the client the clearest basis for deciding whether to proceed?",
+      "zh": "哪項回應最能讓委託人決定是否推展新方案？"
+    },
+    "choices": [
+      {
+        "en": "Set out the change in deliverables, time and fee for written agreement.",
+        "zh": "列明交付成果、時間及費用的改變，供雙方書面確認。"
+      },
+      {
+        "en": "Invoice an assumed percentage immediately.",
+        "zh": "立即按自行假設的百分比發單。"
+      },
+      {
+        "en": "Promise the redesign within the existing fee without checking the appointment.",
+        "zh": "未查核委任條款便承諾以原有費用重新設計。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The client can compare scope and consequences before authorising the work.",
+        "zh": "委託人可在授權前比較工作範圍及其影響。"
+      },
+      {
+        "en": "A percentage alone supplies neither the contractual basis nor an explanation of the extra work.",
+        "zh": "單憑百分比未能交代合約依據，也沒有說明額外工作。"
+      },
+      {
+        "en": "Check the agreed scope first. Either inclusion or an additional fee needs a reason grounded in the appointment.",
+        "zh": "應先核對議定範圍。無論屬原定服務或須另行收費，都要以委任文件為依據。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Fee proposal and scope management",
+      "zh": "服務費建議及範圍管理"
+    },
+    "sourceLocator": {
+      "en": "Suite §§3–5, scope, changes and additional services. HKIA Code of Professional Conduct, rules 3.1, 3.2 and 3.2.1.",
+      "zh": "知識庫第 3 至 5 節：服務範圍、更改及額外服務。香港建築師學會《專業操守守則》第 3.1、3.2 及 3.2.1 條。"
+    },
+    "followUp": {
+      "en": "Which assumption from the original proposal would you show the client first?",
+      "zh": "你會先向委託人指出原建議書中的哪項假設？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-fee-proposal-strategy/hk-fee-proposal-strategy.md",
+    "sourceHash": "486316489d351af4f7ff54c55707e9538e236b93f0ad5a03a60a5c51fc583a88"
+  },
+  {
+    "id": "advantages-in-tendering",
+    "topic": "hk-professional-conduct",
+    "correct": 1,
+    "basis": "application",
+    "officialUrl": "https://psic.icac.org.hk/en/integrity-focus/anti-corruption-laws-hong-kong/private-sector-corruption",
+    "aliases": [
+      "ICAC",
+      "POBO",
+      "Cap. 201",
+      "section 9",
+      "利益",
+      "廉政公署",
+      "防止賄賂條例"
+    ],
+    "title": {
+      "en": "A supplier’s offer during tender assessment",
+      "zh": "評標期間收到供應商提供的利益"
+    },
+    "objective": {
+      "en": "Identify the agent, principal, advantage and business decision in a private-sector tender.",
+      "zh": "分辨私營項目招標中的代理人、主事人、利益及相關業務決定。"
+    },
+    "body": [
+      {
+        "en": "Section 9 addresses corrupt transactions involving agents. In the ICAC’s private-sector example, an agent accepts an advantage without the principal’s permission as an inducement for a decision concerning the principal’s business. Examine the facts and the link between the offer and the decision.",
+        "zh": "第 9 條針對涉及代理人的貪污交易。在廉署的私營機構例子中，代理人未經主事人許可接受利益，以作出涉及主事人業務的決定。分析時應具體辨認所提供的利益與該決定之間的關係。"
+      },
+      {
+        "en": "During tender assessment, distinguish the bidder making an offer from the principal whose interests the assessor serves. Preserve the communication, decline the offer and use the applicable reporting procedure so the assessment can be protected.",
+        "zh": "評標時，應區分提出利益的投標者與評審人員所服務的主事人。應保留通訊紀錄、拒絕利益，並按適用程序報告，以維護評審過程。"
+      }
+    ],
+    "example": {
+      "en": "A supplier offers a private consultancy employee a personal voucher if its product is recommended for a client project. The supplier says its own director approved the expense.",
+      "zh": "供應商向私人顧問公司職員提出，如為客戶項目推薦其產品，便贈送私人禮券。供應商聲稱其董事已批准這項支出。"
+    },
+    "recall": {
+      "en": "Why does the identity of the person granting permission matter when an advantage is offered?",
+      "zh": "有人提供利益時，為甚麼必須分清由誰給予許可？"
+    },
+    "recallAnswer": {
+      "en": "An agent is entrusted to act for the principal. A personal reward tied to a recommendation can divert that judgment. The supplier can authorise its own spending but cannot give permission on behalf of the recipient’s employer. I would decline the voucher, preserve the offer and report it through the appropriate channel.",
+      "zh": "代理人受託為主事人辦事；與推薦掛鈎的私人報酬可能左右判斷。供應商可批准自身支出，卻無權代收受一方的僱主給予許可。我會拒絕禮券、保留紀錄，並循適當渠道報告。"
+    },
+    "scenario": {
+      "en": "Which response best addresses the voucher offered for a recommendation?",
+      "zh": "對於以推薦產品作交換的禮券，哪項處理最合適？"
+    },
+    "choices": [
+      {
+        "en": "Accept because the supplier obtained internal approval.",
+        "zh": "供應商已有內部批准，可以接受。"
+      },
+      {
+        "en": "Decline, document the approach and follow the reporting procedure.",
+        "zh": "拒絕、記錄對方的接觸，並按程序報告。"
+      },
+      {
+        "en": "Accept if the voucher is below a personally chosen limit.",
+        "zh": "如禮券金額低於自行設定的上限便接受。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The supplier’s director is not the recipient employee’s principal. Its approval cannot authorise acceptance.",
+        "zh": "供應商董事並非收受方職員的主事人，其批准不能授權對方收取禮券。"
+      },
+      {
+        "en": "This protects the tender record and enables proper follow-up of an offer linked to a business decision.",
+        "zh": "此舉可維護招標紀錄，並讓機構妥善跟進與業務決定有關的利益要約。"
+      },
+      {
+        "en": "A personal value limit does not resolve the inducement or the principal’s permission.",
+        "zh": "自行設定的金額上限不能解決利益誘因或主事人許可的問題。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Professional conduct and the prevention of bribery",
+      "zh": "專業操守與防止賄賂"
+    },
+    "sourceLocator": {
+      "en": "Suite §7, ICAC lecture handout of 18 July 2025. ICAC, Private Sector Corruption, section 9(1) and 9(2) examples.",
+      "zh": "知識庫第 7 節：廉署 2025 年 7 月 18 日講座資料。廉署《私營機構貪污》第 9(1) 及 9(2) 條例子。"
+    },
+    "followUp": {
+      "en": "If no voucher changes hands, what would you still record about the approach?",
+      "zh": "即使沒有收取禮券，你仍會記錄這次接觸的哪些細節？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-professional-conduct/hk-professional-conduct.md",
+    "sourceHash": "f3e4c7a41b2221dc668a31fc88613b5713d246610d51c884a3bfa792f6b3a763"
+  },
+  {
+    "id": "alteration-record-survey",
+    "topic": "hk-alterations-additions",
+    "correct": 1,
+    "basis": "application",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/bmg/BDG_ENG.pdf",
+    "aliases": [
+      "A&A",
+      "alterations and additions",
+      "改動及加建",
+      "核准圖則"
+    ],
+    "title": {
+      "en": "Surveying an existing building before alteration",
+      "zh": "改動前如何查核現有樓宇"
+    },
+    "objective": {
+      "en": "Establish a reliable starting drawing for an alteration and identify what still needs investigation.",
+      "zh": "為改動工程確立可靠的現況底圖，並找出仍須勘查的部分。"
+    },
+    "body": [
+      {
+        "en": "Collect the latest relevant approved records, subsequent amendments and available completion records. On the survey drawing, distinguish what was observed on site from what was copied from a record. Date both sources.",
+        "zh": "收集相關的最新核准圖則、其後的修訂及可取得的竣工紀錄。在測量圖上區分現場所見與引自文件的資料，並分別註明日期。"
+      },
+      {
+        "en": "Mark discrepancies at the actual location. Ask the appropriate professional to investigate any unresolved structural or fire-separation function before the proposed opening is detailed. Record limits on access so that the next designer can see what was never inspected.",
+        "zh": "在實際位置標明差異。為擬議洞口繪製詳圖前，須由合適的專業人士查明未確定的結構或防火分隔作用。記下進場限制，讓接手設計的人知道哪些位置尚未檢查。"
+      }
+    ],
+    "example": {
+      "en": "A clinic proposes a new doorway between two units. Its leasing plan shows an opening, the approved drawing shows a solid wall, and a fitted cupboard prevents inspection of one face.",
+      "zh": "診所擬在兩個單位之間開門。租務平面圖顯示該處有洞口，核准圖則卻顯示為實牆；入牆櫃亦遮擋其中一面，無法檢查。"
+    },
+    "recall": {
+      "en": "Why compare the record drawings with a measured survey before designing the opening?",
+      "zh": "為甚麼設計洞口前要將圖則紀錄與實地測量互相核對？"
+    },
+    "recallAnswer": {
+      "en": "An approved plan shows what was authorised at a point in time. A survey shows what can be observed today. Using both exposes a discrepancy that could otherwise lead us to assume an opening already exists in a structural wall. I would mark the unresolved area and arrange the investigation needed for a design decision.",
+      "zh": "核准圖則反映某一時間獲准的布局，實地測量則記錄今天可觀察到的狀況。兩者對照才能發現差異，避免誤以為結構牆已有洞口。我會標出未核實的位置，安排所需勘查，才作設計決定。"
+    },
+    "scenario": {
+      "en": "Which instruction belongs on the feasibility drawing for the doorway?",
+      "zh": "擬議門口的可行性圖則應作哪項註記？"
+    },
+    "choices": [
+      {
+        "en": "Show the opening as existing because the leasing plan is newer.",
+        "zh": "租務平面圖較新，將洞口標作現有。"
+      },
+      {
+        "en": "Identify the discrepancy and require verification of the wall before design release.",
+        "zh": "標明圖則差異，要求在發出設計前核實牆身。"
+      },
+      {
+        "en": "Adopt the wall thickness from the fitted cupboard dimensions.",
+        "zh": "按入牆櫃的尺寸推算牆身厚度。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The date of a leasing plan establishes neither its approval status nor the concealed construction.",
+        "zh": "租務圖的日期不能證明它曾獲批准，也無法證明隱蔽構造。"
+      },
+      {
+        "en": "This preserves both pieces of evidence and makes the outstanding decision explicit.",
+        "zh": "此做法保留兩方面的證據，亦清楚列出待決事項。"
+      },
+      {
+        "en": "Joinery dimensions give no reliable evidence about the underlying wall or its function.",
+        "zh": "木器尺寸無法可靠反映背後牆體的構造或作用。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Alterations and additions",
+      "zh": "改動及加建工程"
+    },
+    "sourceLocator": {
+      "en": "Suite §7.2–7.3, investigation and survey limitations. BD Building Maintenance Guidebook, §3.2, appointment of a building professional for alterations and additions.",
+      "zh": "知識庫第 7.2 至 7.3 節：調查及勘察限制。屋宇署《樓宇維修全書》第 3.2 節：為改動及加建工程委聘建築專業人士。"
+    },
+    "followUp": {
+      "en": "What would you record if the occupier refuses access behind the cupboard?",
+      "zh": "如使用者不准檢查櫃後位置，你會怎樣記錄？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-alterations-additions/hk-alterations-additions.md",
+    "sourceHash": "8809bd6a8cc074ad362f0a9273ac614b3e77681ec6427f50d026badfcff9ec33"
+  },
+  {
+    "id": "removal-order-closeout",
+    "topic": "hk-unauthorised-building-works",
+    "correct": 2,
+    "basis": "application",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/bmg/ch4-2.pdf",
+    "aliases": [
+      "UBW",
+      "section 24",
+      "removal order",
+      "僭建物",
+      "清拆令"
+    ],
+    "title": {
+      "en": "Closing out a removal order",
+      "zh": "跟進清拆令至確認遵辦"
+    },
+    "objective": {
+      "en": "Match the scope of a section 24 order to the reinstatement work and the evidence of compliance.",
+      "zh": "將第 24 條命令的範圍與還原工程及遵辦證據逐項核對。"
+    },
+    "body": [
+      {
+        "en": "Read the order, its plan, the extent of removal or reinstatement and the deadline. Check the approved layout when the required end condition is unclear. Clarify ambiguities with the case officer before committing the owner to a scope of work.",
+        "zh": "先閱讀命令及附圖，查明清拆或還原範圍及限期。如不清楚還原後應有的狀況，須查核核准圖則；範圍有疑問時，應先向個案主任澄清，才為業主議定工程。"
+      },
+      {
+        "en": "Consider access, common parts and whether the work needs professional design or supervision. After completion, keep location-specific records and report completion to BD so that compliance can be checked and formally confirmed.",
+        "zh": "須考慮進場、公用部分，以及工程是否需要專業設計或監督。完工後應保存可辨認位置的紀錄，並向屋宇署報告，以便核查及正式確認已遵辦命令。"
+      }
+    ],
+    "example": {
+      "en": "A contractor has removed an enclosure from a flat roof. The order also identifies an opening to be reinstated. The invoice describes only the enclosure.",
+      "zh": "承建商已拆除平台上的圍封構築物。命令亦列明須還原一處洞口，但單據只提及清拆圍封物。"
+    },
+    "recall": {
+      "en": "Why keep a separate compliance record after the contractor says the removal is complete?",
+      "zh": "承建商已表示清拆完成，為何仍須另行保存遵辦命令的紀錄？"
+    },
+    "recallAnswer": {
+      "en": "A contractor reports the work it performed. The authority checks the outcome against the whole order. Here the invoice leaves the opening unresolved. I would verify reinstatement, report the completed scope to BD and retain its compliance confirmation for the owner.",
+      "zh": "承建商所報告的是其已做的工程，當局核查的則是整項命令。這張單據未能交代洞口是否已還原。我會核實還原情況，向屋宇署報告完成範圍，並為業主保存遵辦命令的確認文件。"
+    },
+    "scenario": {
+      "en": "The owner wants to tell a purchaser that the order is closed. What should the architect check first?",
+      "zh": "業主擬向買家表示命令已獲遵辦。建築師應先查核甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Whether the contractor has received final payment.",
+        "zh": "承建商是否已收取尾款。"
+      },
+      {
+        "en": "Whether the enclosure can still be seen from the street.",
+        "zh": "從街上能否看見原有圍封物。"
+      },
+      {
+        "en": "Whether each ordered item is complete and BD has confirmed compliance.",
+        "zh": "命令中每個項目是否已完成，以及屋宇署是否已確認遵辦。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Payment establishes a commercial event and leaves the reinstatement question open.",
+        "zh": "付款只反映商業交易，未能解答還原工程是否完成。"
+      },
+      {
+        "en": "A street view omits concealed work and cannot establish the complete scope.",
+        "zh": "街上所見無法涵蓋隱蔽部分，亦不能證實整項工程已完成。"
+      },
+      {
+        "en": "Check the opening as well as the enclosure and distinguish the work report from the authority’s confirmation.",
+        "zh": "除圍封物外，亦須核實洞口，並分清工程報告與當局的遵辦確認。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Unauthorised building works and orders",
+      "zh": "僭建物與法定命令"
+    },
+    "sourceLocator": {
+      "en": "Suite §§3 and 7–8. BD Building Maintenance Guidebook, §4.2.2(a)(i)–(v), removal orders and compliance inspection.",
+      "zh": "知識庫第 3、7 至 8 節。屋宇署《樓宇維修全書》第 4.2.2(a)(i) 至 (v) 段：清拆令及遵辦檢查。"
+    },
+    "followUp": {
+      "en": "How would you describe the status if the work is finished but BD’s confirmation is pending?",
+      "zh": "若工程已完成但屋宇署尚未確認，你會如何描述進度？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-unauthorised-building-works/hk-unauthorised-building-works.md",
+    "sourceHash": "660af191d0a8b9fee677df4d086a239bea6260cd00a094167838963af8bcaf14"
+  },
+  {
+    "id": "temporary-lease-waiver",
+    "topic": "hk-lease-compliance",
+    "correct": 0,
+    "basis": "stated",
+    "officialUrl": "https://www.landsd.gov.hk/en/land-disposal-transaction/land-transaction/waivers.html",
+    "aliases": [
+      "waiver",
+      "lease user",
+      "temporary use",
+      "豁免書",
+      "地契用途限制"
+    ],
+    "title": {
+      "en": "Temporary use and lease waivers",
+      "zh": "臨時用途與地契豁免書"
+    },
+    "objective": {
+      "en": "Identify a lease restriction and distinguish a temporary relaxation from permission under the statutory plan.",
+      "zh": "找出地契限制，分辨暫時放寬地契限制與法定圖則下的許可。"
+    },
+    "body": [
+      {
+        "en": "Read the executed lease and any later modifications or waivers. Match the proposed activity, location and duration to the user clause. Check the planning position separately against the applicable plan and Notes.",
+        "zh": "查閱已簽立的地契及其後的修訂或豁免書，將擬議活動、位置及期限與用途條款核對。另按適用法定圖則及《註釋》核實規劃狀況。"
+      },
+      {
+        "en": "Where the activity would breach a restriction for a temporary period, the leaseholder can apply to LandsD for a waiver. Check the area, term, conditions and any fee in the actual grant before advising when the activity may proceed.",
+        "zh": "如臨時活動會違反地契限制，承租人可向地政總署申請豁免書。就活動可於何時展開提供意見前，應查閱實際批出的範圍、期限、條件及費用。"
+      }
+    ],
+    "example": {
+      "en": "An owner proposes a six-month exhibition. Its planning position is settled, but the lot’s user clause restricts the proposed activity.",
+      "zh": "業主擬舉辦為期半年的展覽。規劃問題已處理，但地段的地契用途條款仍限制該項活動。"
+    },
+    "recall": {
+      "en": "Why would an owner need a waiver even after the planning issue has been resolved?",
+      "zh": "規劃問題已解決，為甚麼業主仍可能需要地契豁免書？"
+    },
+    "recallAnswer": {
+      "en": "A lease governs the rights granted by the Government as landlord. LandsD describes a waiver as a way to relax a restriction for a defined period. I would identify the clause and obtain the terms covering this exhibition; a planning decision alone does not alter the lease.",
+      "zh": "政府以地主身分批出的地契訂明承租人的權利。地政總署說明，豁免書容許在指定期內放寬限制。我會找出相關條款，並核實涵蓋本次展覽的豁免條件；規劃決定本身不會更改地契。"
+    },
+    "scenario": {
+      "en": "Which evidence would support the proposed temporary departure from the user clause?",
+      "zh": "哪些證據可支持擬議用途暫時偏離地契用途條款？"
+    },
+    "choices": [
+      {
+        "en": "A granted waiver covering the area, activity and period.",
+        "zh": "涵蓋該範圍、活動及期限的已批豁免書。"
+      },
+      {
+        "en": "The receipt acknowledging the waiver application.",
+        "zh": "確認收到豁免書申請的收據。"
+      },
+      {
+        "en": "The organiser’s licence agreement with the owner.",
+        "zh": "主辦方與業主之間的場地使用協議。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Read its conditions and check whether the proposed dates and area fall within them.",
+        "zh": "應閱讀豁免條件，並核對擬用日期及範圍是否包括在內。"
+      },
+      {
+        "en": "Receipt establishes submission; it does not tell the owner what the landlord has agreed.",
+        "zh": "收據只證明已遞交申請，無法證明地主已同意甚麼安排。"
+      },
+      {
+        "en": "An agreement with the organiser does not change the Government lease.",
+        "zh": "業主與主辦方的協議不會改變政府地契。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Lease compliance",
+      "zh": "地契合規"
+    },
+    "sourceLocator": {
+      "en": "Suite §§1–4. Lands Department, Waivers, explanation of temporary relaxation and the Government’s role as landlord.",
+      "zh": "知識庫第 1 至 4 節。地政總署「豁免書」：暫時放寬限制及政府作為地主的角色。"
+    },
+    "followUp": {
+      "en": "What would you check again if the organiser wanted to stay another six months?",
+      "zh": "如主辦方想再延長半年，你會重新核對哪些事項？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-lease-compliance/hk-lease-compliance.md",
+    "sourceHash": "6451ef390089247795b638bccfa7b66be8b0f3dcbd0f48f592b0dc84767072fb"
+  },
+  {
+    "id": "designated-project-permit",
+    "topic": "hk-building-sustainability",
+    "sourceFile": "hk_s_reference/Environmental Protection Department (EPD)/Cap 499 Environmental Impact Assessment Ordinance/summaries/Cap 499 (11-04-2025)_Environmental Impact Assessment Ordinance_CS.md",
+    "correct": 2,
+    "basis": "stated",
+    "officialUrl": "https://www.epd.gov.hk/eia/en/guid/ordinance/guide1-3.html",
+    "aliases": [
+      "Cap. 499",
+      "EIAO",
+      "environmental permit",
+      "指定工程項目",
+      "環境許可證"
+    ],
+    "title": {
+      "en": "From environmental assessment to permit conditions",
+      "zh": "從環境影響評估到許可證條件"
+    },
+    "objective": {
+      "en": "Distinguish an approved assessment from the environmental permit required for the activity.",
+      "zh": "分辨獲批的環評報告與進行有關活動所須的環境許可證。"
+    },
+    "body": [
+      {
+        "en": "Screen the actual project and its components against the Ordinance. For a Schedule 2 designated project, establish the activity, any applicable exemption and the permit required. Obtain environmental specialist input where the classification is unclear.",
+        "zh": "按條例核對實際項目及各組成部分。若屬附表 2 指定工程項目，應確定涉及的活動、適用豁免及所須許可證。如分類未明，須徵詢環境專業意見。"
+      },
+      {
+        "en": "Carry the mitigation measures into drawings, specifications and programme allowances. For work requiring a permit, verify the issued permit’s scope and conditions against the proposed workfront before release.",
+        "zh": "將緩解措施納入圖則、規格及工程時間表。如工程須領有許可證，放行施工前應把已發出的許可證範圍及條件與擬開展的工區核對。"
+      }
+    ],
+    "example": {
+      "en": "A Schedule 2 project requires a permit for construction. The tender file contains the approved EIA report, but no one has located the permit covering the first workfront.",
+      "zh": "一個附表 2 項目須領有環境許可證才可施工。招標文件內有獲批准的環評報告，但團隊尚未找到涵蓋首個工區的許可證。"
+    },
+    "recall": {
+      "en": "Why does environmental control extend beyond preparing the EIA report?",
+      "zh": "為甚麼環境管制不能止於編製環評報告？"
+    },
+    "recallAnswer": {
+      "en": "EPD explains that the assessment and permit system works together to prevent or reduce adverse impacts and control those that remain. The report identifies impacts and measures; permit conditions connect them to the activity on site. I would match the workfront and proposed sequence to the issued permit.",
+      "zh": "環保署指出，環評程序與許可證制度配合，以避免或減輕不良影響，並管控餘下的影響。報告辨認影響和措施；許可證條件則把要求落實到現場活動。我會將工區及擬議施工次序與已發出的許可證核對。"
+    },
+    "scenario": {
+      "en": "Which document should be checked before releasing this workfront?",
+      "zh": "放行該工區施工前，應查核哪份文件？"
+    },
+    "choices": [
+      {
+        "en": "The consultant’s fee proposal for environmental monitoring.",
+        "zh": "環境監察顧問的服務費建議書。"
+      },
+      {
+        "en": "The executive summary of the approved EIA alone.",
+        "zh": "只查閱已批准環評報告的行政摘要。"
+      },
+      {
+        "en": "The applicable environmental permit, its drawings and conditions.",
+        "zh": "適用的環境許可證、附圖及條件。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The fee proposal identifies services, not the permitted activity or boundary.",
+        "zh": "服務費建議書列出顧問工作，未能確定獲准活動及界線。"
+      },
+      {
+        "en": "The summary helps explain the assessment. It does not establish the terms of the construction permit.",
+        "zh": "摘要有助理解評估，但未能確定施工許可證的條件。"
+      },
+      {
+        "en": "These records establish the relevant extent and conditions to carry into the site package.",
+        "zh": "這些文件可確定相關範圍，以及須納入施工文件的條件。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Environmental Impact Assessment Ordinance",
+      "zh": "《環境影響評估條例》"
+    },
+    "sourceLocator": {
+      "en": "Cap. 499 critical summary, Regulatory Overview and section 9. EPD, A Guide to the EIA Ordinance, purpose and Schedule 2 designated projects.",
+      "zh": "第 499 章研讀摘要「法規概覽」及第 9 條。環保署《環評條例指南》：條例目的及附表 2 指定工程項目。"
+    },
+    "followUp": {
+      "en": "How would you show a permit restriction on the site logistics drawing?",
+      "zh": "你會如何在工地布置圖上表達許可證限制？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "c6d4ff03887305f457a504308caeb411a366c17b6f70e73a85df5f36b8ce765e"
+  },
+  {
+    "id": "envelope-heat-gain",
+    "topic": "hk-building-sustainability",
+    "correct": 0,
+    "basis": "stated",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP067.pdf",
+    "aliases": [
+      "OTTV",
+      "overall thermal transfer value",
+      "總熱傳送值",
+      "圍護結構"
+    ],
+    "title": {
+      "en": "When a façade change affects OTTV",
+      "zh": "外牆改動何時影響總熱傳送值"
+    },
+    "objective": {
+      "en": "Identify which design assumptions to revisit after a glazing substitution on a commercial building.",
+      "zh": "商業樓宇更換玻璃規格後，辨認須重新核對的設計假設。"
+    },
+    "body": [
+      {
+        "en": "Overall thermal transfer value (OTTV) is an envelope design check. For an applicable commercial or hotel building, identify the assessed envelope, the current drawings and the inputs used to represent the glazing, opaque surfaces and shading.",
+        "zh": "總熱傳送值是建築物外殼的設計核對項目。就適用的商業樓宇或酒店，應確定評估範圍、現行圖則，以及代表玻璃、不透光表面和遮陽構件的輸入資料。"
+      },
+      {
+        "en": "A product substitution can alter solar gain even when the appearance is similar. Obtain the replacement product data and revised elevations, then coordinate reassessment using the applicable OTTV method. Keep the accepted specification consistent with the assessment.",
+        "zh": "即使外觀相近，更換產品也可能改變太陽得熱。應取得替代產品數據及修訂立面圖，安排按適用方法重新評估，並確保獲接納的規格與評估一致。"
+      }
+    ],
+    "example": {
+      "en": "A supplier proposes a visually matching glazing product for a west-facing office tower. Its solar performance differs from the glass assumed in the submitted assessment.",
+      "zh": "供應商為辦公大樓西向立面提出外觀相近的替代玻璃，但其太陽輻射性能與原評估採用的玻璃不同。"
+    },
+    "recall": {
+      "en": "Why control heat transfer through the envelope if the air-conditioning plant is already efficient?",
+      "zh": "冷氣設備本身已具能源效益，為甚麼仍要管制樓宇外殼的熱傳送？"
+    },
+    "recallAnswer": {
+      "en": "BD identifies heat entering through walls and roofs as a source of cooling demand. Limiting that heat gain reduces the electricity needed for air conditioning. I would check how the replacement glass changes the envelope assessment before accepting it.",
+      "zh": "屋宇署指出，經外牆及屋頂傳入的熱量會增加冷卻需求。限制這部分得熱可減少空調耗電。我會先核對替代玻璃如何改變外殼評估，再決定是否接納。"
+    },
+    "scenario": {
+      "en": "What should the architect request before accepting the proposed glass?",
+      "zh": "接納替代玻璃前，建築師應要求甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Verified product performance and a check against the project’s OTTV assessment.",
+        "zh": "經核實的產品性能資料，以及與項目總熱傳送值評估的核對結果。"
+      },
+      {
+        "en": "A colour sample and an assurance that occupants will use blinds.",
+        "zh": "顏色樣本及使用者會拉上窗簾的承諾。"
+      },
+      {
+        "en": "The efficiency rating of the existing chillers only.",
+        "zh": "只提交現有冷水機組的效能評級。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This tests the changed input against the same envelope geometry and applicable assessment basis.",
+        "zh": "這樣可按同一外殼幾何資料及適用評估基準，檢驗已改變的輸入值。"
+      },
+      {
+        "en": "Visual similarity and future occupant behaviour do not establish the assessed glazing properties.",
+        "zh": "外觀相似及預期使用習慣均無法證明玻璃符合評估所用性能。"
+      },
+      {
+        "en": "Plant efficiency addresses how cooling is supplied. It does not measure the change in envelope heat gain.",
+        "zh": "機組效能反映供冷效率，不能量度外殼得熱的變化。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Statutory OTTV",
+      "zh": "法定總熱傳送值"
+    },
+    "sourceLocator": {
+      "en": "Sustainability suite §4.1, Cap. 123M. BD APP-67, introduction and review of OTTV control.",
+      "zh": "可持續建築知識庫第 4.1 節：第 123M 章。屋宇署 APP-67 引言及總熱傳送值管制的檢討。"
+    },
+    "followUp": {
+      "en": "Which elevation and product data would you give the person updating the assessment?",
+      "zh": "你會向更新評估的人員提供哪個立面及哪些產品數據？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-building-sustainability/hk-building-sustainability.md",
+    "sourceHash": "a58c2556f1dd6b0c70924e42fe7b73f594a55c5e9931207ab611b7278313cf24"
+  },
+  {
+    "id": "major-energy-retrofit",
+    "topic": "hk-building-services",
+    "correct": 1,
+    "basis": "application",
+    "officialUrl": "https://www.emsd.gov.hk/beeo/en/mibec_faq_mrworks_a.html",
+    "aliases": [
+      "BEEO",
+      "Cap. 610",
+      "EE4",
+      "major retrofitting works",
+      "主要裝修工程",
+      "符合規定表格"
+    ],
+    "sourceFile": "hk-architect-master/subskills/hk-building-sustainability/hk-building-sustainability.md",
+    "title": {
+      "en": "Screening a services retrofit under Cap. 610",
+      "zh": "按第 610 章判斷屋宇裝備改裝工程"
+    },
+    "objective": {
+      "en": "Gather the scope information a registered energy assessor needs to determine whether works are major retrofitting works.",
+      "zh": "整理註冊能源效益評核人判斷是否屬主要裝修工程所需的範圍資料。"
+    },
+    "body": [
+      {
+        "en": "Identify the building, the relevant unit or common area, the installation and the extent of addition or replacement. For a lighting retrofit, give the assessor the existing and proposed layouts, affected floor areas, circuits and luminaire schedules.",
+        "zh": "先確定樓宇、相關單位或公用地方、裝置及增設或更換範圍。照明改裝工程應向評核人提供現有及擬議布局、受影響樓面面積、電路及燈具表。"
+      },
+      {
+        "en": "Screen the actual scope against Schedule 3 and the applicable Building Energy Code, including the criteria for the particular installation. If the works qualify, coordinate the assessment and compliance documents with the registered energy assessor.",
+        "zh": "應按附表 3 及適用《建築物能源效益守則》審視實際工程，包括有關裝置的判定條件。如符合主要裝修工程的定義，須與註冊能源效益評核人協調評估及符合規定的文件。"
+      }
+    ],
+    "example": {
+      "en": "A landlord calls a phased lighting replacement “routine maintenance”. The drawings show replacement luminaires across several areas, but the affected circuits and areas have not been reconciled.",
+      "zh": "業主把分階段更換照明設備稱作「日常保養」。圖則顯示多處更換燈具，但受影響的電路及面積尚未核對。"
+    },
+    "recall": {
+      "en": "Why assess the extent of a retrofit rather than relying on the project’s name?",
+      "zh": "為甚麼要審視改裝工程的實際範圍，而不能只看項目名稱？"
+    },
+    "recallAnswer": {
+      "en": "An energy-efficiency requirement can be triggered by what is replaced, where and to what extent. A tender label gives none of that evidence. I would coordinate the drawings and schedules so the assessor can apply the correct criteria and identify any compliance obligations.",
+      "zh": "能源效益要求須視乎更換的裝置、位置及規模而定。招標項目的名稱未能交代這些資料。我會協調圖則及設備表，讓評核人按適用條件判斷，並確定須履行的要求。"
+    },
+    "scenario": {
+      "en": "Which information best supports the lighting scope decision?",
+      "zh": "哪些資料最能支持照明工程範圍的判斷？"
+    },
+    "choices": [
+      {
+        "en": "The trade contractor’s description of the job as maintenance.",
+        "zh": "分判商稱工程屬保養的描述。"
+      },
+      {
+        "en": "Coordinated areas, dates, circuit data and before-and-after luminaire schedules.",
+        "zh": "已核對的面積、工程日期、電路資料及更換前後的燈具表。"
+      },
+      {
+        "en": "The total furniture and decoration budget.",
+        "zh": "傢俬及裝飾工程的總預算。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The description does not establish the installation-specific criteria.",
+        "zh": "工程名稱未能證明是否符合該類裝置的判定條件。"
+      },
+      {
+        "en": "These records let the assessor test the relevant series of works, scope and technical criteria.",
+        "zh": "評核人可據此核對相關系列工程、施工範圍及技術條件。"
+      },
+      {
+        "en": "Furniture cost does not identify the building services being added or replaced.",
+        "zh": "傢俬造價不能反映增設或更換了哪些屋宇裝備。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Building energy code and retrofits",
+      "zh": "建築物能源效益守則與改裝工程"
+    },
+    "sourceLocator": {
+      "en": "Sustainability suite §4, Building Energy Code and Cap. 610. EMSD major retrofitting works FAQ, lighting examples and question 8 on Form EE4.",
+      "zh": "可持續建築知識庫第 4 節：《建築物能源效益守則》及第 610 章。機電工程署主要裝修工程常見問題：照明例子及問題 8 的 EE4 表格。"
+    },
+    "followUp": {
+      "en": "Which records would you request if different floors were tendered in separate packages?",
+      "zh": "如不同樓層分開招標，你會要求查閱甚麼紀錄？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "a58c2556f1dd6b0c70924e42fe7b73f594a55c5e9931207ab611b7278313cf24"
+  },
+  {
+    "id": "tender-clarifications",
+    "topic": "hk-tender-contract-administration",
+    "correct": 1,
+    "basis": "practice",
+    "officialUrl": "https://www.devb.gov.hk/filemanager/technicalcirculars/en/upload/253/1/WB0492.pdf",
+    "aliases": [
+      "tender addendum",
+      "tender query",
+      "投標查詢",
+      "招標補遺"
+    ],
+    "title": {
+      "en": "One tender query changes everyone’s price",
+      "zh": "一宗投標查詢如何影響所有標價"
+    },
+    "objective": {
+      "en": "Decide who needs a clarification before tenders close and how to record its issue.",
+      "zh": "判斷截標前應向誰發出澄清，並記錄發出過程。"
+    },
+    "body": [
+      {
+        "en": "A tenderer spots a mismatch between a door schedule and the drawings. First establish the intended scope with the design team and check who can issue a clarification under the tender instructions.",
+        "zh": "投標者發現門表與圖則不符。先與設計團隊確認擬招標的範圍，再按投標須知核對誰有權發出澄清。"
+      },
+      {
+        "en": "If the answer changes the common pricing basis, issue the same controlled clarification to all tenderers. Identify the superseded document, log recipients and issue time, and consider whether tenderers need more time under the applicable procedure.",
+        "zh": "若答覆改變共同報價基礎，便應向所有投標者發出同一份正式澄清文件，列明被取代的文件，記錄收件人及發出時間，並按適用程序考慮是否需要延長投標期。"
+      }
+    ],
+    "example": {
+      "en": "Two days before closing, one firm asks which of two door specifications to price. The design team confirms that the higher-rated doors apply to the whole floor.",
+      "zh": "截標前兩天，一家公司查詢應按哪一款門報價。設計團隊確認全層均須採用較高規格的門。"
+    },
+    "recall": {
+      "en": "Why share this answer with every tenderer when only one firm spotted the discrepancy?",
+      "zh": "只有一家公司發現規格矛盾，為甚麼須讓所有投標者收到答覆？"
+    },
+    "recallAnswer": {
+      "en": "The answer changes what each firm must price. If just one firm allows for the higher specification, the employer may mistake a scope difference for a saving. I would issue the corrected schedule to all tenderers and record the closing-date decision.",
+      "zh": "答覆改變各公司須報價的內容。若只有一家公司計入較高規格，僱主可能把範圍差異誤當作節省費用。我會向所有投標者發出修訂門表，並記錄有關截標日期的決定。"
+    },
+    "scenario": {
+      "en": "What should the tender administrator do before closing?",
+      "zh": "招標負責人應在截標前如何處理？"
+    },
+    "choices": [
+      {
+        "en": "Reply privately and adjust other tender sums during assessment.",
+        "zh": "私下答覆，評標時再調整其他標價。"
+      },
+      {
+        "en": "Issue the confirmed common requirement to all tenderers and review the time left to price it.",
+        "zh": "向所有投標者發出已確認的共同要求，並檢視餘下報價時間。"
+      },
+      {
+        "en": "Leave the conflict for the successful contractor to resolve on site.",
+        "zh": "留待中標承建商在工地解決矛盾。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "A private reply leaves competing firms pricing different requirements.",
+        "zh": "私下答覆會令各投標者按不同要求報價。"
+      },
+      {
+        "en": "All firms receive the same pricing information while they can still respond.",
+        "zh": "各公司均可在仍能修改標書時收到相同的報價資料。"
+      },
+      {
+        "en": "Deferring a known scope discrepancy makes the tender comparison unreliable.",
+        "zh": "延後處理已知的範圍差異，會令標價難以公平比較。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Tender queries and addenda",
+      "zh": "投標查詢及招標補遺"
+    },
+    "sourceLocator": {
+      "en": "Tender and contract administration §§5–5A. Public works example: Works Branch Technical Circular 4/92, paragraphs 9–11. For a private tender, check its own instructions.",
+      "zh": "招標及合約管理知識庫第 5 至 5A 節。公共工程例子見工務科技術通告第 4/92 號第 9 至 11 段。私人招標應核對該項目的投標須知。"
+    },
+    "followUp": {
+      "en": "How would you show a late clarification reached every firm before the revised deadline?",
+      "zh": "你會如何證明所有公司在修訂截標時間前均已收到最後發出的澄清？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-tender-contract-administration/hk-tender-contract-administration.md",
+    "sourceHash": "0e56c512eb8aa73c5a508dea13eeac8e5fe6e8854799ba3149c4665df26bdc6d"
+  },
+  {
+    "id": "extension-of-time",
+    "topic": "hk-tender-contract-administration",
+    "correct": 2,
+    "basis": "practice",
+    "officialUrl": "https://www.hkis.org.hk/hkis/papers/qsd/qsd-pn01.pdf",
+    "aliases": [
+      "EOT",
+      "extension of time",
+      "delay",
+      "延長工期",
+      "工期延誤"
+    ],
+    "title": {
+      "en": "Did the event delay completion?",
+      "zh": "事件是否延誤了竣工？"
+    },
+    "objective": {
+      "en": "Trace a claimed delay from the event to the activities controlling the completion date.",
+      "zh": "由申索所述的事件，追查至決定竣工日期的工序。"
+    },
+    "body": [
+      {
+        "en": "Read the signed contract for the relevant event, notice, particulars and decision-maker. Build a dated sequence from the instruction, programme updates and site records. Identify which work was ready to proceed when the event occurred.",
+        "zh": "查閱已簽署合約，核對有關事件、通知、詳細資料及決定權誰屬。根據指示、更新的進度表及工地紀錄編列時序，確定事件發生時哪些工序已具備開工條件。"
+      },
+      {
+        "en": "Trace the effect through dependent activities to the contractual completion date. Record available float, overlapping delays and any resequencing. Assess a claim for extra cost separately under the relevant terms.",
+        "zh": "沿相互依賴的工序追查事件對合約竣工日期的影響，記錄可用的浮動時間、重疊的延誤及工序調整。額外費用申索須按相關條款另行評估。"
+      }
+    ],
+    "example": {
+      "en": "A detail arrives eight days after the requested date. Site records suggest that the preceding work was still unfinished for part of that period. The contractor seeks eight extra days.",
+      "zh": "一份詳圖比要求日期遲了八天發出。工地紀錄顯示，在這段期間的部分日子，前置工序仍未完成。承建商要求延長工期八天。"
+    },
+    "recall": {
+      "en": "Why examine the programme and site records when the date of the late drawing is undisputed?",
+      "zh": "雙方都同意圖則發遲了，為甚麼還要查閱進度表和工地紀錄？"
+    },
+    "recallAnswer": {
+      "en": "The drawing dates establish when information was available. We also need to know when the affected work could start and whether moving it pushed back completion. That evidence supports a reasoned decision on the time allowed under the contract.",
+      "zh": "圖則日期可證明資料何時備妥。還要查明受影響工序原本何時可以開始，以及延後該工序是否推遲竣工。這些證據是根據合約決定可延長多少工期的依據。"
+    },
+    "scenario": {
+      "en": "Which evidence would best support assessment of the eight days?",
+      "zh": "哪些證據最有助評估這八天的申索？"
+    },
+    "choices": [
+      {
+        "en": "The drawing issue date and requested date alone.",
+        "zh": "只比較圖則發出日期和要求日期。"
+      },
+      {
+        "en": "The total number of workers on site that month.",
+        "zh": "該月整個工地的工人總數。"
+      },
+      {
+        "en": "The notice, contemporaneous programme and site records showing readiness, dependencies and actual progress.",
+        "zh": "通知、同期進度表，以及反映開工條件、工序關係和實際進度的工地紀錄。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "These dates alone do not establish the effect on completion.",
+        "zh": "單靠兩個日期無法確定竣工受到的影響。"
+      },
+      {
+        "en": "A site-wide headcount does not show when the affected activity could proceed.",
+        "zh": "工地總人數不能顯示該工序何時可開工。"
+      },
+      {
+        "en": "This evidence lets the assessor test both the contractual basis and the delay attributable to the event.",
+        "zh": "這些資料可供評估者核對合約依據，以及可歸因於該事件的延誤。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Assessing an extension of time",
+      "zh": "評估延長工期申索"
+    },
+    "sourceLocator": {
+      "en": "Tender and contract administration §12.8. HKIS, Contractual Claims, section 2 on extension of time.",
+      "zh": "招標及合約管理知識庫第 12.8 節。香港測量師學會《合約申索》實務指引第 2 節有關延長工期的說明。"
+    },
+    "followUp": {
+      "en": "What would you check separately if the contractor also claimed the cost of site staff for those days?",
+      "zh": "若承建商同時申索該段時間的駐地人員費用，你會另行核對甚麼？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-tender-contract-administration/hk-tender-contract-administration.md",
+    "sourceHash": "0e56c512eb8aa73c5a508dea13eeac8e5fe6e8854799ba3149c4665df26bdc6d"
+  },
+  {
+    "id": "interim-payment-valuation",
+    "topic": "hk-cost-consultancy",
+    "correct": 0,
+    "basis": "practice",
+    "officialUrl": "https://www.hkis.org.hk/ufiles/QS-IPC2015v2.pdf",
+    "aliases": [
+      "QS",
+      "interim certificate",
+      "interim valuation",
+      "中期付款證明書",
+      "中期估值"
+    ],
+    "title": {
+      "en": "Reconciling an interim payment certificate",
+      "zh": "核對中期付款證明書的金額"
+    },
+    "objective": {
+      "en": "Work from a cumulative valuation to the amount newly due in the current certificate.",
+      "zh": "由累計估值推算本期證明書新增的核證金額。"
+    },
+    "body": [
+      {
+        "en": "Agree the valuation date. Check measured work and supporting records, then apply the contract rules on variations, materials and retention. Keep the calculation and the evidence so another person can reproduce the total.",
+        "zh": "先確定估值日期，核對已量度的工程及佐證紀錄，再按合約處理更改工程、物料及保留金。保存計算過程及證據，讓其他人可覆核總額。"
+      },
+      {
+        "en": "Where the certificate works on a cumulative basis, reconcile the amount due to date with amounts previously certified. Keep a separate record of payments received so that an unpaid balance can be followed up without certifying the same work twice.",
+        "zh": "如證明書採用累計方式，須將截至估值日的應付總額與已核證總額核對。另行記錄實收款項，以便追討欠款及避免重複核證同一批工程。"
+      }
+    ],
+    "example": {
+      "en": "The sum due to date is HK$880,000. Previous certificates total HK$700,000. The employer has paid HK$650,000. Assume there are no further deductions or adjustments.",
+      "zh": "截至估值日應付總額為港幣 880,000 元，過往已核證總額為 700,000 元，僱主已付 650,000 元。假設沒有其他扣減或調整。"
+    },
+    "recall": {
+      "en": "Why deduct earlier certified amounts when the employer’s bank records show a different amount paid?",
+      "zh": "僱主的銀行付款紀錄與已核證金額不同，為甚麼仍要扣除過往已核證的金額？"
+    },
+    "recallAnswer": {
+      "en": "The valuation carries earlier work forward. Deducting the HK$700,000 already certified leaves HK$180,000 to certify this time. The HK$50,000 outstanding on earlier certificates belongs in the payment record. Including it again would certify the same entitlement twice.",
+      "zh": "累計估值包括較早完成的工程。扣除已核證的 700,000 元，本期應核證 180,000 元。早前證明書尚欠的 50,000 元應在付款紀錄跟進，再次計入會重複核證同一筆款項。"
+    },
+    "scenario": {
+      "en": "What amount should be newly certified on these assumptions?",
+      "zh": "按上述假設，本期應新增多少核證金額？"
+    },
+    "choices": [
+      {
+        "en": "HK$180,000.",
+        "zh": "港幣 180,000 元。"
+      },
+      {
+        "en": "HK$230,000.",
+        "zh": "港幣 230,000 元。"
+      },
+      {
+        "en": "HK$880,000.",
+        "zh": "港幣 880,000 元。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "HK$880,000 less HK$700,000 accounts for the work already certified.",
+        "zh": "由 880,000 元扣除 700,000 元，即已扣除過往核證部分。"
+      },
+      {
+        "en": "This deducts only cash paid and counts HK$50,000 of earlier certificates again.",
+        "zh": "這個算法只扣除實付金額，令早前已核證的 50,000 元重複計算。"
+      },
+      {
+        "en": "This is the cumulative sum and includes earlier certificates.",
+        "zh": "這是累計總額，已包括過往核證金額。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Interim valuations and certification",
+      "zh": "中期估值與付款核證"
+    },
+    "sourceLocator": {
+      "en": "Cost consultancy §7.2. HKIS, Valuation for Interim Payment Certificates, worked certificate and section 10 on retention. Figures here are a revision example.",
+      "zh": "工料測量知識庫第 7.2 節。香港測量師學會中期付款估值實務指引，見證明書示例及第 10 節的保留金說明。本題金額為溫習例子。"
+    },
+    "followUp": {
+      "en": "If the valuation already includes a retention deduction, how would you show it has been applied only once?",
+      "zh": "若累計估值已扣除保留金，你會如何證明沒有重複扣減？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-cost-consultancy/hk-cost-consultancy.md",
+    "sourceHash": "72040759d98ade4bc0f360d7502685b4f4d908425e38b8f0d375259ab40c2ebb"
+  },
+  {
+    "id": "architect-title-register",
+    "topic": "hk-professional-conduct",
+    "correct": 1,
+    "basis": "stated",
+    "officialUrl": "https://arb.org.hk/en/regulations/use_of_architect_title",
+    "purposeUrl": "https://arb.org.hk/en/news/157",
+    "aliases": [
+      "ARB",
+      "Cap. 408",
+      "use of title",
+      "Architects Register",
+      "建築師名銜",
+      "建築師註冊紀錄冊"
+    ],
+    "title": {
+      "en": "Who can use the title “architect” in Hong Kong?",
+      "zh": "在香港誰可使用「建築師」名銜？"
+    },
+    "objective": {
+      "en": "Check the public register and the proposed description before publishing a Hong Kong project team list.",
+      "zh": "在香港公布項目團隊名單前，核對公開註冊紀錄及擬採用的職銜。"
+    },
+    "body": [
+      {
+        "en": "Read sections 30 and 31 of the Architects Registration Ordinance and the Board’s guidance. Check how the title will appear, whether it refers to an individual or a practice, and whether a specific statutory provision applies.",
+        "zh": "查閱《建築師註冊條例》第 30 及 31 條及管理局指引。核對名銜的表述方式、所指的是個人還是事務所，以及是否有特定條文適用。"
+      },
+      {
+        "en": "For a person described as a Hong Kong registered architect, verify the identity against the current Architects Register. Assess an overseas qualification or a firm’s name against the provisions that apply to that description. Check any proposed Authorized Person role separately.",
+        "zh": "如擬稱某人為香港註冊建築師，須在現行建築師註冊紀錄冊核實身分。涉及海外資格或事務所名稱時，應按該表述適用的條文核對。如擬由該人出任認可人士，則須另行核實。"
+      }
+    ],
+    "example": {
+      "en": "A bid team labels a colleague “Hong Kong registered architect” on its organisation chart on the strength of an overseas qualification. Nobody has checked the Hong Kong register.",
+      "zh": "投標團隊僅憑一位同事的海外資格，便在架構圖上稱其為「香港註冊建築師」，但尚未有人查閱本港註冊紀錄冊。"
+    },
+    "recall": {
+      "en": "Why regulate the use of an architect’s title when clients can read the qualifications in a CV?",
+      "zh": "客戶可閱讀履歷上的資格，為甚麼仍要規管「建築師」名銜？"
+    },
+    "recallAnswer": {
+      "en": "The Board links regulation of the title to public protection and professional standards. A client reading this bid should be able to verify who is registered in Hong Kong. I would check the entry and correct the team list before issue if the description cannot be supported.",
+      "zh": "管理局指出，規管名銜旨在保障公眾利益及維持專業水平。客戶閱讀標書時，應能核實誰在香港註冊。我會查冊，若未能證實擬用的名銜，便會在發出標書前修訂團隊名單。"
+    },
+    "scenario": {
+      "en": "What should the bid team do before it issues the chart?",
+      "zh": "投標團隊應在發出架構圖前怎樣做？"
+    },
+    "choices": [
+      {
+        "en": "Keep the wording if the colleague has enough local project experience.",
+        "zh": "只要同事有足夠本地項目經驗，便保留原來的名銜。"
+      },
+      {
+        "en": "Verify current Hong Kong registration and use wording supported by that check and the applicable title provisions.",
+        "zh": "核實現行本港註冊狀況，並按查核結果及適用的名銜條文選用字眼。"
+      },
+      {
+        "en": "Treat the overseas certificate as confirmation of Hong Kong registration.",
+        "zh": "把海外資格證書視為本港註冊證明。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Experience alone does not establish an entry in the Hong Kong register.",
+        "zh": "單憑經驗不能證明已列入本港註冊紀錄冊。"
+      },
+      {
+        "en": "This gives the client a verifiable description of the proposed team member.",
+        "zh": "客戶可據此核實擬任團隊成員的身分。"
+      },
+      {
+        "en": "An overseas qualification and current Hong Kong registration are separate facts to verify.",
+        "zh": "海外資格和現行本港註冊狀況是兩項須分別核實的事實。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Architects Registration Ordinance and the protected title",
+      "zh": "《建築師註冊條例》與受規管名銜"
+    },
+    "sourceLocator": {
+      "en": "Professional conduct §2. ARB guidance on use of the title, Cap. 408 sections 30–31 and ARB Circular 20/2025 on protecting the public interest.",
+      "zh": "專業操守知識庫第 2 節。建築師註冊管理局名銜指引、《建築師註冊條例》第 30 至 31 條，以及管理局就保障公眾利益發出的第 20/2025 號通告。"
+    },
+    "followUp": {
+      "en": "If the tender also names this person as the Authorized Person, which registration would you verify separately?",
+      "zh": "如果標書亦指名由該人出任認可人士，你會另行核實哪項註冊？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-professional-conduct/hk-professional-conduct.md",
+    "sourceHash": "f3e4c7a41b2221dc668a31fc88613b5713d246610d51c884a3bfa792f6b3a763"
+  },
+  {
+    "id": "village-house-exemptions",
+    "topic": "hk-building-codes",
+    "correct": 1,
+    "basis": "application",
+    "officialUrl": "https://www.landsd.gov.hk/doc/en/small-house/NTSHP_E_text.pdf",
+    "aliases": [
+      "Cap. 121",
+      "NTEH",
+      "certificate of exemption",
+      "新界豁免管制屋宇",
+      "豁免證明書"
+    ],
+    "sourceFile": "hk-architect-master/subskills/hk-building-codes/hk-building-codes.md",
+    "title": {
+      "en": "Which works does a village-house exemption cover?",
+      "zh": "村屋的豁免證明書涵蓋哪些工程？"
+    },
+    "objective": {
+      "en": "Read the scope of a certificate before programming site formation, building or drainage works.",
+      "zh": "編排地盤平整、建築或排水工程前，先核對豁免證明書涵蓋的工程範圍。"
+    },
+    "body": [
+      {
+        "en": "On a New Territories village-house project using the Cap. 121 route, put the proposed works into three groups: the house itself, formation of the site and drainage. Match each group to the certificate or approval that actually covers it.",
+        "zh": "就採用第 121 章程序的新界村屋項目，將擬建工程分為屋宇本身、地盤平整及排水三類，逐一核對涵蓋該類工程的證明書或批准文件。"
+      },
+      {
+        "en": "Read the conditions and plans with each certificate. If the site requires formation for which no exemption has been granted, establish the applicable Buildings Ordinance approval and consent requirements before setting a start date.",
+        "zh": "閱讀每份證明書時，一併核對條件及圖則。如地盤須進行尚未獲豁免的平整工程，應先查明《建築物條例》適用的批准及開工同意規定，再訂開工日期。"
+      }
+    ],
+    "example": {
+      "en": "The owner shows a certificate covering building works for a village house. The first item on the contractor’s programme is cutting a platform into a slope. The file contains no decision on site formation.",
+      "zh": "業主出示一份涵蓋村屋建築工程的豁免證明書。承建商擬首先削坡平整出建屋平台，但檔案沒有地盤平整工程的審批紀錄。"
+    },
+    "recall": {
+      "en": "Why check the site formation separately if the house itself qualifies for exemption?",
+      "zh": "村屋本身既然符合豁免條件，為甚麼仍要另行核對地盤平整工程？"
+    },
+    "recallAnswer": {
+      "en": "The house dimensions tell me little about what cutting the slope will do to adjoining ground. Separate checks make me identify the actual excavation and establish which decision covers it before the contractor disturbs the slope.",
+      "zh": "村屋尺寸不足以反映削坡對相鄰土地的影響。分開核查可讓我先界定實際挖土範圍，並在承建商動土前確認有哪份文件涵蓋該工程。"
+    },
+    "scenario": {
+      "en": "A village-house owner holds only a building-works exemption certificate. Which record would you seek before the contractor cuts a platform into a slope?",
+      "zh": "村屋業主手上只有建築工程豁免證明書。承建商擬削坡平整出平台，動工前你應查核哪項紀錄？"
+    },
+    "choices": [
+      {
+        "en": "The house elevations showing that its height fits the exempted design.",
+        "zh": "顯示村屋高度符合豁免設計的立面圖。"
+      },
+      {
+        "en": "The applicable site-formation exemption or the requisite statutory approvals and consent for that work.",
+        "zh": "涵蓋該地盤平整工程的豁免證明書，或所須的法定批准及開工同意。"
+      },
+      {
+        "en": "The priced excavation item in the building contract.",
+        "zh": "建築合約中已填價的挖土項目。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The elevations describe the building. They establish neither the extent nor the authorisation of the cutting.",
+        "zh": "立面圖描述樓宇本身，無法確定削坡範圍及其批准狀況。"
+      },
+      {
+        "en": "This addresses the work due to start and allows its limits and conditions to be checked on site.",
+        "zh": "這項紀錄直接對應即將開展的工程，方便現場核對工程界線及條件。"
+      },
+      {
+        "en": "A price records a commercial agreement and gives no evidence that the excavation is authorised.",
+        "zh": "標價屬商業協議的紀錄，不能證明挖土工程已獲批准。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Village-house certificates of exemption",
+      "zh": "村屋豁免證明書"
+    },
+    "sourceLocator": {
+      "en": "Building codes §7.2. Lands Department, New Territories Small House Policy, guidance on separate certificates for building, site formation and drainage works.",
+      "zh": "建築法規第 7.2 節。地政總署《新界小型屋宇政策》有關建築、地盤平整及排水工程各自所需豁免證明書的說明。"
+    },
+    "followUp": {
+      "en": "What would you recheck if the contractor later proposed a different drainage alignment?",
+      "zh": "如承建商其後建議更改排水走線，你會重新核對甚麼？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "5583bc465b9d23c58011cfd237b4742fa2f6e528a49996c258aaf38ea521ee15"
+  },
+  {
+    "id": "temporary-exhibition-licensing",
+    "topic": "hk-building-programming",
+    "correct": 2,
+    "basis": "application",
+    "officialUrl": "https://www.fehd.gov.hk/english/forms/pdf/ppe_non_cinema_guide.pdf",
+    "aliases": [
+      "Cap. 172",
+      "PPEL",
+      "TPPEL",
+      "temporary exhibition",
+      "臨時公眾娛樂場所牌照",
+      "展覽"
+    ],
+    "sourceFile": "hk-architect-master/subskills/hk-building-programming/hk-building-programming.md",
+    "title": {
+      "en": "Licensing a temporary public exhibition",
+      "zh": "臨時公眾展覽的牌照"
+    },
+    "objective": {
+      "en": "Translate an event brief into the facts needed to check the public entertainment licensing route.",
+      "zh": "從活動綱要找出判斷公眾娛樂場所發牌程序所需的資料。"
+    },
+    "body": [
+      {
+        "en": "Record the proposed entertainment, public access arrangements, dates and exact premises. Check the scope of Cap. 172 and any applicable exemption. If the venue already holds a licence, compare the proposal with its licensed area, layout and conditions.",
+        "zh": "記錄擬辦活動的性質、公眾入場安排、日期及確實場地。核對第 172 章的適用範圍及有否相關豁免。如場地已有牌照，應將方案與牌照範圍、布局及條件逐一比較。"
+      },
+      {
+        "en": "Where a temporary licence is required, coordinate the event plan with the operator for submission to FEHD. Show the areas occupied by exhibits, the expected attendance and the routes people will take to leave.",
+        "zh": "如須申領臨時牌照，應與營辦者協調提交食環署的活動圖則，標示展品佔用範圍、預計人數及離場路線。"
+      }
+    ],
+    "example": {
+      "en": "A weekend exhibition open to the public will occupy a hall and an adjoining courtyard. The operator produces an existing licence plan for the hall. The courtyard will contain display stands and a public queue.",
+      "zh": "一個對公眾開放的週末展覽擬使用展廳及毗連庭院。營辦者出示現有展廳的牌照圖則，但展覽亦擬在庭院設展架及排隊區。"
+    },
+    "recall": {
+      "en": "Why examine the event layout if the hall already hosts licensed exhibitions?",
+      "zh": "展廳一向獲准舉辦展覽，為甚麼仍要查核這次活動的布局？"
+    },
+    "recallAnswer": {
+      "en": "The queue and stands move people into an additional area and can change how they reach exits. I would compare the footprint and exit routes with the licence plan so the operator can resolve coverage and safety requirements before admitting visitors.",
+      "zh": "排隊人龍及展架將人流帶到另一範圍，亦可能改變前往出口的路線。我會將活動範圍及離場路線與牌照圖則比對，讓營辦者在開放前釐清牌照範圍及安全要求。"
+    },
+    "scenario": {
+      "en": "A licensed exhibition hall plans a weekend public show with queues and stands in an adjoining courtyard. How would you check whether the courtyard may be used?",
+      "zh": "已領牌的展廳擬於週末舉行公眾展覽，在毗連庭院設置展架及排隊區。你會如何確定能否使用庭院？"
+    },
+    "choices": [
+      {
+        "en": "Rely on the hall’s advertised maximum attendance for the entire event.",
+        "zh": "沿用展廳公布的人數上限作為整個活動的依據。"
+      },
+      {
+        "en": "Treat a weekend event as exempt because it runs for only two days.",
+        "zh": "以活動只舉行兩天為由，視作獲豁免。"
+      },
+      {
+        "en": "Overlay the event layout on the licensed plan and clarify the licensing route with FEHD for the proposed extension.",
+        "zh": "把活動布局與牌照圖則疊合，並就擴展至庭院的安排向食環署釐清所需發牌程序。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "An attendance figure does not identify which parts of the premises are licensed.",
+        "zh": "人數上限並無說明場地哪些部分獲發牌照。"
+      },
+      {
+        "en": "Short duration is a reason to check the temporary licensing route.",
+        "zh": "活動為期短暫，正是要查核臨時牌照程序的原因。"
+      },
+      {
+        "en": "The comparison makes the change in area and circulation visible to the licensing authority.",
+        "zh": "這項比較讓發牌當局清楚看到使用範圍及人流路線的變動。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Licensing places of public entertainment",
+      "zh": "公眾娛樂場所發牌"
+    },
+    "sourceLocator": {
+      "en": "Building programming, Cap. 172 entry. FEHD, application guide for places of public entertainment other than cinemas and theatres, including temporary licences.",
+      "zh": "建築空間策劃知識庫第 172 章條目。食環署公眾娛樂場所（戲院及劇院除外）牌照申請指南，包括臨時牌照部分。"
+    },
+    "followUp": {
+      "en": "If the stands move after the licence plan is settled, which routes would you trace again?",
+      "zh": "牌照圖則確定後若展架移位，你會重新查核哪些路線？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "076855e0d79f51b06d541650bb7f2b43bb02b44d8a3294046fc7ce5abbde2055"
+  },
+  {
+    "id": "foreshore-works-notices",
+    "topic": "hk-spatial-planning",
+    "correct": 0,
+    "basis": "application",
+    "sourceFile": "hk-architect-master/references/hk-coastal-wetland-controls.md",
+    "officialUrl": "https://www.info.gov.hk/gia/general/201703/24/P2017032400277.htm",
+    "aliases": [
+      "Cap. 127",
+      "foreshore",
+      "seabed",
+      "gazette",
+      "前濱及海床",
+      "刊憲"
+    ],
+    "title": {
+      "en": "Reading a foreshore works notice",
+      "zh": "讀懂前濱及海床工程公告"
+    },
+    "objective": {
+      "en": "Tell a gazetted proposal from an authorisation and locate the works on the corresponding plan.",
+      "zh": "分辨建議工程公告與授權公告，並在相應圖則上找出工程範圍。"
+    },
+    "body": [
+      {
+        "en": "A waterfront site may extend beyond the land lot. Overlay the proposed marine works on the deposited plan and record its number. Read the notice heading and schedule to identify the stage and the undertaking described.",
+        "zh": "海旁項目可能超出陸上地段。將擬議海上工程與存放的圖則疊合，記錄圖則編號，再從公告標題及附表辨認法定程序所處階段及涉及的工程。"
+      },
+      {
+        "en": "A notice of proposed works invites objections from people with relevant interests. Track the subsequent authorisation and its plan before treating the footprint as available. An example is the authorisation for the Tseung Kwan O desalination plant intake and outfall after objections were considered.",
+        "zh": "建議工程公告讓持有相關權益的人士提出反對。在視某範圍可供施工前，應追查其後的授權公告及圖則。將軍澳海水化淡廠取水口及排放口工程，就是在考慮反對意見後獲授權的例子。"
+      }
+    ],
+    "example": {
+      "en": "A tender drawing shows an outfall crossing the foreshore. The project folder contains a Gazette notice inviting objections and the team proposes to mark the marine area as ready for handover.",
+      "zh": "招標圖顯示排放口跨越前濱。項目檔案只有一份徵求反對意見的憲報公告，團隊卻打算將該海域列作可移交施工。"
+    },
+    "recall": {
+      "en": "Why publish a defined footprint and allow objections before authorising the undertaking?",
+      "zh": "為甚麼須在授權工程前公布確切界線，讓有關人士提出反對？"
+    },
+    "recallAnswer": {
+      "en": "A person whose right of access might be affected needs to see where the works would lie and explain the effect on that right. The plan gives the objection a specific location and allows the decision-maker to consider the impact before authorising the works.",
+      "zh": "通行權可能受影響的人士，須先知道工程位置，才能說明其權利會如何受影響。圖則讓反對者指出具體地點，決策者亦可在授權前考慮有關影響。"
+    },
+    "scenario": {
+      "en": "The file for a proposed marine outfall contains a notice inviting objections. Which evidence would show that its footprint was subsequently authorised under Cap. 127?",
+      "zh": "擬建海底排放口的檔案載有徵求反對意見的公告。哪項證據能顯示其工程範圍其後已按第 127 章獲授權？"
+    },
+    "choices": [
+      {
+        "en": "An authorisation notice and the matching plan covering this outfall alignment.",
+        "zh": "涵蓋該排放口走線的授權公告及相應圖則。"
+      },
+      {
+        "en": "The proposal notice and evidence that the objection period has ended.",
+        "zh": "建議工程公告及反對期限已過的證明。"
+      },
+      {
+        "en": "A land survey showing where the lot meets the water.",
+        "zh": "顯示地段與水域交界的土地測量圖。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The decision and plan together establish which undertaking and area were authorised.",
+        "zh": "決定及圖則合起來，可確定獲授權的工程及範圍。"
+      },
+      {
+        "en": "The end of the objection period does not record the decision on the proposal.",
+        "zh": "反對期屆滿並非對工程建議作出的決定。"
+      },
+      {
+        "en": "The boundary helps locate the works but does not establish their statutory status.",
+        "zh": "界線有助定位，不能證明工程的法定審批狀況。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Foreshore proposals and authorisations",
+      "zh": "前濱工程建議及授權"
+    },
+    "sourceLocator": {
+      "en": "Coastal and wetland controls, Cap. 127. Hong Kong Government, authorisation of the Tseung Kwan O desalination plant submarine intake and outfall, 24 March 2017.",
+      "zh": "海岸與濕地管制知識庫，第 127 章。香港政府就將軍澳海水化淡廠海底取水口及排放口工程發出的授權公告，2017 年 3 月 24 日。"
+    },
+    "followUp": {
+      "en": "How would you check a revised alignment that extends beyond the authorised plan?",
+      "zh": "若修訂走線超出已授權圖則範圍，你會怎樣核查？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "de4f3120ca51a628c08140d97014e5235397614f97e01df7eb98e69112751c69"
+  },
+  {
+    "id": "harbour-reclamation-presumption",
+    "topic": "hk-urban-space-statutory",
+    "correct": 1,
+    "basis": "stated",
+    "sourceFile": "hk-architect-master/references/hk-coastal-wetland-controls.md",
+    "officialUrl": "https://www.info.gov.hk/gia/general/202505/16/P2025051600685p.htm",
+    "aliases": [
+      "Cap. 531",
+      "Victoria Harbour",
+      "presumption against reclamation",
+      "保護海港條例",
+      "不准填海推定"
+    ],
+    "title": {
+      "en": "Testing a proposal to reclaim part of Victoria Harbour",
+      "zh": "評估維港填海建議"
+    },
+    "objective": {
+      "en": "Identify the Cap. 531 decision a harbourfront project needs before the design assumes reclamation can proceed.",
+      "zh": "在設計以填海為前提前，辨認海濱項目須按第 531 章取得的決定。"
+    },
+    "body": [
+      {
+        "en": "Locate the footprint against the statutory harbour boundary. Record what water area the proposal would occupy, for how long and for what purpose. Use that evidence to check whether the reclamation qualifies for a specific exemption route.",
+        "zh": "將工程範圍與法定海港界線比對，記錄擬佔用的水域、時間及用途，再據此核對填海工程是否符合特定豁免程序的條件。"
+      },
+      {
+        "en": "Under the 2025 amendments, qualifying harbour enhancement or non-permanent reclamations may receive an exemption from the Financial Secretary. For other reclamations subject to the presumption, the overriding-public-need assessment and public comments go to the Chief Executive in Council for determination.",
+        "zh": "按 2025 年修訂，符合條件的海港改善或非永久填海工程可獲財政司司長豁免。其他受不准填海推定規限的工程，須把「凌駕性公眾需要」評估及公眾意見提交行政長官會同行政會議決定。"
+      }
+    ],
+    "example": {
+      "en": "A design team proposes permanent infill for public landing steps in Victoria Harbour. It labels the drawing “harbour enhancement” and includes the new land in its base design.",
+      "zh": "設計團隊建議在維港永久填海，以興建公眾登岸梯級，並在圖則標示「海港改善」，將新增土地納入基本方案。"
+    },
+    "recall": {
+      "en": "Why require a statutory decision even where the proposed landing steps would benefit the public?",
+      "zh": "擬建登岸梯級有利公眾，為甚麼仍要經過法定決定程序？"
+    },
+    "recallAnswer": {
+      "en": "Filling the harbour changes a public resource. The controls allow qualifying improvements while requiring a decision on whether the particular footprint and public benefit justify using harbour space. I would show the alternatives and record which route and decision apply.",
+      "zh": "填海會改變公共資源。管制容許符合條件的改善工程，同時要求就個別範圍及公眾效益作出決定，判斷是否有理由佔用海港。我會展示其他方案，並記錄適用程序及決定。"
+    },
+    "scenario": {
+      "en": "A drawing labels permanent infill for public landing steps in Victoria Harbour a harbour enhancement. What should the team establish before relying on that infill?",
+      "zh": "圖則將維港公眾登岸梯級的永久填海部分列作海港改善工程。團隊在設計中採用該填海範圍之前，應先確定甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Whether the steps can be described as a public facility in the drawing title.",
+        "zh": "圖則標題能否把梯級稱作公共設施。"
+      },
+      {
+        "en": "Whether the scheme meets the statutory criteria and has obtained the applicable exemption or determination.",
+        "zh": "方案是否符合相關法定條件，以及有否取得適用的豁免或決定。"
+      },
+      {
+        "en": "Whether the construction budget includes a marine works allowance.",
+        "zh": "工程預算是否已預留海上工程費用。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The drawing title describes the intention but does not confer an exemption.",
+        "zh": "圖則標題只反映意圖，不能賦予豁免。"
+      },
+      {
+        "en": "This links the design assumption to the decision required for this reclamation.",
+        "zh": "這能把設計假設與該填海工程所需的決定連繫起來。"
+      },
+      {
+        "en": "A budget allows for cost and cannot settle whether the footprint is permissible.",
+        "zh": "預算用以預留費用，不能確定是否准許佔用該水域。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Protection of the Harbour Ordinance",
+      "zh": "《保護海港條例》"
+    },
+    "sourceLocator": {
+      "en": "Coastal and wetland controls, Victoria Harbour note. Development Bureau, commencement announcement on the Protection of the Harbour (Amendment) Ordinance 2025, 16 May 2025.",
+      "zh": "海岸與濕地管制知識庫維港部分。發展局就《2025 年保護海港（修訂）條例》生效發出的公告，2025 年 5 月 16 日。"
+    },
+    "followUp": {
+      "en": "If the footprint grows after a decision, what would you compare with the revised design?",
+      "zh": "決定作出後若填海範圍擴大，你會用哪些資料核對修訂方案？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "de4f3120ca51a628c08140d97014e5235397614f97e01df7eb98e69112751c69"
+  },
+  {
+    "id": "taking-over-drawings",
+    "topic": "hk-professional-conduct",
+    "correct": 2,
+    "basis": "practice",
+    "officialUrl": "https://www.hkia.net/pdf/code_of_professional_conduct.pdf?v9.2=",
+    "aliases": [
+      "successor architect",
+      "previous appointment",
+      "rights to use drawings",
+      "接任建築師",
+      "圖則使用權"
+    ],
+    "sourceFile": "hk-architect-master/subskills/hk-professional-conduct/hk-professional-conduct.md",
+    "title": {
+      "en": "Taking over another architect’s drawings",
+      "zh": "接手另一位建築師的圖則"
+    },
+    "objective": {
+      "en": "Identify the checks an HKIA member makes before accepting an appointment to continue another member’s work.",
+      "zh": "辨認學會會員在接受委任以承接另一會員的工作前，須完成哪些核查。"
+    },
+    "body": [
+      {
+        "en": "Ask the client who prepared the design and what happened to the earlier appointment. Under HKIA Code guidance 3.6.2, a member who can establish by reasonable enquiry that another member was engaged must notify that member in writing before accepting the continuation appointment.",
+        "zh": "先向委託人問明設計由誰編製，以及原有委任如何處理。按學會《專業操守守則》指引 3.6.2，如透過合理查詢得知另一會員曾受聘，新任會員須在接受接任委託前以書面通知該會員。"
+      },
+      {
+        "en": "Also establish with the client that the earlier engagement was properly concluded or terminated and that the client has the rights needed for the proposed use. Record the documents, versions and permitted uses before agreeing what the new team can adapt.",
+        "zh": "亦須向委託人查明原有委任已妥善結束或終止，並確定委託人有權作擬議用途。先記錄文件、版本及准許用途，再議定新團隊可修改的範圍。"
+      }
+    ],
+    "example": {
+      "en": "A client emails the outgoing practice’s editable plans and asks you to accept a commission today to revise them for tender. The email says nothing about the previous appointment or rights of use.",
+      "zh": "委託人電郵傳來前任事務所的可編輯圖則，要求你即日受聘修改圖則作招標之用。電郵沒有交代原有委任狀況或圖則使用權。"
+    },
+    "recall": {
+      "en": "Why check the earlier appointment and drawing rights when the client already holds the files?",
+      "zh": "委託人手上已有圖檔，為甚麼接任前仍要核對原有委任及圖則使用權？"
+    },
+    "recallAnswer": {
+      "en": "Possession gives the team access to a drawing, but its permitted use depends on the earlier arrangement. The checks clarify who is still appointed and whether the design can be adapted for tender. Written notice also gives the outgoing member a clear record of the proposed change.",
+      "zh": "持有圖檔代表團隊可開啟圖則，其准許用途則取決於原有安排。核查可釐清誰仍受聘，以及能否修改設計作招標之用。書面通知亦讓前任會員有紀錄可查。"
+    },
+    "scenario": {
+      "en": "A client sends an HKIA member another member’s CAD files for a continuation appointment. What should happen before acceptance?",
+      "zh": "委託人把另一學會會員的電腦圖檔交給你接手。身為會員，你在接受委任前應怎樣做？"
+    },
+    "choices": [
+      {
+        "en": "Accept now and ask the client to explain the previous appointment after tender.",
+        "zh": "先接受委任，在招標後才請委託人交代原有委任。"
+      },
+      {
+        "en": "Ask the outgoing practice for the latest revision and take delivery as permission to adapt it.",
+        "zh": "向前任事務所索取最新版本，並把收取圖檔視為獲准修改。"
+      },
+      {
+        "en": "Notify the outgoing member in writing and establish with the client how the previous appointment ended and what use is permitted.",
+        "zh": "書面通知前任會員，並向委託人查明原有委任如何結束及獲准使用圖則的範圍。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The checks are relevant to the decision to take on the work and should precede acceptance.",
+        "zh": "這些查核直接影響應否接任，須在接受委任前處理。"
+      },
+      {
+        "en": "A revision number identifies a file. It does not establish the client’s rights to reuse the design.",
+        "zh": "版本編號用來識別圖檔，不能證明委託人可重用設計。"
+      },
+      {
+        "en": "This addresses both the professional handover and the client’s proposed use of the existing work.",
+        "zh": "這項做法同時處理專業交接及委託人擬如何使用既有設計的問題。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Continuing another member’s work",
+      "zh": "承接另一會員的工作"
+    },
+    "sourceLocator": {
+      "en": "Professional conduct §5. HKIA Code of Professional Conduct, guidance 3.6.2 under rule 3.6.",
+      "zh": "專業操守第 5 節。香港建築師學會《專業操守守則》規則 3.6 下的指引 3.6.2。"
+    },
+    "followUp": {
+      "en": "What would you record if the client could use a plan for planning purposes but wanted to issue it for tender?",
+      "zh": "如委託人只獲准將圖則用於規劃用途，卻想用來招標，你會記錄哪些事項？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "f3e4c7a41b2221dc668a31fc88613b5713d246610d51c884a3bfa792f6b3a763"
+  },
+  {
+    "id": "specialist-subcommission",
+    "topic": "hk-fee-proposal-strategy",
+    "sourceFile": "hk-architect-master/subskills/hk-professional-conduct/hk-professional-conduct.md",
+    "correct": 0,
+    "basis": "practice",
+    "officialUrl": "https://www.hkia.net/pdf/code_of_professional_conduct.pdf?v9.2=",
+    "aliases": [
+      "subcommission",
+      "specialist consultant",
+      "scope of services",
+      "分判專業服務",
+      "專項顧問"
+    ],
+    "title": {
+      "en": "Engaging a specialist for an agreed service",
+      "zh": "將已承接的服務交由專項顧問執行"
+    },
+    "objective": {
+      "en": "Obtain the client’s agreement and define the responsibilities before subcommissioning part of an architectural service.",
+      "zh": "將已承接的建築服務部分轉委他人前，先取得委託人同意並界定各方職責。"
+    },
+    "body": [
+      {
+        "en": "Start with the signed scope. Identify the work the HKIA member undertook and which part the member proposes to subcommission. Rule 1.2 requires the client’s prior agreement and a definition of the responsibilities involved.",
+        "zh": "先查閱已簽署的服務範圍，辨認學會會員承接了甚麼工作，以及擬將哪一部分轉委他人。規則 1.2 要求事先取得委託人同意，並界定各方職責。"
+      },
+      {
+        "en": "Describe the specialist’s deliverable, who supplies design inputs, who checks interfaces and who issues the coordinated package. Record these arrangements with the client before instructing the specialist.",
+        "zh": "列明專項顧問的交付文件、設計資料提供者、接口核對者，以及由誰發出已協調的文件。在指示顧問開工前，與委託人記錄上述安排。"
+      }
+    ],
+    "example": {
+      "en": "An architect’s appointment includes the façade package. The practice plans to have an external consultant detail the panels, while its own team details the wall behind them. The quoted fee fits the budget.",
+      "zh": "建築師的委任範圍包括外牆設計。事務所擬由外聘顧問繪製面板詳圖，自家團隊負責後方牆身。顧問的報價符合預算。"
+    },
+    "recall": {
+      "en": "Why seek agreement on the division of work even when appointing the specialist costs the client nothing extra?",
+      "zh": "即使外聘顧問不會令委託人多付費用，為甚麼仍要就分工取得同意？"
+    },
+    "recallAnswer": {
+      "en": "The client commissioned a defined service. If panel and wall details are prepared separately, someone must check that the fixings and waterproofing join up. Recording the split lets the client understand who is doing the work and gives the team a named person to resolve the interface.",
+      "zh": "委託人購買的是一項範圍明確的服務。面板與牆身分開設計時，須有人核對固定件及防水層能否銜接。記錄分工令委託人清楚誰負責執行，團隊亦知道由誰處理接口。"
+    },
+    "scenario": {
+      "en": "An HKIA member proposes to subcommission façade detailing already included in the appointment. What is needed before proceeding?",
+      "zh": "學會會員擬將原委任範圍內的外牆詳圖工作轉委專項顧問。展開前需要甚麼？"
+    },
+    "choices": [
+      {
+        "en": "The client’s prior agreement and a defined split of responsibilities, including coordination.",
+        "zh": "委託人事先同意，並明確界定各方職責，包括協調責任。"
+      },
+      {
+        "en": "The consultant’s quotation and a promise to absorb the fee.",
+        "zh": "顧問報價及事務所自行承擔費用的承諾。"
+      },
+      {
+        "en": "A note naming the consultant on the completed drawings at submission.",
+        "zh": "提交已完成圖則時，以備註列明顧問名稱。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This addresses both the decision to delegate and the interfaces created by the split.",
+        "zh": "這同時處理了轉委決定，以及分工後產生的設計接口。"
+      },
+      {
+        "en": "A quotation explains the price but leaves client agreement and technical responsibilities open.",
+        "zh": "報價只交代價錢，未解決委託人同意及技術分工問題。"
+      },
+      {
+        "en": "Attribution at submission comes too late to agree how the service should be delivered.",
+        "zh": "直至提交文件才列名，已錯過議定服務分工的時機。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Subcommissioning professional services",
+      "zh": "轉委專業服務"
+    },
+    "sourceLocator": {
+      "en": "Professional conduct §5. HKIA Code of Professional Conduct, rule 1.2 on subcommissioning.",
+      "zh": "專業操守第 5 節。香港建築師學會《專業操守守則》規則 1.2 有關轉委工作的規定。"
+    },
+    "followUp": {
+      "en": "Which specific interface would you allocate if the panel fixings penetrate the waterproofing?",
+      "zh": "如面板固定件穿過防水層，你會明確分配哪項接口責任？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "f3e4c7a41b2221dc668a31fc88613b5713d246610d51c884a3bfa792f6b3a763"
+  },
+  {
+    "id": "nec-early-warning",
+    "topic": "hk-tender-contract-administration",
+    "correct": 1,
+    "basis": "practice",
+    "officialUrl": "https://www.neccontract.com/news/seven-practical-tips-for-making-nec-early-warnings-more-effective",
+    "aliases": [
+      "NEC4",
+      "ECC",
+      "early warning register",
+      "compensation event",
+      "早期預警",
+      "補償事件"
+    ],
+    "sourceFile": "hk-architect-master/subskills/hk-tender-contract-administration/hk-tender-contract-administration.md",
+    "title": {
+      "en": "An NEC early warning before a delay occurs",
+      "zh": "延誤發生前發出 NEC 早期預警"
+    },
+    "objective": {
+      "en": "Use the early warning process under an NEC4 Engineering and Construction Contract when the team can still reduce a risk.",
+      "zh": "在團隊仍可降低風險時，運用 NEC4《工程及建造合約》的早期預警程序。"
+    },
+    "body": [
+      {
+        "en": "A risk to price, progress or performance can emerge before anyone can quantify the effect. Identify who is authorised under the signed contract. Under the standard ECC the contractor and project manager notify each other of relevant matters as soon as they become aware of them.",
+        "zh": "即使暫時未能量化影響，價格、進度或工程表現仍可能面臨風險。先核對已簽合約下誰有權發出通知。按標準 ECC，承建商與項目經理一旦知悉有關事項，便須盡早通知對方。"
+      },
+      {
+        "en": "Record the risk in the early warning register, consider options together and assign an action and review date. If a compensation event arises, check its own notification and assessment requirements against the signed contract.",
+        "zh": "將風險記入早期預警登記冊，一同研究應對方案，指定負責人及覆核日期。如出現補償事件，應另按已簽合約核對相應的通知及評估要求。"
+      }
+    ],
+    "example": {
+      "en": "The contractor learns that a specified switchboard may miss its delivery slot. No delay has yet occurred. An alternative installation sequence is still possible if the team makes a decision this week.",
+      "zh": "承建商得知指定配電櫃有可能無法如期交付，工程尚未延誤。若團隊本週作出決定，仍可調整安裝次序。"
+    },
+    "recall": {
+      "en": "Why give an early warning before anyone knows whether the late switchboard will affect completion?",
+      "zh": "仍未知配電櫃會否拖延竣工，為甚麼已要發出早期預警？"
+    },
+    "recallAnswer": {
+      "en": "The useful decision is still open: the team can compare resequencing with waiting for delivery. If it waits until completion is demonstrably delayed, that choice may have gone. I would record the options, who will check them and when the decision is needed.",
+      "zh": "團隊仍有選擇，可以比較調動工序與等待交貨兩個方案。若等到能證明竣工受阻才處理，可能已錯過調整機會。我會記錄各方案、核查負責人及決策限期。"
+    },
+    "scenario": {
+      "en": "Under a standard NEC4 ECC, a contractor identifies a delivery risk that could delay progress. What should it do while resequencing is still possible?",
+      "zh": "按標準 NEC4 ECC，承建商發現供貨風險可能拖延進度，目前仍可調動工序。此時應怎樣做？"
+    },
+    "choices": [
+      {
+        "en": "Wait until it has evidence of the final delay and actual extra cost.",
+        "zh": "待最終延誤及實際額外費用有證據支持後才行動。"
+      },
+      {
+        "en": "Notify the project manager through the early warning process and explore mitigation while options remain.",
+        "zh": "透過早期預警程序通知項目經理，趁仍有選擇時研究緩解措施。"
+      },
+      {
+        "en": "Record an agreed extension of time as soon as the supplier reports the risk.",
+        "zh": "在供應商報告風險時，即把延長工期記作已獲同意。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Waiting for a quantified loss wastes time available for prevention.",
+        "zh": "等候損失量化會浪費原可用於預防延誤的時間。"
+      },
+      {
+        "en": "The notification gives both parties a chance to decide what action could reduce the impact.",
+        "zh": "通知讓雙方有機會及早議定哪些行動可減輕影響。"
+      },
+      {
+        "en": "An early warning does not determine entitlement or change the completion date.",
+        "zh": "早期預警本身並不決定索償權利，亦不會更改竣工日期。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "NEC early warnings and risk reduction",
+      "zh": "NEC 早期預警及減低風險"
+    },
+    "sourceLocator": {
+      "en": "Tender and contract administration §10. NEC Contracts, Seven practical tips for making NEC early warnings more effective, on ECC clause 15.1.",
+      "zh": "招標及合約管理第 10 節。NEC Contracts 改善早期預警實務的指引，見有關 ECC 第 15.1 條的說明。"
+    },
+    "followUp": {
+      "en": "If a later instruction changes the scope, what separate notification would you consider?",
+      "zh": "如其後有指示更改工程範圍，你會考慮另行發出哪類通知？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "0e56c512eb8aa73c5a508dea13eeac8e5fe6e8854799ba3149c4665df26bdc6d"
+  },
+  {
+    "id": "final-account-allowances",
+    "topic": "hk-cost-consultancy",
+    "correct": 2,
+    "basis": "practice",
+    "officialUrl": "https://www.hkis.org.hk/hkis/papers/qsd/qsd-pn03.pdf",
+    "aliases": [
+      "provisional sum",
+      "final account",
+      "adjusted contract sum",
+      "暫定款項",
+      "工程結算"
+    ],
+    "sourceFile": "hk-architect-master/subskills/hk-cost-consultancy/hk-cost-consultancy.md",
+    "title": {
+      "en": "Replacing a provisional sum in the final account",
+      "zh": "在工程結算中調整暫定款項"
+    },
+    "objective": {
+      "en": "Reconcile the original contract sum with the agreed value of work covered by an allowance.",
+      "zh": "將原合約總價內的暫定款項，與有關工程的議定價值核對。"
+    },
+    "body": [
+      {
+        "en": "A provisional sum is an allowance carried in the original contract price. Read the signed terms to establish how it is to be adjusted. Trace the instruction for the actual work to its measured or otherwise agreed value.",
+        "zh": "暫定款項是原合約總價已包含的預留款額。查閱已簽條款以確定調整方法，再由實際工程的指示追查至按量度或其他議定基準所得的價值。"
+      },
+      {
+        "en": "Where the contract replaces the allowance with that value, show the omission and addition separately. Cross-reference the variation register so the same work does not also enter the final account under another heading.",
+        "zh": "如合約規定以該價值取代原有預留額，須分列扣減及增補款額，並核對工程更改登記冊，以免同一項工程又以其他項目計入結算。"
+      }
+    ],
+    "example": {
+      "en": "An original contract sum of HK$4,000,000 includes HK$120,000 for lobby joinery. The instructed joinery is valued and agreed at HK$150,000. The contract provides for replacement of the allowance, and there are no other adjustments.",
+      "zh": "原合約總價為港幣 4,000,000 元，當中包括大堂木作暫定款項 120,000 元。按指示完成的木作議定價值為 150,000 元。合約訂明以實際估值取代預留額，並無其他調整。"
+    },
+    "recall": {
+      "en": "Why show the original allowance as a deduction if everyone agrees the final joinery value?",
+      "zh": "雙方已同意木作的最終價值，為甚麼仍要列出原暫定款項的扣減？"
+    },
+    "recallAnswer": {
+      "en": "The original price already includes money for that work. Showing the deduction makes the net increase visible and lets a reviewer check the same joinery against the variation register. In this case the increase is HK$30,000.",
+      "zh": "原價已包括該木作的預留額。分列扣減可清楚顯示淨增額，覆核者亦可與更改登記冊核對同一批木作。本例的淨增額為港幣 30,000 元。"
+    },
+    "scenario": {
+      "en": "A HK$4,000,000 contract sum includes a HK$120,000 allowance. Replace it with HK$150,000 of agreed work. With no other adjustments, what is the adjusted contract sum?",
+      "zh": "港幣 4,000,000 元的合約總價已包括 120,000 元暫定款項。以 150,000 元的議定工程價值取代該款項，並無其他調整。調整後合約總價是多少？"
+    },
+    "choices": [
+      {
+        "en": "HK$4,150,000.",
+        "zh": "港幣 4,150,000 元。"
+      },
+      {
+        "en": "HK$3,880,000.",
+        "zh": "港幣 3,880,000 元。"
+      },
+      {
+        "en": "HK$4,030,000.",
+        "zh": "港幣 4,030,000 元。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This adds the new value while leaving the original allowance in the contract sum.",
+        "zh": "這個算法加入新估值，卻把原暫定款項保留在總價內。"
+      },
+      {
+        "en": "This omits the allowance and leaves out the value of the work actually instructed.",
+        "zh": "這個算法扣除了暫定款項，卻沒有加回按指示完成的工程價值。"
+      },
+      {
+        "en": "Deduct HK$120,000 and add HK$150,000. The net change from the original sum is HK$30,000.",
+        "zh": "扣除 120,000 元再加入 150,000 元，較原總價淨增 30,000 元。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Final account adjustments",
+      "zh": "工程結算調整"
+    },
+    "sourceLocator": {
+      "en": "Cost consultancy §7.5. HKIS practice notes on Final Accounts, section 7, final account format and provisional sums adjustments. Figures are a worked example.",
+      "zh": "工料測量與造價顧問第 7.5 節。香港測量師學會工程結算實務指引第 7 節，見結算格式及暫定款項調整。題中金額為教學例子。"
+    },
+    "followUp": {
+      "en": "What would you check if the same joinery also appeared as a separately valued variation?",
+      "zh": "如同一批木作亦列作另一項已估值的更改工程，你會怎樣核對？"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "72040759d98ade4bc0f360d7502685b4f4d908425e38b8f0d375259ab40c2ebb"
+  },
+  {
+    "id": "daylight-facing-obstruction",
+    "topic": "hk-daylighting-design",
+    "correct": 1,
+    "basis": "application",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP130.pdf",
+    "aliases": [
+      "APP-130",
+      "VDF",
+      "vertical daylight factor",
+      "天然採光",
+      "垂直日光系數"
+    ],
+    "title": {
+      "en": "A bedroom window facing a taller wing",
+      "zh": "睡房窗前加建較高翼樓"
+    },
+    "objective": {
+      "en": "Identify the evidence needed when an obstruction changes an APP-130 daylight assessment.",
+      "zh": "辨認遮擋物改變後，按 APP-130 重新評估採光所需的資料。"
+    },
+    "body": [
+      {
+        "en": "For a domestic habitable room assessed under the APP-130 performance approach, the vertical daylight factor is assessed at the centre of the window pane. Record which room, window and external geometry the assessment represents.",
+        "zh": "住宅內的居住房間如採用 APP-130 的性能評估方法，須在窗玻璃中央評估垂直日光系數。記錄評估所對應的房間、窗戶及室外幾何條件。"
+      },
+      {
+        "en": "If the opposite wing changes, update its height, separation and alignment in the assessment. Compare the result with the applicable criterion and check natural ventilation separately before issuing the revision.",
+        "zh": "對面翼樓改動時，應更新評估所用的高度、間距及相對位置。將結果與適用準則比對，並另行核查自然通風，再發出修訂圖則。"
+      }
+    ],
+    "example": {
+      "en": "A bedroom faces a courtyard. The window stays the same size, but two extra storeys on the opposite wing now block part of the sky formerly visible from the window.",
+      "zh": "一間睡房面向內院。窗戶大小不變，但對面翼樓擬加高兩層，遮擋了原本可從窗戶望見的部分天空。"
+    },
+    "recall": {
+      "en": "Why assess the obstruction when the bedroom still has exactly the same area of glass?",
+      "zh": "睡房的玻璃面積完全不變，為甚麼仍須評估窗外的遮擋？"
+    },
+    "recallAnswer": {
+      "en": "The opening admits only the daylight that reaches it. Raising the opposite wing changes the sky visible from the window. I would rerun the adopted daylight check with the revised section before accepting the change.",
+      "zh": "窗戶只能引入照到窗前的日光。對面翼樓加高會改變從窗前可見的天空範圍。我會按修訂剖面重新核算採用的採光指標，再決定是否接納改動。"
+    },
+    "scenario": {
+      "en": "An APP-130 bedroom assessment predates a height increase to the wing across the courtyard. Which evidence best supports design sign-off?",
+      "zh": "內院對面的翼樓擬加高，而睡房的 APP-130 評估在改動前已完成。哪項資料最能支持確認設計？"
+    },
+    "choices": [
+      {
+        "en": "The original window schedule showing unchanged glazing dimensions.",
+        "zh": "顯示玻璃尺寸不變的原有窗表。"
+      },
+      {
+        "en": "An updated daylight assessment using the revised external geometry and the relevant window assessment point.",
+        "zh": "按修訂室外幾何條件及相關窗戶評估點更新的採光評估。"
+      },
+      {
+        "en": "A lighting supplier’s calculation for the bedroom with the lights switched on.",
+        "zh": "照明供應商就睡房開燈時所作的照度計算。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The schedule records the opening but misses the change across the courtyard.",
+        "zh": "窗表記錄窗洞尺寸，沒有反映內院對面的改動。"
+      },
+      {
+        "en": "This tests the effect of the design change on daylight reaching the assessed window.",
+        "zh": "這能檢驗設計改動如何影響照到受評估窗戶的日光。"
+      },
+      {
+        "en": "Artificial lighting calculations cannot establish the daylight performance at the window.",
+        "zh": "人工照明計算不能證明窗戶的天然採光表現。"
+      }
+    ],
+    "followUp": {
+      "en": "Which drawings would let a reviewer reproduce the distance and height you used?",
+      "zh": "哪幾份圖則可讓覆核者重現你所採用的距離及高度？"
+    },
+    "sourceTitle": {
+      "en": "Performance assessment of natural lighting",
+      "zh": "天然採光性能評估"
+    },
+    "sourceLocator": {
+      "en": "Daylighting design §§1 and 4. Buildings Department APP-130, alternative performance standards and Appendix A.",
+      "zh": "天然採光設計第 1 及 4 節。屋宇署作業備考 APP-130，替代性能標準及附錄 A。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-daylighting-design/hk-daylighting-design.md",
+    "sourceHash": "364a2e9c92afb6a27e62785833cae0cb108d53b34c0ac386ed89398823bc74fa"
+  },
+  {
+    "id": "window-inspection-notice",
+    "topic": "hk-mandatory-inspection",
+    "correct": 2,
+    "basis": "application",
+    "officialUrl": "https://www.bd.gov.hk/en/safety-inspection/mwis/procedures/index.html",
+    "aliases": [
+      "MWIS",
+      "qualified person",
+      "window hinge",
+      "強制驗窗",
+      "合資格人士"
+    ],
+    "title": {
+      "en": "Responding to a mandatory window inspection notice",
+      "zh": "收到強制驗窗通知後的安排"
+    },
+    "objective": {
+      "en": "Distinguish a maintenance visit from the prescribed inspection under a window inspection notice.",
+      "zh": "分辨日常保養巡查與強制驗窗通知所要求的訂明檢驗。"
+    },
+    "body": [
+      {
+        "en": "Identify the windows covered by the notice and its deadline. The owner appoints a qualified person to inspect the windows personally and determine whether any are dangerous or liable to become dangerous.",
+        "zh": "先核對通知涵蓋的窗戶及限期。業主須委任合資格人士親自檢驗，判斷窗戶是否已構成或可能構成危險。"
+      },
+      {
+        "en": "If repairs are required, arrange the prescribed repair by a registered contractor under the qualified person’s supervision. Track the inspection and completion documents against the windows and notice concerned.",
+        "zh": "如須修葺，應安排註冊承建商在合資格人士監督下進行訂明修葺，並按相關窗戶及通知跟進檢驗與完工文件。"
+      }
+    ],
+    "example": {
+      "en": "A caretaker sends photographs of freshly cleaned windows. One photograph shows a closed aluminium sash but does not reveal how its hinges and fixings behave when opened.",
+      "zh": "管理員傳來剛清潔妥當的窗戶照片。其中一張拍到已關上的鋁窗，但看不出開窗時鉸鏈及固定件的狀況。"
+    },
+    "recall": {
+      "en": "Why require the qualified person to inspect the windows personally when the caretaker has supplied photographs?",
+      "zh": "管理員已有窗戶照片，為甚麼仍須由合資格人士親自驗窗？"
+    },
+    "recallAnswer": {
+      "en": "A clean, closed sash can conceal loose fittings or deteriorated hinges. A personal inspection lets the qualified person check the components, judge the danger of a falling sash and specify repairs where needed.",
+      "zh": "潔淨而關上的窗扇可能藏有鬆脫的配件或老化的鉸鏈。親身檢驗可讓合資格人士查驗組件、判斷窗扇墮下的危險，並在有需要時訂明修葺項目。"
+    },
+    "scenario": {
+      "en": "An owner receives a statutory window inspection notice and already has a caretaker’s photographs. What should the owner arrange next?",
+      "zh": "業主收到強制驗窗的法定通知，手上亦有管理員拍下的照片。下一步應作甚麼安排？"
+    },
+    "choices": [
+      {
+        "en": "Ask the caretaker to sign off all windows that open smoothly.",
+        "zh": "請管理員簽署確認所有開關暢順的窗戶。"
+      },
+      {
+        "en": "Submit a quotation to replace every window and treat it as evidence of inspection.",
+        "zh": "提交更換所有窗戶的報價，作為已檢驗的證明。"
+      },
+      {
+        "en": "Appoint a qualified person to inspect the windows covered by the notice within its time frame.",
+        "zh": "委任合資格人士，在通知訂明的限期內檢驗其涵蓋的窗戶。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Ease of opening does not establish the condition of the fixings or satisfy the personal inspection requirement.",
+        "zh": "開關暢順不能證明固定件狀況良好，也不能取代親身檢驗的要求。"
+      },
+      {
+        "en": "A quotation prices proposed work. It gives no finding on the condition of any individual window.",
+        "zh": "報價單只列出擬進行工程的價錢，沒有記錄個別窗戶的檢驗結果。"
+      },
+      {
+        "en": "The qualified person establishes the actual condition and whether prescribed repair is needed.",
+        "zh": "合資格人士會確認窗戶實際狀況，並判斷是否需要訂明修葺。"
+      }
+    ],
+    "followUp": {
+      "en": "How would you track follow-up if only two windows in the flat require repair?",
+      "zh": "如單位內只有兩扇窗須修葺，你會怎樣記錄及跟進？"
+    },
+    "sourceTitle": {
+      "en": "Mandatory Window Inspection Scheme procedures",
+      "zh": "強制驗窗計劃程序"
+    },
+    "sourceLocator": {
+      "en": "Mandatory inspection §§1–2. Buildings Department, MWIS Procedures, prescribed inspection and prescribed repair.",
+      "zh": "強制檢驗第 1 至 2 節。屋宇署《強制驗窗計劃》程序，見訂明檢驗及訂明修葺。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-mandatory-inspection/hk-mandatory-inspection.md",
+    "sourceHash": "d79027e0b638de9dd623182dfbd4b5eaead77a1bd0cb8b40fb39c2b70610e649"
+  },
+  {
+    "id": "existing-building-fire-directions",
+    "topic": "hk-fire-life-safety",
+    "correct": 0,
+    "basis": "stated",
+    "officialUrl": "https://www.bd.gov.hk/doc/safety-and-inspection/fire-safety/fso572_e.pdf",
+    "aliases": [
+      "Cap. 572",
+      "fire safety direction",
+      "composite building",
+      "消防安全指示",
+      "綜合用途建築物"
+    ],
+    "title": {
+      "en": "Two fire safety directions in one composite building",
+      "zh": "一幢綜合用途樓宇的兩份消防安全指示"
+    },
+    "objective": {
+      "en": "Match each outstanding fire safety item to its direction, enforcement authority and completion evidence.",
+      "zh": "將每項未辦妥的消防安全措施與相應指示、執行當局及完工證明配對。"
+    },
+    "body": [
+      {
+        "en": "For a building covered by Cap. 572, read the directions actually served and identify the owner or occupier addressed. The Director of Buildings deals with planning, design and construction. The Director of Fire Services deals with fire service installations and equipment.",
+        "zh": "就第 572 章涵蓋的樓宇，應查閱實際送達的指示，辨認收件的業主或佔用人。屋宇署署長負責建築物的規劃、設計及建造，消防處處長則負責消防裝置及設備。"
+      },
+      {
+        "en": "List the required work, its location, deadline and responsible party against each direction. Keep the evidence for construction work and installations identifiable, especially where both affect the same staircase.",
+        "zh": "就每份指示列出所需工程、位置、限期及負責人。即使兩者涉及同一樓梯，亦應清楚區分建造工程與消防裝置的證明文件。"
+      }
+    ],
+    "example": {
+      "en": "An owners’ corporation has installed a hose reel. Its file also contains a Buildings Department direction concerning the doors to a protected staircase. The hose-reel contractor reports that its own work is complete.",
+      "zh": "業主立案法團已安裝消防喉轆。檔案內另有屋宇署就防護樓梯的門發出的指示。喉轆承建商表示其工程已完工。"
+    },
+    "recall": {
+      "en": "Why require fire safety improvements in a building that has been occupied for decades?",
+      "zh": "樓宇已使用數十年，為甚麼還要按照例改善消防安全？"
+    },
+    "recallAnswer": {
+      "en": "The Ordinance aims to protect occupants, users and visitors in the existing buildings it covers. A hose reel helps tackle a fire, while protected staircase doors help keep an escape route usable. I would check each measure against the particular direction it answers.",
+      "zh": "條例旨在保障受規管現有建築物內的佔用人、使用者及訪客。喉轆有助滅火，防護樓梯的門則有助保持逃生路線可用。我會把每項措施與相應指示逐一核對。"
+    },
+    "scenario": {
+      "en": "A hose reel is complete, but a separate Cap. 572 direction covers staircase doors. What evidence is needed before advising on the doors?",
+      "zh": "喉轆已完工，但另一份第 572 章指示涉及樓梯門。就樓梯門向業主提供意見前，還須查核甚麼？"
+    },
+    "choices": [
+      {
+        "en": "The door requirements, evidence of the completed door work and its status with the relevant authority.",
+        "zh": "有關門的規定、門工程的完工證明，以及相關當局的跟進狀況。"
+      },
+      {
+        "en": "The hose-reel installation record, because the two items serve the same staircase.",
+        "zh": "喉轆安裝紀錄，因兩項措施服務同一樓梯。"
+      },
+      {
+        "en": "The original occupation permit, because it predates both directions.",
+        "zh": "原有佔用許可證，因其發出日期早於兩份指示。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This establishes what the direction requires and what remains outstanding for the doors.",
+        "zh": "這可確定指示對樓梯門的要求，以及仍待辦妥的事項。"
+      },
+      {
+        "en": "The installation record addresses the equipment and says nothing about the staircase doors.",
+        "zh": "安裝紀錄涉及消防設備，並未說明樓梯門的狀況。"
+      },
+      {
+        "en": "The original permit does not record compliance with a later direction.",
+        "zh": "原有許可證沒有記錄其後指示的遵行情況。"
+      }
+    ],
+    "followUp": {
+      "en": "Which items would you keep open on the corporation’s action list if only the hose reel has completion evidence?",
+      "zh": "如只有喉轆備有完工證明，法團的跟進清單應保留哪些未完成項目？"
+    },
+    "sourceTitle": {
+      "en": "Fire Safety (Buildings) Ordinance directions",
+      "zh": "《消防安全（建築物）條例》下的指示"
+    },
+    "sourceLocator": {
+      "en": "Fire and life safety §7. Buildings Department, An Introduction to the Fire Safety (Buildings) Ordinance, parts 1–2 and the description of directions.",
+      "zh": "消防與生命安全第 7 節。屋宇署《消防安全（建築物）條例簡介》第 1 至 2 部分及消防安全指示的說明。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-fire-life-safety/hk-fire-life-safety.md",
+    "sourceHash": "ec682a042f59e77b4172e2c53620c1b9f971af460873003a01387d529ee16bb4"
+  },
+  {
+    "id": "design-for-maintenance-access",
+    "topic": "hk-construction-health-safety",
+    "correct": 1,
+    "basis": "practice",
+    "officialUrl": "https://www.devb.gov.hk/filemanager/en/content_29/Design_for_Safety_Guidance_Notes.pdf",
+    "aliases": [
+      "design for safety",
+      "maintenance access",
+      "設計安全",
+      "維修通道"
+    ],
+    "title": {
+      "en": "Designing access for routine maintenance",
+      "zh": "為日常維修預留安全通道"
+    },
+    "objective": {
+      "en": "Test whether a worker can reach and service an item before its location is fixed.",
+      "zh": "在確定設備位置前，檢驗工人能否安全到達並進行保養。"
+    },
+    "body": [
+      {
+        "en": "Consider the task over the building’s life. Ask the operator what must be opened, removed or carried and how often. Trace the worker’s route and the space needed for the task on a plan and section.",
+        "zh": "從樓宇整個使用期考慮維修工作。向營運者了解須開啟、拆出或搬運甚麼，以及工作的頻率，並在平面圖和剖面圖核對工人的路線及操作空間。"
+      },
+      {
+        "en": "The Development Bureau’s design-for-safety guidance gives examples of removing work at height through layout choices. Compare a reachable location with the original one, consult the relevant disciplines and record any residual risk for the operator.",
+        "zh": "發展局的設計安全指引舉例說明如何藉布局免除高處工作。應比較原擬位置與可安全接近的位置，諮詢相關專業人員，並記錄仍須由營運者處理的風險。"
+      }
+    ],
+    "example": {
+      "en": "A filter housing above a stair void needs frequent servicing. The access panel opens fully on the drawing, but the worker would have nowhere level to stand. The adjacent plant room is still being planned.",
+      "zh": "樓梯井上方的過濾器箱須經常保養。圖則顯示檢修板可以完全打開，工人卻無平坦位置可站立；毗鄰機房的布局仍可調整。"
+    },
+    "recall": {
+      "en": "Why address maintenance access at design stage when the operator will prepare its own work procedures?",
+      "zh": "營運者日後會制定工作程序，為甚麼設計階段已要處理維修通道？"
+    },
+    "recallAnswer": {
+      "en": "Moving the housing now could eliminate exposure to a fall on every filter change. Once the ceiling and stair are built, the operator inherits that risk each time. I would compare service positions in section with the operator while relocation is still possible.",
+      "zh": "現在移動箱體，或可免除每次換濾網時的墮下風險。一旦天花及樓梯建成，營運者每次維修都須面對該風險。我會趁設備仍可移位，與營運者在剖面圖上比較維修位置。"
+    },
+    "scenario": {
+      "en": "A service panel above a stair void opens freely but has no safe standing space. What is the most effective first design review?",
+      "zh": "樓梯井上方的檢修板可自由打開，旁邊卻沒有安全站立空間。設計團隊應優先檢討甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Enlarge the access panel above the same void.",
+        "zh": "在樓梯井上方原位加大檢修板。"
+      },
+      {
+        "en": "Check whether the item can be serviced from a level, protected position, including by relocation.",
+        "zh": "研究能否從平坦且有防護的位置保養設備，包括考慮移位。"
+      },
+      {
+        "en": "Add a general note asking the operator to take care at height.",
+        "zh": "在圖則加上一般備註，提醒營運者高處作業時小心。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "More clearance for the panel does not provide a place for the worker to stand.",
+        "zh": "增加檢修板的開啟空間，沒有為工人提供站立位置。"
+      },
+      {
+        "en": "This tests whether the layout can remove the exposure at its source.",
+        "zh": "這能檢驗布局可否從源頭免除墮下風險。"
+      },
+      {
+        "en": "A warning leaves the same hazardous access arrangement in place.",
+        "zh": "警告字句並未改善危險的維修通道。"
+      }
+    ],
+    "followUp": {
+      "en": "What would you ask the maintenance team to demonstrate before signing off the revised location?",
+      "zh": "確認新位置前，你會請維修團隊示範哪些操作？"
+    },
+    "sourceTitle": {
+      "en": "Design for safe maintenance",
+      "zh": "安全維修設計"
+    },
+    "sourceLocator": {
+      "en": "Construction health and safety §§2.2 and 7. Development Bureau, Guidance Notes of Design for Safety, Appendix G, Design for Safe Maintenance.",
+      "zh": "建造業職安健第 2.2 及 7 節。發展局設計安全指引附錄 G，有關安全維修設計的部分。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-construction-health-safety/hk-construction-health-safety.md",
+    "sourceHash": "86b2bc25fa4cd6e414cf37a14a6a131c782c21bf64b7a5d81d8d7fed4607f364"
+  },
+  {
+    "id": "pi-indemnity-limits",
+    "topic": "hk-professional-indemnity",
+    "correct": 2,
+    "basis": "practice",
+    "officialUrl": "https://www.housingauthority.gov.hk/en/common/pdf/business-partnerships/resources/PSP-Handbook-%28Version-for-External-Reference%29.pdf",
+    "aliases": [
+      "PII",
+      "aggregate limit",
+      "reinstatement",
+      "專業彌償保險",
+      "累計賠償限額"
+    ],
+    "title": {
+      "en": "Reading the limit on a professional indemnity policy",
+      "zh": "讀懂專業彌償保單的賠償限額"
+    },
+    "objective": {
+      "en": "Compare an appointment’s insurance requirement with both the per-claim and aggregate limits in the policy.",
+      "zh": "將委任書的保險要求與保單的每宗及累計賠償限額比對。"
+    },
+    "body": [
+      {
+        "en": "Read the proposed appointment alongside the policy schedule and endorsements. Note the period, limit for any one claim, aggregate limit for the period and any provision that reinstates cover. Refer discrepancies to the broker before confirming compliance.",
+        "zh": "一併閱讀擬簽的委任書、保單附表及批單，記錄保險期、每宗索償限額、期內累計限額，以及任何恢復保額的條款。確認符合要求前，應將差異交保險經紀釐清。"
+      },
+      {
+        "en": "In this example only, the policy pays at most HK$5 million for any one claim and HK$5 million in total for the period, with no reinstatement. After a HK$3 million payment, the period has HK$2 million of aggregate cover left. The appointment and the policy remain separate documents.",
+        "zh": "僅就本例而言，每宗索償及保險期內累計賠償均以港幣 500 萬元為限，保額不會恢復。保險人已賠付 300 萬元後，期內累計保額尚餘 200 萬元。委任書與保單各自載有不同條款。"
+      }
+    ],
+    "example": {
+      "en": "A practice tenders for a second commission during the same policy period. The client asks how much cover remains. A one-page certificate quotes only the per-claim figure.",
+      "zh": "事務所在同一保險期內競投另一項委任。委託人查問尚餘多少保額，但一頁式保險證明只列出每宗索償限額。"
+    },
+    "recall": {
+      "en": "Why ask about the aggregate limit when a policy already states a limit for each claim?",
+      "zh": "保單已列出每宗索償的限額，為甚麼還要查核累計限額？"
+    },
+    "recallAnswer": {
+      "en": "Several claims can draw on one amount during the policy period, even across projects. I need the aggregate, prior payments and reinstatement terms to explain what may remain available. The per-claim figure alone cannot answer the client’s question.",
+      "zh": "即使涉及不同項目，多宗索償仍可能共用同一保險期的保額。我須核實累計限額、已賠款項及恢復保額條款，才能說明尚餘多少保障。單看每宗限額無法回答委託人的問題。"
+    },
+    "scenario": {
+      "en": "A policy has a HK$5 million aggregate limit with no reinstatement. One paid claim has used HK$3 million. Assuming no other erosion, what aggregate amount remains in this period?",
+      "zh": "保單的累計限額為港幣 500 萬元，保額不會恢復，其中一宗已賠付的索償用了 300 萬元。假設沒有其他扣減，期內累計保額尚餘多少？"
+    },
+    "choices": [
+      {
+        "en": "HK$5 million, provided the next claim concerns another project.",
+        "zh": "港幣 500 萬元，條件是下一宗索償涉及另一個項目。"
+      },
+      {
+        "en": "HK$3 million, equal to the amount of the first claim.",
+        "zh": "港幣 300 萬元，與首宗賠款相同。"
+      },
+      {
+        "en": "HK$2 million across the remainder of the policy period.",
+        "zh": "餘下保險期合共港幣 200 萬元。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "A different project does not reset the shared aggregate in this example.",
+        "zh": "本例的累計保額不會因轉到另一項目而重設。"
+      },
+      {
+        "en": "HK$3 million has been used already.",
+        "zh": "300 萬元是已動用的保額。"
+      },
+      {
+        "en": "The remaining aggregate is HK$5 million less the HK$3 million paid.",
+        "zh": "以 500 萬元扣減已賠付的 300 萬元，即得剩餘累計保額。"
+      }
+    ],
+    "followUp": {
+      "en": "What policy wording would you request if the broker said the limit could be reinstated?",
+      "zh": "如保險經紀表示保額可以恢復，你會要求查閱哪些保單條文？"
+    },
+    "sourceTitle": {
+      "en": "Professional indemnity limits in consultancy appointments",
+      "zh": "顧問委任的專業彌償保險限額"
+    },
+    "sourceLocator": {
+      "en": "Professional indemnity §§2–3. Hong Kong Housing Authority, Consultant and Professional Services Provider Handbook, Limit of Indemnity provision. The figures in this exercise are illustrative.",
+      "zh": "專業彌償保險第 2 至 3 節。香港房屋委員會顧問及專業服務供應商手冊，有關賠償限額的條文。題中金額僅作示例。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-professional-indemnity/hk-professional-indemnity.md",
+    "sourceHash": "9414e6e98c469253a2a7e2005e7a2ec2e30d30c2dfffe07eaecf573313fff6be"
+  },
+  {
+    "id": "fee-milestone-evidence",
+    "topic": "hk-cashflow-debt-recovery",
+    "correct": 0,
+    "basis": "practice",
+    "officialUrl": "https://www.fstb.gov.hk/fsb/en/tender/docs/Consultancy_Brief_and_Annexes.pdf",
+    "aliases": [
+      "fee instalment",
+      "stage payment",
+      "invoice",
+      "分期顧問費",
+      "收費里程碑"
+    ],
+    "title": {
+      "en": "When can the practice invoice for a design stage?",
+      "zh": "事務所何時可以就設計階段發出帳單？"
+    },
+    "objective": {
+      "en": "Distinguish issuing a deliverable from meeting a fee milestone that requires written acceptance.",
+      "zh": "分辨已發出交付文件與已符合須書面接納的收費條件。"
+    },
+    "body": [
+      {
+        "en": "Read the actual fee schedule. Identify the deliverables, the event that earns the instalment, who can confirm that event and the basis for the amount. Submission, acceptance and statutory approval can be different events on different dates.",
+        "zh": "查閱實際的收費時間表，核對交付文件、可收取該期費用的條件、誰有權確認，以及金額如何計算。提交、接納與法定批准可能是日期不同的三件事。"
+      },
+      {
+        "en": "Keep the issue record with the client’s response. If acceptance is required and comments remain open, resolve or clarify the comments with the authorised representative. Link the invoice to the confirmed milestone and the relevant issue of the deliverable.",
+        "zh": "把發件紀錄與委託人的回覆一同存檔。如須獲接納但尚有意見待處理，應與獲授權代表跟進或釐清。開單時須連結已確認的收費條件及交付文件版本。"
+      }
+    ],
+    "example": {
+      "en": "A practice’s appointment allocates 20% of a HK$500,000 fee to written client acceptance of the concept package. A transmittal proves delivery on Friday. The client asks for a revised entrance plan on Monday.",
+      "zh": "某委任書訂明，委託人書面接納概念設計文件後，可收取港幣 50 萬元服務費的 20%。送件紀錄證明文件已於週五提交，委託人則在週一要求修訂入口圖則。"
+    },
+    "recall": {
+      "en": "Why tie a stage invoice to an identifiable event instead of the hours the architect has already spent?",
+      "zh": "為甚麼階段帳單須與可核實的事件掛鈎，即使建築師已投入大量工時？"
+    },
+    "recallAnswer": {
+      "en": "Both parties can check whether the work reached the stage they priced. In this appointment the agreed event is written acceptance. The transmittal proves delivery, and the client’s acceptance of an identifiable version will support the HK$100,000 instalment.",
+      "zh": "雙方可核對工作是否已達到議定收費所對應的階段。這份委任書以書面接納為條件。送件紀錄證明已提交文件，而委託人對具體版本的書面接納可支持收取該期 10 萬元。"
+    },
+    "scenario": {
+      "en": "An appointment makes a stage fee payable on written client acceptance. A transmittal is on file, but comments are outstanding. Which record would substantiate that milestone?",
+      "zh": "委任書以委託人書面接納作為收取階段費用的條件。現有送件紀錄，但仍有意見待處理。哪項紀錄能證明已達到收費條件？"
+    },
+    "choices": [
+      {
+        "en": "The authorised client representative’s written acceptance identifying the relevant deliverable and revision.",
+        "zh": "獲授權的委託人代表發出的書面接納，當中列明相關交付文件及版本。"
+      },
+      {
+        "en": "The architect’s internal timesheet showing the fee budget has been spent.",
+        "zh": "顯示工時費用已達預算的事務所內部工時表。"
+      },
+      {
+        "en": "The courier receipt showing when the first issue reached reception.",
+        "zh": "顯示接待處收到首版文件日期的速遞收據。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This records the event the parties chose in the fee schedule.",
+        "zh": "這記錄了雙方在收費時間表中訂明的事件。"
+      },
+      {
+        "en": "Internal effort may inform fee management but cannot establish client acceptance.",
+        "zh": "內部工時有助管理收費，但不能證明委託人已接納文件。"
+      },
+      {
+        "en": "The receipt establishes delivery only. The agreed trigger requires a further client decision.",
+        "zh": "收據只證明文件已送達，議定條件還要求委託人作出接納決定。"
+      }
+    ],
+    "followUp": {
+      "en": "How would the evidence change if the fee schedule instead specified submission of the package?",
+      "zh": "若收費時間表改為以提交整套文件作為條件，所需證據會有何不同？"
+    },
+    "sourceTitle": {
+      "en": "Milestone-linked consultancy fees",
+      "zh": "以工作階段為條件的顧問費"
+    },
+    "sourceLocator": {
+      "en": "Cashflow and debt recovery §§2–3. FSTB consultancy brief §12.2 illustrates written acceptance as a payment trigger in one public consultancy. Read each architectural appointment for its own terms.",
+      "zh": "現金流與欠款追收第 2 至 3 節。財經事務及庫務局顧問工作綱要第 12.2 段以某份公共顧問合約示範書面接納的收費條件。個別建築師委任須按其實際條款核對。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-cashflow-debt-recovery/hk-cashflow-debt-recovery.md",
+    "sourceHash": "fe1e970cb2040f66515cc73540b9dbd6a22a6cd634ff5839be1c5ea2b03fa644"
+  },
+  {
+    "id": "impartial-certification",
+    "topic": "hk-professional-conduct",
+    "correct": 1,
+    "basis": "practice",
+    "officialUrl": "https://www.hkia.net/pdf/code_of_professional_conduct.pdf?v9.2=",
+    "aliases": [
+      "impartiality",
+      "certifier",
+      "Rule 1.3",
+      "公正核證",
+      "付款證明書"
+    ],
+    "title": {
+      "en": "When a client asks you to reduce a certificate",
+      "zh": "當委託人要求調低核證金額"
+    },
+    "objective": {
+      "en": "Explain how an architect acting as certifier should respond to commercial pressure from the appointing client.",
+      "zh": "解釋建築師履行核證職務時，應如何回應委託人施加的商業壓力。"
+    },
+    "body": [
+      {
+        "en": "Identify the role assigned by the signed building contract. When assessing between the employer and contractor, test each adjustment against the contract and evidence. Keep the quantity surveyor’s valuation and your reasons for any departure.",
+        "zh": "先確定已簽建築合約賦予建築師的職責。在僱主與承建商之間進行評估時，須按合約及證據逐項核對調整，保存工料測量師的估值，並記錄任何偏離估值的理由。"
+      },
+      {
+        "en": "Distinguish a genuine valuation issue from a request for negotiating leverage. Ask the employer to identify the disputed work or contractual deduction, allow relevant evidence to be considered, and issue a reasoned decision under the contract.",
+        "zh": "分辨真正的估值爭議與為增加談判籌碼而提出的要求。請僱主指出有爭議的工程或合約扣減依據，考慮相關證據，再按合約作出有理由支持的決定。"
+      }
+    ],
+    "example": {
+      "en": "The quantity surveyor values completed work at HK$800,000 after the applicable adjustments. The employer wants HK$50,000 more withheld to persuade the contractor to quote for an unrelated fit-out.",
+      "zh": "工料測量師在作出適用調整後，將已完成工程估值為港幣 80 萬元。僱主要求再扣起 5 萬元，藉此促使承建商為另一宗裝修工程報價。"
+    },
+    "recall": {
+      "en": "Why must an architect act impartially when certifying work even though the employer pays the architect’s fee?",
+      "zh": "建築師的服務費由僱主支付，為甚麼核證工程時仍須公正行事？"
+    },
+    "recallAnswer": {
+      "en": "The parties rely on the certifier to apply their agreed payment terms to work actually done. A deduction for bargaining power breaks that link. I would check any genuine grounds raised, record my assessment and explain the certified amount to the parties.",
+      "zh": "雙方依賴核證人按議定的付款條款評估實際完成的工程。為增加議價能力而扣款，會令核證金額脫離這項依據。我會查核有實質根據的事項、記錄評估，並向雙方解釋核證金額。"
+    },
+    "scenario": {
+      "en": "An employer asks the certifying architect to withhold money solely to secure a quotation on another project. How should the architect respond?",
+      "zh": "僱主要求負責核證的建築師扣起款項，唯一目的是取得另一項目的報價。建築師應如何回應？"
+    },
+    "choices": [
+      {
+        "en": "Deduct the amount as long as the instruction is in writing.",
+        "zh": "只要僱主以書面指示，便按要求扣款。"
+      },
+      {
+        "en": "Assess the amount due under the building contract and document the basis for any deduction.",
+        "zh": "按建築合約評估應付款額，並記錄每項扣減的依據。"
+      },
+      {
+        "en": "Split the requested deduction in half as a compromise between the parties.",
+        "zh": "將要求扣起的金額減半，作為雙方的折衷方案。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "A written request records the client’s preference. It does not establish a contractual ground for deduction.",
+        "zh": "書面要求只記錄僱主的意願，並未確立扣款的合約依據。"
+      },
+      {
+        "en": "The assessment remains tied to the work, the contract and the evidence available to the certifier.",
+        "zh": "這可確保評估以工程、合約及核證人所得的證據為依據。"
+      },
+      {
+        "en": "An arbitrary midpoint lacks a valuation or contractual basis.",
+        "zh": "任取中間數額，欠缺估值或合約依據。"
+      }
+    ],
+    "followUp": {
+      "en": "What would you ask for if the employer instead identified a particular item of defective work?",
+      "zh": "若僱主指出某項工程有缺陷，你會要求取得哪些資料？"
+    },
+    "sourceTitle": {
+      "en": "Impartiality when acting between contracting parties",
+      "zh": "在合約雙方之間履行職務時保持公正"
+    },
+    "sourceLocator": {
+      "en": "Professional conduct §§4–5. HKIA Code of Professional Conduct, rule 1.3 on acting impartially between parties.",
+      "zh": "專業操守第 4 至 5 節。香港建築師學會《專業操守守則》規則 1.3，有關在雙方之間履行職務時公正行事的要求。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-professional-conduct/hk-professional-conduct.md",
+    "sourceHash": "f3e4c7a41b2221dc668a31fc88613b5713d246610d51c884a3bfa792f6b3a763"
+  },
+  {
+    "id": "mediation-settlement-authority",
+    "topic": "hk-project-management",
+    "correct": 0,
+    "basis": "practice",
+    "officialUrl": "https://mediation.judiciary.hk/en/mediation_faq.html",
+    "aliases": [
+      "mediation",
+      "settlement",
+      "dispute resolution",
+      "調解",
+      "和解",
+      "爭議解決"
+    ],
+    "title": {
+      "en": "Who can settle a dispute at mediation?",
+      "zh": "誰有權在調解中達成和解？"
+    },
+    "objective": {
+      "en": "Prepare a project team for mediation by distinguishing its technical advisers, the mediator and the parties with settlement authority.",
+      "zh": "籌備項目調解時，分辨技術顧問、調解員及有權達成和解的各方代表。"
+    },
+    "body": [
+      {
+        "en": "Read the signed dispute clause and check the parties’ agreed steps. Prepare a short chronology of the issue, the notices and records supporting each position, and the questions that remain disputed. The architect can explain the technical evidence within the appointment.",
+        "zh": "閱讀已簽署的爭議條款，核對雙方議定的程序。就爭議、通知、支持各方立場的紀錄及尚待解決的問題編製簡明時序。建築師可在委任範圍內解釋技術證據。"
+      },
+      {
+        "en": "Agree who can negotiate, who can approve settlement terms and how to reach that person during the meeting. The mediator helps the parties explore possible terms. Settlement depends on their agreement.",
+        "zh": "確認誰可參與磋商、誰有權批准和解條款，以及會議期間如何聯絡該人。調解員協助雙方探討可行條款，而和解須由雙方同意。"
+      }
+    ],
+    "example": {
+      "en": "A contractor and employer disagree over remedial work in an occupied lobby. They might trade a phased repair programme for agreed access hours. The architect knows the access constraints but has no authority to commit the employer.",
+      "zh": "承建商與僱主對正在使用的大堂的補修工程有爭議。雙方或可議定分期修補及相應的進場時段。建築師熟悉通道限制，但無權代表僱主作出承諾。"
+    },
+    "recall": {
+      "en": "Why use mediation when the mediator cannot impose a decision?",
+      "zh": "調解員無權作出強制裁決，為甚麼仍採用調解？"
+    },
+    "recallAnswer": {
+      "en": "The parties can agree practical terms that meet their own needs, such as keeping the lobby in use while defects are repaired. The mediator helps them test those options. I would bring access and programme records and arrange for someone authorised to decide whether the proposal is acceptable.",
+      "zh": "雙方可按各自需要議定可行條款，例如修補缺陷期間仍維持大堂運作。調解員協助雙方探討方案。我會備妥通道及工期紀錄，並安排獲授權人士決定能否接受建議。"
+    },
+    "scenario": {
+      "en": "At mediation the architect can confirm that a phased repair is feasible but cannot bind the employer. Who decides whether to settle on those terms?",
+      "zh": "調解期間，建築師能確認分期修補可行，但無權代表僱主作出承諾。誰可決定按該條款和解？"
+    },
+    "choices": [
+      {
+        "en": "The disputing parties acting through representatives with the required authority.",
+        "zh": "爭議雙方透過具所需權限的代表作決定。"
+      },
+      {
+        "en": "The mediator, after hearing both technical teams.",
+        "zh": "由調解員聽取雙方技術團隊意見後作決定。"
+      },
+      {
+        "en": "The architect, because technical feasibility determines acceptance.",
+        "zh": "由建築師作決定，因技術可行就代表可以接受條款。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The affected parties decide whether to accept the terms and can record what each has agreed to do.",
+        "zh": "是否接受條款由爭議雙方決定，並可記錄各方同意履行的事項。"
+      },
+      {
+        "en": "A mediator facilitates the negotiation and has no power to impose this settlement.",
+        "zh": "調解員協助磋商，無權強制雙方接受和解。"
+      },
+      {
+        "en": "Technical advice informs the decision and does not confer authority to commit either party.",
+        "zh": "技術意見有助決策，但並不賦予建築師代表任何一方作承諾的權力。"
+      }
+    ],
+    "followUp": {
+      "en": "If the proposal exceeds the attending representative’s mandate, how would you obtain a decision?",
+      "zh": "若建議超出出席代表的權限，你會如何安排有權人士作決定？"
+    },
+    "sourceTitle": {
+      "en": "Mediation and settlement authority",
+      "zh": "調解與和解權限"
+    },
+    "sourceLocator": {
+      "en": "Project management §7. Hong Kong Judiciary, FAQs on Mediation, role of the mediator and reaching a settlement agreement.",
+      "zh": "項目管理第 7 節。香港司法機構《調解常見問題》，有關調解員的角色及達成和解協議的部分。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-project-management/hk-project-management.md",
+    "sourceHash": "ff8d80a3f0635edc3badf34fde928576a214543559f17dbd5cbcd4da3a9481ad"
+  },
+  {
+    "id": "composite-plot-ratio",
+    "topic": "hk-building-codes",
+    "correct": 1,
+    "basis": "application",
+    "aliases": [
+      "composite building",
+      "plot ratio",
+      "地積比率",
+      "綜合用途建築物",
+      "第21條"
+    ],
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/BIMGBPS_e.pdf",
+    "title": {
+      "en": "Sharing plot ratio between flats and shops",
+      "zh": "住宅與商舖如何分配地積比率"
+    },
+    "objective": {
+      "en": "Calculate the domestic plot ratio available after allocating floor area to non-domestic use.",
+      "zh": "在分配非住用樓面後，計算尚可使用的住用地積比率。"
+    },
+    "body": [
+      {
+        "en": "For the ordinary composite-building calculation under Building (Planning) Regulation 21(2), identify the applicable domestic and non-domestic limits for the site. Divide the proposed non-domestic plot ratio by the non-domestic limit to find the fraction already used.",
+        "zh": "按《建築物（規劃）規例》第 21(2) 條作一般綜合用途建築物計算時，先確定該地盤適用的住用及非住用上限。將擬議非住用地積比率除以非住用上限，得出已用比例。"
+      },
+      {
+        "en": "Multiply the unused fraction by the domestic limit. Keep each use separately identifiable in the area schedule, then check the result against the statutory plan and lease restrictions for the actual site.",
+        "zh": "把未用比例乘以住用上限。在面積表分開列明兩類用途，再以該地盤的法定圖則及地契限制核對結果。"
+      }
+    ],
+    "example": {
+      "en": "Assume the applicable stand-alone limits are 8 domestic and 12 non-domestic. Shops use a plot ratio of 3. They use 3/12 of the allowance, leaving 3/4 × 8 = 6 for flats under this calculation.",
+      "zh": "假設該地盤全住用及全非住用的地積比率上限分別為 8 及 12。商舖佔地積比率 3，即用去 3/12，按此計法，住宅尚可用 3/4 × 8 = 6。"
+    },
+    "recall": {
+      "en": "Why does adding shop floor area change the domestic allowance even if the flats themselves have not changed?",
+      "zh": "住宅本身沒有改動，為甚麼增加商舖樓面仍會改變住用樓面上限？"
+    },
+    "recallAnswer": {
+      "en": "Both uses draw on the development capacity of the same site. The calculation accounts for the share used by each against its own limit. Applying both full limits independently would count the site’s capacity twice.",
+      "zh": "兩類用途共用同一地盤的發展容量。計算按各自的上限計入每類用途所佔比例。若各自用盡整個地盤的上限，便會重複計算地盤的容量。"
+    },
+    "scenario": {
+      "en": "Assume domestic and non-domestic limits of 8 and 12. If the shop plot ratio rises from 3 to 4.5, what domestic plot ratio remains under regulation 21(2)?",
+      "zh": "假設住用及非住用地積比率上限為 8 及 12。商舖地積比率由 3 增至 4.5，按第 21(2) 條尚餘多少住用地積比率？"
+    },
+    "choices": [
+      {
+        "en": "3.5",
+        "zh": "3.5"
+      },
+      {
+        "en": "5",
+        "zh": "5"
+      },
+      {
+        "en": "7.5",
+        "zh": "7.5"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Subtracting 4.5 directly from 8 treats a unit of non-domestic ratio as a unit of domestic ratio.",
+        "zh": "直接以 8 減 4.5，等同把一個非住用比率單位當成一個住用比率單位。"
+      },
+      {
+        "en": "The unused fraction is 1 − 4.5/12 = 0.625. Multiplying by 8 gives 5.",
+        "zh": "未用比例為 1 − 4.5/12 = 0.625，再乘以 8 即得 5。"
+      },
+      {
+        "en": "12 − 4.5 gives the remaining non-domestic equivalent. It must still be converted to the domestic scale.",
+        "zh": "12 減 4.5 所得為非住用尺度的餘額，仍須換算成住用尺度。"
+      }
+    ],
+    "followUp": {
+      "en": "What site information would you verify before using either limit on a real scheme?",
+      "zh": "在實際項目採用這兩個上限前，你會核對哪些地盤資料？"
+    },
+    "sourceTitle": {
+      "en": "Composite-building plot ratio",
+      "zh": "綜合用途建築物的地積比率"
+    },
+    "sourceLocator": {
+      "en": "Building codes §2.2, Building (Planning) Regulation 21(2). BD guidelines for BIM general building plans, worked site coverage and plot ratio schedule. The exercise uses assumed limits.",
+      "zh": "建築法規第 2.2 節、《建築物（規劃）規例》第 21(2) 條。屋宇署一般建築圖則的建築信息模擬指引，見上蓋面積及地積比率計算示例。題目上限為假設值。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-building-codes/hk-building-codes.md",
+    "sourceHash": "58010bba83a850296f2fd747f5dfda15836c6427ad24f28e4a9219006463607b"
+  },
+  {
+    "id": "monument-permit-boundary",
+    "topic": "hk-heritage-conservation",
+    "correct": 2,
+    "basis": "application",
+    "officialUrl": "https://www.elegislation.gov.hk/hk/cap53",
+    "aliases": [
+      "Cap. 53",
+      "section 6",
+      "declared monument",
+      "法定古蹟",
+      "古物及古蹟條例"
+    ],
+    "title": {
+      "en": "Does the monument boundary include the courtyard?",
+      "zh": "古蹟界線是否包括庭院？"
+    },
+    "objective": {
+      "en": "Establish whether proposed excavation falls within the statutory protection of a monument.",
+      "zh": "查明擬議挖掘工程是否位於古蹟的法定保護範圍內。"
+    },
+    "body": [
+      {
+        "en": "Obtain the declaration and its plan. Overlay the trench, temporary access and affected land on the statutory boundary. Record the designation separately from any historic-building grade shown in the heritage inventory.",
+        "zh": "取得古蹟公告及相關圖則，將溝槽、臨時通道及受影響土地與法定界線疊合。把法定身分與歷史建築名冊所載的評級分開記錄。"
+      },
+      {
+        "en": "Check section 6 of Cap. 53 for the proposed activity on or in a monument or proposed monument, including any applicable exemption. Where a permit is required, coordinate the proposal with AMO and confirm that the permit covers the scope before releasing the work.",
+        "zh": "就擬在古蹟或暫定古蹟上或內進行的活動，核對第 53 章第 6 條及適用豁免。如須領取許可證，應與古物古蹟辦事處協調方案，並在安排動工前確認許可範圍。"
+      }
+    ],
+    "example": {
+      "en": "A new drain will run through a declared monument’s courtyard without touching the main building. The contractor’s sketch shows the building outline but omits the gazetted boundary.",
+      "zh": "新排水渠擬穿過一處法定古蹟的庭院，不會接觸主樓。承建商的草圖只標示主樓輪廓，沒有刊憲界線。"
+    },
+    "recall": {
+      "en": "Why check the statutory boundary when the drain will leave all the visible walls intact?",
+      "zh": "排水渠不會改動任何可見牆身，為甚麼仍須核對法定界線？"
+    },
+    "recallAnswer": {
+      "en": "The protected place can include land around the building. Excavation could disturb historic fabric or buried features there. The boundary and the proposed depth and route allow the authority to consider the actual impact before disturbance occurs.",
+      "zh": "受保護地點可包括建築物周邊土地。挖掘可能擾動歷史構築物料或地下遺存。界線、深度及走線可讓當局在土地受擾動前考慮實際影響。"
+    },
+    "scenario": {
+      "en": "A drain is proposed beside the main building of a declared monument. What should the architect check first to identify the heritage permit issue?",
+      "zh": "擬在法定古蹟的主樓旁敷設排水渠。建築師應先核對甚麼，以確定涉及的古蹟許可問題？"
+    },
+    "choices": [
+      {
+        "en": "Whether the work will be visible from the public entrance.",
+        "zh": "工程在公眾入口是否可見。"
+      },
+      {
+        "en": "Whether the building operator has agreed to the drainage route.",
+        "zh": "樓宇營運者是否同意排水走線。"
+      },
+      {
+        "en": "The declaration plan, the extent of excavation and the applicable section 6 controls.",
+        "zh": "古蹟公告圖則、挖掘範圍及第 6 條適用的管制。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Visibility from one viewpoint does not establish the protected extent.",
+        "zh": "某一視點能否望見工程，不能確定保護範圍。"
+      },
+      {
+        "en": "Operational agreement addresses access and use but does not establish statutory permission.",
+        "zh": "營運者同意可處理通道及使用安排，卻不能證明已取得法定許可。"
+      },
+      {
+        "en": "These identify where the works fall and whether the proposed act requires a permit.",
+        "zh": "這些資料可確定工程位置及擬進行的活動是否須獲許可。"
+      }
+    ],
+    "followUp": {
+      "en": "What would you revisit if the contractor moved the trench after a permit was granted?",
+      "zh": "若承建商在獲發許可證後更改溝槽位置，你會重新核對甚麼？"
+    },
+    "sourceTitle": {
+      "en": "Works within monument boundaries",
+      "zh": "古蹟界線內的工程"
+    },
+    "sourceLocator": {
+      "en": "Heritage conservation, statutory protection and grading. Antiquities and Monuments Ordinance (Cap. 53), sections 3 and 6.",
+      "zh": "文物保育知識庫，有關法定保護及評級的部分。《古物及古蹟條例》（第 53 章）第 3 及 6 條。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-heritage-conservation/hk-heritage-conservation.md",
+    "sourceHash": "bdc10329c52ce1db7f23d32ab5074c896be8af1f70612d0a81c9b061d50ea4af"
+  },
+  {
+    "id": "fire-installation-acceptance",
+    "topic": "hk-fsd-licensing-compliance",
+    "correct": 0,
+    "basis": "application",
+    "officialUrl": "https://www.hkfsd.gov.hk/eng/aboutus/faq/faq_safety/",
+    "aliases": [
+      "FSI/501",
+      "FS 172",
+      "fire certificate",
+      "消防裝置驗收",
+      "消防證書"
+    ],
+    "title": {
+      "en": "Has the fire installation been accepted?",
+      "zh": "消防裝置是否已通過驗收？"
+    },
+    "objective": {
+      "en": "Distinguish applying for inspection from obtaining the Fire Services Department’s acceptance on a private new-building project.",
+      "zh": "分辨私人新建樓宇項目申請檢驗與取得消防處驗收證明的程序。"
+    },
+    "body": [
+      {
+        "en": "Identify the systems and premises in the inspection application. Coordinate the installation records, test results and current drawings with the registered fire service installation contractor and record the FSD inspection status.",
+        "zh": "核對檢驗申請涵蓋的系統及處所。與註冊消防裝置承辦商核對安裝紀錄、測試結果及現行圖則，並記錄消防處檢驗狀況。"
+      },
+      {
+        "en": "For the applicable private new-building route, FSI/501 requests inspection and testing. Trace outstanding comments to their close-out and check the issued FS 172 and its scope before reporting FSD acceptance.",
+        "zh": "就適用的私人新建樓宇程序，FSI/501 用於申請檢驗及測試。逐項跟進尚待處理的意見，並核對已發出的 FS 172 及其涵蓋範圍，再匯報消防處驗收結果。"
+      }
+    ],
+    "example": {
+      "en": "At a handover meeting the contractor presents a receipt for FSI/501 and a successful internal test report. The last FSD inspection record still lists a discrepancy between an installed device and the drawing.",
+      "zh": "移交會議上，承辦商出示 FSI/501 收據及內部測試合格報告。最近一次消防處檢驗紀錄仍列有一項裝置與圖則不符的事項。"
+    },
+    "recall": {
+      "en": "Why does the handover record need the FSD acceptance outcome if the contractor has already tested the installation?",
+      "zh": "承辦商已完成測試，為甚麼移交紀錄仍須載有消防處的驗收結果？"
+    },
+    "recallAnswer": {
+      "en": "The test tells me what the contractor checked. The official outcome establishes whether FSD accepted the installation in the specified premises after its requirements were addressed. I would report the open discrepancy separately until there is evidence of its resolution.",
+      "zh": "測試報告可說明承辦商核查了甚麼。正式驗收結果則確定在消防處的要求得到處理後，指定處所的裝置是否獲接納。在有證據顯示差異已解決前，我會將其列作待辦事項。"
+    },
+    "scenario": {
+      "en": "For a private new building on the FS 172 route, which record establishes FSD acceptance of the installations within its scope?",
+      "zh": "私人新建樓宇採用 FS 172 程序。哪份文件可證明消防處已接納其範圍內的裝置？"
+    },
+    "choices": [
+      {
+        "en": "The FS 172 issued for those premises and installations.",
+        "zh": "就相關處所及裝置發出的 FS 172。"
+      },
+      {
+        "en": "The receipt for the FSI/501 application.",
+        "zh": "FSI/501 申請的收據。"
+      },
+      {
+        "en": "The contractor’s proposed date for a reinspection.",
+        "zh": "承辦商建議的覆驗日期。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The certificate records the authority’s outcome for the stated scope.",
+        "zh": "證書記錄了主管當局就所述範圍作出的驗收結果。"
+      },
+      {
+        "en": "A receipt establishes that the inspection request was lodged.",
+        "zh": "收據只能證明檢驗申請已提交。"
+      },
+      {
+        "en": "A proposed appointment gives no outcome for the outstanding items.",
+        "zh": "建議預約日期不能說明待辦事項的處理結果。"
+      }
+    ],
+    "followUp": {
+      "en": "What would you verify if the certificate names only the first phase of a two-phase project?",
+      "zh": "若證書只列明兩期工程中的第一期，你會核對甚麼？"
+    },
+    "sourceTitle": {
+      "en": "Acceptance of fire service installations",
+      "zh": "消防裝置驗收"
+    },
+    "sourceLocator": {
+      "en": "Fire Services licensing and compliance §§2–3. FSD Fire Safety FAQ, questions on FSI/501, inspections and issue of FS 172.",
+      "zh": "消防牌照與合規第 2 至 3 節。消防處消防安全常見問題，有關 FSI/501、驗收及發出 FS 172 的部分。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-fsd-licensing-compliance/hk-fsd-licensing-compliance.md",
+    "sourceHash": "f63ebc64ef0eb7801c92854296a01140b3b807d87595f22e3ac62df6f6554926"
+  },
+  {
+    "id": "demolition-adjoining-records",
+    "topic": "hk-construction-health-safety",
+    "correct": 1,
+    "basis": "application",
+    "sourceFile": "hk_s_reference/Building Department (BD)/Codes of Practice and Design Manuals/Site and Building Works/Code of Practice for Demolition of Buildings 2004_CS.md",
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/Demolition_e2004.pdf",
+    "aliases": [
+      "demolition plan",
+      "adjoining buildings",
+      "condition survey",
+      "拆卸圖則",
+      "毗鄰樓宇",
+      "現況勘察"
+    ],
+    "title": {
+      "en": "Recording neighbouring buildings before demolition",
+      "zh": "拆卸前記錄毗鄰樓宇狀況"
+    },
+    "objective": {
+      "en": "Identify the survey evidence the design team needs when demolition may affect an adjoining building.",
+      "zh": "辨認拆卸可能影響毗鄰樓宇時，設計團隊所需的勘察證據。"
+    },
+    "body": [
+      {
+        "en": "Review available record plans and survey the existing building and its surroundings. Locate shared or adjoining elements and record visible defects with dated, location-specific photographs. Document any parts that could not be inspected.",
+        "zh": "翻查現有紀錄圖則，並勘察目標樓宇及四周環境。標明共用或毗鄰的構件，以有日期及位置標示的照片記錄可見缺陷，並註明未能檢查的部位。"
+      },
+      {
+        "en": "Give the observations and access limitations to the professionals assessing the demolition plan and the stability of affected structures. Agree how unresolved conditions will be investigated and what changes would need follow-up during the project.",
+        "zh": "向負責評估拆卸圖則及受影響結構穩定性的專業人士提供觀察紀錄和進入限制，議定如何調查未明狀況，以及工程期間須跟進哪些變化。"
+      }
+    ],
+    "example": {
+      "en": "The adjoining shop remains occupied. Its owner reports a crack above a doorway near the boundary. An old plan shows the wall line, but the drawing contains no record of the crack.",
+      "zh": "毗鄰商舖仍在營業。業主指近地界的門口上方有裂縫。舊圖則標示了牆線，但沒有記錄裂縫。"
+    },
+    "recall": {
+      "en": "Why establish the neighbour’s condition before works when the demolition plan already shows the wall?",
+      "zh": "拆卸圖則已顯示牆身位置，為甚麼動工前仍須確定毗鄰樓宇的狀況？"
+    },
+    "recallAnswer": {
+      "en": "A plan locates a wall, whereas a survey establishes the starting condition and reveals uncertainties that matter to the safety assessment. If the crack changes later, the team can compare it with dated evidence and arrange an informed review.",
+      "zh": "圖則顯示牆身位置，現況勘察則可確定工程前的狀況，並揭示影響安全評估的未知因素。如裂縫其後出現變化，團隊可與有日期的紀錄比較，再安排專業覆核。"
+    },
+    "scenario": {
+      "en": "An old plan shows the adjoining shop wall. The owner reports a crack near the boundary. Which information best supports the pre-demolition appraisal?",
+      "zh": "舊圖則顯示毗鄰商舖的牆身。業主報稱近地界處有裂縫。哪項資料最有助拆卸前評估？"
+    },
+    "choices": [
+      {
+        "en": "The demolition tender sum and planned completion date.",
+        "zh": "拆卸工程標價及預定完工日期。"
+      },
+      {
+        "en": "A located and dated survey record, photographs, access limitations and the relevant professional assessment.",
+        "zh": "列明位置與日期的勘察紀錄、照片、進入限制及相關專業評估。"
+      },
+      {
+        "en": "A general statement that the shop remained open during the site visit.",
+        "zh": "視察期間商舖仍然營業的一般說明。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Cost and programme do not establish the neighbour’s condition.",
+        "zh": "造價及進度無法確定毗鄰樓宇的狀況。"
+      },
+      {
+        "en": "These establish a baseline and identify what still requires investigation.",
+        "zh": "這些資料可建立工程前的狀況紀錄，並指出仍待調查的事項。"
+      },
+      {
+        "en": "Continued occupation gives no reliable assessment of the wall or crack.",
+        "zh": "持續營業不能可靠地反映牆身或裂縫的狀況。"
+      }
+    ],
+    "followUp": {
+      "en": "How would you describe an inaccessible room in the survey so later reviewers know what was actually inspected?",
+      "zh": "勘察報告應如何記錄無法進入的房間，讓日後覆核者清楚實際檢查範圍？"
+    },
+    "sourceTitle": {
+      "en": "Pre-demolition building appraisal",
+      "zh": "拆卸前樓宇評估"
+    },
+    "sourceLocator": {
+      "en": "Buildings Department, Code of Practice for Demolition of Buildings 2004, §2.1, building appraisal, surveys and demolition plan.",
+      "zh": "屋宇署《2004 年建築物拆卸作業守則》第 2.1 節，樓宇評估、勘察及拆卸圖則。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "6915033ae839b5c4016dbc1085fe22ef8a66103fb58531e8fa0bb0124a2dcf3b"
+  },
+  {
+    "id": "commencement-and-site-possession",
+    "topic": "hk-construction-programme",
+    "correct": 2,
+    "basis": "practice",
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/HKIA-ARB PA Paper 2 Study Guide_2021.pdf",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/HKIA-ARB%20PA%20Paper%202%20Study%20Guide_2021.pdf?v9.5737359849=",
+    "aliases": [
+      "commencement date",
+      "site possession",
+      "off-site procurement",
+      "開工日期",
+      "工地管有權",
+      "移交工地"
+    ],
+    "title": {
+      "en": "Starting a contract before the site is available",
+      "zh": "合約開始時工地尚未移交"
+    },
+    "objective": {
+      "en": "Distinguish the contractual start from the date the employer gives the contractor possession of the site.",
+      "zh": "分辨合約開始日期與僱主將工地交予承建商管有的日期。"
+    },
+    "body": [
+      {
+        "en": "Read the dates, access provisions and scope together. Some contracts allow design, approvals or procurement to start off site while the employer continues occupying the premises. Identify which activities actually need physical access.",
+        "zh": "一併查閱合約日期、進場條款及工作範圍。有些合約容許承建商在僱主仍使用處所時，先在場外進行設計、審批或採購。須辨認哪些工序確實需要進場。"
+      },
+      {
+        "en": "Before tender, show both dates and any access restrictions in the particulars and programme. Check who can release the information needed for early orders and how the contract period is measured.",
+        "zh": "招標前應在合約細則及進度計劃列明兩個日期及任何進場限制，並核對誰可發出提前訂貨所需的資料，以及合約工期如何起算。"
+      }
+    ],
+    "example": {
+      "en": "A gallery remains open until August. Display cases require ten weeks to make, but their dimensions can be confirmed from an agreed survey before July. The fit-out team has only four weeks on site.",
+      "zh": "展覽館營運至八月。展櫃須十星期製作，但可在七月前按議定的測量紀錄確認尺寸。裝修團隊只有四星期可在場內施工。"
+    },
+    "recall": {
+      "en": "Why state commencement and site possession separately when the team already knows the opening date?",
+      "zh": "團隊已知道開幕日期，為甚麼還要分別訂明合約開始及移交工地的日期？"
+    },
+    "recallAnswer": {
+      "en": "A contractor can undertake defined off-site work before the gallery is vacant. Separate dates tell bidders when they can commit to fabrication and when they may enter. They can price the same sequence and flag an impossible lead time before award.",
+      "zh": "承建商可在展覽館騰空前進行指定場外工作。兩個日期讓投標者知道何時可落實製作、何時可進場，從而按同一工序報價，並在批出合約前指出交貨期是否可行。"
+    },
+    "scenario": {
+      "en": "A gallery can give access for four weeks. Custom cases need ten weeks and can be designed off site. What arrangement should be resolved before tender?",
+      "zh": "展覽館只能提供四星期的進場期，訂製展櫃需時十星期，設計可在場外進行。招標前應先議定哪項安排？"
+    },
+    "choices": [
+      {
+        "en": "Count ten weeks of site possession back from opening without consulting the operator.",
+        "zh": "在未諮詢營運者前，把開幕前十星期列作工地管有期。"
+      },
+      {
+        "en": "Specify only the opening date and let bidders decide when they have permission to enter.",
+        "zh": "只列明開幕日期，由投標者自行判斷何時獲准進場。"
+      },
+      {
+        "en": "Set out the off-site start, information release and actual possession date under the chosen contract.",
+        "zh": "按選定合約列明場外工作的開始日期、資料發出時間及實際移交工地日期。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This assumes access that the operator cannot provide.",
+        "zh": "這是假設營運者能提供實際上無法提供的進場時間。"
+      },
+      {
+        "en": "Bidders would have to price different assumptions about their access rights.",
+        "zh": "投標者只能各自假設進場權限並據此報價。"
+      },
+      {
+        "en": "These arrangements identify which work can start early and when physical access becomes available.",
+        "zh": "這些安排可釐清哪些工作可提前展開，以及何時才可實際進場。"
+      }
+    ],
+    "followUp": {
+      "en": "Which assumption would fail if final dimensions could only be measured after possession?",
+      "zh": "若必須在移交工地後才可實測最終尺寸，哪項工期假設便不成立？"
+    },
+    "sourceTitle": {
+      "en": "Commencement and possession of the site",
+      "zh": "合約開始與工地移交"
+    },
+    "sourceLocator": {
+      "en": "HKIA Paper 2 Study Guide (2021), Section C, Commencement of Contract, pp. 24–25. Apply the dates and access terms of the signed contract.",
+      "zh": "香港建築師學會《試卷二學習指南》（2021 年），C 部合約開始，第 24 至 25 頁。實際日期及進場條款以已簽合約為準。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "da52a717e4a7a267f882d7b3f7049c3f4461d1c66c2dcea226e652d1031d88a3"
+  },
+  {
+    "id": "pricing-delay-recovery",
+    "topic": "hk-construction-programme",
+    "correct": 0,
+    "basis": "practice",
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/HKIA-ARB PA Paper 2 Study Guide_2021.pdf",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/HKIA-ARB%20PA%20Paper%202%20Study%20Guide_2021.pdf?v9.5737359849=",
+    "aliases": [
+      "delay recovery",
+      "acceleration",
+      "recovery programme",
+      "追回進度",
+      "趕工"
+    ],
+    "title": {
+      "en": "Pricing a proposal to recover lost time",
+      "zh": "評估追回進度的方案及費用"
+    },
+    "objective": {
+      "en": "Identify what the employer would be buying before instructing a change to the contractor’s working arrangements.",
+      "zh": "在指示承建商改變施工安排前，辨認僱主支付額外費用可換取甚麼成果。"
+    },
+    "body": [
+      {
+        "en": "Check the current contractual completion date, the cause of delay and the contractor’s existing obligations. Compare a recovery proposal with the current programme. Identify the activities it changes and the predicted gain at completion.",
+        "zh": "核對現行合約竣工日期、延誤原因及承建商原有責任，再將追回進度方案與現行進度計劃比對，辨認會改動的工序，以及預計可提早竣工多少時間。"
+      },
+      {
+        "en": "Where the employer wants additional measures, check the contract procedure and authority to instruct. Record assumptions, incremental cost and the date the decision is needed. Review access, approvals and other constraints before relying on the forecast.",
+        "zh": "如僱主要求採取額外措施，應核對合約程序及發出指示的權限，記錄假設、額外費用及決策限期。採用預測工期前須檢視進場、審批及其他限制。"
+      }
+    ],
+    "example": {
+      "en": "A contractor with an agreed extension of time offers a second shift for lobby finishes. The completion programme also shows a later electrical energisation date that the extra shift cannot change.",
+      "zh": "承建商已獲延長工期，現建議增設一班工人進行大堂飾面工程。但竣工計劃亦顯示電力系統稍後才可通電，增班無法改變該日期。"
+    },
+    "recall": {
+      "en": "Why require a programme comparison before paying for extra shifts to recover time?",
+      "zh": "為甚麼在付費增班趕工前須先比較施工進度計劃？"
+    },
+    "recallAnswer": {
+      "en": "The employer wants earlier use of the building. Finishing the lobby sooner may save no time at handover if energisation still controls completion. I would ask the contractor to show which dependency changes and what completion gain the proposed cost achieves.",
+      "zh": "僱主希望提早使用樓宇。若通電日期仍決定竣工時間，大堂提早完工也未必能提早移交。我會要求承建商說明哪項工序關係會改變，以及建議費用能換取多少竣工時間。"
+    },
+    "scenario": {
+      "en": "The employer wants an earlier handover after a time extension. A contractor has quoted for evening work. What should the architect check before recommending instruction?",
+      "zh": "工期獲延長後，僱主希望提早移交。承建商已就晚間施工報價。建築師建議發出指示前應核對甚麼？"
+    },
+    "choices": [
+      {
+        "en": "The forecast completion gain, assumptions, extra cost and contractual authority for the proposed measures.",
+        "zh": "預計可提早竣工的時間、所用假設、額外費用及採取措施的合約權限。"
+      },
+      {
+        "en": "Whether the contractor’s hourly rate is lower than that of another trade.",
+        "zh": "該承建商的時薪是否低於另一工種。"
+      },
+      {
+        "en": "Whether the workforce is larger on every evening shift.",
+        "zh": "每次晚班是否都增加人手。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This links the proposed expenditure to a deliverable change in completion and the right decision-maker.",
+        "zh": "這可把建議開支與可實現的竣工時間改變連繫起來，並確認有權作決定的人。"
+      },
+      {
+        "en": "A rate comparison does not show whether the work will bring handover forward.",
+        "zh": "比較時薪無法說明工程能否提早移交。"
+      },
+      {
+        "en": "More people on site do not establish a gain on the activities controlling completion.",
+        "zh": "增加地盤人手，不能證明控制竣工日期的工序可以提早完成。"
+      }
+    ],
+    "followUp": {
+      "en": "If a revised sequence gives the same benefit at no additional cost, how would that affect your recommendation?",
+      "zh": "若調整工序可在不增加費用下取得同一成效，會如何影響你的建議？"
+    },
+    "sourceTitle": {
+      "en": "Delay recovery measures",
+      "zh": "追回工程進度的措施"
+    },
+    "sourceLocator": {
+      "en": "HKIA Paper 2 Study Guide (2021), Section C, Delay Recovery Measures, pp. 40–41. The example turns on the particular contract and who caused the delay.",
+      "zh": "香港建築師學會《試卷二學習指南》（2021 年），C 部追回進度措施，第 40 至 41 頁。應按個別合約及延誤原因分析。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceHash": "da52a717e4a7a267f882d7b3f7049c3f4461d1c66c2dcea226e652d1031d88a3"
+  },
+  {
+    "id": "objection-to-nomination",
+    "topic": "hk-procurement-strategy",
+    "correct": 1,
+    "basis": "practice",
+    "officialUrl": "https://www.devb.gov.hk/filemanager/en/content_188/gf541a.pdf",
+    "aliases": [
+      "nominated subcontractor",
+      "GCC",
+      "reasonable objection",
+      "指定分包商",
+      "合理反對"
+    ],
+    "title": {
+      "en": "An objection to a nominated subcontractor",
+      "zh": "對指定分包商提出異議"
+    },
+    "objective": {
+      "en": "Handle a reasoned objection using the nomination procedure in the particular building contract.",
+      "zh": "按個別建築合約的指定分包程序，處理有理由支持的異議。"
+    },
+    "body": [
+      {
+        "en": "In the Government General Conditions of Contract for Building Works example, the architect instructs the contractor to enter the subcontract. Clause 66(2) provides a written objection procedure linked to the date of that instruction. Check the executed form and any amendments on an actual project.",
+        "zh": "以政府《建築工程合約一般條款》為例，建築師指示承建商訂立分包合約。第 66(2) 條就異議訂有書面程序，期限由指示日期起計。實際項目須核對已簽署的合約版本及修訂。"
+      },
+      {
+        "en": "Identify the ground, when it was notified and the evidence. Assess its reasonableness for the specific package. If the objection is accepted, follow the contract procedure for another nomination or a variation and record the impact on the programme.",
+        "zh": "先辨認異議理由、通知時間及佐證，再按該分項工程評估理由是否合理。如接納異議，應依合約程序另行指定分包商或更改工程，並記錄對工期的影響。"
+      }
+    ],
+    "example": {
+      "en": "A nominated specialist confirms in writing that its workshop cannot deliver screens before November. The main contract requires enclosure in September. The main contractor sends the architect a timely written objection with the specialist’s letter and programme.",
+      "zh": "指定專項分包商書面確認，其工場最早只能在十一月交付屏板，而總合約要求九月完成圍封。總承建商在限期內向建築師提出書面異議，附上該函件及工序計劃。"
+    },
+    "recall": {
+      "en": "Why allow the main contractor to object when the employer’s team has already selected the specialist?",
+      "zh": "僱主團隊已選定專項分包商，為甚麼仍容許總承建商提出異議？"
+    },
+    "recallAnswer": {
+      "en": "The main contractor will enter the subcontract and must coordinate its work with other trades. A documented capacity problem may jeopardise enclosure and the trades that follow. A reasoned objection gives the architect evidence to examine before committing the project to that appointment.",
+      "zh": "總承建商須訂立分包合約，並與其他工種協調。若已有文件顯示供貨能力不足，圍封工程及後續工序都可能受阻。具理由的異議讓建築師在落實委任前審視證據。"
+    },
+    "scenario": {
+      "en": "Under the cited GCC procedure, a timely written objection identifies a nominated specialist’s incompatible delivery date. What should the architect do first?",
+      "zh": "按題述政府合約程序，總承建商已依時書面提出異議，指出指定分包商的交貨日期不符要求。建築師應先怎樣做？"
+    },
+    "choices": [
+      {
+        "en": "Reject the objection solely because the employer selected the specialist.",
+        "zh": "單憑僱主已選定該分包商便駁回異議。"
+      },
+      {
+        "en": "Check the proposed delivery against the contract programme and assess the grounds under the objection clause.",
+        "zh": "將擬議交貨日期與合約工序計劃核對，再按異議條款評估理由。"
+      },
+      {
+        "en": "Let the main contractor appoint any alternative without further instruction.",
+        "zh": "容許總承建商毋須另獲指示便自行委任任何替代者。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Nomination does not dispose of an objection raised under the express procedure.",
+        "zh": "已作指定並不等於已處理按明文程序提出的異議。"
+      },
+      {
+        "en": "This gives the architect a factual basis for deciding whether the objection is reasonable.",
+        "zh": "這為建築師判斷異議是否合理提供事實依據。"
+      },
+      {
+        "en": "An objection does not transfer the architect’s contractual nomination or variation powers to the contractor.",
+        "zh": "提出異議不會把建築師指定分包商或更改工程的合約權力轉移給承建商。"
+      }
+    ],
+    "followUp": {
+      "en": "Which dates would you put on file to show the objection followed the agreed procedure?",
+      "zh": "你會在檔案記錄哪些日期，以證明異議是依議定程序提出的？"
+    },
+    "sourceTitle": {
+      "en": "Nomination and reasonable objection",
+      "zh": "指定分包商與合理異議"
+    },
+    "sourceLocator": {
+      "en": "Procurement strategy §4, public building contract route. Government General Conditions of Contract for Building Works, clauses 65(2) and 66(2).",
+      "zh": "採購策略第 4 節，公共建築工程合約途徑。政府《建築工程合約一般條款》第 65(2) 及 66(2) 條。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-procurement-strategy/hk-procurement-strategy.md",
+    "sourceHash": "a5549732d45ac81274877c427e25a1bf9b46f0c477bae72ea373c4174cf20f5c"
+  },
+  {
+    "id": "substantiating-loss-expense",
+    "topic": "hk-tender-contract-administration",
+    "correct": 2,
+    "basis": "practice",
+    "officialUrl": "https://www.hkis.org.hk/hkis/papers/qsd/qsd-pn01.pdf",
+    "aliases": [
+      "loss and expense",
+      "prolongation costs",
+      "site overheads",
+      "損失及開支",
+      "延長工期費用"
+    ],
+    "title": {
+      "en": "Does an extra week justify another week of site costs?",
+      "zh": "多一星期工期是否足以支持一星期的額外工地開支？"
+    },
+    "objective": {
+      "en": "Assess the evidence for additional cost after a decision on time has been made.",
+      "zh": "在工期決定作出後，評估額外費用申索的證據。"
+    },
+    "body": [
+      {
+        "en": "Read the signed form to see whether the event can give rise to a cost claim and what notices and particulars are required. Record which activities and resources were affected and for how long. A time decision answers a different question from valuation of loss and expense.",
+        "zh": "先查已簽合約，確定事件是否構成費用申索的依據，以及所需通知和詳情。記錄受影響的工序、資源及持續時間。工期決定與評估損失及開支處理的是不同問題。"
+      },
+      {
+        "en": "For each amount claimed, compare the cost actually attributable to the event with the cost that would otherwise have been incurred. Check contemporaneous records, allocation across projects and any recovery already included in another valuation.",
+        "zh": "就每項申索，比較實際可歸因於事件的費用與原本已會產生的費用。核對同期紀錄、不同項目之間的分攤，以及其他估值中已獲補償的金額。"
+      }
+    ],
+    "example": {
+      "en": "A compensable change kept a hired site cabin on site for an extra week. The hire invoice covers four weeks across two sites. The contractor has also received a separate variation payment for moving the cabin.",
+      "zh": "一項按合約可獲費用補償的更改，令租用的工地辦公室須額外留場一星期。租單涵蓋兩個地盤共四星期的費用，而承建商已另就搬遷辦公室獲更改工程付款。"
+    },
+    "recall": {
+      "en": "Why require cost records if the architect has already granted a week’s extension of time?",
+      "zh": "建築師已批准延長工期一星期，為甚麼仍要查核費用紀錄？"
+    },
+    "recallAnswer": {
+      "en": "The extension establishes a revised time entitlement. It does not show which resources stayed longer or their cost. Here I would trace the extra week to the hire records, isolate this site’s share and check that the moving charge is not paid twice.",
+      "zh": "延長工期確立了經修訂的時間權益，卻沒有說明哪些資源延長使用或涉及多少費用。我會以租用紀錄追查額外一星期、分出該地盤的款額，再核對搬遷費有否重複計算。"
+    },
+    "scenario": {
+      "en": "A contractor claims an additional week of cabin hire using a four-week invoice shared by two sites. What evidence best supports valuation of the claim?",
+      "zh": "承建商憑涵蓋兩個地盤及四星期的租單，申索多一星期的工地辦公室租金。哪項證據最有助估值？"
+    },
+    "choices": [
+      {
+        "en": "The revised completion date on its own.",
+        "zh": "單憑經修訂的竣工日期。"
+      },
+      {
+        "en": "One quarter of the invoice regardless of the sites and hire dates.",
+        "zh": "不論地盤分攤及租用日期，一律以租單四分之一計算。"
+      },
+      {
+        "en": "The contractual basis and dated hire records identifying the additional period, site allocation and sums already valued.",
+        "zh": "合約依據及有日期的租用紀錄，當中辨認額外租期、地盤分攤及已估值款項。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The date establishes the time adjustment but does not quantify cabin hire.",
+        "zh": "日期確定了工期調整，卻無法量化辦公室租金。"
+      },
+      {
+        "en": "A flat fraction assumes the entire invoice relates equally to this event and site.",
+        "zh": "按固定比例計算，等同假設整張租單的費用平均屬於該事件及該地盤。"
+      },
+      {
+        "en": "These records connect a recoverable event to an identifiable extra cost and allow duplication to be checked.",
+        "zh": "這些紀錄把可獲補償的事件與可辨認的額外費用連繫起來，亦可用以查核重複計算。"
+      }
+    ],
+    "followUp": {
+      "en": "What would change if the hire agreement had a minimum period that already covered the extra week?",
+      "zh": "若租用協議的最低租期本已涵蓋額外一星期，評估會有何改變？"
+    },
+    "sourceTitle": {
+      "en": "Loss and expense under the building contract",
+      "zh": "建築合約的損失及開支"
+    },
+    "sourceLocator": {
+      "en": "Tender and contract administration §12.8. HKIS, Contractual Claims practice notes, sections on prolongation and loss or expense. Check the project’s signed conditions.",
+      "zh": "招標與合約管理第 12.8 節。香港測量師學會合約申索實務指引，有關延長工期費用及損失或開支的部分。須查核項目已簽署的條款。"
+    },
+    "reviewed": "2026-11-28",
+    "sourceFile": "hk-architect-master/subskills/hk-tender-contract-administration/hk-tender-contract-administration.md",
+    "sourceHash": "522409437486176579b1c0c2627f6f8ae3415e9a88ed7356e50bb5594392664c"
+  }
+]

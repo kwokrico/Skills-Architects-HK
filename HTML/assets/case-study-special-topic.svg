@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" role="img" aria-labelledby="title desc">
+<title id="title">Three five-minute sound readings at one reading-room position</title>
+<desc id="desc">A shows 41 dB(A) with both doors closed and playback on, B shows 55 with both open and playback on, C shows 38 with playback off and doors closed. The project target line is 45.</desc>
+<style>text{font-family:Arial,"Microsoft JhengHei",sans-serif;fill:#213e4b}.head,.value{font-size:16px;font-weight:700}.label{font-size:15px}.small,.sub{font-size:13px}.letter{font-size:15px;font-weight:700;fill:#593d0e}.pin{fill:#fff0c9;stroke:#8c6724;stroke-width:1.4}.pale{fill:#e1edea;stroke:#2a6065;stroke-width:2}.solid{fill:#3d707b;stroke:#2c515b;stroke-width:1.5}.blue{fill:#d9e7f8;stroke:#275d9a;stroke-width:2}.alert{fill:#ffdfbf;stroke:#a4512a;stroke-width:2}.line,.fine,.dash,.dim,.warm{fill:none;stroke:#284854;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.5}.dash{stroke:#748c92;stroke-width:1.6;stroke-dasharray:5 4}.dim{stroke:#275d9a;stroke-width:2}.warm{stroke:#a4512a;stroke-width:2.7}.marker{fill:#275d9a}.white{fill:white;stroke:#395b66;stroke-width:1.6}</style>
+<rect width="600" height="252" rx="5" fill="#f5f8f7"/>
+<path d="M201 12v229m198-229v229" stroke="#cedad9"/>
+<g transform="translate(4 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">A</text><text x="39" y="26" class="head" text-anchor="start">Doors closed</text><text x="39" y="46" class="sub" text-anchor="start">雙門關閉</text>
+<rect x="70" y="138.3" width="56" height="40.69999999999999" class="blue"/><path d="M25 123.5h147" class="dash"/><text x="33" y="118.5" class="small" text-anchor="middle">45</text><path d="M25 179h147" class="line"/><text x="147" y="153" class="value" text-anchor="middle">41</text><text x="98" y="216" class="value" text-anchor="middle">41 dB(A)</text><text x="98" y="239" class="small" text-anchor="middle">播放開啟 · 5 分鐘</text>
+</g>
+<g transform="translate(202 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">B</text><text x="39" y="26" class="head" text-anchor="start">Doors open</text><text x="39" y="46" class="sub" text-anchor="start">雙門敞開</text>
+<rect x="70" y="86.5" width="56" height="92.5" class="alert"/><path d="M25 123.5h147" class="dash"/><text x="33" y="118.5" class="small" text-anchor="middle">45</text><path d="M25 179h147" class="line"/><text x="98" y="79.5" class="value" text-anchor="middle">55</text><text x="98" y="216" class="value" text-anchor="middle">55 dB(A)</text><text x="98" y="239" class="small" text-anchor="middle">播放開啟 · 5 分鐘</text>
+</g>
+<g transform="translate(400 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">C</text><text x="39" y="26" class="head" text-anchor="start">Background</text><text x="39" y="46" class="sub" text-anchor="start">背景聲級</text>
+<rect x="70" y="149.4" width="56" height="29.599999999999994" class="pale"/><path d="M25 123.5h147" class="dash"/><text x="33" y="118.5" class="small" text-anchor="middle">45</text><path d="M25 179h147" class="line"/><text x="98" y="142.4" class="value" text-anchor="middle">38</text><text x="98" y="216" class="value" text-anchor="middle">38 dB(A)</text><text x="98" y="239" class="small" text-anchor="middle">停止播放 · 5 分鐘</text>
+</g>
+</svg>

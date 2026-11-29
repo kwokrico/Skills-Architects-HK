@@ -1,0 +1,247 @@
+[
+  {
+    "id": "pi-09-site-formation-runoff",
+    "caseNumber": "PI.09",
+    "interviewObjective": "4",
+    "topic": "hk-site-supervision",
+    "basis": "practice",
+    "aliases": [
+      "PI.09 · Runoff during site formation",
+      "PI.09 · 地盤平整期間的污水排放"
+    ],
+    "title": {
+      "en": "Runoff during site formation",
+      "zh": "地盤平整期間的污水排放"
+    },
+    "objective": {
+      "en": "Trace silty runoff to its discharge point and explain what would justify restarting earthworks.",
+      "zh": "追查泥水的來源和排放位置，說明土方工程在甚麼條件下可以復工。"
+    },
+    "body": [],
+    "example": {
+      "en": "During a downpour, brown water runs from an earthworks site into a street gully. The foreman clears the gully and asks to restart excavation.",
+      "zh": "暴雨期間，泥水從正在平整的地盤流入街邊雨水渠口。管工清走渠口的淤泥後，要求恢復挖土。"
+    },
+    "recall": {
+      "en": "Why would you follow the water back into the site before agreeing that excavation can resume?",
+      "zh": "為甚麼你要沿水路回到地盤追查源頭，才考慮同意恢復挖土？"
+    },
+    "recallAnswer": {
+      "en": "I would ask the contractor to pause the affected excavation, contain the flow safely and show me its route from the exposed ground to the street gully. With the site engineer I would check for an overtopped silt tank, a bypass or a blocked channel. I would ask the contractor to divert clean rainwater, protect exposed soil and route dirty water through adequately sized treatment. I would check the licensed outlet, discharge limits and any reporting duties with the environmental officer. Before supporting a restart I would record the repairs, inspect the flow under load and check any required outlet sample results against the licence. I would arrange another inspection after the next downpour.",
+      "zh": "我會請承建商暫停受影響的挖土工序，安全截住泥水，並帶我由裸露泥面沿水路查至街邊雨水渠口。我會與地盤工程師查明沉澱池有否滿溢、泥水有否繞過沉澱池，以及排水溝有否堵塞，再要求承建商分流清潔雨水、覆蓋裸土，將泥水引往容量足夠的處理設施。我會與環境主任核對牌照指定的排放口、排放限值及事故通報要求。建議復工前，我會記錄修復情況，在設施實際疏水時巡查，並按牌照要求核對排放口的水樣結果。下一場大雨後亦會再巡查。"
+    },
+    "followUp": {
+      "en": "An outlet sample complies, but a fresh muddy stream enters the gully upstream of that outlet. What does the sample establish, and which operation would you keep on hold?",
+      "zh": "排放口水樣符合限值，但你發現另有泥水從排放口上游流入街渠。這個水樣可以證明甚麼？你會要求繼續暫停哪道工序？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed p. 45, item 4. EPD, ProPECC PN 2/24, Construction Site Drainage, paragraphs 2–6 and Appendix A2. Check the site discharge licence under the Water Pollution Control Ordinance (Cap. 358).",
+      "zh": "附錄 D「專業面試」，印本第 45 頁第 4 項。環保署《專業人士環保事務諮詢委員會專業守則》PN 2/24〈建築地盤的排水〉第 2–6 段及附錄 A2，並核對根據《水污染管制條例》（第 358 章）發出的地盤排放牌照。"
+    },
+    "purposeUrl": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/resources_pub/publications/files/pn24_2.pdf",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-10-construction-noise-near-occupants",
+    "caseNumber": "PI.10",
+    "interviewObjective": "4",
+    "topic": "hk-acoustic-design",
+    "basis": "practice",
+    "aliases": [
+      "PI.10 · Evening construction beside a clinic",
+      "PI.10 · 診所旁的晚間施工"
+    ],
+    "title": {
+      "en": "Evening construction beside a clinic",
+      "zh": "診所旁的晚間施工"
+    },
+    "objective": {
+      "en": "Decide whether a proposed evening operation can proceed, identify the permit authority and explain how to protect the clinic.",
+      "zh": "判斷建議的晚間工序能否進行，指出簽發許可證的機關，並說明如何減低噪音對診所的影響。"
+    },
+    "body": [],
+    "example": {
+      "en": "To recover a week of delay, a contractor proposes using a powered concrete breaker from 6 to 9 pm on an ordinary Tuesday. The clinic next door sees patients until 8 pm.",
+      "zh": "為追回一星期的延誤，承建商建議在一個並非公眾假期的星期二，下午六時至晚上九時使用機動破碎機鑿混凝土。鄰近診所應診至晚上八時。"
+    },
+    "recall": {
+      "en": "Why would you split the proposed shift at 7 pm, and what would you ask the contractor to change?",
+      "zh": "為甚麼你會把這段工時以晚上七時劃分？你會請承建商怎樣調整施工安排？"
+    },
+    "recallAnswer": {
+      "en": "I would identify the plant and confirm that breaking the slab is general construction work. From 7 pm to 7 am, powered mechanical equipment needs a valid construction noise permit from EPD. Restricted hours also cover Sundays and general holidays throughout the day. I would check the site, activity, plant and hours against the permit, and check designated-area restrictions. I would plan noisy work around consultations, try quieter cutting with a screen and agree a monitoring location at the clinic with the environmental officer. I would record readings, complaints and corrective action. Without a permit covering this operation I would keep the breaker off after 7 pm and reschedule it.",
+      "zh": "我會先核實所用機械，並確認鑿拆樓板屬一般建築工程。晚上七時至翌晨七時使用機動設備，須持有環保署發出的有效建築噪音許可證。星期日及公眾假期亦全日屬限制時段。我會按許可證逐項核對地點、工序、機械及工時，並查核指定範圍內的限制。我會盡量把嘈吵工序安排在診症時段以外，試用噪音較低的切割方法並加設隔音屏障，亦會與環境主任商定診所的監測位置，記錄讀數、投訴及改善措施。如許可證並未涵蓋這項工序，我會要求晚上七時停用破碎機，另作安排。"
+    },
+    "followUp": {
+      "en": "EPD issues a permit for one breaker. The contractor brings in a second one after the clinic closes. What must be checked before it is switched on?",
+      "zh": "環保署簽發的許可證只涵蓋一部破碎機。診所關門後，承建商運來第二部。開機前須核實甚麼？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed p. 45, item 4. Noise Control Ordinance (Cap. 400), section 6. EPD, Guidelines on the Applicability of the Noise Control Ordinance, construction work and designated areas. See also ProPECC PN 1/24 on construction noise mitigation.",
+      "zh": "附錄 D「專業面試」，印本第 45 頁第 4 項。《噪音管制條例》（第 400 章）第 6 條。環保署有關條例適用範圍的指引，參閱建築工程及指定範圍部分，另見專業守則 PN 1/24 的建築噪音緩解措施。"
+    },
+    "purposeUrl": "https://www.epd.gov.hk/epd/english/environmentinhk/noise/guide_ref/guidelines_cap400.html",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-11-late-completion-and-damages",
+    "caseNumber": "PI.11",
+    "interviewObjective": "5",
+    "topic": "hk-tender-contract-administration",
+    "basis": "practice",
+    "aliases": [
+      "PI.11 · Late completion and liquidated damages",
+      "PI.11 · 逾期竣工及算定損害賠償"
+    ],
+    "title": {
+      "en": "Late completion and liquidated damages",
+      "zh": "逾期竣工及算定損害賠償"
+    },
+    "objective": {
+      "en": "Determine when the architect can certify non-completion and who can claim liquidated damages.",
+      "zh": "判斷建築師何時可證明工程逾期未竣工，以及誰可按合約追討算定損害賠償。"
+    },
+    "body": [],
+    "example": {
+      "en": "A project uses the HKIA/HKIS/HKICM Standard Form of Building Contract, Private Edition 2025, Option 1 (With Quantities). The completion date has passed. An extension claim for a late instruction is outstanding. The employer wants five days’ damages taken from this payment.",
+      "zh": "項目採用香港建築師學會、香港測量師學會及香港營造師學會《標準建築合約》私人版 2025 年版選項一（附工程量清單）。竣工日期已過，承建商因指示遲發而提出的延期申請仍待處理。僱主要求在今期工程款中扣除五天的算定損害賠償。"
+    },
+    "recall": {
+      "en": "Why would you deal with the outstanding time claim before certifying that the contractor is late? Who can then seek damages?",
+      "zh": "為甚麼核證工程逾期前，要先處理尚待決定的延期申請？之後誰可追討賠償？"
+    },
+    "recallAnswer": {
+      "en": "I would check the signed amendments, the applicable completion date and whether the whole works or a section is due. I would assess the delay notices, date of the instruction, programme and site records under clause 25, then give my reasoned time decision. Clause 24.1 requires me to confirm that all extension claims have been addressed. If the contractor has missed the resulting date, I would certify that date and the failure to complete. The employer decides whether to give the clause 24.2 notice, after my certificate and before the final certificate. I would check the daily rate, period, recovery procedure and applicable payment provisions before advising on any deduction.",
+      "zh": "我會先核對已簽合約的修訂條款及適用竣工日期，並查清到期的是整項工程還是某一分段。我會按第 25 條審視延誤通知、指示發出日期、進度計劃及地盤紀錄，就延期作出有理據的決定。第 24.1 條要求我確認已處理所有延期申請。若承建商未能在核實後的日期前竣工，我會在證明書中列明應竣工日期及逾期事實。僱主可在我發出該證明書後、最終證明書發出前，決定是否按第 24.2 條發出通知。我會核對每日賠償額、計算期間、追討程序及適用的付款條款，才就扣款提供意見。"
+    },
+    "followUp": {
+      "en": "You later grant an extension covering three of the five days already deducted. What happens to the earlier certificate, and what must the employer do about the money?",
+      "zh": "其後你批出延期，已扣款的五天中有三天屬獲批時段。原有證明書如何處理？僱主須怎樣處理已扣的款項？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed p. 45, item 5. 2025 private building contract, Option 1, clauses 24.1–24.3, 25 and 40, Appendix and applicable security-of-payment conditions. Clause references follow the publisher’s pre-launch copy of 29 August 2025. Verify the executed form and amendments.",
+      "zh": "附錄 D「專業面試」，印本第 45 頁第 5 項。2025 年版私人建築合約選項一，第 24.1–24.3、25 及 40 條、附錄及適用的付款保障條款。條文編號按出版機構 2025 年 8 月 29 日預覽本，須以已簽合約及其修訂為準。"
+    },
+    "purposeUrl": "https://www.hkis.org.hk/ufiles/2025_08_29-_-Main-Contract-_Pre_launching_.pdf",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-12-insurance-after-site-damage",
+    "caseNumber": "PI.12",
+    "interviewObjective": "5",
+    "topic": "hk-tender-contract-administration",
+    "basis": "practice",
+    "aliases": [
+      "PI.12 · Insurance after storm damage",
+      "PI.12 · 風暴損毀後的工程保險"
+    ],
+    "title": {
+      "en": "Insurance after storm damage",
+      "zh": "風暴損毀後的工程保險"
+    },
+    "objective": {
+      "en": "Respond to damage on and off site, identify the relevant policies and preserve the evidence each insurer needs.",
+      "zh": "處理地盤內外的損毀，識別相關保險，並保留各保險人所需的證據。"
+    },
+    "body": [],
+    "example": {
+      "en": "A storm damages a partly built roof. A loose sheet also strikes a neighbouring shopfront. The project uses the 2025 HKIA/HKIS/HKICM private building contract, Option 1, with clause 22A selected. The shopkeeper asks the architect to promise payment today.",
+      "zh": "風暴損毀了部分在建屋頂，一塊鬆脫的板材亦擊中鄰舖的櫥窗。項目採用香港建築師學會、香港測量師學會及香港營造師學會《標準建築合約》私人版 2025 年版選項一（附工程量清單），並選用第 22A 條。店主要求建築師即日承諾賠償。"
+    },
+    "recall": {
+      "en": "Why might the roof and the shopfront lead to different claims, and what can you tell the shopkeeper today?",
+      "zh": "為甚麼屋頂和鄰舖櫥窗的損毀可能涉及不同的索償？今天你會怎樣答覆店主？"
+    },
+    "recallAnswer": {
+      "en": "I would ask the contractor to secure the area, protect the public and prevent further loss. Under the selected clause the contractor arranges works insurance. I would obtain the policies and endorsements and verify the named insureds, including the employer, contractor and relevant subcontractors. I would trace the roof loss under works cover and the shopkeeper’s claim under third-party liability cover, checking dates, limits, excesses and exclusions. I would record the contractor’s immediate report to me, alert the employer and confirm that the contractor notifies the insurers promptly as the policies require. With the shopkeeper’s consent I would photograph the damage, keep witness accounts and arrange an insurer’s inspection before permanent repairs. I would give the shopkeeper a claim contact and explain that liability and cover still need investigation.",
+      "zh": "我會請承建商封鎖危險範圍、保護公眾並防止損失擴大。按本項目選用的條款，工程保險由承建商安排。我會索取保單及批單，核對僱主、承建商及相關分判商等是否列為受保人。我會按工程保單處理屋頂損毀，按第三者責任保障跟進店主的申索，核對受保期、賠償限額、自負額及不保事項。我會記錄承建商即時向我作出的報告、知會僱主，並確認承建商已按保單要求盡快通知保險人。我會徵得店主同意後拍攝損毀情況，保存目擊者陳述，安排保險人在永久修復前勘察。我會向店主提供處理申索的聯絡人，並說明責任和承保範圍仍待查明。"
+    },
+    "followUp": {
+      "en": "The survey shows the damaged shopfront belongs to the employer and forms part of an existing building being altered. Which insurance selection, property description and endorsements would you revisit?",
+      "zh": "其後查勘發現，受損櫥窗屬僱主所有，是正進行改建的現有建築物的一部分。你會重新核對哪項保險選項、受保財產描述及批單？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed p. 45, item 5. 2025 private building contract, Option 1, clauses 21.2, 22.1, 22.4–22.5 and alternatives 22A–22C. References follow the publisher’s 29 August 2025 pre-launch copy. Read the executed Appendix, policy schedules and endorsements.",
+      "zh": "附錄 D「專業面試」，印本第 45 頁第 5 項。2025 年版私人建築合約選項一，第 21.2、22.1、22.4–22.5 條及替代條款 22A–22C。編號按出版機構 2025 年 8 月 29 日預覽本。須核對已簽合約附錄、保單承保表及批單。"
+    },
+    "purposeUrl": "https://www.hkis.org.hk/ufiles/2025_08_29-_-Main-Contract-_Pre_launching_.pdf",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-13-default-after-nomination",
+    "caseNumber": "PI.13",
+    "interviewObjective": "5",
+    "topic": "hk-tender-contract-administration",
+    "basis": "practice",
+    "aliases": [
+      "PI.13 · Default after a nominated subcontractor is appointed",
+      "PI.13 · 指定分判商獲委任後失責"
+    ],
+    "title": {
+      "en": "Default after a nominated subcontractor is appointed",
+      "zh": "指定分判商獲委任後失責"
+    },
+    "objective": {
+      "en": "Deal with faulty work and a missed milestone through the correct contract, then assess time and payment on their own evidence.",
+      "zh": "按合約關係處理欠妥工程和進度延誤，並分別根據工期及付款的證據作出評估。"
+    },
+    "body": [],
+    "example": {
+      "en": "Under the 2025 HKIA/HKIS/HKICM private building contract, Option 1, the nominated window installer misses a programme milestone. Two bays fail the agreed water test. The employer tells the architect to dismiss the installer and withhold the entire window package payment.",
+      "zh": "項目採用香港建築師學會、香港測量師學會及香港營造師學會《標準建築合約》私人版 2025 年版選項一（附工程量清單）。指定窗戶分判商未能達到進度計劃的階段目標，兩組窗亦未能通過議定的水密測試。僱主要求建築師撤換分判商，並扣起整項窗戶工程款。"
+    },
+    "recall": {
+      "en": "Why would you direct the main contractor to act, and how would you decide what to do about the windows, time and payment?",
+      "zh": "為甚麼你會要求總承建商跟進？你會如何分別處理窗戶缺陷、工期及付款？"
+    },
+    "recallAnswer": {
+      "en": "I would check the main contract, nomination and signed subcontract. The installer contracts with the main contractor. I would identify the failed bays, record the test against the specification and instruct the main contractor within my powers to correct and retest them. I would ask for a recovery programme and check whether the milestone is a binding subcontract completion date. I would examine access, preceding trades and notices before deciding any main-contract extension. Under clause 29.9 the main contractor assesses a subcontract extension and obtains my consent before granting it. With the quantity surveyor I would value work properly executed, identify disputed items and follow the applicable payment and notice provisions. Any proposed termination must follow the subcontract and the main contract’s consent procedure.",
+      "zh": "我會核對總合約、指定分判指示及已簽分判合約。窗戶分判商與總承建商訂約。我會標明兩組未通過測試的窗，按規格記錄結果，並在職權範圍內指示總承建商修妥和重驗。我會要求總承建商提交追回進度的計劃，核實該階段目標是否分判合約訂明的竣工日期。決定總合約的延期申請前，我會查核工作面何時交付、前一道工序的進度及相關通知。按第 29.9 條，分判合約的延期由總承建商評估，批出前須取得我的同意。我會與工料測量師就已妥善完成的工程估值，列明爭議項目，並依循適用的付款及通知條款。若要終止分判商的聘用，須按分判合約及總合約的同意程序處理。"
+    },
+    "followUp": {
+      "en": "The windows pass the retest. Records now show the main contractor handed over the openings ten days late. What changes in your assessment of each party’s time claim and the next valuation?",
+      "zh": "窗戶重驗合格，紀錄亦顯示總承建商遲了十天才把窗洞交給分判商施工。這會如何影響你對雙方工期申索及下期估值的判斷？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed p. 45, item 5. 2025 private building contract, Option 1, clauses 8, 25, 29.7–29.11, 29.13–29.14 and 32. References follow the publisher’s 29 August 2025 pre-launch copy. Check the signed main contract, nominated subcontract and applicable payment conditions.",
+      "zh": "附錄 D「專業面試」，印本第 45 頁第 5 項。2025 年版私人建築合約選項一，第 8、25、29.7–29.11、29.13–29.14 及 32 條。編號按出版機構 2025 年 8 月 29 日預覽本。須核對已簽總合約、指定分判合約及適用的付款條款。"
+    },
+    "purposeUrl": "https://www.hkis.org.hk/ufiles/2025_08_29-_-Main-Contract-_Pre_launching_.pdf",
+    "reviewed": "2026-11-30"
+  }
+]

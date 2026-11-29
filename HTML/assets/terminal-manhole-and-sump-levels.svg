@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>Terminal manhole and separate pumped sump</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="fine" d="M23 62h434"/>
+<path class="solid" d="M62 62h17v83l47 7h43v-90h16v110H62z"/>
+<rect class="part" x="91" y="56" width="63" height="8"/>
+<path class="fine" d="M95 59h55"/>
+<path class="line" d="M28 124l55 8 42 8 50 4 63 7m-210-17 54 8 42 8 51 4 63 7"/>
+<path class="flow" d="M92 131l61 7"/>
+<path class="fine" d="M84 94h13m-13 12h13"/>
+<path class="ghost" d="M248 49v147"/>
+<path class="solid" d="M276 62h13v125h100V62h14v139H276z"/>
+<rect class="part" x="307" y="56" width="60" height="8"/>
+<path class="water" d="M290 157q12-4 24 0t24 0t24 0t26 0v29h-98z"/>
+<rect class="part" x="317" y="159" width="26" height="20"/>
+<path class="line" d="M327 157v-7h8v7m6 9h26V86h15"/>
+<path class="ghost" d="M331 150V78"/>
+<path class="flow" d="M331 115V75"/>
+<path class="line" d="M263 122h25m-25 6h25"/>
+<path class="lead" d="M43 36L116 60"/><circle class="pin" cx="43" cy="36" r="12"/><text class="letter" x="43" y="41">A</text>
+<path class="lead" d="M178 195L142 147"/><circle class="pin" cx="178" cy="195" r="12"/><text class="letter" x="178" y="200">B</text>
+<path class="lead" d="M426 157L340 169"/><circle class="pin" cx="426" cy="157" r="12"/><text class="letter" x="426" y="162">C</text>
+</svg>

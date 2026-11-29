@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e1e7e6"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#b2c0bd"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#21649e"/></marker></defs>
+<style>.cut{fill:url(#cut);stroke:#2a4148;stroke-width:2}.part{fill:#c9ded9;stroke:#284b4b;stroke-width:2}.glass{fill:#d5eaf2;stroke:#367394;stroke-width:2}.line,.fine,.dash,.flow,.seal,.lead{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#2a4148;stroke-width:3}.fine{stroke:#667d82;stroke-width:1.5}.dash{stroke:#65808b;stroke-width:2;stroke-dasharray:5 4}.flow{stroke:#21649e;stroke-width:2.8;marker-end:url(#arrow)}.seal{stroke:#2671a5;stroke-width:3.5}.lead{stroke:#8a632a;stroke-width:1.5}.pin{fill:#fff5db;stroke:#795323;stroke-width:1.6}text{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f5f8f7"/>
+<path class="cut" d="M44 186h42v-20h42v-20h42v-20h42v-20h42V91h175v18H264L70 210H44z"/>
+<path class="part" d="M44 180h36v-20h42v-20h42v-20h42v-20h42V79h181v12H254v15h-42v20h-42v20h-42v20H86v20H44z"/>
+<path class="line" d="M79 122l172-84h156"/>
+<path class="fine" d="M97 118v50m67-84v42m93-87v47m90-48v65m43-65v43"/>
+<path class="part" d="M340 88h15v5h-15z"/>
+<path class="line" d="M342 93v10m10-10v10"/>
+<path class="dash" d="M88 163l161-81"/>
+
+<path class="lead" d="M265 155L249 82"/><circle class="pin" cx="265" cy="155" r="13"/><text x="265" y="160">A</text>
+<path class="lead" d="M192 35L253 38"/><circle class="pin" cx="192" cy="35" r="13"/><text x="192" y="40">B</text>
+<path class="lead" d="M398 151L345 96"/><circle class="pin" cx="398" cy="151" r="13"/><text x="398" y="156">C</text>
+</svg>

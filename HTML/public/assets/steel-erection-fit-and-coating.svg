@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" aria-labelledby="title desc">
+<title id="title">Shop weld, bolted field joint and surveyed offset</title>
+<desc id="desc">A shows a beam welded to its end plate. B shows bolts crossing the end plate and support. C compares the survey target with the tolerance band and a point outside it at +8 mm.</desc>
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e3e8e7"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#acbabd" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2568aa"/></marker></defs>
+<style>.cut,.part,.glass,.metal,.mortar,.white{stroke:#28454f;stroke-width:1.8;stroke-linejoin:round}.cut{fill:url(#cut)}.part{fill:#d6e7e2}.glass{fill:#d9edfa}.metal{fill:#8fa9b3}.mortar{fill:#eddbb9}.white{fill:#fbfcfb}.line,.fine,.dash,.wet,.flow,.seal,.dim{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#294853;stroke-width:2.8}.fine,.dim{stroke:#627985;stroke-width:1.5}.dash{stroke:#697e87;stroke-width:1.5;stroke-dasharray:5 4}.wet{stroke:#2472ab;stroke-width:4.5}.flow{stroke:#2568aa;stroke-width:2.7;marker-end:url(#arr)}.seal{stroke:#a75d2a;stroke-width:4}.lead{stroke:#755a2b;stroke-width:1.35;fill:none}.pin{fill:#fff4d9;stroke:#7d5e2a;stroke-width:1.5}.letter,.num{font-family:Arial,sans-serif;text-anchor:middle}.letter{font-size:15px;font-weight:bold;fill:#533b18}.num{font-size:13px;fill:#263f4b}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="metal" d="M28 70h126v8H41v52h113v7H28z"/>
+<rect class="metal" x="155" y="53" width="10" height="100"/>
+<path class="seal" d="M149 71l6-7m-6 74 6 7"/>
+<rect class="part" x="166" y="50" width="14" height="106"/>
+<path class="line" d="M180 52h33m-33 103h33"/>
+<path class="metal" d="M147 56h40v5h-40z M147 145h40v5h-40z"/>
+<rect class="metal" x="148" y="53" width="6" height="11"/>
+<rect class="metal" x="180" y="53" width="6" height="11"/>
+<rect class="metal" x="148" y="142" width="6" height="11"/>
+<rect class="metal" x="180" y="142" width="6" height="11"/>
+<path class="dash" d="M240 35v155"/>
+<rect class="part" x="292" y="93" width="82" height="46"/>
+<path class="dash" d="M333 62v95"/>
+<path class="line" d="M268 139h155m-131-6v14m82-14v14"/>
+<path class="flow" d="M398 71v43"/>
+<text class="num" x="397" y="62">+8</text>
+<text class="num" x="291" y="166">−5</text>
+<text class="num" x="333" y="166">0</text>
+<text class="num" x="374" y="166">+5</text>
+<text class="num" x="333" y="193">mm</text>
+<path class="lead" d="M73 37 L153 69"/><circle class="pin" cx="73" cy="37" r="12"/><text class="letter" x="73" y="42">A</text>
+<path class="lead" d="M211 193 L181 147"/><circle class="pin" cx="211" cy="193" r="12"/><text class="letter" x="211" y="198">B</text>
+<path class="lead" d="M434 114 L398 115"/><circle class="pin" cx="434" cy="114" r="12"/><text class="letter" x="434" y="119">C</text>
+</svg>

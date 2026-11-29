@@ -1,0 +1,394 @@
+[
+  {
+    "id": "pi-01-unsafe-hillside-entrance",
+    "caseNumber": "PI.01",
+    "interviewObjective": "1",
+    "topic": "hk-construction-health-safety",
+    "basis": "practice",
+    "aliases": [
+      "PI.01 · Cracks above an occupied entrance",
+      "PI.01 · 有人出入的大廈入口上方出現裂縫"
+    ],
+    "title": {
+      "en": "Cracks above an occupied entrance",
+      "zh": "有人出入的大廈入口上方出現裂縫"
+    },
+    "objective": {
+      "en": "Protect occupants and identify who can assess a distressed slope before the entrance reopens.",
+      "zh": "斜坡有失穩跡象時保護住戶，並交代重開入口前須由誰評估。"
+    },
+    "body": [],
+    "example": {
+      "en": "After heavy rain, the caretaker reports fresh cracks and muddy seepage in a retaining wall above the main entrance. Residents are still walking below it. The owner phones you, the authorized person (AP).",
+      "zh": "大雨後，管理員發現正門上方的擋土牆出現新裂縫，並有泥水滲出。住戶仍從牆下通行，業主致電身為認可人士的你。"
+    },
+    "recall": {
+      "en": "Why divert residents immediately, and what would you need before advising the owner to reopen the entrance?",
+      "zh": "為何要即時引導住戶改道？你要有甚麼依據才會建議業主重開入口？"
+    },
+    "recallAnswer": {
+      "en": "The next person through the door is already exposed. I would alert the police immediately, tell management to keep people clear from a safe position and arrange an alternative exit away from the wall. I would notify the owner, record the time and observations, and arrange a geotechnical assessment, with structural advice if the building is affected. I would ask about drainage, continuing movement and any emergency directions or Buildings Department order. Before recommending access, I would need the engineer’s written assessment of the route, confirmation that the specified protective measures are in place, and clearance of any official restriction.",
+      "zh": "下一個步出大門的人已身處險境。我會立即報警，請管理處人員在安全位置勸阻住戶靠近，安排大家由遠離擋土牆的出口離開。我會通知業主，記下時間及所見，安排岩土工程師評估；若樓宇亦受影響，會一併徵詢結構工程師意見。我會查明排水狀況、坡體有否繼續移動，以及當局有否發出緊急指示或屋宇署命令。待工程師書面評估通道安全、指定防護措施已落實，並確認當局已解除任何相關限制，我才會建議重開。"
+    },
+    "followUp": {
+      "en": "The side exit also passes below the wall. How would that change your immediate instructions and whom would you alert?",
+      "zh": "側門出口同樣位於擋土牆下。你會怎樣更改即時安排，又會通知誰？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. CEDD geotechnical FAQ, questions 1–3. Buildings Ordinance, s. 27A, dangerous hillside orders.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。土木工程拓展署岩土工程常見問題第 1 至 3 題。《建築物條例》第 27A 條，危險山坡命令。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.cedd.gov.hk/eng/our-major-services/geotechnical/faq/index.html"
+  },
+  {
+    "id": "pi-02-contested-removal-order",
+    "caseNumber": "PI.02",
+    "interviewObjective": "1",
+    "topic": "hk-unauthorised-building-works",
+    "basis": "practice",
+    "aliases": [
+      "PI.02 · An owner disputes a removal order",
+      "PI.02 · 業主對清拆令的範圍有異議"
+    ],
+    "title": {
+      "en": "An owner disputes a removal order",
+      "zh": "業主對清拆令的範圍有異議"
+    },
+    "objective": {
+      "en": "Protect an owner’s appeal rights while maintaining precautions at the affected premises.",
+      "zh": "協助業主保留上訴權利，同時在涉事處所維持安全措施。"
+    },
+    "body": [],
+    "example": {
+      "en": "A shop owner receives a section 24 removal order. The marked plan appears to include an original canopy as well as a later extension. A loose panel hangs over the pavement. The owner wants to wait for a reply to yesterday’s complaint.",
+      "zh": "店主收到根據第 24 條發出的清拆令。附圖似乎把原有簷篷和其後加建的部分一併圈起，其中一塊面板鬆脫，懸在行人路上方。店主想等候昨日投訴的回覆。"
+    },
+    "recall": {
+      "en": "Why deal with the loose panel and the appeal timetable today, even though the extent of the order is disputed?",
+      "zh": "清拆範圍仍有爭議，為何今天便要處理鬆脫面板及上訴期限？"
+    },
+    "recallAnswer": {
+      "en": "I would warn people away, report the immediate overhead hazard and arrange safe temporary protection. I would copy the signed order, marked plan and envelope, check the addressee, date sent, works and compliance date, then compare approved records with a measured survey. I would ask Buildings Department to clarify the boundary and give the owner’s solicitor that evidence immediately. For a section 44 appeal the written notice must reach the Tribunal Secretary and a copy reach the Building Authority within 21 days after notification was sent. A complaint does not lodge an appeal. I would explain the option to comply and ask the solicitor to confirm the effect of any appeal and emergency notice on enforcement.",
+      "zh": "我會勸途人遠離，立即通報高空墮物危險，安排臨時防護。我會保存已簽署的命令、附圖及信封，核對收件人、發出日期、指定工程和遵辦期限，再將批准圖則與現場量度結果對照。我會向屋宇署查明界線，並即時把證據交給業主的律師。按第 44 條上訴，書面上訴通知須在決定通知發出後 21 天內送達上訴審裁小組秘書，副本亦須在同一期限內送達建築事務監督。投訴並不構成上訴。我會說明遵令的選項，請律師確認上訴及任何緊急情況通知會如何影響執行命令。"
+    },
+    "followUp": {
+      "en": "The envelope shows that notification was sent three weeks ago, although the owner opened it yesterday. What would you verify with the solicitor immediately?",
+      "zh": "業主昨天才拆信，但信封顯示決定通知在三星期前已寄出。你會立即與律師核實甚麼？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. Buildings Ordinance, ss. 24, 44 and 47. Appeal Tribunal (Buildings), General Information, Notice of Appeal.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。《建築物條例》第 24、44 及 47 條。上訴審裁團（建築物）一般資料，上訴通知。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.atb.gov.hk/en/general_info/index.html"
+  },
+  {
+    "id": "pi-03-supervision-record-omission",
+    "caseNumber": "PI.03",
+    "interviewObjective": "1",
+    "topic": "hk-site-supervision",
+    "basis": "practice",
+    "aliases": [
+      "PI.03 · An incomplete supervision report",
+      "PI.03 · 監督報告漏記跟進事項"
+    ],
+    "title": {
+      "en": "An incomplete supervision report",
+      "zh": "監督報告漏記跟進事項"
+    },
+    "objective": {
+      "en": "Correct a record already relied upon and explain the separate questions for civil liability, prosecution and discipline.",
+      "zh": "更正他人已採信的紀錄，說明民事責任、刑事檢控及紀律處分各須查明甚麼。"
+    },
+    "body": [],
+    "example": {
+      "en": "As AP you signed a report describing the landing inspection as complete. Your site notes show that one bearing connection still required inspection. The client relied on your report and the contractor has closed the lining.",
+      "zh": "你以認可人士身分簽署報告，指樓梯平台檢查已完成。但你的工地筆記列明，其中一個支承接點仍待檢查。客戶採信了報告，承建商亦已封板。"
+    },
+    "recall": {
+      "en": "Why issue a dated correction immediately, and how would you explain the possible consequences to the client?",
+      "zh": "為何要立即發出註明日期的更正？你會怎樣向客戶解釋可能的後果？"
+    },
+    "recallAnswer": {
+      "en": "I signed the report, so I would tell the client exactly which connection remains unverified and alert everyone who relied on it. I would keep the original, issue a dated correction and ask the structural engineer to assess immediate safeguards and how to inspect the concealed connection. I would document the result, report any statutory contravention to the Building Authority as required, and notify my practice and insurer in line with the policy. A civil claim turns on the duty, breach and resulting loss. Prosecution requires proof of a particular offence. A disciplinary board can separately inquire into professional negligence or misconduct. I can supply evidence and correct my work. Liability or sanction is for the relevant court or board.",
+      "zh": "報告是我簽的。我會向客戶指出哪個接點尚未核實，並即時通知所有曾依賴報告的人。我會保存原件，另發註明日期的更正，請結構工程師評估即時防護措施及如何檢查已封閉的接點。我會記錄檢查結果，按規定向建築事務監督報告任何違規情況，並通知事務所，按保單條款知會保險人。民事申索須查明責任、違反責任的行為及因此造成的損失；刑事檢控須證明個別罪行的構成要素；紀律委員會亦可就專業疏忽或失當另行研訊。我須如實交代和糾正工作，法律責任及處分則由有關法院或委員會裁定。"
+    },
+    "followUp": {
+      "en": "A colleague now finds the same unchecked wording in a certificate sent to Buildings Department. How does that change whom you contact and which records you review?",
+      "zh": "同事發現已交屋宇署的證明書也載有同一句未經核實的陳述。你會追加通知誰，又會覆核哪些紀錄？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. Buildings Ordinance, ss. 4, 7 and 40. Buildings Department, Authorized person disciplined for professional negligence, 3 January 2025.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。《建築物條例》第 4、7 及 40 條。屋宇署，認可人士因專業疏忽被處分，2025 年 1 月 3 日。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.bd.gov.hk/en/whats-new/press-releases/2025/0103-authorized-person-disciplined-for-professional-negligence.html"
+  },
+  {
+    "id": "pi-04-coordinated-plan-submission",
+    "caseNumber": "PI.04",
+    "interviewObjective": "2",
+    "topic": "hk-building-codes",
+    "basis": "practice",
+    "aliases": [
+      "PI.04 · Three drawings for one escape lobby",
+      "PI.04 · 同一逃生大堂的三份圖則"
+    ],
+    "title": {
+      "en": "Three drawings for one escape lobby",
+      "zh": "同一逃生大堂的三份圖則"
+    },
+    "objective": {
+      "en": "Decide who must resolve a clash affecting an escape route before releasing the plans.",
+      "zh": "入則前釐清各方如何處理影響逃生途徑的圖則矛盾，以及誰有權簽發圖則。"
+    },
+    "body": [],
+    "example": {
+      "en": "General building plans show a clear exit lobby. The structural plan puts a column beside its door, and the fire services plan shows a hose reel cabinet in the same space. The client wants the package submitted this afternoon.",
+      "zh": "一般建築圖則顯示出口大堂通道暢通，結構圖卻在門旁設柱，消防裝置圖又在同一位置設消防喉轆櫃。客戶要求今天下午入則。"
+    },
+    "recall": {
+      "en": "Why hold the submission, and whose confirmation would allow the coordinated plans to go out?",
+      "zh": "為何要暫緩入則？要取得哪些人的確認才可提交協調後的圖則？"
+    },
+    "recallAnswer": {
+      "en": "A reviewer cannot establish the clear exit width from three different layouts. I would overlay the dimensioned plans and check the door swing against the column and cabinet. The AP checks escape provision against Building (Planning) Regulation 41 and the applicable Fire Safety Code. The registered structural engineer verifies any column change. The fire services designer checks cabinet coverage and access against the applicable FSD requirements. I would take the agreed detail back to all three plans, check revision numbers and signatures using ADM-2, then have the appointed AP release the general building submission with the responsible signatories for the relevant plans. Only the Building Authority can approve the building plans.",
+      "zh": "三份布局不同的圖則無法證明出口淨闊度。我會疊合標有尺寸的圖則，核對門扇開啟後會否受柱或喉轆櫃阻礙。認可人士按《建築物（規劃）規例》第 41 條和適用的《建築物消防安全守則》核對逃生設計；註冊結構工程師核實柱位改動；消防裝置設計人員按消防處規定核對喉轆覆蓋範圍及取用空間。我會把議定的細部反映在三套圖則，按作業備考 ADM-2 核對版本和簽署，由獲委任的認可人士提交一般建築圖則，各相關圖則由相應負責人士簽署。批准建築圖則的權力屬建築事務監督。"
+    },
+    "followUp": {
+      "en": "The column can only move if the transfer structure is redesigned. What other layout would you test, and how would you verify exit width and hose reel coverage together?",
+      "zh": "除非重新設計轉換結構，否則柱位不能移動。你會研究甚麼其他布局？如何同時核實出口淨闊度和喉轆覆蓋範圍？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. Building (Planning) Regulation 41. BD Fire Safety Code, Part B. BD practice notes ADM-19, para. 2, and ADM-2, paras. 2–3 and Appendix B.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。《建築物（規劃）規例》第 41 條。屋宇署《建築物消防安全守則》B 部分；作業備考 ADM-19 第 2 段，以及 ADM-2 第 2 至 3 段及附錄 B。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/ADM/ADM002.pdf"
+  },
+  {
+    "id": "pi-05-escape-stair-plan-departure",
+    "caseNumber": "PI.05",
+    "interviewObjective": "2",
+    "topic": "hk-consent-scheduling",
+    "basis": "practice",
+    "aliases": [
+      "PI.05 · A stair built to the wrong revision",
+      "PI.05 · 逃生樓梯按錯誤版本施工"
+    ],
+    "title": {
+      "en": "A stair built to the wrong revision",
+      "zh": "逃生樓梯按錯誤版本施工"
+    },
+    "objective": {
+      "en": "Verify a departure on site, select the amendment route and specify the inspection before release.",
+      "zh": "核實現場與批准圖則的差異，判斷所需修訂程序，並交代復工前的檢查。"
+    },
+    "body": [],
+    "example": {
+      "en": "The crew has fixed formwork for a narrower escape stair landing using a revised shop drawing. Concrete is due in an hour. The general building plan on the site wall shows the wider landing.",
+      "zh": "工人按已修訂的施工詳圖安裝逃生樓梯平台模板，比地盤張貼的一般建築圖則所示狹窄。一小時後便要澆築混凝土。"
+    },
+    "recall": {
+      "en": "Why hold this pour, and what would you check before allowing the revised detail to proceed?",
+      "zh": "為何要暫緩這次澆築？容許按新細部施工前，你要核實甚麼？"
+    },
+    "recallAnswer": {
+      "en": "I would ask the registered contractor to hold the affected pour, keep the formwork safe and record its measured dimensions. The AP and structural engineer should compare them with the latest approved building and structural plans, approval letters and scope of consent. I would check the required escape width and structural implications. A material reduction affecting escape falls outside the deferred minor-amendment procedure. I would arrange reinstatement to the approved detail or seek the necessary amendment approval and consent before proceeding with a compliant redesign. The AP would address any reportable contravention. I would require the responsible team to inspect the corrected formwork, record dimensions and release that pour against the correct revision.",
+      "zh": "我會請註冊承建商暫緩澆築該段，確保模板穩固，並記錄實測尺寸。認可人士及結構工程師應對照最新批准的建築圖則、結構圖則、批准信和開工同意範圍。我會核對規定的逃生闊度及對結構的影響。若收窄平台對逃生有實質影響，便不符合延後提交輕微修訂的條件。我會安排按批准細部還原，或待合規的新設計取得所需的修訂批准及開工同意後才施工。認可人士須就須呈報的違規情況作出通報。我會要求負責人員按正確版本檢查已修正的模板，記錄尺寸後才放行澆築。"
+    },
+    "followUp": {
+      "en": "The contractor produces a Building Authority modification permitting deferred submission of certain minor amendments. How would you test whether this change qualifies and what records would be due?",
+      "zh": "承建商出示建築事務監督批准的規例變通，准許延後提交某些輕微修訂。你會怎樣判斷這項改動是否符合條件？須備存及提交甚麼紀錄？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. Building (Administration) Regulation 33(1). BD practice note ADM-19, paras. 28–31 and Appendix G, amendments excluded from deferred submission.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。《建築物（管理）規例》第 33(1) 條。屋宇署作業備考 ADM-19 第 28 至 31 段及附錄 G，列出不適用於延後提交的修訂。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/ADM/ADM019.pdf"
+  },
+  {
+    "id": "pi-06-aviation-heights-and-phasing",
+    "caseNumber": "PI.06",
+    "interviewObjective": "3",
+    "topic": "hk-spatial-planning",
+    "basis": "practice",
+    "aliases": [
+      "PI.06 · Airport height limits at two development scales",
+      "PI.06 · 兩種發展規模下的機場高度限制"
+    ],
+    "title": {
+      "en": "Airport height limits at two development scales",
+      "zh": "兩種發展規模下的機場高度限制"
+    },
+    "objective": {
+      "en": "Relate surveyed levels and airport restrictions to planning and infrastructure capacity for each phase.",
+      "zh": "按測量標高及機場高度限制檢視方案，並核實每期發展的規劃要求和基建容量。"
+    },
+    "body": [],
+    "example": {
+      "en": "Near the airport, a client is comparing a small infill housing block with a three-phase estate across several lots. The agent has applied the same storey count to every plot and included a future sewer upgrade in the estimate.",
+      "zh": "客戶正比較兩個鄰近機場的方案，一是在現有樓宇間的用地興建一幢住宅，另一是在數個地段分三期發展屋苑。代理假設各地段可建相同層數，並已將未來污水管升級計入估算。"
+    },
+    "recall": {
+      "en": "Why could the two options yield different floor areas even where the zoning looks alike?",
+      "zh": "兩個方案的土地用途地帶看來相近，為何可建樓面面積仍可能不同？"
+    },
+    "recallAnswer": {
+      "en": "I would plot each lot on the current Airport Height Restriction Plans and compare its surveyed levels, roof plant and construction cranes on a common datum. I would check the zoning plan and Notes, lease and building controls independently. For the infill site I would test the actual envelope and local access and servicing. For the estate I would apply the relevant Hong Kong Planning Standards and Guidelines to population, facilities and transport by phase, and ask the drainage authority about available capacity and the upgrade date. I would seek written clarification from Civil Aviation on obstructions and from planning and infrastructure officers on unresolved assumptions. My yield range would show which floors depend on a clearance or a future connection.",
+      "zh": "我會在現行機場高度限制圖上標示每個地段，以同一高程基準比較地面實測標高、天台機電設備和施工起重機的最高點。我會分別核對分區計劃大綱圖及《註釋》、地契和建築物管制。就單幢住宅，我會測試實際可建範圍、出入口及接駁設施。就分期屋苑，我會按《香港規劃標準與準則》評估每期人口、社區設施和交通需求，向渠務部門核實現有容量及升級時間。我會就障礙物向民航處徵詢書面意見，並請規劃及基建部門確認未決事項。向客戶提供樓面面積範圍時，我會指出哪些樓面取決於部門確認或日後接駁。"
+    },
+    "followUp": {
+      "en": "The permanent roofs fit below the aviation limit, but the tallest crane exceeds it and the sewer upgrade slips to phase three. How would you revise the programme and advice on phase one?",
+      "zh": "永久屋頂均低於航空高度上限，但最高的起重機超出限制，污水管升級亦延至第三期。你會如何修訂工期及首期發展建議？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. Civil Aviation Department, Control of Obstructions, Airport Height Restriction Plans and exemptions. Planning Department, HKPSG, chapters 1, 3, 7 and 8.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。民航處的障礙物管制資料，機場高度限制圖及豁免。規劃署《香港規劃標準與準則》第 1、3、7 及 8 章。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.cad.gov.hk/english/obstructions.html"
+  },
+  {
+    "id": "pi-07-school-conversion-and-registration",
+    "caseNumber": "PI.07",
+    "interviewObjective": "3",
+    "topic": "hk-alterations-additions",
+    "basis": "practice",
+    "aliases": [
+      "PI.07 · Turning a floor of offices into a school",
+      "PI.07 · 把一層寫字樓改作學校"
+    ],
+    "title": {
+      "en": "Turning a floor of offices into a school",
+      "zh": "把一層寫字樓改作學校"
+    },
+    "objective": {
+      "en": "Trace the clearances for school registration and determine when pupils may use converted premises.",
+      "zh": "追查學校註冊所需的部門審批，判斷學生何時可以使用改裝後的校舍。"
+    },
+    "body": [],
+    "example": {
+      "en": "A proposed private day school would occupy a floor of a commercial building. The operator has a planner’s email confirming that school use is permitted and wants to announce the first teaching day. The existing plans show offices.",
+      "zh": "一所擬辦私立日校打算租用一幢商業大廈的其中一層。規劃顧問電郵確認該處在規劃上可作學校用途，辦學人遂想公布開課日期。現有圖則所示用途為寫字樓。"
+    },
+    "recall": {
+      "en": "Why would you defer the opening date, and which documents would change your advice?",
+      "zh": "為何你會建議暫緩公布開課日期？取得哪些文件後你才會更改建議？"
+    },
+    "recallAnswer": {
+      "en": "I would establish the proposed ages, pupil numbers and layout, then use the Education Bureau’s route for a new school in non-purpose-built premises. I would verify the planning position for that use, check the lease and obtain the District Lands Office’s position and any necessary waiver or modification. With the AP I would check approved plans, occupation permit, floor loading, shared exits and the building works and change-of-use procedures that apply. I would coordinate identical plans for Buildings Department and Fire Services Department, close out their requirements and obtain their safety documents. Before advising that classes can begin, I would check that EDB has issued registration or provisional registration for those premises and that the layout, capacity and opening conditions match.",
+      "zh": "我會先確定學生年齡、人數及布局，按教育局為非專為校舍而設計及建造的處所訂立的註冊程序辦理。我會核實該用途的規劃狀況，查閱地契，向分區地政處確認是否合規，並辦妥所需豁免或契約修訂。我會與認可人士核對批准圖則、佔用許可證、樓面荷載及共用出口，確定適用的工程及更改用途程序。向屋宇署及消防處提交的平面圖須一致，並須落實兩署要求、取得相應安全文件。我會確認教育局已就該校址發出註冊或臨時註冊證明書，並核對布局、容額及開辦條件，才會建議開課。"
+    },
+    "followUp": {
+      "en": "The landlord offers another floor with a shared staircase, doubling the proposed intake. Which clearances and capacity calculations would you reopen?",
+      "zh": "業主提出多租一層，與原有樓層共用樓梯，擬收生人數因而倍增。你會重新核對哪些部門審批和容量計算？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. Education Ordinance, s. 10. EDB, Guidelines for Registration of a New School (non-purpose-built premises), chapter 2 and appendices 1–4 and 6.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。《教育條例》第 10 條。教育局《新校註冊指引》（非專為校舍而設計及建造的處所），第 2 章及附錄 1 至 4 和 6。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.edb.gov.hk/en/sch-admin/sch-registration/about-sch-registration/info-application-sch-registration.html"
+  },
+  {
+    "id": "pi-08-title-and-land-exchange",
+    "caseNumber": "PI.08",
+    "interviewObjective": "3",
+    "topic": "hk-lease-compliance",
+    "basis": "practice",
+    "aliases": [
+      "PI.08 · Redevelopment depends on an adjoining strip",
+      "PI.08 · 重建方案需要毗鄰的一幅土地"
+    ],
+    "title": {
+      "en": "Redevelopment depends on an adjoining strip",
+      "zh": "重建方案需要毗鄰的一幅土地"
+    },
+    "objective": {
+      "en": "Establish title and boundaries, then explain the land transaction needed for a permanent redevelopment proposal.",
+      "zh": "查明業權及地界，再解釋永久重建方案涉及的土地交易程序。"
+    },
+    "body": [],
+    "example": {
+      "en": "A purchaser wants to redevelop an old warehouse for housing. The architect’s sketch places the only vehicle entrance on a narrow strip outside the purchased lot. The vendor says the warehouse has used the strip for decades.",
+      "zh": "買家打算把舊貨倉重建為住宅。建築師的草圖把唯一車輛出入口設於已購入地段以外的一幅狹長土地。賣家稱貨倉已使用該地數十年。"
+    },
+    "recall": {
+      "en": "Why exclude the strip from a firm development appraisal until title, access rights and lease terms are established?",
+      "zh": "為何要先釐清業權、通行權和契約條款，才可把該幅土地納入確定的發展評估？"
+    },
+    "recallAnswer": {
+      "en": "I would obtain the registers for both pieces of land, the grant, lease plans, later modifications and the deeds creating any access rights or restrictions. I would have the solicitor trace title and the scope of those rights, and the surveyor reconcile the boundaries on site. Long use alone does not establish a right to build on the strip. For housing within the existing boundary, I would check zoning and ask Lands Department about a permanent lease modification if the user clause restricts housing. If a new boundary is essential, I would establish who owns the strip and explore acquisition, lot extension or surrender and regrant as applicable. I would show a fallback layout and make any additional yield conditional on secured rights, agreed terms, premium and planning and building controls.",
+      "zh": "我會查閱兩幅土地的土地登記冊、批地文件、地契附圖、其後的修契文件，以及訂明通行權或限制的契據，請律師追查業權和權利範圍，由測量師在現場核實地界。長年使用該處並不足以證明有權在該處興建設施。若在原地界內興建住宅，我會核對規劃用途；如地契用途條款限制住宅發展，便向地政總署查詢永久修契。如必須改動地界，則先查明該幅土地誰屬，再按情況研究收購、增批土地或交回重批。我會交代後備布局，並列明額外可建樓面取決於能否取得所需權利、議定條款及補地價，以及能否符合規劃和建築物管制。"
+    },
+    "followUp": {
+      "en": "The solicitor finds a registered right of passage over the strip but no right to build a ramp there. How would you revise the access design and the client’s cost assumptions?",
+      "zh": "律師查得已登記的通行權，但契據沒有授予在該處建斜路的權利。你會怎樣調整出入口設計及客戶的成本預算？"
+    },
+    "sourceLocator": {
+      "en": "Handbook, Appendix D, Professional Interview, printed pp. 45–46. Lands Department, Lease Modification, Land Exchange and Lot Extension. Land Registry, Search of Land Records, land registers and copies of land documents.",
+      "zh": "《專業評核手冊》附錄 D，專業面試，印本第 45–46 頁。地政總署，契約修訂、換地及增批土地。土地註冊處，查閱土地紀錄、土地登記冊及土地文件副本。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.landsd.gov.hk/en/land-disposal-transaction/land-transaction/lease-modification-land-exchange.html"
+  }
+]

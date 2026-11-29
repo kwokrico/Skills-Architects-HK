@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e1e7e6"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#b2c0bd"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#21649e"/></marker></defs>
+<style>.cut{fill:url(#cut);stroke:#2a4148;stroke-width:2}.part{fill:#c9ded9;stroke:#284b4b;stroke-width:2}.glass{fill:#d5eaf2;stroke:#367394;stroke-width:2}.line,.fine,.dash,.flow,.seal,.lead{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#2a4148;stroke-width:3}.fine{stroke:#667d82;stroke-width:1.5}.dash{stroke:#65808b;stroke-width:2;stroke-dasharray:5 4}.flow{stroke:#21649e;stroke-width:2.8;marker-end:url(#arrow)}.seal{stroke:#2671a5;stroke-width:3.5}.lead{stroke:#8a632a;stroke-width:1.5}.pin{fill:#fff5db;stroke:#795323;stroke-width:1.6}text{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f5f8f7"/>
+<path class="cut" d="M42 157h92v14h116v-12h183v37H42z"/>
+<path class="part" d="M48 145h83v12H48z"/>
+<path class="fine" d="M52 146l8 9m3-9 8 9m3-9 8 9m3-9 8 9m3-9 8 9m3-9 8 9"/>
+<path class="cut" d="M133 145h116v25H133z"/>
+<path class="fine" d="M134 153h114m-62-8v8"/>
+<path class="part" d="M251 145h180v12H251z"/>
+<path class="fine" d="M252 145q4-6 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0"/>
+<path class="line" d="M246 144h10m-6 0v20"/>
+<path class="part" d="M62 47h7v91h-7z"/>
+<path class="part" d="M337 61h77v64h-77z M349 125h60v19h-60z"/>
+<path class="fine" d="M376 64v58m-9-32v7m16-7v7"/>
+
+<path class="lead" d="M101 85L99 148"/><circle class="pin" cx="101" cy="85" r="13"/><text x="101" y="90">A</text>
+<path class="lead" d="M217 204L250 150"/><circle class="pin" cx="217" cy="204" r="13"/><text x="217" y="209">B</text>
+<path class="lead" d="M434 84L353 131"/><circle class="pin" cx="434" cy="84" r="13"/><text x="434" y="89">C</text>
+</svg>

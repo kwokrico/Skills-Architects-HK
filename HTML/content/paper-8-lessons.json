@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "case-study-project-and-synopsis",
+    "topic": "hk-professional-assessment",
+    "basis": "practice",
+    "aliases": [
+      "8.01 · Which project can support a case study?",
+      "8.01 · 哪個項目適合撰寫個案研習？"
+    ],
+    "title": {
+      "en": "Which project can support a case study?",
+      "zh": "哪個項目適合撰寫個案研習？"
+    },
+    "objective": {
+      "en": "Choose a qualifying Hong Kong project and frame a synopsis around a question its records can answer.",
+      "zh": "選出符合資格的香港項目，按可查閱的紀錄擬定研究問題和摘要。"
+    },
+    "body": [
+      {
+        "en": "Three fictional practices offer access. A, Willow Lane Learning House in Sham Shui Po, reached practical completion on 15 April 2025. Its project architect signed the permission form on 12 October 2026 and offers access to drawings, accounts, test sheets and the operator. The exercise register shows no concurrent candidate and no earlier study of its acoustic lobby.",
+        "zh": "三家虛構事務所提供資料。A 是深水埗柳里學習館，於 2025 年 4 月 15 日實質竣工。項目建築師已於 2026 年 10 月 12 日簽署許可表格，並可安排查閱圖則、帳目和測試紀錄，以及訪問營運方。題設名冊顯示現時沒有其他考生研究此項目，過往也沒有人研究該館的隔聲前室。"
+      },
+      {
+        "en": "B, a Mong Kok clinic, has a completed shell but unfinished treatment floors and no separate phase package. Its architect has signed, accounts are accessible, and the exercise register shows its clinic-circulation topic is available. C, an occupied independent phase of a large Fanling estate, has separate accounts and signed permission. Another candidate is already studying that very phase, and last year’s list contains C’s proposed lift-zoning topic.",
+        "zh": "B 是旺角一所診所，外殼已完成，診症樓層仍在施工，而且並非獨立分期。其項目建築師已簽署許可表格，可查閱帳目，題設名冊亦顯示可選用診所流線專題。C 是粉嶺大型屋苑一個已入伙的獨立分期，有獨立帳目及已簽署的許可表格。另有考生正研究同一分期，而其擬議的升降機分區專題亦已列入上年度名冊。"
+      }
+    ],
+    "example": {
+      "en": "For A, ask whether a two-door lobby let the hall and reading room operate together. Compare the brief, door schedule, controlled sound tests and booking diary. The architect’s contribution can then be weighed against the operator’s door-management practice.",
+      "zh": "就 A 可問：「雙門前室能否讓禮堂與閱覽室同時使用？」把綱要、門表、受控聲音測試及場地預約日誌互相比對，分辨建築師的設計與營運方管理門扇各自的作用。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Screen all three offers for completion, access, signed permission, concurrent use and topic history. For a real case, consult the HKIA past-project list and check current allocations; discuss the choice with your adviser where applicable.",
+        "zh": "按完工狀況、資料閱覽權、書面許可、同期研究及歷屆專題審視三個選項。實際選題時應查閱學會的歷屆紀錄，核實當屆選題，如適用亦應與導師討論。"
+      },
+      "deliverable": {
+        "en": "Produce a selection table and a typed synopsis for A, up to one A4 page and 500 words. Identify the decision, special topic, records, and intended appraisal. List the signed architect’s permission form and a block plan or completed-building photograph for online panel submission.",
+        "zh": "製作選項對照表，並為 A 編寫不超過一頁 A4 紙及 500 字的打字摘要。交代決策、專題、資料及評析重點，列出網上送交評審小組的建築師簽署許可表格，以及總平面圖或建成後的照片。"
+      },
+      "review": {
+        "en": "Check whether each exclusion cites a specific record. An architect’s written permission is needed even for work from your own office. A candidate resubmitting their own study may reuse their previous special topic.",
+        "zh": "逐一指出淘汰項目的紀錄依據。本身事務所的項目亦須事先取得項目建築師書面許可。重交自己個案研習的考生可沿用本人以往的專題。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Three candidate files at the date of selection",
+        "zh": "選題時的三份候選項目檔案"
+      },
+      "alt": {
+        "en": "A has completed works and a signed form; B has unfinished floors; C has an occupied stand-alone phase already assigned to another candidate.",
+        "zh": "A 已竣工並備有已簽署表格；B 部分樓層尚未完成；C 已入伙並屬獨立分期，但同期已有考生研究。"
+      },
+      "notes": [
+        {
+          "en": "A · Cross-reference the April completion record and October permission before outlining the investigation.",
+          "zh": "A · 擬定研究範圍前，核對 4 月的竣工紀錄及 10 月的書面許可。"
+        },
+        {
+          "en": "B · A completed shell leaves the proposed study building incomplete.",
+          "zh": "B · 外殼雖已落成，擬研究的整座建築仍未完工。"
+        },
+        {
+          "en": "C · The phase boundary is clear, but the current allocation is for the same package.",
+          "zh": "C · 分期界線清楚，但現有考生研究的正是同一範圍。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why does access to accounts matter when the special topic is acoustics?",
+      "zh": "專題研究聲學，為何仍要查閱帳目？"
+    },
+    "recallAnswer": {
+      "en": "I can test whether the architect’s proposed detail survived tender and whether the benefit justified the agreed cost. The full case study also asks how the project was procured and its cost controlled.",
+      "zh": "我可以核對建築師的細部設計有否在招標後落實，並衡量成效是否值得所付造價。整份研習亦須交代項目的採購及成本控制。"
+    },
+    "followUp": {
+      "en": "If C offered a different independent phase, what would you verify again before proposing it?",
+      "zh": "若 C 改為提供另一獨立分期，提交建議前你會重新核實甚麼？"
+    },
+    "scenario": {
+      "en": "Which question gives the panel an investigable special topic for A?",
+      "zh": "哪條問題能讓評審小組了解 A 的專題可以怎樣研究？"
+    },
+    "choices": [
+      {
+        "en": "What happened at every meeting?",
+        "zh": "每次會議談過甚麼？"
+      },
+      {
+        "en": "Did the acoustic lobby support simultaneous use under actual operating conditions?",
+        "zh": "隔聲前室在實際營運時是否有助兩個場地同時使用？"
+      },
+      {
+        "en": "Is good community architecture important?",
+        "zh": "優質社區建築是否重要？"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "Minutes establish a sequence but this asks for a chronology without a decision to evaluate.",
+        "zh": "會議紀錄可釐清先後，但這條問題只要求大事記，沒有要評估的決定。"
+      },
+      {
+        "en": "The detail, sound tests and bookings connect a design choice with a testable outcome.",
+        "zh": "節點、聲音測試與預約紀錄可把設計決定與能檢驗的結果連繫起來。"
+      },
+      {
+        "en": "The question sets no project boundary or observable outcome.",
+        "zh": "問題沒有界定項目範圍，也沒有可觀察的結果。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "In the diagram, what prevents C from proceeding on the terms offered?",
+        "zh": "按圖示，C 按現有條件為何不能選用？"
+      },
+      "choices": [
+        {
+          "en": "The architect works in another office.",
+          "zh": "項目建築師來自另一家事務所。"
+        },
+        {
+          "en": "An occupied stand-alone phase cannot qualify.",
+          "zh": "已入伙的獨立分期不合資格。"
+        },
+        {
+          "en": "Another candidate has the same phase and the proposed topic duplicates an earlier study.",
+          "zh": "同期考生已選同一分期，專題亦與歷屆研究重複。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "An external project can qualify with the architect’s written permission and access to records and accounts.",
+          "zh": "外間事務所的項目若有建築師書面許可並可查閱紀錄及帳目，仍可符合資格。"
+        },
+        {
+          "en": "A substantially completed phase of a large local project can qualify.",
+          "zh": "本地大型項目中已大致完成的分期可以符合資格。"
+        },
+        {
+          "en": "Changing the topic alone leaves the concurrent study of the same package unresolved.",
+          "zh": "單是改題，仍未解決同期研究同一分期的問題。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Syllabus 1–6 and notes 1–3, p. 43. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 43 頁，大綱第 1–6 項及附註第 1–3 項。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=44"
+  },
+  {
+    "id": "case-study-project-baseline",
+    "topic": "hk-plan-of-work",
+    "basis": "practice",
+    "aliases": [
+      "8.02 · What was Willow Lane commissioned to deliver?",
+      "8.02 · 柳里學習館獲委託興建時，原定要達到甚麼要求？"
+    ],
+    "title": {
+      "en": "What was Willow Lane commissioned to deliver?",
+      "zh": "柳里學習館獲委託興建時，原定要達到甚麼要求？"
+    },
+    "objective": {
+      "en": "Build a dated project profile that can later be tested against the completed building.",
+      "zh": "整理有日期及出處的項目資料，以便日後與建成結果比較。"
+    },
+    "body": [
+      {
+        "en": "In this fictional Sham Shui Po file, survey S01 (9 January 2023) records a 640 m² corner site with flats to the west and a quiet lane to the east. Signed brief B01 (17 January) sets 980 m² gross floor area over two storeys, a 120-seat hall and a 40-seat reading room usable during hall events. Retain a 3 m clear strip along the lane. The client caps main works at HK$42.0m, excluding fees, and targets practical completion on 31 March 2025.",
+        "zh": "在這份虛構的深水埗項目檔案中，2023 年 1 月 9 日的測量圖 S01 顯示轉角地盤面積 640 平方米，西鄰民居，東面為較寧靜的小巷。1 月 17 日簽署的綱要 B01 訂明兩層合共樓面總面積 980 平方米，設 120 座禮堂及 40 座閱覽室，兩者可同時使用，並沿小巷保留 3 米淨闊通道。主要工程預算上限為 4,200 萬港元，不包括顧問費，目標實質竣工日期為 2025 年 3 月 31 日。"
+      },
+      {
+        "en": "Concept set D02 (6 March 2023) places the hall beside the entrance and the reading room beyond a lobby. Section S02 shows a steel roof spanning 12 m over the hall, a reinforced-concrete frame and bored piles to rock beneath fill. Services sketch M02 shows separate air-handling zones, with plant over the entrance for maintenance access. Outturn sheet F01 later records HK$42.6m on the same basis and completion on 15 April 2025.",
+        "zh": "2023 年 3 月 6 日的概念圖 D02 把禮堂設於入口旁，穿過前室才到閱覽室。剖面圖 S02 顯示禮堂採用橫跨 12 米的鋼屋蓋，主體為鋼筋混凝土框架，鑽孔樁穿過填土層直達岩層。屋宇裝備草圖 M02 顯示兩區獨立送風，機房設於入口上方，方便維修。其後結算表 F01 按相同口徑記錄造價為 4,260 萬港元，實質竣工日期為 2025 年 4 月 15 日。"
+      }
+    ],
+    "example": {
+      "en": "Keep B01 in the original-budget column. In the adjacent outturn column place F01, giving a HK$0.6m increase and completion 15 calendar days after target. Those differences identify questions for investigation; the two documents alone do not allocate responsibility.",
+      "zh": "原預算一欄保留 B01，旁邊的實際結果欄填寫 F01，顯示超出 60 萬港元、實質竣工較目標遲 15 個曆日。差額及日數可作調查起點，單憑這兩份文件仍不能判定責任。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use S01, B01, D02, S02, M02 and F01 to reconstruct the architect’s starting brief and response. Identify which decisions the client fixed and which the team developed.",
+        "zh": "用 S01、B01、D02、S02、M02 及 F01 重整建築師接手時的要求及初步方案，指出哪些條件由業主訂定，哪些屬團隊設計決定。"
+      },
+      "deliverable": {
+        "en": "Submit a one-page profile with a small section and a source column. Cover site, activities, development parameters, programme, cost basis, architecture, structure, foundations and services. Add a separate dated outturn column.",
+        "zh": "製作一頁項目簡介，附小剖面及資料來源欄，涵蓋場地、活動、發展參數、工期、造價口徑、建築設計、結構、地基及屋宇裝備，另設一欄列出有日期的實際結果。"
+      },
+      "review": {
+        "en": "Can a reader trace each number and locate the rooms, roof, plant and pile end in section? Check the cost scope and use the same completion milestone in both columns.",
+        "zh": "讀者可否查到每個數字的出處，並在剖面找到房間、屋蓋、機房及樁端？檢查兩欄的造價範圍及竣工里程碑是否一致。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "From brief to section to completion record",
+        "zh": "由綱要、剖面至竣工紀錄"
+      },
+      "alt": {
+        "en": "A shows the floor-area and cost brief, B a 12 m roof and piles to rock, C the comparable outturn cost and completion date.",
+        "zh": "A 顯示樓面面積及造價要求，B 顯示 12 米跨距屋蓋及入岩樁，C 顯示可比較的最終造價及竣工日期。"
+      },
+      "notes": [
+        {
+          "en": "A · The client signed the budget before the design was developed.",
+          "zh": "A · 業主在深化設計前已簽認預算。"
+        },
+        {
+          "en": "B · A clear span preserves the hall floor for events.",
+          "zh": "B · 無柱跨度可讓活動使用整個禮堂地面。"
+        },
+        {
+          "en": "C · Match the main-works account to the original main-works cap.",
+          "zh": "C · 主要工程結算額須與原來同一範圍的預算上限比較。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why retain a superseded design drawing in the case study?",
+      "zh": "研習為何仍要保留已被取代的設計圖？"
+    },
+    "recallAnswer": {
+      "en": "The dated drawing shows what the architect proposed with the information then available. Comparing it with later records lets me explain a change and test its consequences.",
+      "zh": "有日期的圖則顯示建築師按當時所得資料提出的方案。對照其後紀錄，才可解釋改動原因及檢視後果。"
+    },
+    "followUp": {
+      "en": "Which drawing would you request if the installed plant blocks the roof maintenance route?",
+      "zh": "若已安裝的機組阻塞天台維修通道，你會查閱哪份圖則？"
+    },
+    "scenario": {
+      "en": "Which pair measures the programme variance requested in B01?",
+      "zh": "哪一組日期可用來量度 B01 所指的工期差異？"
+    },
+    "choices": [
+      {
+        "en": "Target and actual practical completion.",
+        "zh": "目標及實際的實質竣工日期。"
+      },
+      {
+        "en": "The brief signature and first public booking.",
+        "zh": "簽署綱要及首次公眾預約日期。"
+      },
+      {
+        "en": "Occupation permit and opening ceremony.",
+        "zh": "佔用許可證及開幕典禮日期。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "The milestone is the same, so the 15-day difference is meaningful.",
+        "zh": "兩者為同一里程碑，相差 15 日才有可比性。"
+      },
+      {
+        "en": "These describe different ends of the project and no agreed duration.",
+        "zh": "兩日分屬項目的不同階段，沒有對應的約定工期。"
+      },
+      {
+        "en": "Neither date provides the completion target in B01.",
+        "zh": "兩個日期均沒有交代 B01 的竣工目標。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Which reading of A and C is justified before examining the variation account?",
+        "zh": "查閱更改工程帳目前，從 A 和 C 可得出哪項結論？"
+      },
+      "choices": [
+        {
+          "en": "The steel roof caused the entire increase.",
+          "zh": "全部增幅皆由鋼屋蓋造成。"
+        },
+        {
+          "en": "Main works exceeded the original cap by HK$0.6m.",
+          "zh": "主要工程超出原上限 60 萬港元。"
+        },
+        {
+          "en": "The architect’s fee increased by HK$0.6m.",
+          "zh": "建築師顧問費增加 60 萬港元。"
+        }
+      ],
+      "correct": 1,
+      "feedback": [
+        {
+          "en": "B shows a roof type but provides no priced change.",
+          "zh": "B 顯示屋蓋形式，但沒有改動價格。"
+        },
+        {
+          "en": "HK$42.6m less HK$42.0m compares the same scope.",
+          "zh": "4,260 萬減 4,200 萬，所比較的工程範圍相同。"
+        },
+        {
+          "en": "Both sums exclude fees.",
+          "zh": "兩個款額均不包括顧問費。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Introduction §§1.1–1.6, p. 41. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁，引言第 1.1–1.6 節。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=42"
+  },
+  {
+    "id": "case-study-team-services-and-fees",
+    "topic": "hk-fee-proposal-strategy",
+    "basis": "practice",
+    "aliases": [
+      "8.03 · Who could approve the acoustic study and its fee?",
+      "8.03 · 誰有權批准聲學研究及其費用？"
+    ],
+    "title": {
+      "en": "Who could approve the acoustic study and its fee?",
+      "zh": "誰有權批准聲學研究及其費用？"
+    },
+    "objective": {
+      "en": "Trace appointment, delegated authority, deliverable and fee through one recorded decision.",
+      "zh": "透過一宗有紀錄的決定，追查委聘關係、授權、交付成果及收費。"
+    },
+    "body": [
+      {
+        "en": "At the fictional Willow Lane project, appointment A01 (20 January 2023) retains the architect to design, coordinate consultants and administer the building contract. The lump sum is HK$1.8m, with 25% attributable to completion of tender documents. The owner appoints the structural engineer, services engineer and quantity surveyor separately. The architect has no authority to engage a specialist at the owner’s expense.",
+        "zh": "虛構的柳里學習館項目於 2023 年 1 月 20 日以 A01 委聘建築師，工作包括設計、協調顧問及管理工程合約。定額顧問費為 180 萬港元，完成招標文件佔 25%。業主另行委聘結構工程師、屋宇裝備工程師及工料測量師。建築師無權在未經業主批准下委聘專家並由業主承擔費用。"
+      },
+      {
+        "en": "On 7 June, minute M07 records the architect’s concern about simultaneous bookings and recommendation for an acoustic test. On 12 June the owner accepts specialist proposal SP1 for HK$36,000, payable directly. The specialist issues its test brief on 3 July. On 14 July the architect revises door schedule DS2 and coordinates the return-air routes with the services engineer.",
+        "zh": "6 月 7 日的 M07 會議紀錄載有建築師對兩場地同期預約的疑慮，並建議進行聲學測試。6 月 12 日業主接納專家報價 SP1，直接支付 36,000 港元。專家於 7 月 3 日發出測試要求。建築師於 7 月 14 日修訂門表 DS2，並與屋宇裝備工程師協調回風路徑。"
+      }
+    ],
+    "example": {
+      "en": "Tender transmittal T01 records issue of the complete set on 2 February 2024. A01 therefore supports a HK$450,000 tender-stage milestone. The architect can show its own work through DS2 and T01; SP1 accounts for a separate payment made by the owner.",
+      "zh": "2024 年 2 月 2 日的發文紀錄 T01 證明已發出全套招標文件。按 A01，該階段對應顧問費 45 萬港元。建築師可用 DS2 及 T01 證明其工作；SP1 則屬業主另付的款項。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use A01, M07, SP1, DS2 and T01 to reconstruct the decision. Mark appointments, design coordination and payment as different connections.",
+        "zh": "按 A01、M07、SP1、DS2 及 T01 重整決策經過，把委聘、設計協調及支付費用分開標示。"
+      },
+      "deliverable": {
+        "en": "Draw the team and responsibility diagram. Add a fee calculation and a short account naming who identified the risk, authorised expenditure, set the test and incorporated the result.",
+        "zh": "繪製團隊及責任分工圖，附上顧問費計算，簡述誰識別風險、批准開支、訂定測試要求及將結果納入設計。"
+      },
+      "review": {
+        "en": "Check each arrow against a signed appointment or a dated output. Verify that the HK$36,000 appears once and that the fee milestone is supported by the tender issue.",
+        "zh": "把每個箭嘴與已簽委聘書或有日期的成果核對，確保 36,000 港元只入帳一次，並以招標文件的發文紀錄證明收費里程碑。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Appointment, authority and the evidence of design work",
+        "zh": "委聘、授權與設計工作的憑據"
+      },
+      "alt": {
+        "en": "A links owner and architect under A01; B is the owner’s direct specialist appointment SP1; C links the architect’s revision DS2 to the tender issue T01.",
+        "zh": "A 是業主與建築師的 A01 委聘關係；B 是業主按 SP1 直接委聘專家；C 把建築師的修訂門表 DS2 與招標發文紀錄 T01 連繫起來。"
+      },
+      "notes": [
+        {
+          "en": "A · Read the fixed fee and milestone together.",
+          "zh": "A · 定額收費須連同付款里程碑一併閱讀。"
+        },
+        {
+          "en": "B · Follow the direct commission to the party paying the specialist.",
+          "zh": "B · 沿直接委聘關係找出支付專家費用的一方。"
+        },
+        {
+          "en": "C · Revision and issue records identify work the architect actually delivered.",
+          "zh": "C · 修訂及發文紀錄可查明建築師實際交付的工作。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why is the recommendation in M07 insufficient to commit the specialist fee?",
+      "zh": "為何單憑 M07 的建議不足以落實專家費用？"
+    },
+    "recallAnswer": {
+      "en": "A01 reserves spending authority to the owner. M07 records advice; the owner’s acceptance of SP1 identifies who commissioned the test and the agreed amount.",
+      "zh": "A01 把這項開支的批准權保留予業主。M07 記錄意見，業主接納 SP1 才可確定誰委託測試及雙方同意的款額。"
+    },
+    "followUp": {
+      "en": "Which record would change your conclusion if the architect claimed reimbursement?",
+      "zh": "若建築師要求發還專家費，哪份紀錄可能改變你的判斷？"
+    },
+    "scenario": {
+      "en": "Which record best establishes the architect’s design contribution after the test brief arrived?",
+      "zh": "收到測試要求後，哪份紀錄最能證明建築師在設計上的貢獻？"
+    },
+    "choices": [
+      {
+        "en": "SP1 specialist quotation.",
+        "zh": "專家報價 SP1。"
+      },
+      {
+        "en": "The owner’s bank transfer.",
+        "zh": "業主的轉帳紀錄。"
+      },
+      {
+        "en": "DS2 door schedule and coordinated return-air layout.",
+        "zh": "門表 DS2 及經協調的回風布局。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "SP1 sets the specialist’s commission and price.",
+        "zh": "SP1 確立專家的委聘工作及收費。"
+      },
+      {
+        "en": "Payment identifies a financial transaction but gives no detail of the architect’s design response.",
+        "zh": "轉帳可證明交易，但沒有交代建築師如何調整設計。"
+      },
+      {
+        "en": "These are dated outputs showing how the architect integrated the specialist’s requirements.",
+        "zh": "這兩項有日期的成果顯示建築師如何把專家要求納入設計。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At A and C, what architectural fee does the completed tender-document milestone represent?",
+        "zh": "按 A 及 C，完成招標文件所對應的建築師顧問費是多少？"
+      },
+      "choices": [
+        {
+          "en": "HK$450,000.",
+          "zh": "45 萬港元。"
+        },
+        {
+          "en": "HK$486,000.",
+          "zh": "48.6 萬港元。"
+        },
+        {
+          "en": "HK$36,000.",
+          "zh": "3.6 萬港元。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "One quarter of HK$1.8m is HK$450,000; T01 evidences issue.",
+          "zh": "180 萬的四分之一是 45 萬，T01 證明文件已發出。"
+        },
+        {
+          "en": "This incorrectly adds the owner’s direct specialist appointment at B.",
+          "zh": "此數誤加了 B 中業主直接委聘專家的費用。"
+        },
+        {
+          "en": "That is the separate acoustic commission at B.",
+          "zh": "這是 B 中獨立的聲學顧問費。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Project research §§2.1–2.2, p. 41. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁，項目研究第 2.1–2.2 節。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=42"
+  },
+  {
+    "id": "case-study-approval-decision-trail",
+    "topic": "hk-consent-scheduling",
+    "basis": "practice",
+    "aliases": [
+      "8.04 · Why did the entrance gate move before tender?",
+      "8.04 · 為何要在招標前移動大閘？"
+    ],
+    "title": {
+      "en": "Why did the entrance gate move before tender?",
+      "zh": "為何要在招標前移動大閘？"
+    },
+    "objective": {
+      "en": "Reconstruct a design change across planning permission, land obligations and the building contract.",
+      "zh": "追查一項設計更改如何涉及規劃許可、土地責任及工程合約。"
+    },
+    "body": [
+      {
+        "en": "For this fictional project, planning decision P03 (14 April 2023) requires submission and implementation of a revised pedestrian-access layout before occupation. Land record L01 (20 April) shows a right of passage over a 3 m strip along the east lane. A gate post on drawing G01 would leave only 2.6 m. The two records come from different sources and impose different tests.",
+        "zh": "本虛構項目的規劃決定 P03（2023 年 4 月 14 日）規定須於佔用前提交並落實經修訂的行人通道布局。4 月 20 日的土地紀錄 L01 顯示東面小巷沿線有一段 3 米闊的通行權範圍。按圖 G01，安裝閘柱後只餘 2.6 米。兩份紀錄來源不同，須核實的事項亦各異。"
+      },
+      {
+        "en": "The architect moved the post 0.4 m on G02 (8 May). Letter P04 (26 May) accepts the revised layout for the planning condition, with implementation outstanding. T01 issued G02 for tender on 2 February 2024. Separate records show building-plan approval on 12 December 2023 and written consent to commence the relevant building works on 19 February 2024. Survey R11 (3 April 2025) records 3.02 m clear, and P05 (11 April) confirms discharge of the condition.",
+        "zh": "建築師於 5 月 8 日在 G02 把閘柱移開 0.4 米。5 月 26 日的 P04 接納符合規劃條件的修訂布局，尚待落實。2024 年 2 月 2 日隨 T01 發出 G02 招標。另有紀錄顯示建築圖則於 2023 年 12 月 12 日獲批准，展開有關建築工程的書面同意則於 2024 年 2 月 19 日發出。2025 年 4 月 3 日的測量紀錄 R11 錄得淨闊 3.02 米，4 月 11 日的 P05 確認規劃條件已履行。"
+      }
+    ],
+    "example": {
+      "en": "The 0.4 m adjustment restored the specified width in the design. Issuing G02 before tender placed the new position in the original priced scope. The as-built measurement and P05 closed the planning trail; the land record still defines the extent of the right of passage.",
+      "zh": "移柱 0.4 米使設計回復所需淨闊。因 G02 在招標前已發出，新柱位已納入原先報價範圍。竣工測量及 P05 可證規劃條件已履行，而通行權範圍仍由土地文件界定。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Order P03, L01, G02, P04, building-plan approval, T01, consent, R11 and P05. For each entry identify who acted, what remained outstanding and which activity could follow.",
+        "zh": "把 P03、L01、G02、P04、建築圖則批准、T01、開工同意、R11 及 P05 按日期排列，逐項指出行動方、未辦事項及其後可進行的工序。"
+      },
+      "deliverable": {
+        "en": "Submit a dated trail with separate planning, land, building-control and tender entries. Sketch the old and new post positions and explain the consequence had G01 remained in the tender package.",
+        "zh": "繪製決策時間線，分列規劃、土地、建築管制及招標紀錄。畫出閘柱新舊位置，說明若招標文件仍用 G01 將有何後果。"
+      },
+      "review": {
+        "en": "Check that acceptance of a layout, consent to commence works and evidence of implementation each has its own date. Trace the priced detail to an issued drawing revision.",
+        "zh": "核對接納布局、同意動工及證明已落實工程各自的日期，並追溯承包價所依據的圖則版本。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "The gate post, the right of passage and the closeout survey",
+        "zh": "閘柱位置、通行權與竣工測量"
+      },
+      "alt": {
+        "en": "A shows G01 encroaching by 0.4 m. B shows G02 clearing a 3 m strip. C shows R11’s field measurement of 3.02 m followed by P05.",
+        "zh": "A 的 G01 侵入通道 0.4 米；B 的 G02 留出 3 米闊通道；C 為 R11 實地量得 3.02 米及其後的 P05。"
+      },
+      "notes": [
+        {
+          "en": "A · Read the 2.6 m pinch against the 3 m land record.",
+          "zh": "A · 把樽頸位置的 2.6 米淨闊與土地紀錄的 3 米比較。"
+        },
+        {
+          "en": "B · The drawing revision predates the tender issue.",
+          "zh": "B · 修訂圖則的日期早於發出招標文件。"
+        },
+        {
+          "en": "C · The field survey supports the subsequent discharge letter.",
+          "zh": "C · 現場測量為其後確認已履行條件的函件提供依據。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why keep L01 after the planning condition has been discharged?",
+      "zh": "規劃條件履行後，為何仍須保留 L01？"
+    },
+    "recallAnswer": {
+      "en": "The planning correspondence closes a particular condition. The continuing right of passage is a separate land obligation; a future gate replacement would still have to respect its extent.",
+      "zh": "規劃往來函件只確認該項條件已履行。通行權屬獨立而持續的土地責任，日後更換大閘仍須顧及其範圍。"
+    },
+    "followUp": {
+      "en": "What cost and programme records would you seek if the contractor had priced the earlier post position?",
+      "zh": "若承建商按舊柱位報價，你會查閱哪些造價及進度紀錄？"
+    },
+    "scenario": {
+      "en": "Which record authorises commencement of the relevant building works in this file?",
+      "zh": "本檔案哪份紀錄准許展開有關建築工程？"
+    },
+    "choices": [
+      {
+        "en": "P04 accepting the revised access layout.",
+        "zh": "接納經修訂通道布局的 P04。"
+      },
+      {
+        "en": "The written consent dated 19 February 2024.",
+        "zh": "2024 年 2 月 19 日的書面開工同意。"
+      },
+      {
+        "en": "The 12 December building-plan approval.",
+        "zh": "12 月 12 日的建築圖則批准。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "P04 concerns the planning condition.",
+        "zh": "P04 處理規劃條件。"
+      },
+      {
+        "en": "The file distinguishes consent to commence these works from the earlier approval of the plans.",
+        "zh": "檔案區分開展該工程的同意及較早前的圖則批准。"
+      },
+      {
+        "en": "Approval deals with the submitted design; a separate commencement record follows.",
+        "zh": "批准所提交設計後，另有開工同意紀錄。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Which diagram entry supports the claim that the access layout was implemented on site?",
+        "zh": "圖中哪項紀錄可證通道布局已在工地落實？"
+      },
+      "choices": [
+        {
+          "en": "A, the original measured pinch.",
+          "zh": "A，原方案的樽頸位置。"
+        },
+        {
+          "en": "B, the accepted drawing.",
+          "zh": "B，獲接納的圖則。"
+        },
+        {
+          "en": "C, the as-built survey followed by the discharge letter.",
+          "zh": "C，竣工測量及其後的履行條件確認函。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "A identifies the design conflict before revision.",
+          "zh": "A 反映修訂前的設計衝突。"
+        },
+        {
+          "en": "Design acceptance leaves implementation outstanding.",
+          "zh": "接納設計時，工程尚待落實。"
+        },
+        {
+          "en": "R11 verifies the installed width and P05 records the planning outcome.",
+          "zh": "R11 核實實際淨闊，P05 記錄規劃條件的處理結果。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Project research §§2.3–2.4, p. 41. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁，項目研究第 2.3–2.4 節。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=42"
+  },
+  {
+    "id": "case-study-tender-to-final-cost",
+    "topic": "hk-procurement-strategy",
+    "basis": "practice",
+    "aliases": [
+      "8.05 · What did the acoustic doors actually cost?",
+      "8.05 · 隔聲門最終造價是多少？"
+    ],
+    "title": {
+      "en": "What did the acoustic doors actually cost?",
+      "zh": "隔聲門最終造價是多少？"
+    },
+    "objective": {
+      "en": "Link a procurement decision to a comparable estimate, priced tender and final valuation.",
+      "zh": "把採購決定與範圍可比的估算、投標價及最終估值連繫起來。"
+    },
+    "body": [
+      {
+        "en": "At fictional Willow Lane, the client wanted to compare bids on a completed design and retain the acoustic lobby detail. Decision PR1 (18 September 2023) selects traditional lump-sum procurement, with the client’s consultants preparing drawings, specification and bills before bidding. The trade-off was a longer design period before tender. The architect coordinated door schedule DS2, and the quantity surveyor aligned bill item D14 with specification AC2.",
+        "zh": "虛構的柳里項目中，業主希望按已完成的設計比較投標價，並保留隔聲前室的細部設計。2023 年 9 月 18 日的 PR1 選用傳統總價合約，由業主顧問在招標前編妥圖則、規格及工程量清單，代價是招標前須預留較長設計時間。建築師協調門表 DS2，工料測量師則把清單項目 D14 與規格 AC2 核對。"
+      },
+      {
+        "en": "Estimate E04 allowed two door sets at HK$45,000 each. The February 2024 tender addendum confirms perimeter seals on both sets for every bidder. The signed contract includes D14 at two × HK$48,000. During construction the client requested vision panels; authorised change V06 added HK$3,000 per set. Final account F14 records both sets installed, with no other adjustment to D14.",
+        "zh": "估算 E04 預留兩套門，每套 45,000 港元。2024 年 2 月的招標補遺向所有投標者確認兩套均須設周邊密封條。已簽合約的 D14 為兩套，每套 48,000 港元。施工期間，業主要求加設視窗，獲批准的更改 V06 每套增加 3,000 港元。結算 F14 確認兩套門均已安裝，D14 再無其他調整。"
+      }
+    ],
+    "example": {
+      "en": "Start at HK$90,000. The priced contract is HK$96,000, a HK$6,000 estimate-to-tender movement. V06 adds a further HK$6,000 to reach HK$102,000. The addendum establishes what was priced; the records do not isolate what proportion of the tender movement was the price of seals.",
+      "zh": "由 90,000 港元估算起計，合約價為 96,000 港元，估算至投標價相差 6,000 港元。V06 再增 6,000 港元，結算為 102,000 港元。補遺確立報價範圍，但檔案沒有把投標差額中屬於密封條的金額分拆出來。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use PR1, E04, DS2, AC2, D14, V06 and F14. Explain why the client retained design control and how the requirement reached all tenderers on the same basis.",
+        "zh": "按 PR1、E04、DS2、AC2、D14、V06 及 F14，說明業主保留設計控制權的原因，以及如何讓各投標者按同一要求報價。"
+      },
+      "deliverable": {
+        "en": "Prepare an annotated tender-document chain and a three-column reconciliation for the two door sets. State one procurement disadvantage, quantify each movement and distinguish documented causes from possible explanations.",
+        "zh": "製作附註的招標文件流程圖及兩套門的三欄造價對照表，列出一項採購方式的不足，分別計算各階段差額，並區分有紀錄支持的原因與推測。"
+      },
+      "review": {
+        "en": "The arithmetic should reconcile to F14 once. Check whether the retrofit of a nonconforming item would automatically qualify for payment under the stated record.",
+        "zh": "各項差額只計一次，總額須與 F14 相符。再考慮若因不符合規格而須補造，按現有紀錄是否自動有權另行收費。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "The two door sets from estimate to final account",
+        "zh": "兩套門由估算至結算的造價"
+      },
+      "alt": {
+        "en": "A shows E04 at HK$90,000, B shows D14 at HK$96,000 including seals, C shows F14 at HK$102,000 after V06.",
+        "zh": "A 為 E04 的 90,000 港元，B 為已包括密封條的 D14 共 96,000 港元，C 為計入 V06 後 F14 的 102,000 港元。"
+      },
+      "notes": [
+        {
+          "en": "A · Both door sets are included in the estimate.",
+          "zh": "A · 估算已包括兩套門。"
+        },
+        {
+          "en": "B · Price comparison starts with the scope common to all bids.",
+          "zh": "B · 比較投標價前須確定各標書的共同範圍。"
+        },
+        {
+          "en": "C · The measured quantity stays at two; the authorised panel change increases the amount.",
+          "zh": "C · 數量仍為兩套，增加的款額來自獲批准的視窗更改。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why would attributing the entire HK$12,000 variance to the client’s change mislead the reader?",
+      "zh": "為何把 12,000 港元差額全數歸因於業主更改會誤導讀者？"
+    },
+    "recallAnswer": {
+      "en": "Half of the difference already existed in the signed tender. V06 explains only the later HK$6,000, and the price build-up would be needed to apportion the earlier difference.",
+      "zh": "簽訂合約時已出現一半差額。V06 只解釋其後的 6,000 港元，較早的差額須查閱報價分項才可分攤。"
+    },
+    "followUp": {
+      "en": "What would you request if one returned tender expressly excluded the seals?",
+      "zh": "若其中一份回標明確把密封條剔除，你會要求甚麼資料？"
+    },
+    "scenario": {
+      "en": "Which document combination establishes whether seals were in the original contract scope?",
+      "zh": "哪組文件可確定密封條是否已納入原合約範圍？"
+    },
+    "choices": [
+      {
+        "en": "The tender addendum as incorporated into the signed documents, AC2 and D14.",
+        "zh": "納入已簽合約的招標補遺、AC2 及 D14。"
+      },
+      {
+        "en": "Only the first estimate.",
+        "zh": "只看最初估算。"
+      },
+      {
+        "en": "The client’s later request for vision panels.",
+        "zh": "業主其後加設視窗的要求。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "Together they connect the common clarification to the specified and priced work.",
+        "zh": "三份文件把共同澄清事項連繫到規格及已計價工程。"
+      },
+      {
+        "en": "The allowance predates the agreed tender scope.",
+        "zh": "估算預留款額早於最終議定的招標範圍。"
+      },
+      {
+        "en": "V06 concerns a different requirement introduced after contract award.",
+        "zh": "V06 處理的是批出合約後才提出的另一項要求。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Between B and C, which adjustment reconciles the account?",
+        "zh": "由 B 至 C，哪項調整能使帳目吻合？"
+      },
+      "choices": [
+        {
+          "en": "Add HK$6,000 per set.",
+          "zh": "每套加 6,000 港元。"
+        },
+        {
+          "en": "Add HK$3,000 for each of the two sets.",
+          "zh": "兩套門各加 3,000 港元。"
+        },
+        {
+          "en": "Add a third set at the contract rate.",
+          "zh": "按合約單價加計第三套門。"
+        }
+      ],
+      "correct": 1,
+      "feedback": [
+        {
+          "en": "Two such additions would produce HK$108,000.",
+          "zh": "兩套各加此數，會得出 108,000 港元。"
+        },
+        {
+          "en": "HK$96,000 plus two increments of HK$3,000 equals F14.",
+          "zh": "96,000 港元加兩筆 3,000 港元，等於 F14 的結算額。"
+        },
+        {
+          "en": "The measured quantity in F14 is still two.",
+          "zh": "F14 的已安裝數量仍為兩套。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Project research §§2.5–2.6, p. 41. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁，項目研究第 2.5–2.6 節。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=42"
+  },
+  {
+    "id": "case-study-site-discrepancy",
+    "topic": "hk-site-supervision",
+    "basis": "practice",
+    "aliases": [
+      "8.06 · How was a gap under the lobby door closed out?",
+      "8.06 · 前室門底的縫隙如何跟進至驗收？"
+    ],
+    "title": {
+      "en": "How was a gap under the lobby door closed out?",
+      "zh": "前室門底的縫隙如何跟進至驗收？"
+    },
+    "objective": {
+      "en": "Follow a brief requirement through a measured discrepancy, a revised detail and witnessed acceptance.",
+      "zh": "由綱要要求追查至現場偏差、修訂節點及見證驗收。"
+    },
+    "body": [
+      {
+        "en": "At fictional Willow Lane, the hall and reading room share a level lobby. Detail D08 calls for a flush floor and automatic drop seal. The sample approval uses a 6 mm operating gap before the seal drops. Inspection N12 (10 March 2025) measures 12 mm below the hung leaf over a low tile bed. Adding a surface upstand would interrupt the level route. The floor finish remains accessible for correction.",
+        "zh": "虛構的柳里學習館以無高差前室連接禮堂與閱覽室。節點 D08 指定地面平接，門底設自動升降密封條。獲批樣板在密封條下降前的操作間隙為 6 毫米。2025 年 3 月 10 日的 N12 檢查發現地磚墊層偏低，已安裝門扇下方實際留縫 12 毫米。若在地面加設凸條，會破壞平順通道。當時地台飾面仍可修整。"
+      },
+      {
+        "en": "The architect records the nonconformity and detail D09. The contractor isolates the bay, maintains a signed alternative route and supervises its tile repair under its method statement. The architect checks the revised junction against the approved sample; the specialist witnesses a closing test. Record W13 (13 March) notes a flush finish, 6 mm gap and full seal contact on three closures. The architect logs acceptance of this repair and retains the test photographs.",
+        "zh": "建築師記錄不符合規格的情況並發出節點 D09。承建商圍封該施工範圍，維持設有指示的替代通道，按施工方案監督地磚修補。建築師把修訂節點與已批樣板核對，專家見證關門測試。3 月 13 日的 W13 記錄地面平接、留縫 6 毫米，連續三次關門密封條均完全貼地。建築師記錄接納這項修補，並保留測試照片。"
+      }
+    ],
+    "example": {
+      "en": "N12 records a gap 6 mm larger than the approved sample. D09 brings the tile bed back to the intended level so the specified seal works. The three closures in W13 verify the repaired junction. A separate occupied-use observation is needed to judge noise when users pass through.",
+      "zh": "N12 的留縫較獲批樣板大 6 毫米。D09 把地磚墊層修整至設計標高，讓原定密封條發揮作用。W13 的三次關門測試核實了修補位置。要評估人員進出時的噪音，則另須觀察實際使用情況。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Compare a raised threshold with relaying the tile bed. Track the impact on level access, seal contact, site safety, inspection and acceptance.",
+        "zh": "比較加設凸起門檻與重鋪地磚墊層，追查兩者對平順通行、密封接觸、工地安全、檢查及驗收的影響。"
+      },
+      "deliverable": {
+        "en": "Draw the original, found and repaired junctions. Attach a short decision log naming the action owner, temporary route, hold point, acceptance evidence and outstanding performance check.",
+        "zh": "繪出原設計、現場所見及修補後節點，附簡短決策紀錄，註明負責人、臨時通道、停檢點、驗收依據及仍須進行的性能核查。"
+      },
+      "review": {
+        "en": "Check who controlled site operations and who reviewed the finished work. Link each dimension to its record and avoid treating a witnessed closure as proof of acoustic performance in use.",
+        "zh": "核對誰負責現場作業，誰檢視完成品。每個尺寸須有紀錄可循，並分清關門見證與實際使用時的隔聲表現。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Door-bottom sections before and after the repair",
+        "zh": "門底修補前後剖面"
+      },
+      "alt": {
+        "en": "A shows the approved 6 mm gap, B a depressed tile bed and 12 mm gap, C a restored flush floor and three witnessed closures.",
+        "zh": "A 為核准的 6 毫米間隙，B 為偏低的地磚墊層及 12 毫米間隙，C 為修復後的平接地面及三次關門見證。"
+      },
+      "notes": [
+        {
+          "en": "A · Compare like positions with the seal still retracted.",
+          "zh": "A · 比較時，兩處的密封條均應處於收起狀態。"
+        },
+        {
+          "en": "B · Measure the floor level as well as the door position.",
+          "zh": "B · 除門扇位置外，亦須量度地台標高。"
+        },
+        {
+          "en": "C · Verify seal contact when closed and a flush route when open.",
+          "zh": "C · 關門時核實密封條貼地，開門時核實通道平順。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why record the alternative route before authorising access to the repair bay?",
+      "zh": "為何在開放修補區施工前須記錄替代通道？"
+    },
+    "recallAnswer": {
+      "en": "The lobby connects occupied work areas. The contractor must control access to the exposed floor and keep a usable route available; the record lets the team check the arrangement during the repair.",
+      "zh": "前室連接仍有人使用的工作區。承建商須管制人員進入地面已掀開的位置，並維持可用通道。留下紀錄，團隊便能在修補期間核對安排。"
+    },
+    "followUp": {
+      "en": "If the leaf seals properly but users now trip at the joint, what would you reopen?",
+      "zh": "若門扇密封良好，但使用者在接縫絆倒，你會重查哪部分？"
+    },
+    "scenario": {
+      "en": "Which action most directly verifies the cause recorded in N12 before choosing a repair?",
+      "zh": "選擇修補方法前，哪項行動最能核實 N12 指出的成因？"
+    },
+    "choices": [
+      {
+        "en": "Order a taller drop seal for every lobby door.",
+        "zh": "為所有前室門訂購較高的密封條。"
+      },
+      {
+        "en": "Accept a contractor’s photograph of the closed leaf alone.",
+        "zh": "單憑承建商一張關門照片予以接納。"
+      },
+      {
+        "en": "Check the leaf setting and tile levels against D08 and the approved sample.",
+        "zh": "按 D08 及已批樣板核對門扇位置及地磚標高。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "The problem may be local to the tile bed; the order would change other accepted doors.",
+        "zh": "問題可能只在局部地磚墊層，此舉會改動其他已獲接納的門。"
+      },
+      {
+        "en": "A closed-door photograph need not show the floor level or retracted gap.",
+        "zh": "關門照片未必能顯示地面標高或密封條收起時的間隙。"
+      },
+      {
+        "en": "Measurements distinguish a low floor from a mis-hung leaf and inform a targeted repair.",
+        "zh": "量度可分辨地台過低與門扇安裝偏高，從而針對原因修補。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "What can C substantiate on 13 March?",
+        "zh": "C 可證明 3 月 13 日的哪項情況？"
+      },
+      "choices": [
+        {
+          "en": "The repaired junction was flush and the seal contacted the floor on three closures.",
+          "zh": "修補後接縫平順，三次關門時密封條均貼地。"
+        },
+        {
+          "en": "Users never subsequently heard hall noise.",
+          "zh": "其後使用者從未聽到禮堂聲音。"
+        },
+        {
+          "en": "All doors in the building passed an acoustic test.",
+          "zh": "全幢樓宇所有門均通過聲學測試。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "These are the specific field observations in W13.",
+          "zh": "這些正是 W13 的現場觀察。"
+        },
+        {
+          "en": "W13 contains no occupied-use observations.",
+          "zh": "W13 沒有實際使用期間的觀察數據。"
+        },
+        {
+          "en": "One junction and three closures do not establish that wider result.",
+          "zh": "一個節點的三次關門測試不足以得出整幢樓宇的結論。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Project research §§2.7–2.10, p. 41. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁，項目研究第 2.7–2.10 節。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=42"
+  },
+  {
+    "id": "case-study-special-topic",
+    "topic": "hk-acoustic-design",
+    "basis": "practice",
+    "aliases": [
+      "8.07 · When did the acoustic lobby protect the reading room?",
+      "8.07 · 隔聲前室在甚麼情況下能保持閱覽室安靜？"
+    ],
+    "title": {
+      "en": "When did the acoustic lobby protect the reading room?",
+      "zh": "隔聲前室在甚麼情況下能保持閱覽室安靜？"
+    },
+    "objective": {
+      "en": "Test a bounded question against competing explanations and state what the available evidence can support.",
+      "zh": "以範圍明確的問題比較不同解釋，交代現有證據可支持哪些判斷。"
+    },
+    "body": [
+      {
+        "en": "The fictional Willow Lane brief sets a reading-room target of 45 dB(A) LAeq over a five-minute hall test. The architect inserted a two-door lobby and coordinated separate air routes. Rival explanations for complaints include sound through open doors and noise from the ventilation system. Test T15 (27 March 2025) kept hall playback, meter position, ventilation settings and duration fixed. Both doors shut gave 41 dB(A); holding both open gave 55 dB(A). With playback off and both closed, background was 38 dB(A).",
+        "zh": "虛構的柳里項目綱要訂定禮堂測試期間閱覽室的五分鐘等效連續 A 計權聲級（LAeq）目標為 45 dB(A)。建築師增設雙門前室，並協調獨立風路。噪音投訴可能源於開門傳聲，亦可能源於通風系統。2025 年 3 月 27 日的 T15 固定禮堂播放音量、聲級計位置、通風設定及測試時間。兩門關閉錄得 41 dB(A)，兩門持續敞開錄得 55 dB(A)。停止播放並關閉兩門時，背景聲級為 38 dB(A)。"
+      },
+      {
+        "en": "In operator log U06 (June 2025), four of twelve simultaneous sessions drew a noise complaint. Both leaves were propped open during three of those four sessions; door state was unrecorded for the fourth. Staff proposed staggered breaks to spread arrivals. The log gives no door-state counts for sessions without complaints.",
+        "zh": "營運日誌 U06（2025 年 6 月）記錄十二節兩場地同時使用的活動中，有四節收到噪音投訴。其中三節的兩扇門都被撐開，第四節沒有記錄門扇狀態。職員建議錯開小休以分散人流。沒有投訴的場次並無門扇狀態統計。"
+      }
+    ],
+    "example": {
+      "en": "The controlled open-door reading exceeds the target by 10 dB and the closed-door reading is 4 dB below it. Door position can explain a change under these test conditions. The diary suggests this mechanism occurred in use; it cannot establish the complaint rate for open-door sessions without the missing denominator.",
+      "zh": "受控測試中，開門時高於目標 10 dB，關門時則低 4 dB。這顯示在該測試條件下，門扇狀態足以影響讀數。日誌顯示實際使用時可能出現同一情況，但缺少所有開門場次的數目，無法計算開門時的投訴率。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Investigate whether the lobby enables simultaneous sessions and under which conditions. Compare the door-path explanation with plant noise and with arrival patterns. Explain the architect’s solution and the operator’s proposed alternative.",
+        "zh": "研究前室在甚麼條件下可讓兩場地同時運作。比較門口傳聲、機組噪音及人員抵達模式的影響，並說明建築師的設計及營運方提出的替代安排。"
+      },
+      "deliverable": {
+        "en": "Write a short special-topic appraisal with a research question, annotated evidence table, finding and limitations. Design one follow-up observation that could distinguish the remaining explanations.",
+        "zh": "撰寫簡短專題評析，列出研究問題、附註的證據表、結論及局限，並設計一次跟進觀察，以分辨尚待釐清的成因。"
+      },
+      "review": {
+        "en": "Record units, duration, fixed conditions and the denominator for every proportion. State what outcome would prompt you to revise your finding.",
+        "zh": "列明單位、時段、固定條件及各比例的分母，並交代哪種結果會令你修訂判斷。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Three five-minute sound readings at one reading-room position",
+        "zh": "閱覽室同一測點的三個五分鐘聲級"
+      },
+      "alt": {
+        "en": "A shows 41 dB(A) with both doors closed and playback on, B shows 55 with both open and playback on, C shows 38 with playback off and doors closed. The project target line is 45.",
+        "zh": "A 為播放時雙門關閉的 41 dB(A)，B 為播放時雙門敞開的 55，C 為停止播放且雙門關閉的 38。項目目標線為 45。"
+      },
+      "notes": [
+        {
+          "en": "A · Closed doors achieve the target in the controlled test.",
+          "zh": "A · 受控測試中，雙門關閉時達標。"
+        },
+        {
+          "en": "B · The doors changed state while playback and plant stayed constant.",
+          "zh": "B · 改變門扇狀態時，播放音量與機組設定維持不變。"
+        },
+        {
+          "en": "C · The background run retains the plant setting and removes the hall source.",
+          "zh": "C · 背景測試保留機組設定，關掉禮堂聲源。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why can three logged instances support an explanation without proving how often it occurs?",
+      "zh": "為何三次日誌紀錄可支持一種解釋，卻未能證明其發生頻率？"
+    },
+    "recallAnswer": {
+      "en": "They connect propped doors with specific complaints. To estimate the complaint rate when doors are propped, I also need to know how many sessions had propped doors and no complaint.",
+      "zh": "這三次把撐開的門與具體投訴連繫起來。若要估算撐門時的投訴率，還要知道有多少場次同樣撐門但沒有投訴。"
+    },
+    "followUp": {
+      "en": "How would you test staggered breaks while allowing free movement through the lobby?",
+      "zh": "在維持前室自由通行的情況下，你會如何測試錯開小休的成效？"
+    },
+    "scenario": {
+      "en": "Which follow-up would most directly test the operator’s proposed change?",
+      "zh": "哪項跟進最能直接檢驗營運方建議的成效？"
+    },
+    "choices": [
+      {
+        "en": "Count total building entries during a quiet week.",
+        "zh": "在平靜的一星期統計全館入場人次。"
+      },
+      {
+        "en": "Compare matched sessions with common and staggered breaks, recording door state, sound and complaints in all sessions.",
+        "zh": "比較條件相若、分別同步及錯開小休的場次，每場均記錄門扇狀態、聲級及投訴。"
+      },
+      {
+        "en": "Ask the supplier for the door catalogue rating.",
+        "zh": "索取門扇產品目錄的額定隔聲量。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "Whole-building totals conceal the overlap of hall breaks and reading-room use.",
+        "zh": "全館總數未能顯示禮堂小休與閱覽室使用時間是否重疊。"
+      },
+      {
+        "en": "The comparison links the operating change to door use and the outcome while retaining sessions without complaints.",
+        "zh": "比較可把營運改動、開關門及結果連繫起來，亦包括沒有投訴的場次。"
+      },
+      {
+        "en": "A component rating does not measure arrivals or the installed lobby in operation.",
+        "zh": "組件額定值不能量度抵達人流或已建成前室的運作情況。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Which comparison in the chart isolates door position with hall playback running?",
+        "zh": "圖中哪兩項比較可在禮堂保持播放時單獨檢視門扇狀態？"
+      },
+      "choices": [
+        {
+          "en": "A and C.",
+          "zh": "A 與 C。"
+        },
+        {
+          "en": "B and C.",
+          "zh": "B 與 C。"
+        },
+        {
+          "en": "A and B.",
+          "zh": "A 與 B。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "The doors stay closed; hall playback changes.",
+          "zh": "兩者均關門，改變的是禮堂聲源。"
+        },
+        {
+          "en": "Both the door state and hall playback change.",
+          "zh": "兩者的門扇狀態及禮堂聲源均有改變。"
+        },
+        {
+          "en": "The controlled 14 dB difference follows the door-state change under the stated test conditions.",
+          "zh": "在題設測試條件下，改變門扇狀態後讀數相差 14 dB。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Special topic §§3.1–3.3, p. 41 and appraisal guidance, p. 42. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁，專題第 3.1–3.3 節；第 42 頁，評析指引。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=42"
+  },
+  {
+    "id": "case-study-project-appraisal",
+    "topic": "hk-building-sustainability",
+    "basis": "practice",
+    "aliases": [
+      "8.08 · How well did the completed learning house serve its users?",
+      "8.08 · 學習館建成後能否滿足使用者需要？"
+    ],
+    "title": {
+      "en": "How well did the completed learning house serve its users?",
+      "zh": "學習館建成後能否滿足使用者需要？"
+    },
+    "objective": {
+      "en": "Compare design intent with observed architecture, structure, services and environmental performance, and identify a change worth testing.",
+      "zh": "把設計意圖與建築、結構、屋宇裝備及環境方面的實際表現比較，找出值得驗證的改進方法。"
+    },
+    "body": [
+      {
+        "en": "At fictional Willow Lane, B01 set a HK$42.0m main-works cap and a 31 March 2025 completion target. F01 records HK$42.6m and 15 April. A 12 m roof span left the 120-seat hall column-free; the operator’s June layout log records three different event arrangements without moving the stage. The two-door lobby achieved 41 dB(A) against a 45 dB(A) closed-door test target, yet four of twelve simultaneous June sessions drew complaints. Three of those four involved propped doors.",
+        "zh": "虛構的柳里學習館以 B01 訂定主要工程上限 4,200 萬港元，目標於 2025 年 3 月 31 日竣工。F01 錄得 4,260 萬港元，實際竣工日期為 4 月 15 日。120 座禮堂以 12 米跨度屋蓋形成無柱空間，6 月場地紀錄顯示曾採用三種活動布局，均毋須移動舞台。雙門前室在關門測試時錄得 41 dB(A)，達到 45 dB(A) 的目標，但 6 月十二節同時使用兩場地的活動中仍有四節收到投訴，其中三節有人撐開門扇。"
+      },
+      {
+        "en": "Energy brief E01 targets at most 100 kWh per m² of gross floor area for the first full operating year. Meter M12 (May 2025 to April 2026) totals 107,800 kWh for 980 m² on the same whole-building meter boundary. Controls log C12 records that the two zones ran together for 36 evenings although only the reading room was booked. No separate meter records the hall’s share. The facilities team can trial separate schedules.",
+        "zh": "能源綱要 E01 訂明首個完整營運年度每平方米樓面總面積用電最多 100 千瓦時。電錶 M12（2025 年 5 月至 2026 年 4 月）按相同全館計量範圍，錄得 980 平方米共用電 107,800 千瓦時。控制紀錄 C12 顯示有 36 個晚上只預訂了閱覽室，兩區設備卻同時運作。禮堂沒有獨立電錶，設施管理團隊可試行分區時間表。"
+      }
+    ],
+    "example": {
+      "en": "The measured intensity is 110 kWh/m² for the year, 10% over target. Separate air zones enable a scheduling change, but C12 alone cannot assign the 9,800 kWh excess to those evenings. Compare metered consumption, opening hours and weather across matched trial periods before attributing a saving.",
+      "zh": "全年實測每平方米用電 110 千瓦時，較目標高 10%。獨立風區可支援調整時間表，但不能單憑 C12 把超出的 9,800 千瓦時全數歸因於該 36 晚。須比較條件相若的試驗時段、用電、開放時間及天氣，才可評估節能成效。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use B01, F01, the layout and booking logs, the acoustic test, E01, M12 and C12. Identify one successful decision, one shortfall and a plausible alternative for the next project.",
+        "zh": "運用 B01、F01、布局及預約紀錄、聲學測試、E01、M12 及 C12，找出一項成功決定、一項不足及下一個項目可考慮的替代方案。"
+      },
+      "deliverable": {
+        "en": "Prepare an intent/outcome table and a short overall judgement spanning briefing, delivery and occupation. Address architecture, structure, services, users, energy, time and cost. Attribute each contribution and specify how the alternative would be tested.",
+        "zh": "製作「原意／結果」對照表，並撰寫涵蓋擬定綱要、施工交付及入伙後的整體評析。交代建築設計、結構、屋宇裝備、使用者、能源、時間及造價，指出相關各方的貢獻及測試替代方案的方法。"
+      },
+      "review": {
+        "en": "Check the areas and meter period before calculating intensity. Test whether each claim is an observed outcome, a supported inference or a hypothesis requiring further measurements.",
+        "zh": "計算用電強度前先核對面積及電錶紀錄時段。逐項區分實際觀察、有據可循的推論，以及仍須量度驗證的假設。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Three ways to assess the occupied building",
+        "zh": "評估已入伙樓宇的三種證據"
+      },
+      "alt": {
+        "en": "A shows a 12 m clear-span hall used in three layouts. B divides twelve sessions into four with complaints and eight without. C compares a 100 target with actual 110 kWh/m² for a year.",
+        "zh": "A 顯示 12 米無柱禮堂可用三種布局；B 把十二節活動分為四節有投訴及八節無投訴；C 比較每平方米全年 100 千瓦時的目標與實際的 110。"
+      },
+      "notes": [
+        {
+          "en": "A · Link the structural span to a documented use.",
+          "zh": "A · 把結構跨度與有紀錄的使用情況連繫起來。"
+        },
+        {
+          "en": "B · Count sessions, keeping the twelve-session denominator.",
+          "zh": "B · 以場次為單位，保留十二節作分母。"
+        },
+        {
+          "en": "C · Compare like periods and like gross floor areas.",
+          "zh": "C · 比較相同時段及相同樓面總面積。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why can an architect claim a benefit for the clear span but only propose a trial for the energy controls?",
+      "zh": "為何可以指出無柱跨度帶來的效益，卻只能建議試驗能源控制方案？"
+    },
+    "recallAnswer": {
+      "en": "The layout log documents how the completed structure supported three arrangements. The meter measures the whole building, so the effect of changing one zone’s hours still needs a measured comparison.",
+      "zh": "布局紀錄顯示建成的結構確實容許三種布置。電錶量度的是全館用電，要知道改動其中一區運作時間的效果，仍須實測比較。"
+    },
+    "followUp": {
+      "en": "What information would help distinguish a delay caused by the gate from one caused by other work?",
+      "zh": "哪些資料有助區分閘門工程與其他工程所造成的延誤？"
+    },
+    "scenario": {
+      "en": "Which is the most defensible overall appraisal of the design?",
+      "zh": "哪項整體設計評析最有依據？"
+    },
+    "choices": [
+      {
+        "en": "The clear span supported varied use; simultaneous use and energy control still depend on how the building is operated.",
+        "zh": "無柱跨度支援多種用途；兩個場地同時使用的體驗及能源控制仍受營運方式影響。"
+      },
+      {
+        "en": "A passed closed-door test proves the entire brief was achieved.",
+        "zh": "關門測試合格即證明整份綱要已達成。"
+      },
+      {
+        "en": "The missed energy target proves that the roof span was a poor choice.",
+        "zh": "用電超標證明屋蓋跨度選擇欠佳。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "This combines observed spatial flexibility, logged complaints and the measured energy shortfall.",
+        "zh": "這項判斷兼顧實際空間彈性、投訴紀錄及實測用電超標情況。"
+      },
+      {
+        "en": "The operating diary and energy meter identify other outcomes.",
+        "zh": "營運日誌及電錶顯示還有其他須考慮的實際結果。"
+      },
+      {
+        "en": "No record links the energy excess to the span; A records an operational benefit.",
+        "zh": "沒有紀錄把額外用電與跨度連繫，A 反映的是使用效益。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At C, what annual reduction would return this 980 m² building to the target on the same meter boundary?",
+        "zh": "按 C 的同一計量範圍，這幢 980 平方米樓宇全年須減少多少用電才達標？"
+      },
+      "choices": [
+        {
+          "en": "980 kWh.",
+          "zh": "980 千瓦時。"
+        },
+        {
+          "en": "9,800 kWh.",
+          "zh": "9,800 千瓦時。"
+        },
+        {
+          "en": "107,800 kWh.",
+          "zh": "107,800 千瓦時。"
+        }
+      ],
+      "correct": 1,
+      "feedback": [
+        {
+          "en": "This saves only 1 kWh/m².",
+          "zh": "這只相當於每平方米減少 1 千瓦時。"
+        },
+        {
+          "en": "The 10 kWh/m² difference multiplied by 980 m² gives 9,800 kWh.",
+          "zh": "每平方米相差 10 千瓦時，乘 980 平方米得 9,800 千瓦時。"
+        },
+        {
+          "en": "That is the entire recorded annual consumption.",
+          "zh": "這是全部全年用電量。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. Conclusion and appraisal §§4.1–4.5, p. 41 and appraisal guidance, p. 42. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁，總結與評析第 4.1–4.5 節；第 42 頁，評析指引。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=42"
+  },
+  {
+    "id": "case-study-report-and-evidence",
+    "topic": "hk-professional-assessment",
+    "basis": "practice",
+    "aliases": [
+      "8.09 · Which evidence belongs beside the final judgement?",
+      "8.09 · 哪些證據應放在最終評析旁？"
+    ],
+    "title": {
+      "en": "Which evidence belongs beside the final judgement?",
+      "zh": "哪些證據應放在最終評析旁？"
+    },
+    "objective": {
+      "en": "Edit a descriptive paragraph into an evidence-based appraisal and assemble a confidential submission.",
+      "zh": "把描述事件的段落改寫為有據可循的評析，並整理須保密的提交文件。"
+    },
+    "body": [
+      {
+        "en": "Weak draft from the fictional Willow Lane file: “We put in a lobby. There were two doors. Tests were done in March. The building opened and everyone was happy.” The evidence tray contains P1, an issued plan showing the two doors; S1, the tested threshold section; T15, a March chart showing 41 dB(A) closed and 55 open against a target of 45; U06, a June diary with four complaints in twelve simultaneous sessions; PH1, a photo of identifiable children with no clearance for report use; and R0, an early rendering with only one door. Permission covers the architectural extracts and anonymised operational figures for this assessment.",
+        "zh": "虛構柳里檔案中的初稿寫道：「我們設了前室，有兩扇門。三月做過測試。大樓開放後，人人都很滿意。」證據盤內有已發出、顯示雙門的平面圖 P1，測試所用門檻剖面 S1，三月的 T15 圖表（關門 41、開門 55，目標 45 dB(A)），六月日誌 U06（十二節同時使用兩場地的活動有四節收到投訴），一張可辨認兒童身分、未獲准用於報告的照片 PH1，以及只有一道門的早期效果圖 R0。現有授權可於本次評核使用建築圖則節錄及已匿名的營運數據。"
+      },
+      {
+        "en": "For the report, plan 15–20 single-sided A4 pages of searchable text, 12-point type and up to 500 words per page. Apply the handbook’s 20-A4-page limit when assembling covers, photos and appendices, and its 20 MB file cap. Put the year, project title, assigned candidate number and submission date on the cover. Immediately follow it with the panel chair’s signed synopsis approval form, the approved synopsis, the architect’s permission form and the Appendix K authenticity declaration. The 2027 registration guide specifies PDF uploads for the final report and declaration via HKIA e-self service.",
+        "zh": "報告採用 15 至 20 頁單面 A4 紙、可搜尋文字、12 點字，每頁最多 500 字。整理封面、封底、照片及附錄時，按手冊所列的 20 頁 A4 上限編排，檔案上限為 20 MB。封面列明評核年份、項目名稱、獲編配的考生編號及提交日期。封面後依次附上由評審小組主席簽署的摘要批准表、獲批摘要、項目建築師許可表及附錄 K 原創聲明。2027 年報名指引指定透過學會網上自助服務以 PDF 上載最終報告及聲明。"
+      }
+    ],
+    "example": {
+      "en": "For example, P1 explains why anyone passing between rooms crosses two door lines. T15 shows the closed lobby met the target by 4 dB, while two open doors exceeded it by 10 dB. U06 records complaints in four of twelve simultaneous sessions. A defensible judgement is that the lobby protects the reading room when both doors close, with an operational weakness during arrivals. Verify door states in future sessions before attributing every complaint to the design.",
+      "zh": "例如，P1 解釋往來兩室須經過兩道門。T15 顯示關門時讀數較目標低 4 dB，兩門敞開時則高 10 dB。U06 記錄在十二節兩場地同時使用的活動中，四節收到投訴。可據此判斷：兩門關妥時前室可保障閱覽室安靜，人員進場時則是營運上的弱點。日後應記錄各節門扇狀態，才可判斷每宗投訴是否與設計有關。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Underline unsupported claims in the weak draft. Choose at most three exhibits for a paragraph on simultaneous use. For each give its identifier, what it proves, its limitation and permission status. Explain why you exclude PH1 and how the report will remain confidential.",
+        "zh": "在初稿劃出缺乏支持的說法。就兩場地同時使用的段落選出最多三項圖證，分別註明編號、可證明的事、局限及授權狀態。說明不採用 PH1 的原因，以及報告的保密安排。"
+      },
+      "deliverable": {
+        "en": "Deliver your revised paragraph, a claim-to-exhibit list and a mock cover with the four documents in sequence. Include a short format and upload check. Use this exercise for editing practice; an actual submission requires your own research, judgement and wording.",
+        "zh": "交付改寫段落、論點與圖證對照表，以及附有四份文件次序的模擬封面。加上簡短的格式及上載核對紀錄。本題供練習編輯；正式提交須以自己對實際項目的研究、判斷及文字撰寫。"
+      },
+      "review": {
+        "en": "Can a reader distinguish as-built facts, measurements and user reports? Check that no raw names or uncleared photographs appear, that the body is searchable and that the declared work is your own. The candidate and HKIA/ARB keep the case confidential; publication requires the project architect’s prior permission.",
+        "zh": "讀者能否分辨建成情況、量度結果及使用者反映？查核有否載入未匿名資料或未獲許可的照片、正文可否搜尋，以及所聲明的內容是否本人作品。考生與學會／註冊管理局須保密；發表前須獲項目建築師事先許可。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Exhibits for the design, the test and everyday use",
+        "zh": "設計、測試與日常使用的圖證"
+      },
+      "alt": {
+        "en": "A is a two-door plan P1, B a two-reading test chart T15, C an anonymised U06 tally of four complaint sessions among twelve.",
+        "zh": "A 為雙門平面圖 P1，B 為列出兩個讀數的 T15 試驗圖表，C 為匿名 U06 統計，十二節中有四節收到投訴。"
+      },
+      "notes": [
+        {
+          "en": "A · Locate the design intervention in the issued plan.",
+          "zh": "A · 在已發出的平面圖指出改動設計的位置。"
+        },
+        {
+          "en": "B · Label the door state and the project target alongside the measurements.",
+          "zh": "B · 在讀數旁標示門扇狀態及項目目標。"
+        },
+        {
+          "en": "C · Summarise sessions using anonymous counts rather than diary pages with names.",
+          "zh": "C · 用匿名場次統計撮寫結果，保留載有姓名的日誌原頁於檔案內。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why does the project architect’s permission form belong in the report even when all personal names have been removed?",
+      "zh": "即使已移除所有個人姓名，為何報告仍須附上項目建築師許可表？"
+    },
+    "recallAnswer": {
+      "en": "It records the project architect’s permission to use the project for the assessment. Anonymising users protects identities but supplies neither that permission nor permission to publish the case study.",
+      "zh": "表格記錄項目建築師准許以該項目作評核之用。使用者匿名處理可保障身分，卻不能代替該項許可，也不等於獲准公開發表研習。"
+    },
+    "followUp": {
+      "en": "Which exhibit would you add if the revised claim specifically concerned the installed door-bottom seal?",
+      "zh": "若改寫後的論點專門探討已安裝的門底密封條，你會加入哪項圖證？"
+    },
+    "scenario": {
+      "en": "The editor has space for one more image about the working lobby. Which choice fits the stated permission and claim?",
+      "zh": "編輯尚可加入一張關於運作中前室的圖，哪個選擇符合現有授權及論點？"
+    },
+    "choices": [
+      {
+        "en": "PH1, because a photograph must show the real result.",
+        "zh": "選 PH1，因為照片必然顯示實際結果。"
+      },
+      {
+        "en": "R0, labelled as the completed arrangement.",
+        "zh": "選 R0，標為竣工布局。"
+      },
+      {
+        "en": "A permitted P1 extract keyed to the T15 test states.",
+        "zh": "選用獲准使用的 P1 節錄，標明 T15 各門扇測試狀態。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "PH1 lacks clearance for this use and identifiable children add nothing necessary to the acoustic finding.",
+        "zh": "PH1 未獲准用於報告，而可辨認兒童身分的影像對聲學結論並無必要。"
+      },
+      {
+        "en": "R0 shows an earlier one-door design. Labelling it as built would misrepresent the evidence.",
+        "zh": "R0 只顯示早期單門方案，標作竣工布局會歪曲證據。"
+      },
+      {
+        "en": "The extract locates the tested elements and helps the reader interpret the permitted measurements.",
+        "zh": "平面節錄顯示受測構件的位置，有助讀者理解獲准引用的測試數據。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Which exhibit directly qualifies the draft’s claim that everyone was happy?",
+        "zh": "哪項圖證最直接指出初稿「人人都很滿意」的說法有問題？"
+      },
+      "choices": [
+        {
+          "en": "C, the anonymised operating diary tally.",
+          "zh": "C，匿名營運日誌統計。"
+        },
+        {
+          "en": "A, the issued plan.",
+          "zh": "A，已發出的平面圖。"
+        },
+        {
+          "en": "B, the controlled closed-door result.",
+          "zh": "B，關門時的受控測試結果。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "Four complaint sessions give direct counterevidence. The count still cannot establish every individual’s view.",
+          "zh": "四節活動有投訴，足以反駁一概而論的說法，但場次統計仍不能代表每個人的看法。"
+        },
+        {
+          "en": "P1 shows the intended arrangement, not users’ responses.",
+          "zh": "P1 顯示設計布局，未有記錄使用者反應。"
+        },
+        {
+          "en": "T15 measures sound under specific conditions but does not capture user opinion.",
+          "zh": "T15 量度指定條件下的聲級，未能反映使用者意見。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 8, printed pp. 41–44. §5, p. 41; report format, p. 42; authenticity, p. 43; confidentiality, p. 44. The HKIA 2027 registration guide, p. 1, specifies PDF uploads. All project records and figures in this exercise are fictional.",
+      "zh": "《專業評核手冊》附錄 D，試卷八，印本第 41–44 頁。第 41 頁第 5 節、第 42 頁報告格式、第 43 頁原創要求及第 44 頁保密要求；學會《2027 年報名指引》第 1 頁列明以 PDF 上載。本練習的項目紀錄及數據均屬虛構。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/Registration%20Guide_Oct%202026_Papers%201-8_PA2027%20-%20updated.pdf?v11.61237697219=#page=1"
+  }
+]

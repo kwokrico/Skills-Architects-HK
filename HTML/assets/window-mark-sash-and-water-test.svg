@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" aria-labelledby="title desc">
+<title id="title">Window elevation from outside, low safety pane and jamb leakage</title>
+<desc id="desc">A marks the opening light on the left of W07. B marks the fixed lower right pane behind the bench. C enlarges the jamb interface where the test water crossed the perimeter.</desc>
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e3e8e7"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#acbabd" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2568aa"/></marker></defs>
+<style>.cut,.part,.glass,.metal,.mortar,.white{stroke:#28454f;stroke-width:1.8;stroke-linejoin:round}.cut{fill:url(#cut)}.part{fill:#d6e7e2}.glass{fill:#d9edfa}.metal{fill:#8fa9b3}.mortar{fill:#eddbb9}.white{fill:#fbfcfb}.line,.fine,.dash,.wet,.flow,.seal,.dim{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#294853;stroke-width:2.8}.fine,.dim{stroke:#627985;stroke-width:1.5}.dash{stroke:#697e87;stroke-width:1.5;stroke-dasharray:5 4}.wet{stroke:#2472ab;stroke-width:4.5}.flow{stroke:#2568aa;stroke-width:2.7;marker-end:url(#arr)}.seal{stroke:#a75d2a;stroke-width:4}.lead{stroke:#755a2b;stroke-width:1.35;fill:none}.pin{fill:#fff4d9;stroke:#7d5e2a;stroke-width:1.5}.letter,.num{font-family:Arial,sans-serif;text-anchor:middle}.letter{font-size:15px;font-weight:bold;fill:#533b18}.num{font-size:13px;fill:#263f4b}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<rect class="metal" x="33" y="56" width="217" height="115"/>
+<rect class="glass" x="39" y="62" width="97" height="102"/>
+<rect class="glass" x="144" y="62" width="100" height="50"/>
+<rect class="glass" x="144" y="119" width="100" height="45"/>
+<path class="dash" d="M40 63l91 49-91 50"/>
+<path class="metal" d="M133 109h4v16h-4z"/>
+<path class="fine" d="M151 128l12-8m-7 15 22-14"/>
+<path class="line" d="M157 173h76m-67 0v11m58-11v11"/>
+<text class="num" x="140" y="39">W07</text>
+<path class="dash" d="M270 36v149"/>
+<rect class="cut" x="300" y="72" width="65" height="95"/>
+<rect class="metal" x="376" y="74" width="31" height="90"/>
+<rect class="glass" x="407" y="105" width="40" height="10"/>
+<path class="seal" d="M365 153h2m7 0h2"/>
+<path class="fine" d="M364 73v90"/>
+<path class="flow" d="M395 51q-26 2-25 20v91q0 17-21 17"/>
+<path class="lead" d="M53 27 L67 79"/><circle class="pin" cx="53" cy="27" r="12"/><text class="letter" x="53" y="32">A</text>
+<path class="lead" d="M189 205 L188 142"/><circle class="pin" cx="189" cy="205" r="12"/><text class="letter" x="189" y="210">B</text>
+<path class="lead" d="M445 65 L370 91"/><circle class="pin" cx="445" cy="65" r="12"/><text class="letter" x="445" y="70">C</text>
+</svg>

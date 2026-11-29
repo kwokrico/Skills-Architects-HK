@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" role="img" aria-labelledby="title desc">
+<title id="title">Three candidate files at the date of selection</title>
+<desc id="desc">A has completed works and a signed form; B has unfinished floors; C has an occupied stand-alone phase already assigned to another candidate.</desc>
+<style>text{font-family:Arial,"Microsoft JhengHei",sans-serif;fill:#213e4b}.head,.value{font-size:16px;font-weight:700}.label{font-size:15px}.small,.sub{font-size:13px}.letter{font-size:15px;font-weight:700;fill:#593d0e}.pin{fill:#fff0c9;stroke:#8c6724;stroke-width:1.4}.pale{fill:#e1edea;stroke:#2a6065;stroke-width:2}.solid{fill:#3d707b;stroke:#2c515b;stroke-width:1.5}.blue{fill:#d9e7f8;stroke:#275d9a;stroke-width:2}.alert{fill:#ffdfbf;stroke:#a4512a;stroke-width:2}.line,.fine,.dash,.dim,.warm{fill:none;stroke:#284854;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.5}.dash{stroke:#748c92;stroke-width:1.6;stroke-dasharray:5 4}.dim{stroke:#275d9a;stroke-width:2}.warm{stroke:#a4512a;stroke-width:2.7}.marker{fill:#275d9a}.white{fill:white;stroke:#395b66;stroke-width:1.6}</style>
+<rect width="600" height="252" rx="5" fill="#f5f8f7"/>
+<path d="M201 12v229m198-229v229" stroke="#cedad9"/>
+<g transform="translate(4 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">A</text><text x="39" y="26" class="head" text-anchor="start">Willow Lane</text><text x="39" y="46" class="sub" text-anchor="start">柳里學習館</text>
+<rect x="30" y="98" width="102" height="66" class="pale"/><path d="M25 98h113M28 132h105M20 165h123" class="line"/><rect x="41" y="107" width="16" height="15" class="blue"/><rect x="68" y="107" width="16" height="15" class="blue"/><rect x="95" y="107" width="16" height="15" class="blue"/><rect x="63" y="141" width="31" height="23" class="white"/><circle cx="144" cy="141" r="19" class="blue"/><path d="m134 141 7 7 13-15" class="dim"/><text x="98" y="216" class="value" text-anchor="middle">15 APR 2025</text><text x="98" y="239" class="small" text-anchor="middle">Signed · 已簽許可</text>
+</g>
+<g transform="translate(202 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">B</text><text x="39" y="26" class="head" text-anchor="start">Clinic</text><text x="39" y="46" class="sub" text-anchor="start">診所</text>
+<rect x="30" y="98" width="102" height="66" class="white"/><path d="M25 98h113M28 132h105M20 165h123" class="line"/><rect x="41" y="107" width="16" height="15" class="white"/><rect x="68" y="107" width="16" height="15" class="white"/><rect x="95" y="107" width="16" height="15" class="white"/><path d="M37 138v22m24-22v22m24-22v22m24-22v22" class="dash"/><path d="M26 87h107m-96 0V62h74l18 24M54 62v26m27-26v26" class="fine"/><text x="98" y="216" class="value" text-anchor="middle">Shell only</text><text x="98" y="239" class="small" text-anchor="middle">外殼完成 · 內部在建</text>
+</g>
+<g transform="translate(400 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">C</text><text x="39" y="26" class="head" text-anchor="start">Estate phase</text><text x="39" y="46" class="sub" text-anchor="start">屋苑分期</text>
+<rect x="25" y="88" width="58" height="73" class="pale"/><rect x="85" y="76" width="55" height="85" class="pale"/><path d="M20 162h139M27 113h53m-53 21h53m10-34h46m-46 21h46m-46 20h46" class="fine"/><circle cx="146" cy="133" r="8" class="blue"/><circle cx="164" cy="135" r="7" class="alert"/><path d="M134 156q11-24 23 0m-2-1q8-19 17 0" class="line"/><text x="98" y="216" class="value" text-anchor="middle">Same phase</text><text x="98" y="239" class="small" text-anchor="middle">兩名考生 · 同一分期</text>
+</g>
+</svg>

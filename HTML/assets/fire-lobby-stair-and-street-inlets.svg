@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e1e7e6"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#b2c0bd"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#21649e"/></marker></defs>
+<style>.cut{fill:url(#cut);stroke:#2a4148;stroke-width:2}.part{fill:#c9ded9;stroke:#284b4b;stroke-width:2}.glass{fill:#d5eaf2;stroke:#367394;stroke-width:2}.line,.fine,.dash,.flow,.seal,.lead{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#2a4148;stroke-width:3}.fine{stroke:#667d82;stroke-width:1.5}.dash{stroke:#65808b;stroke-width:2;stroke-dasharray:5 4}.flow{stroke:#21649e;stroke-width:2.8;marker-end:url(#arrow)}.seal{stroke:#2671a5;stroke-width:3.5}.lead{stroke:#8a632a;stroke-width:1.5}.pin{fill:#fff5db;stroke:#795323;stroke-width:1.6}text{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f5f8f7"/>
+<path class="cut" d="M24 49h200v7H30v118h194v7H24z"/>
+<path class="cut" d="M103 55h7v57h-7z M103 153h7v22h-7z"/>
+<path class="fine" d="M34 65h65m-65 11h65m-65 11h65m-65 11h65m-65 11h65m-65 11h65m-65 11h65m-65 11h65"/>
+<path class="part" d="M130 56h35v31h-35z"/>
+<path class="fine" d="M135 60l25 22m0-22-25 22"/>
+<path class="part" d="M189 56h30v29h-30z"/>
+<path class="line" d="M205 61a9 9 0 1 0 1 0m-1 7a3 3 0 1 0 1 0"/>
+<path class="fine" d="M107 151l28-23a38 38 0 0 0-28-14 M221 175l-25-26a34 34 0 0 1 25-11"/>
+<path class="dash" d="M245 27v169"/>
+<path class="cut" d="M272 56h13v93h-13z M272 149h120v12H272z"/>
+<path class="part" d="M286 83h36v43h-36z"/>
+<path class="fine" d="M288 104h32 m-26-9a5 5 0 1 0 1 0m13 0a5 5 0 1 0 1 0"/>
+<path class="line" d="M304 204h70v-41m-70 24h54v-24"/>
+<path class="flow" d="M319 196h47v-56"/>
+<path class="fine" d="M357 147h19m-19-4h19"/>
+
+<path class="lead" d="M177 113L205 70"/><circle class="pin" cx="177" cy="113" r="13"/><text x="177" y="118">A</text>
+<path class="lead" d="M337 62L311 90"/><circle class="pin" cx="337" cy="62" r="13"/><text x="337" y="67">B</text>
+<path class="lead" d="M429 114L368 146"/><circle class="pin" cx="429" cy="114" r="13"/><text x="429" y="119">C</text>
+</svg>

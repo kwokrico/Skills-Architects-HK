@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" role="img" aria-labelledby="title desc">
+<title id="title">Plan at the return and elevation through the door opening</title>
+<desc id="desc">A shows staggered masonry at the L return. B points to the movement gap under the slab. C marks the lintel projecting past the jambs, with guards at their exposed edges.</desc>
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e3e8e7"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#acbabd" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5 0 10z" fill="#2568aa"/></marker></defs>
+<style>.cut,.part,.glass,.metal,.mortar,.white{stroke:#28454f;stroke-width:1.8;stroke-linejoin:round}.cut{fill:url(#cut)}.part{fill:#d6e7e2}.glass{fill:#d9edfa}.metal{fill:#8fa9b3}.mortar{fill:#eddbb9}.white{fill:#fbfcfb}.line,.fine,.dash,.wet,.flow,.seal,.dim{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#294853;stroke-width:2.8}.fine,.dim{stroke:#627985;stroke-width:1.5}.dash{stroke:#697e87;stroke-width:1.5;stroke-dasharray:5 4}.wet{stroke:#2472ab;stroke-width:4.5}.flow{stroke:#2568aa;stroke-width:2.7;marker-end:url(#arr)}.seal{stroke:#a75d2a;stroke-width:4}.lead{stroke:#755a2b;stroke-width:1.35;fill:none}.pin{fill:#fff4d9;stroke:#7d5e2a;stroke-width:1.5}.letter,.num{font-family:Arial,sans-serif;text-anchor:middle}.letter{font-size:15px;font-weight:bold;fill:#533b18}.num{font-size:13px;fill:#263f4b}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="part" d="M32 64h98v106h-22V87H32z"/>
+<path class="fine" d="M52 64v23m40-23v23m16 12h22m-22 32h22m-22 26h22m-11-93v34"/>
+<path class="dash" d="M71 64v23m38-23v23m-1 29h22m-22 28h22"/>
+<path class="dash" d="M158 32v168"/>
+<rect class="cut" x="181" y="40" width="262" height="18"/>
+<path class="part" d="M190 72h242v115h-60v-77h-96v77h-86z"/>
+<path class="fine" d="M190 90h242m-242 20h86m96 0h60m-242 18h86m96 0h60m-242 20h86m96 0h60m-242 20h86m96 0h60m-242 19h86m96 0h60"/>
+<path class="fine" d="M206 72v18m39-18v18m40-18v18m38-18v18m39-18v18m40-18v18m-178 0v20m41-20v20m141-20v20m-199 0v18m39-18v18m140-18v18m39-18v18m-201 0v20m40-20v20m141-20v20m-199 0v20m39-20v20m140-20v20m39-20v20m-201 0v19m40-19v19m141-19v19"/>
+<rect class="cut" x="256" y="93" width="136" height="15"/>
+<path class="metal" d="M231 57h16v3h-11v21h-5z"/>
+<path class="metal" d="M390 57h16v3h-11v21h-5z"/>
+<path class="seal" d="M273 116v67m102-67v67"/>
+<path class="line" d="M183 188h256"/>
+<path class="lead" d="M48 126 L115 81"/><circle class="pin" cx="48" cy="126" r="12"/><text class="letter" x="48" y="131">A</text>
+<path class="lead" d="M335 22 L327 65"/><circle class="pin" cx="335" cy="22" r="12"/><text class="letter" x="335" y="27">B</text>
+<path class="lead" d="M422 211 L380 107"/><circle class="pin" cx="422" cy="211" r="12"/><text class="letter" x="422" y="216">C</text>
+</svg>

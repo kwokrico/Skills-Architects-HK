@@ -1,0 +1,304 @@
+[
+  {
+    "id": "pi-14-publicity-and-attribution",
+    "caseNumber": "PI.14",
+    "interviewObjective": "6",
+    "topic": "hk-professional-conduct",
+    "basis": "practice",
+    "aliases": [
+      "PI.14 · Publicity, attribution and consent",
+      "PI.14 · 業務宣傳、署名及同意"
+    ],
+    "title": {
+      "en": "Publicity, attribution and consent",
+      "zh": "業務宣傳、署名及同意"
+    },
+    "objective": {
+      "en": "Decide which claims and images the practice can publish, and explain whose permission each requires.",
+      "zh": "判斷事務所可發表哪些項目介紹和照片，並交代各項所需的授權。"
+    },
+    "body": [],
+    "example": {
+      "en": "Another practice designed a library. Your firm coordinated the fit-out on site. A director sends you a photographer’s interior shot for a public post captioned “Our design for the new library”. The client supplied the shot for a progress meeting.",
+      "zh": "一所圖書館由另一間事務所設計，你的事務所負責在工地協調裝修工程。董事交來一張攝影師拍攝的室內照片，準備公開發帖，配上「本所設計的新圖書館」。這張照片是委託人為進度會議提供的。"
+    },
+    "recall": {
+      "en": "Why would you hold the post, and what wording and permissions would let you release it?",
+      "zh": "你為何會暫緩發帖？應如何修改圖說，並取得哪些許可，才可發表？"
+    },
+    "recallAnswer": {
+      "en": "I’d check the appointments and propose “Library design by [design practice]. Our team coordinated the fit-out on site.” I’d ask the client which project information may be made public and when. I’d check who owns the photograph and whether the licence covers our social media account, the crop and the credit. I’d show the director the corrected proof and retain the clearances before release. If we can clear the text alone, I’d use it without the photograph.",
+      "zh": "我會核對聘書，建議把圖說改為「圖書館由［設計事務所］設計，本所團隊負責在工地協調裝修工程」。我會向委託人確認哪些資料可公開、何時可發表，並查明照片的版權誰屬、授權是否涵蓋本所的社交平台、可否裁相，以及如何署名。我會把修訂稿交董事確認，保留許可紀錄才發帖。若只有文字獲准公開，我會只發文字。"
+    },
+    "followUp": {
+      "en": "The accurate caption is agreed and the client approves release. The photographer says the client’s licence covers its own website only. What can the firm publish this afternoon?",
+      "zh": "各方已確認圖說準確，委託人亦同意發表。攝影師指出，授權僅限委託人的網站使用。事務所今天下午可以發表甚麼？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://www.hkia.net/pdf/code_of_professional_conduct.pdf?v11=#page=11",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed pp. 45–46. Item 6. HKIA Code of Professional Conduct, rule 4.5 and publicity guidelines §§1.2 and 2.2.",
+      "zh": "附錄 D「專業面試」，印本第 45–46 頁。第 6 項。香港建築師學會《專業行為守則》第 4.5 條及業務宣傳指引第 1.2、2.2 段。"
+    },
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-15-competition-independence",
+    "caseNumber": "PI.15",
+    "interviewObjective": "6",
+    "topic": "hk-professional-conduct",
+    "basis": "practice",
+    "aliases": [
+      "PI.15 · Competition independence",
+      "PI.15 · 建築設計比賽的獨立性"
+    ],
+    "title": {
+      "en": "Competition independence",
+      "zh": "建築設計比賽的獨立性"
+    },
+    "objective": {
+      "en": "Decide whether a team can enter fairly and grant the rights required by the brief.",
+      "zh": "判斷團隊能否公平參賽，以及是否有權按章程轉讓設計權利。"
+    },
+    "body": [],
+    "example": {
+      "en": "In an anonymous pavilion competition, a team member still shares a paid commission with a juror. The fictional brief requires all entrants to assign design rights on submission. A freelance illustrator contributed the main image.",
+      "zh": "一項匿名涼亭設計比賽中，一名隊員仍與其中一名評審共同承接有酬項目。本題假設章程規定所有隊伍在交件時須轉讓設計權利，而主視覺圖是由自由身插畫師創作的。"
+    },
+    "recall": {
+      "en": "Why might the team decline to enter even if the juror promises to be impartial?",
+      "zh": "即使評審承諾秉公評審，團隊為何仍可能決定放棄參賽？"
+    },
+    "recallAnswer": {
+      "en": "I’d tell the team lead and disclose the live commission through the competition adviser’s confidential channel, keeping our entry anonymous to the jury. I’d ask for a written ruling under the eligibility and conflict provisions before submitting. I’d also check who owns each drawing, which uses pass to the promoter, and whether the illustrator can agree to that transfer. I’d proceed only if our eligibility and rights are clear. If the conflict cannot be managed or we cannot grant the rights, I’d decline or withdraw through the adviser.",
+      "zh": "我會先告知組長，再循比賽專業顧問指定的保密渠道申報合作關係，避免向評審團披露作品身分。我會要求顧問按參賽資格及利益衝突條款，在交件前以書面答覆。我亦會核實每張圖的權利誰屬、主辦方會取得哪些使用權，以及插畫師是否有權並願意轉讓。只有在資格和權利都明確時我才會交件。若無法妥善處理衝突或轉讓所需權利，我會循顧問的渠道放棄參賽或退賽。"
+    },
+    "followUp": {
+      "en": "The adviser confirms the juror has been replaced and your team is eligible. The illustrator will license exhibition only. The assignment clause still covers every submitted image. Would you enter with this image, replace it, or withdraw?",
+      "zh": "專業顧問書面確認已更換評審，你的團隊符合資格。插畫師只同意授權展覽，而轉讓條款仍涵蓋所有提交圖像。你會沿用這張圖、換圖，還是退賽？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://www.ngdesigncompetition.hkia.net/Design%20Competition%20Document%20and%20Annexes%2020250405%20final.pdf",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed pp. 45–46. Item 6. HKIA Code of Professional Conduct, rule 3.3. For an example of competition-specific terms, see HKIA’s 2025 National Games competition document §§3.7, 4.8 and 5.4.",
+      "zh": "附錄 D「專業面試」，印本第 45–46 頁。第 6 項。香港建築師學會《專業行為守則》第 3.3 條。個別比賽條款可參考學會 2025 年全運會裝置設計比賽文件第 3.7、4.8 及 5.4 節。"
+    },
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-16-practice-engagement-and-fees",
+    "caseNumber": "PI.16",
+    "interviewObjective": "6",
+    "topic": "hk-professional-conduct",
+    "basis": "practice",
+    "aliases": [
+      "PI.16 · Practice structure, engagement and fees",
+      "PI.16 · 事務所架構、聘任條款及酬金"
+    ],
+    "title": {
+      "en": "Practice structure, engagement and fees",
+      "zh": "事務所架構、聘任條款及酬金"
+    },
+    "objective": {
+      "en": "Explain who signs, directs and answers for a joint proposal, and how the client can check the fee.",
+      "zh": "向委託人說明聯合建議書由誰簽約、誰主持工作和承擔責任，以及酬金如何釐定。"
+    },
+    "body": [],
+    "example": {
+      "en": "Two firms quote one lump sum for a clinic refurbishment. Firm A proposes to lead and Firm B to design the interiors. The joint letterhead identifies no contracting party. The client asks if an old HKIA percentage table fixes the price.",
+      "zh": "兩間事務所為診所翻新工程聯合報出一筆總價。甲擬擔任主顧問，乙負責室內設計，但聯名信箋沒有指明簽約方。委託人問，價格是否須按一張舊有的學會百分比收費表釐定。"
+    },
+    "recall": {
+      "en": "Why does the client need more than two signatures and a total before accepting the fee?",
+      "zh": "委託人為何不能單憑兩個簽署和一個總價便接受報價？"
+    },
+    "recallAnswer": {
+      "en": "I’d propose that the client appoint A and consent in writing to A engaging B. I’d name both legal entities, A’s lead architect, and who coordinates, signs and answers to the client for the interiors. I’d identify any separate statutory appointment, align B’s scope with A’s obligations and check both firms’ professional indemnity cover for this arrangement. I’d price each stage against staff time, visits and deliverables, identify excluded surveys and agree rates and approval for extras. We can adapt the HKIA appointment form. Our offer and the terms agreed with this client determine the fee. An old table cannot settle this commission’s price.",
+      "zh": "我會建議由委託人聘任甲，並書面同意甲分聘乙。聘書要列明兩間事務所的法定名稱、甲方的負責建築師，以及室內設計由誰統籌、簽署及向委託人負責。我會列明另需作出的法定委任，確保乙的服務範圍配合甲的責任，並核實雙方的專業彌償保險是否涵蓋這項安排。我會按各階段的人手工時、巡查次數和交付成果報價，列明哪些勘測另計，並議定額外服務的收費及審批方法。雙方可參照學會的聘任合約範本，再就本項目的範圍及酬金達成協議。舊收費表不能定出本項目的價格。"
+    },
+    "followUp": {
+      "en": "The client now wants separate direct appointments for A and B while retaining A as coordinator. Which promises, fee items, reporting lines and insurance assumptions in the joint offer must change?",
+      "zh": "委託人現要求分別直接聘任甲、乙，但仍由甲統籌。原聯合報價內的服務承諾、收費項目、匯報安排及保險假設要怎樣修改？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://www.hkia.net/pdf/code_of_professional_conduct.pdf?v11=#page=5",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed pp. 45–46. Item 6. HKIA Code of Professional Conduct, rules 1.2 and 3.1–3.2, on subcommissioning, written scope, stages and fees.",
+      "zh": "附錄 D「專業面試」，印本第 45–46 頁。第 6 項。香港建築師學會《專業行為守則》第 1.2 及 3.1–3.2 條，涵蓋分聘、書面服務範圍、階段及酬金。"
+    },
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-17-defend-a-logbook-decision",
+    "caseNumber": "PI.17",
+    "interviewObjective": "maturity",
+    "topic": "hk-professional-assessment",
+    "basis": "practice",
+    "aliases": [
+      "PI.17 · Defend a decision in your logbook",
+      "PI.17 · 闡釋實務經驗紀錄中的決定"
+    ],
+    "title": {
+      "en": "Defend a decision in your logbook",
+      "zh": "闡釋實務經驗紀錄中的決定"
+    },
+    "objective": {
+      "en": "Support an account of your own work with a dated record and identify the limit of your authority.",
+      "zh": "以有日期的紀錄交代自己做過的工作，說明獲授權的範圍。"
+    },
+    "body": [],
+    "example": {
+      "en": "A fictional logbook entry says “resolved threshold detail”. A marked-up section carries the candidate’s initials. The project architect signed the instruction, and a later inspection recorded a change in the installed level. For your rehearsal, substitute an actual entry of your own.",
+      "zh": "假設一項實務經驗紀錄寫着「解決門檻構造問題」，剖面草圖有考生的簡簽，指示由項目建築師簽發，其後的巡查紀錄載有更改後的實際標高。練習時請換上你本人的真實紀錄。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Select a dated entry from your own submitted logbook and two records you may use for rehearsal, such as your marked-up drawing and a signed instruction or later inspection. Anonymise names and sensitive details. Note each record’s date, revision, author and what it proves.",
+        "zh": "從本人已提交的實務經驗紀錄冊選一項有日期的工作，另選兩份獲准用作練習的紀錄，例如你批註的圖則和已簽發的指示或其後的巡查紀錄。隱去姓名及敏感資料，記下日期、版本、撰寫人和每份紀錄可證明的事項。"
+      },
+      "deliverable": {
+        "en": "Give a two-minute account covering what you saw, proposed, were authorised to do and did. Name the decision-maker, the recorded outcome and one improvement. Have a partner challenge an attribution or date using one of the records, then answer again in a minute.",
+        "zh": "用兩分鐘交代你看到甚麼、建議甚麼、獲授權做甚麼，以及實際做了甚麼。指出由誰決定、紀錄顯示的結果，以及一項改進。請同伴根據其中一份紀錄質疑一項分工或日期，再用一分鐘作答。"
+      },
+      "review": {
+        "en": "Underline every first-person claim and point to its evidence. Could the listener distinguish your recommendation from the signed decision and the later outcome? Correct one overstatement aloud and name the evidence you would need to settle any remaining uncertainty.",
+        "zh": "逐項劃出以「我」作主語的陳述，指出各自的依據。聽者能否分清你的建議、獲簽署的決定與其後的結果？當場修正一項言過其實的說法，並說明仍欠甚麼證據才能釐清疑點。"
+      }
+    },
+    "recall": {
+      "en": "Why did you recommend that detail, and which part of the decision can you personally substantiate?",
+      "zh": "你為何建議採用該構造？當中哪部分是你親身參與，並有紀錄可證的？"
+    },
+    "recallAnswer": {
+      "en": "In the fictional example I’d say, “I measured the level change and sketched two options for my supervisor. I recommended adjusting the screed because the alternative raised the doorway threshold. I was authorised to take levels and draft the detail. The project architect chose the option and issued the instruction. I later saw the installed level on the inspection sheet. I didn’t witness a water test, so I can only confirm the level. Next time I’d agree who will record the test before work starts.” Use the actions and outcome your own records support.",
+      "zh": "以這個虛構例子作答：「我量度了高差，畫了兩個方案交主管比較。我建議調整找平層，因為另一方案會提高門檻。我獲授權量度標高和擬備詳圖，由項目建築師選定方案並簽發指示。其後我從巡查紀錄看到完工標高。我沒有見證試水，所以只能確認標高。下次我會在開工前議定由誰記錄試水結果。」實際作答時，要改用你自己的工作和紀錄所顯示的結果。"
+    },
+    "followUp": {
+      "en": "A dated site minute now shows that the supervisor had chosen the option before you produced your sketch. Which part of your account needs correcting, and what judgement remains yours to explain?",
+      "zh": "一份有日期的工地會議紀錄顯示，主管在你畫草圖前已選定方案。你要更正哪部分說法？你本人仍可闡釋哪項判斷？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://www.hkia.net/en/whats-on/3/information/detail/16",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed pp. 45–46. Objective and Format on p. 45, read with §2.6.1 on the Office Supervisor and the logbook. See also HKIA’s PA FAQ on the countersigned logbook. The sample entry and reply are fictional.",
+      "zh": "附錄 D「專業面試」，印本第 45–46 頁。第 45 頁「目的」及「形式」，並參閱第 2.6.1 節有關事務所督導人及實務經驗紀錄冊的說明。另見學會專業評核常見問題中關於督導人加簽紀錄冊的說明。示例紀錄及答話均屬虛構。"
+    },
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "pi-18-personal-case-study-panel",
+    "caseNumber": "PI.18",
+    "interviewObjective": "maturity",
+    "topic": "hk-professional-assessment",
+    "basis": "practice",
+    "aliases": [
+      "PI.18 · A 30-minute panel on your own case study",
+      "PI.18 · 以本人個案研習進行三十分鐘模擬面試"
+    ],
+    "title": {
+      "en": "A 30-minute panel on your own case study",
+      "zh": "以本人個案研習進行三十分鐘模擬面試"
+    },
+    "objective": {
+      "en": "Defend one decision from your submitted case study as the panel changes the evidence and probes your technical, statutory, contractual and ethical judgement.",
+      "zh": "以本人已提交的個案研習闡釋一項決定，並在評審更改證據後，回應有關技術、法定責任、合約及操守的追問。"
+    },
+    "body": [
+      {
+        "en": "0–3 min · Introduce the project, the page in your submitted study and the decision. What did you personally do on the project or investigate afterwards?",
+        "zh": "第 0–3 分鐘：簡述項目、已提交研習的相關頁數和所選決定。你在項目中親自做過甚麼？哪些是其後才調查所得？"
+      },
+      {
+        "en": "3–8 min · Technical judgement. What could have gone wrong for a user? Which alternative did the team consider and what drawing, observation or test favoured its choice?",
+        "zh": "第 3–8 分鐘：技術判斷。哪種情況會影響使用者？團隊考慮過哪個替代方案？哪份圖則、哪項觀察或測試支持最終的選擇？"
+      },
+      {
+        "en": "8–12 min · Statutory duties. Which approval, condition or statutory duty did you check for this decision? Who was responsible for establishing whether it applied?",
+        "zh": "第 8–12 分鐘：法定責任。就這項決定，你核對了哪項批准、條件或法定責任？由誰負責判斷是否適用？"
+      },
+      {
+        "en": "12–15 min · Contract. Under the actual appointment or building contract, who could instruct the change? Which project record shows how the team dealt with time or cost?",
+        "zh": "第 12–15 分鐘：合約。按項目實際採用的聘任合約或工程合約，誰有權指示更改？哪份紀錄顯示團隊如何處理工期或費用？"
+      },
+      {
+        "en": "15–21 min · Read the changed fact in the follow-up aloud. Which earlier answer do you revise? What would you check on site or in the records before anyone relied on your advice?",
+        "zh": "第 15–21 分鐘：讀出追問中的新情況。你會修正剛才哪一項答案？在別人按你的意見行事前，你會到現場或翻查哪些紀錄加以核實？"
+      },
+      {
+        "en": "21–26 min · Ethics. What can you tell the client today? Who needs to hear about the error, and how will you put the correction on record while respecting confidentiality?",
+        "zh": "第 21–26 分鐘：專業操守。今天你可以怎樣答覆委託人？哪些人需要知悉這項錯誤？如何在履行保密責任的同時留下更正紀錄？"
+      },
+      {
+        "en": "26–30 min · Closing challenge. Which part of the outcome can you still substantiate? What would you do earlier next time, and whose agreement would you seek?",
+        "zh": "第 26–30 分鐘：總結追問。哪部分結果仍有證據支持？下次你會提早做哪件事，又會先徵得誰同意？"
+      }
+    ],
+    "example": {
+      "en": "Pick a detail from your own case study whose performance mattered to the users. For example, a fictional candidate relied on a witnessed test to say a replacement entrance kept rain out. At minute 15 the panel reveals that the test covered a different entrance.",
+      "zh": "從自己的個案研習選一項會影響使用者的構造。舉例說，一名虛構考生根據有見證的測試，判斷更換後的入口可防雨。到第 15 分鐘，評審告知測試其實是在另一個入口進行。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use your own submitted case study. Identify one decision, one page reference and two dated records you have permission to discuss. Remove identifying details. Give a partner the time blocks and follow-up, or read them into a timed recording. Begin in English and use Cantonese for clarification where helpful.",
+        "zh": "採用本人已提交的個案研習，選定一項決定，記下頁碼及兩份獲准討論並有日期的紀錄，隱去可辨認身分的資料。請同伴按時間表提問及讀出追問，獨自練習亦可計時錄音。以英語開始，有需要時可用粵語補充。"
+      },
+      "deliverable": {
+        "en": "Run the seven consecutive time blocks above with a 30-minute timer. At minute 15 apply the changed location or revision to the candidate’s own record. Keep the discussion on the same decision. Finish with the candidate’s revised advice and one outstanding check.",
+        "zh": "設定三十分鐘計時，依次完成上述七個時段。第 15 分鐘將位置或版本有變的假設套用到考生本人的紀錄，繼續就同一決定追問。最後請考生提出修訂後的意見，並指出一項仍須核實的事項。"
+      },
+      "review": {
+        "en": "After the timer, compare the first and final answers. Note the record that lost its value, one conclusion that still holds and who can verify the gap. Check that you identified your personal contribution, the statutory and contractual decision-makers, the effect on users and what you would disclose to the client. Replay the weakest answer in one minute.",
+        "zh": "計時結束後，比較首尾兩次答案。記下哪份紀錄已不能作為依據、哪項結論仍然成立，以及誰能協助查證。檢視自己有否說清個人貢獻、法定及合約上的決策人、對使用者的影響和須向委託人交代的事項，再用一分鐘重答最薄弱的一題。"
+      }
+    },
+    "recall": {
+      "en": "Why did the team select the option in your case, and what evidence supports your assessment of how it performed?",
+      "zh": "你的個案中，團隊為何採用該方案？你根據甚麼證據評估它在使用時的表現？"
+    },
+    "recallAnswer": {
+      "en": "In the fictional entrance case I’d say, “My study found that the team kept the canopy and altered the sill because a deeper canopy would have obstructed deliveries. I compared the two sections and interviewed the project architect afterwards. I didn’t choose the sill or witness the test. I relied on the signed test sheet to link the change to performance. If that sheet identifies a different entrance, I’d qualify my conclusion, ask for the correct test or a fresh inspection, and tell the client what we can verify today.” Answer for the role and records in your own case.",
+      "zh": "以虛構的入口個案作答：「根據我的研習，團隊保留雨篷並改動門檻，因為加深雨篷會阻礙送貨。我比對兩份剖面圖，事後訪問了項目建築師。我沒有選定門檻做法，也沒有見證測試。我憑已簽署的測試紀錄評估改動成效。若紀錄指的是另一個入口，我會修正結論，索取正確的測試紀錄或要求重新查驗，並向委託人說明目前能確認甚麼。」練習時須按你在自己個案中的角色及紀錄作答。"
+    },
+    "followUp": {
+      "en": "At minute 15 the panel tells you that your strongest supporting record relates to a different location or revision. The client still wants a favourable statement today. Which conclusion can you defend now, and who needs the correction?",
+      "zh": "第 15 分鐘，評審告知你最倚重的紀錄其實涉及另一位置或版本。委託人仍希望今天得到正面結論。你現在有根據支持哪項結論？要向誰更正？"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://www.hkia.net/en/professional-assessment/preparation",
+    "sourceLocator": {
+      "en": "Appendix D, Professional Interview, printed pp. 45–46. Objective, Format and Duration on p. 45. HKIA’s PA preparation page lists case-study guidance and interview examiners’ reports. The timing blocks and questions are rehearsal aids devised for this case.",
+      "zh": "附錄 D「專業面試」，印本第 45–46 頁。第 45 頁「目的」、「形式」及「時間」。學會的專業評核備試網頁列有個案研習指引及面試考官報告。各分段時間和問題均為本練習而設。"
+    },
+    "reviewed": "2026-11-30"
+  }
+]

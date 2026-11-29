@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to assess the occupied building</title>
+<desc id="desc">A shows a 12 m clear-span hall used in three layouts. B divides twelve sessions into four with complaints and eight without. C compares a 100 target with actual 110 kWh/m² for a year.</desc>
+<style>text{font-family:Arial,"Microsoft JhengHei",sans-serif;fill:#213e4b}.head,.value{font-size:16px;font-weight:700}.label{font-size:15px}.small,.sub{font-size:13px}.letter{font-size:15px;font-weight:700;fill:#593d0e}.pin{fill:#fff0c9;stroke:#8c6724;stroke-width:1.4}.pale{fill:#e1edea;stroke:#2a6065;stroke-width:2}.solid{fill:#3d707b;stroke:#2c515b;stroke-width:1.5}.blue{fill:#d9e7f8;stroke:#275d9a;stroke-width:2}.alert{fill:#ffdfbf;stroke:#a4512a;stroke-width:2}.line,.fine,.dash,.dim,.warm{fill:none;stroke:#284854;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.5}.dash{stroke:#748c92;stroke-width:1.6;stroke-dasharray:5 4}.dim{stroke:#275d9a;stroke-width:2}.warm{stroke:#a4512a;stroke-width:2.7}.marker{fill:#275d9a}.white{fill:white;stroke:#395b66;stroke-width:1.6}</style>
+<rect width="600" height="252" rx="5" fill="#f5f8f7"/>
+<path d="M201 12v229m198-229v229" stroke="#cedad9"/>
+<g transform="translate(4 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">A</text><text x="39" y="26" class="head" text-anchor="start">Structural use</text><text x="39" y="46" class="sub" text-anchor="start">結構與使用</text>
+<path d="M22 107l76-37 77 37zM30 107v61m137-61v61M20 169h155" class="line"/><path d="M38 120h122m-115-4-7 4 7 4m108-8 7 4-7 4" class="dim"/><text x="99" y="144" class="value" text-anchor="middle">12 m</text><text x="98" y="216" class="value" text-anchor="middle">3 layouts</text><text x="98" y="239" class="small" text-anchor="middle">三種活動布局</text>
+</g>
+<g transform="translate(202 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">B</text><text x="39" y="26" class="head" text-anchor="start">User response</text><text x="39" y="46" class="sub" text-anchor="start">使用者反映</text>
+<rect x="26" y="83" width="26" height="18" class="alert"/><rect x="63" y="83" width="26" height="18" class="alert"/><rect x="100" y="83" width="26" height="18" class="alert"/><rect x="137" y="83" width="26" height="18" class="alert"/><rect x="26" y="112" width="26" height="18" class="pale"/><rect x="63" y="112" width="26" height="18" class="pale"/><rect x="100" y="112" width="26" height="18" class="pale"/><rect x="137" y="112" width="26" height="18" class="pale"/><rect x="26" y="141" width="26" height="18" class="pale"/><rect x="63" y="141" width="26" height="18" class="pale"/><rect x="100" y="141" width="26" height="18" class="pale"/><rect x="137" y="141" width="26" height="18" class="pale"/><text x="94" y="178" class="value" text-anchor="middle">4 / 12</text><text x="98" y="216" class="value" text-anchor="middle">June 2025</text><text x="98" y="239" class="small" text-anchor="middle">投訴場次／同期活動場次</text>
+</g>
+<g transform="translate(400 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">C</text><text x="39" y="26" class="head" text-anchor="start">Annual energy</text><text x="39" y="46" class="sub" text-anchor="start">全年用電</text>
+<rect x="34" y="94" width="46" height="87" class="pale"/><rect x="107" y="85" width="46" height="96" class="alert"/><path d="M21 182h145" class="line"/><text x="57" y="86" class="head" text-anchor="middle">100</text><text x="130" y="78" class="head" text-anchor="middle">110</text><text x="57" y="200" class="small" text-anchor="middle">目標</text><text x="130" y="200" class="small" text-anchor="middle">實際</text><text x="96" y="227" class="label" text-anchor="middle">kWh/m² · 1 year</text>
+</g>
+</svg>

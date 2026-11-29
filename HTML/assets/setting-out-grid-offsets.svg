@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2e6e5"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#aab6b8" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#215bb1"/></marker>
+  </defs>
+  <style>
+    .solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#e1ecea;stroke:#244952;stroke-width:2}.line{fill:none;stroke:#243d4a;stroke-width:3;stroke-linejoin:round}.fine{fill:none;stroke:#627984;stroke-width:1.6}.flow{fill:none;stroke:#215bb1;stroke-width:3.5;marker-end:url(#arrow)}.water{fill:#d5e9fb;stroke:#215bb1;stroke-width:2}.ghost{fill:none;stroke:#637b86;stroke-width:2;stroke-dasharray:7 5}.lead{fill:none;stroke:#725525;stroke-width:1.6}.pin{fill:#fff5db;stroke:#77541d;stroke-width:1.6}.letter{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <path class="ghost" d="M84 26v161"/>
+  <rect class="solid" x="155" y="112" width="15" height="69"/>
+  <rect class="solid" x="369" y="112" width="15" height="69"/>
+  <path class="fine" d="M84 54h285m-285 41h71m0-15v30m214-68v69"/>
+  <path class="fine" d="M90 50l-6 4 6 4m273-8 6 4-6 4m-273 33-6 4 6 4m59-8 6 4-6 4"/>
+  <text x="230" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#233c4c">2,400 mm</text>
+  <text x="119" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#233c4c">600 mm</text>
+  <path class="lead" d="M41 135L84 134"/>
+  <circle class="pin" cx="41" cy="135" r="13"/>
+  <text class="letter" x="41" y="140">A</text>
+  <path class="lead" d="M127 196L155 155"/>
+  <circle class="pin" cx="127" cy="196" r="13"/>
+  <text class="letter" x="127" y="201">B</text>
+  <path class="lead" d="M412 178L369 153"/>
+  <circle class="pin" cx="412" cy="178" r="13"/>
+  <text class="letter" x="412" y="183">C</text>
+</svg>

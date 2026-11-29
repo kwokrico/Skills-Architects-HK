@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 278" role="img" aria-labelledby="title desc">
+<title id="title">Checking a service turn beside a three-branch lobby route</title>
+<desc id="desc">A is the pedestrian starting point of a blue route branching to three lobbies. B shows the original dashed turning box extending across the route. C shows the relocated box reached from the east.</desc>
+<defs><pattern id="earth" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ebdfca"/><path d="M0 8L8 0" stroke="#ccb899"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#196a7a"/></marker></defs>
+<style>.block{fill:#dae4e4;stroke:#304e5c;stroke-width:2}.fill{fill:#e5eedf;stroke:#66865b;stroke-width:1.5}.sheet{fill:#fffdf7;stroke:#84948f;stroke-width:1.5}.ground{fill:url(#earth);stroke:#73674f;stroke-width:1.5}.water{fill:#e2f0f1;stroke:#347e8a;stroke-width:1.5}.warn{fill:#f7daca;stroke:#9a553f;stroke-width:2}.dash{fill:none;stroke:#a1583d;stroke-width:2;stroke-dasharray:6 4}.thin{fill:none;stroke:#4b6470;stroke-width:1.4}.edge{fill:none;stroke:#304e5c;stroke-width:3;stroke-linejoin:round}.flow{fill:none;stroke:#196a7a;stroke-width:3;marker-end:url(#arr);stroke-linejoin:round}.sight{fill:none;stroke:#598645;stroke-width:2;stroke-dasharray:4 4}.sun{fill:none;stroke:#b76c25;stroke-width:2.5}.leader{fill:none;stroke:#735a2c;stroke-width:1.5}.pin{fill:#fff2c9;stroke:#735a2c;stroke-width:1.7}.letter,.label,.measure{font:600 15px Arial,sans-serif;fill:#263f4b}.measure,.letter{text-anchor:middle}.letter{font-weight:bold;fill:#59411c}.label{stroke:none}.measure{font-size:14px}</style>
+<rect width="640" height="278" fill="#f6f8f5"/>
+<rect class="sheet" x="29" y="27" width="581" height="208"/>
+<rect class="block" x="29" y="235" width="581" height="20"/>
+<rect class="block" x="74" y="63" width="92" height="64"/>
+<text class="label" x="114" y="100">1</text>
+<path class="flow" d="M111 127h16"/>
+<rect class="block" x="192" y="63" width="92" height="64"/>
+<text class="label" x="232" y="100">2</text>
+<path class="flow" d="M229 127h16"/>
+<rect class="block" x="310" y="63" width="92" height="64"/>
+<text class="label" x="350" y="100">3</text>
+<path class="flow" d="M347 127h16"/>
+<path class="flow" d="M55 234v-73h306v-30"/>
+<path class="flow" d="M118 160v-28"/>
+<path class="flow" d="M235 160v-28"/>
+<rect class="dash" x="266" y="130" width="91" height="91"/>
+<rect class="water" x="462" y="116" width="91" height="91"/>
+<path class="flow" d="M609 168h-78m3 12q15 0 13-16q-1-15-15-15h-35q-18 0-18 15t18 15h16"/>
+<text class="label" x="482" y="201">10 m</text>
+<path class="leader" d="M66 204L54 226"/><circle class="pin" cx="66" cy="204" r="14"/><text class="letter" x="66" y="209">A</text>
+<path class="leader" d="M289 238L298 204"/><circle class="pin" cx="289" cy="238" r="14"/><text class="letter" x="289" y="243">B</text>
+<path class="leader" d="M524 76L512 117"/><circle class="pin" cx="524" cy="76" r="14"/><text class="letter" x="524" y="81">C</text>
+</svg>

@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "rooms-around-a-shared-workshop",
+    "topic": "hk-building-programming",
+    "basis": "practice",
+    "aliases": [
+      "7.01 Organisation and quality of functional spaces",
+      "7.01 功能空間的組織與質素"
+    ],
+    "title": {
+      "en": "Can a workshop run while a private interview is in progress?",
+      "zh": "工藝班與私人面談能否同時進行？"
+    },
+    "objective": {
+      "en": "Translate a schedule into rooms that can operate together. Test the furniture, doorways, sightlines and ceiling height at the scale of the people using them.",
+      "zh": "把面積表轉化為可同時使用的房間，按使用者的尺度檢驗家具、門口、視線及樓底高度。"
+    },
+    "body": [
+      {
+        "en": "The workshop needs daylight on the benches and a short trip to its store. The interview room also wants garden light, but the person opposite the counsellor should be outside the view from the waiting seats. Mark both demands on the same plan before assigning frontage.",
+        "zh": "工藝室的工作枱需要天然光，也應方便取用物料。面談室同樣希望向花園採光，但等候區的人不應看見輔導員對面的訪客。分配外牆位置前先在同一平面上標出兩項要求。"
+      },
+      {
+        "en": "Lay out chairs pulled back from the tables. Open the store door and draw a person carrying a box past an occupied bench. A section through a seated person and the garden reveals what the window sill and head actually frame.",
+        "zh": "把椅子畫在拉出後的位置。畫出儲物室門扇開啟時，搬箱的人如何繞過有人使用的工作枱。剖面切過座位及花園，便可核對坐下時窗台及窗頂框出的景觀。"
+      }
+    ],
+    "example": {
+      "en": "A 9 × 6 m workshop gives 54 m². Three 2.4 × 1.2 m benches each seat four along their long sides. With their long axes north–south, three benches side by side use 3.6 m of the 9 m width before chairs and aisles. Draw the occupied chairs to find where the box trolley can pass.",
+      "zh": "9 × 6 米的工藝室提供 54 平方米。三張 2.4 × 1.2 米工作枱，每張兩條長邊共坐四人。枱的長軸南北向並排，枱面合佔房間 9 米闊度中的 3.6 米，尚須畫出椅子拉出後的範圍和通道，才能確定手推車從哪裏通過。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Fit out one level inside a 16 × 10 m shell with a south street door and a north garden frontage. Provide a 54 m² workshop for 12, a 12 m² store opening into it, a 12 m² interview room for three, 16 m² reception/waiting and 10 m² WC. Allocate the balance to walls and circulation. Give both activity rooms a garden window. Keep a 1.2 m clear trolley aisle in the workshop for this exercise.",
+        "zh": "在 16 × 10 米的單層樓面作室內布局，南門臨街，北面向花園。設 54 平方米工藝室供十二人使用、直接相連的 12 平方米物料房、供三人使用的 12 平方米面談室、16 平方米接待及等候區，以及 10 平方米洗手間。其餘面積供牆身和通道。兩個活動房間均須有花園窗，工藝室依題設預留 1.2 米淨闊手推車通道。"
+      },
+      "deliverable": {
+        "en": "Hand-draw the dimensioned fit-out at 1:100, then enlarge the furnished workshop at 1:50. Cut a 1:50 section from a seated bench user to the garden and mark sill, head and clear ceiling height. Add the net areas beside the room names.",
+        "zh": "以 1:100 手繪附尺寸的平面圖，再以 1:50 放大工藝室家具布置。由工作枱座位向花園畫 1:50 剖面，標出窗台、窗頂及樓底淨高，在房間名稱旁註明實用面積。"
+      },
+      "review": {
+        "en": "Count twelve places and measure the trolley aisle with chairs occupied. From reception trace a visitor to the interview room without passing through the class. Try the waiting-room sightline with the interview door open, then compare the workshop window in plan and section.",
+        "zh": "點算十二個座位，按有人坐下時的情況量度運料通道。在圖上由接待處走到面談室，途中毋須穿過課室。打開面談室門，檢查等候座位的視線，再對照工藝室窗在平面及剖面的位置。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "One garden frontage shared by a class and an interview",
+        "zh": "工藝班與面談室共用的一列花園外牆"
+      },
+      "alt": {
+        "en": "A lies at the three workshop benches, B at the adjoining store door and C on the broken sightline at the interview entrance.",
+        "zh": "A 為三張工藝枱，B 為相鄰物料房的門口，C 為面談室入口有遮擋的視線。"
+      },
+      "notes": [
+        {
+          "en": "A · Each rectangle is a four-person bench. Allow for occupied chairs on both long sides.",
+          "zh": "A · 每個長方形代表四人工作枱，兩條長邊均須預留有人就座的空間。"
+        },
+        {
+          "en": "B · Boxes come straight from the store to the workshop. Check the turn at this door.",
+          "zh": "B · 物料可直接從儲物室送到工藝室，須核對門口的轉彎空間。"
+        },
+        {
+          "en": "C · A short return wall screens the interview seats when the door opens.",
+          "zh": "C · 門旁一小段折牆遮擋視線，開門後仍可保障面談者私隱。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why keep two very different activities on the garden side?",
+      "zh": "為何把兩項性質迥異的活動都安排在花園一邊？"
+    },
+    "recallAnswer": {
+      "en": "Both benefit from a garden window. I can share the frontage and give the interview room its own approach from reception. I would check the open-door sightline before fixing the return wall, and draw the benches to confirm the remaining frontage works for the class.",
+      "zh": "兩者均能受惠於花園窗。我會分配臨園外牆，並讓訪客從接待處獨立進入面談室。定出折牆位置前先檢查開門視線，再畫出工作枱，確認其餘臨園空間足供上課。"
+    },
+    "followUp": {
+      "en": "Which room dimension would you revisit if the course acquired a fourth bench and still needed the trolley aisle?",
+      "zh": "若工藝班要加設第四張工作枱，同時保留運料通道，你會先覆核哪個房間尺寸？"
+    },
+    "scenario": {
+      "en": "The net room areas match the schedule, yet a waiting visitor can see the client across the interview table when the door opens. Which revision addresses this directly?",
+      "zh": "房間實用面積均符合要求，但門一開，等候人士便看到面談桌對面的訪客。哪項修改最直接？"
+    },
+    "choices": [
+      {
+        "en": "Turn the doorway behind a short screen and redraw the approach and furniture.",
+        "zh": "改變門口方向並加一段屏風，再畫出進入路線及家具。"
+      },
+      {
+        "en": "Increase the interview room ceiling height.",
+        "zh": "提高面談室樓底。"
+      },
+      {
+        "en": "Give the workshop a larger store.",
+        "zh": "擴大工藝室的儲物空間。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "An offset interrupts the line of sight. Drawing the approach checks that the screen leaves usable entry space.",
+        "zh": "錯開入口可截斷視線。重畫進入路線可確認屏風旁仍有足夠空間。"
+      },
+      {
+        "en": "The waiting visitor and client still share the same horizontal sightline.",
+        "zh": "等候者與面談者之間的水平視線仍然暢通。"
+      },
+      {
+        "en": "Store area affects the class and its supplies. The open interview door remains visible.",
+        "zh": "儲物面積影響工藝班及物料存放，面談室開門後的視線仍未受遮擋。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At A the edge of an occupied chair projects into the 1.2 m trolley strip from B. Which measurement establishes the usable aisle?",
+        "zh": "在 A，有人坐下時椅邊伸進來自 B 的 1.2 米運料通道。哪個量度反映實際淨闊？"
+      },
+      "choices": [
+        {
+          "en": "The distance between bench centre lines.",
+          "zh": "工作枱中心線之間的距離。"
+        },
+        {
+          "en": "The separation between the tips of two benches.",
+          "zh": "兩張工作枱端部的距離。"
+        },
+        {
+          "en": "The shortest clear gap along the route between occupied chair backs and the opposite obstruction.",
+          "zh": "沿路線量度有人就座時椅背與對面障礙物之間的最窄淨距。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "The centre lines omit both the bench widths and chair projection.",
+          "zh": "中心線之間的距離包括枱闊，也未扣除椅子伸出的位置。"
+        },
+        {
+          "en": "A generous gap at the bench ends can hide a pinch point along the side.",
+          "zh": "枱端間距即使充裕，枱側仍可能出現樽頸。"
+        },
+        {
+          "en": "The narrowest occupied gap governs the trolley trip. Move the bench and measure the return turn at B as well.",
+          "zh": "手推車須通過就座時的最窄處。移動工作枱後，亦須量度 B 處回轉空間。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "Appendix D, Paper 7, printed p. 40, organisation and quality of functional spaces. Room areas and clearances are the practice brief.",
+      "zh": "附錄 D，試卷七，印頁 40，功能空間的組織與質素。房間面積及淨距屬練習設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "two-doors-to-an-upper-studio",
+    "topic": "hk-accessibility-design",
+    "basis": "practice",
+    "aliases": [
+      "7.02 Access and circulation between floors",
+      "7.02 樓層之間的出入口與流線"
+    ],
+    "title": {
+      "en": "Can a late visitor reach the studio during a delivery?",
+      "zh": "送貨期間，遲到的訪客如何到樓上的活動室？"
+    },
+    "objective": {
+      "en": "Locate a public lift and a service lift so that visitors, staff and deliveries can reach their destinations during simultaneous use.",
+      "zh": "在平面上定位客用及貨用升降機，讓訪客、員工與送貨者可同時到達目的地。"
+    },
+    "body": [
+      {
+        "en": "Start with a clock time. At 18:00 visitors arrive from the south to attend an upstairs class while a trolley arrives from the east lane. The caretaker walks from the staff room to reception. Mark each door they must operate and which doors the public can use after hours.",
+        "zh": "先選定一個時刻。晚上六時，訪客從南面到樓上上課，送貨車同時由東巷抵達，管理員則由職員室前往接待處。標出各人須經過的門，以及開放時間後公眾仍能使用的門。"
+      },
+      {
+        "en": "On the upper plan place the studio entrance and store delivery door on different faces of the room where possible. The landing must have space for people to wait without blocking a moving trolley or the next lift user. Use the same coordinates for each shaft on both floors.",
+        "zh": "樓上活動室的公眾入口及物料房收貨門應盡可能設於不同側。升降機大堂須讓人等候，同時容許手推車及下一位乘客進出。兩層平面的升降機井必須上下對位。"
+      }
+    ],
+    "example": {
+      "en": "A first scheme saves one door by routing the public lift through the ground-floor store. When the store locks at 18:00 the upper class loses its step-free approach. Moving the public lift lobby to reception restores the evening route, while a staff door still links reception to the service side.",
+      "zh": "初稿為少設一道門，讓客用升降機須經地下物料房才可到達。物料房晚上六時上鎖後，上層活動室便失去無梯級通道。把客用升降機大堂改接接待處，可恢復晚間通道，並可保留一道職員門連接後勤區。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use two 18 × 12 m floor plates at +0.0 and +3.6 m. Fix the public entrance at the south midpoint and delivery at the east midpoint. Allow a 2.4 × 2.4 m shaft for each of two lifts and a 5 × 3 m stair zone. Ground floor needs reception, staff room and goods intake. Upstairs provide a 9 × 6 m studio with a directly connected 3 × 4 m store. For this layout allow a 1.5 m clear waiting square at the public lift on each level.",
+        "zh": "兩層樓面均為 18 × 12 米，標高分別為 +0.0 及 +3.6 米。公眾及收貨入口分別設於南面和東面中央。兩個升降機井各預留 2.4 × 2.4 米，另設 5 × 3 米樓梯區。地下設接待處、職員室及收貨區。樓上設 9 × 6 米活動室，直接連接 3 × 4 米物料房。題設要求兩層客用升降機前各留 1.5 米見方的等候淨空。"
+      },
+      "deliverable": {
+        "en": "Draw both floors at 1:100 with door swings, stair direction, shaft outlines and landing levels. Overlay four labelled journeys for the class visitor, visitor using a wheelchair, caretaker and delivery trolley. Mark the locked evening doors and a place to unload.",
+        "zh": "繪畫兩層 1:100 平面，標出門扇開啟方向、梯級上落方向、井道及樓層標高。分別畫出學員、使用輪椅的學員、管理員及運貨手推車的路線。註明晚間上鎖的門及卸貨位置。"
+      },
+      "review": {
+        "en": "Follow every journey on both floors through its actual doorway. Align lifts on a tracing overlay. Keep a waiting square outside door swings, the trolley off the visitor queue and the studio reachable with the staff doors locked.",
+        "zh": "沿每條路線逐層檢查實際經過的門，以描圖紙對齊機井。確保等候淨空不受門扇影響，手推車毋須穿過輪候人龍，且職員門上鎖後仍可到達活動室。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Two routes between an entrance floor and a teaching floor",
+        "zh": "入口層與教學層之間的兩條路線"
+      },
+      "alt": {
+        "en": "A is the south visitor approach on the ground plan. B marks the east goods lift. C points to the visitor landing on the matching upper plan where a swinging door overlaps the dashed waiting square.",
+        "zh": "A 是地下南面的訪客入口路線，B 是東面的貨用升降機，C 指出對應樓上平面的客用升降機大堂，有門扇侵入虛線等候區。"
+      },
+      "notes": [
+        {
+          "en": "A · Front-of-house circulation starts before reception and continues to the public lift.",
+          "zh": "A · 公眾路線由接待處外開始，一直通往客用升降機。"
+        },
+        {
+          "en": "B · The goods lift sits on the east route at both levels. The trolley arrives beside the upper store.",
+          "zh": "B · 兩層貨用升降機均在東面後勤路線上，手推車離開升降機後直達樓上物料房。"
+        },
+        {
+          "en": "C · The dashed landing square conflicts with an open door. Measure what remains clear.",
+          "zh": "C · 虛線等候區與門扇開啟範圍重疊，應量度餘下淨空。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why test the evening journey separately when the daytime circulation works?",
+      "zh": "日間流線可行，為何仍要獨立檢驗晚間路線？"
+    },
+    "recallAnswer": {
+      "en": "The class stays open after the staff side closes. I would trace the wheelchair user from the street to the studio with each staff door shown locked. The result tells me which lobby must remain public and where a new access-controlled door belongs.",
+      "zh": "職員區關閉後，活動室仍會上課。我會把每道職員門標為已上鎖，由街上一直追蹤輪椅使用者至活動室，以確定哪個大堂須繼續開放及應在哪裏設門禁。"
+    },
+    "followUp": {
+      "en": "If the upstairs store also serves a second studio, where could a trolley wait before either class releases its delivery door?",
+      "zh": "若樓上物料房同時服務第二間活動室，在兩班尚未開啟收貨門時，手推車可在哪裏等候？"
+    },
+    "scenario": {
+      "en": "The staff-room door locks before the last class. Which ground-floor arrangement preserves the evening step-free journey?",
+      "zh": "最後一班完結前職員室已上鎖，哪種地下布局能保留晚間無梯級路線？"
+    },
+    "choices": [
+      {
+        "en": "Direct all visitors through goods intake after reception closes.",
+        "zh": "接待處關閉後，把所有訪客引經收貨區。"
+      },
+      {
+        "en": "Connect the public lift lobby directly to the open entrance vestibule, with a separate staff door.",
+        "zh": "把客用升降機大堂直接接往開放的入口門廳，另設職員門。"
+      },
+      {
+        "en": "Send late visitors to the stair while the goods lift is busy.",
+        "zh": "貨用升降機繁忙時，讓遲到訪客改用樓梯。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "Intake is part of the closed staff side and would mix visitors with trolleys.",
+        "zh": "收貨區位於已關閉的職員區，訪客亦會與手推車交織。"
+      },
+      {
+        "en": "The open vestibule links street and lift independently of staff access.",
+        "zh": "開放的門廳讓街道與升降機直接相連，毋須經過職員門禁。"
+      },
+      {
+        "en": "A stair cannot serve the visitor who needs level access between floors.",
+        "zh": "需要無梯級通道的訪客無法經樓梯到另一層。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At C the door opens across the 1.5 m waiting square. Which drawing change solves the indicated conflict while retaining the studio entrance?",
+        "zh": "在 C，門扇開啟時侵入 1.5 米見方的等候區。哪項修改可保留活動室入口並解決圖示衝突？"
+      },
+      "choices": [
+        {
+          "en": "Set the studio doorway back in a recess and redraw its swing clear of the square.",
+          "zh": "把活動室門口退入凹位，再畫出門扇，讓開啟範圍完全避開等候區。"
+        },
+        {
+          "en": "Add the floor number above the lift button.",
+          "zh": "在升降機按鈕上方標註樓層。"
+        },
+        {
+          "en": "Shift the upper lift shaft sideways and leave the ground shaft in place.",
+          "zh": "只把上層機井橫移，地下機井留在原位。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "The recess can absorb the swing. Verify its depth and the route past the open leaf.",
+          "zh": "凹位可容納門扇開啟範圍，須核對凹位深度及門扇打開後的通行空間。"
+        },
+        {
+          "en": "A sign helps orientation but provides no extra waiting space.",
+          "zh": "標示有助辨別樓層，卻未能增加等候空間。"
+        },
+        {
+          "en": "The upper landing would no longer connect to a continuous shaft.",
+          "zh": "上層大堂將失去連續機井的連接。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "Appendix D, Paper 7, printed p. 40, access and circulation. All space reservations and operating times belong to this teaching brief.",
+      "zh": "附錄 D，試卷七，印頁 40，出入口與流線。預留尺寸及運作時間均屬本題設定。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "shading-a-reading-room",
+    "topic": "hk-daylighting-design",
+    "basis": "practice",
+    "aliases": [
+      "7.03 Environmental design, sun and ventilation",
+      "7.03 環境設計、日照及通風"
+    ],
+    "title": {
+      "en": "Where should a reader sit on a bright afternoon?",
+      "zh": "下午陽光猛烈時，讀者宜坐在哪裏？"
+    },
+    "objective": {
+      "en": "Test the opening, canopy and occupied zone together in a room section. Trace an air path that still works with the internal doors shut.",
+      "zh": "在同一房間剖面檢驗窗戶、簷篷及使用區，並畫出內門關閉時仍然連通的氣流路徑。"
+    },
+    "body": [
+      {
+        "en": "For the section study assume sun perpendicular to the south façade at 60° altitude. From the outer edge of a horizontal canopy project the limiting ray to the window plane. The ray tells you the lower edge of the shadow at this one angle. Diffuse sky light can still enter below the canopy.",
+        "zh": "剖面習題假設陽光垂直南立面照射，太陽高度角為 60°。由水平簷篷外緣按入射角畫至窗面，交點標示此角度下遮蔭的下緣。簷篷下仍可引入散射天光。"
+      },
+      {
+        "en": "Keep book shelves out of the flow between the southeast inlet and north outlet. Let the reader look across the window instead of straight into a bright opening. A section can show a shading advantage and a loss of sky view at the rear desk at the same time.",
+        "zh": "避開東南入風口至北面出風口之間的氣流路徑放置書架。讓讀者側向窗戶，避開正對明亮窗洞的視線。剖面可同時顯示遮陽成效，以及後排書枱可見天空減少的代價。"
+      }
+    ],
+    "example": {
+      "en": "A canopy projects 0.9 m from a window head at +2.7 m. At 60°, the shadow extends down the wall by 0.9 × tan 60° ≈ 1.56 m, to +1.14 m. With a sill at +0.9 m, a strip about 0.24 m high remains sunlit. Repeat the construction at 30° to see why a single ray cannot describe the whole afternoon.",
+      "zh": "簷篷由 +2.7 米窗頂伸出 0.9 米。60° 時牆面陰影向下延伸 0.9 × tan 60° ≈ 1.56 米，下緣為 +1.14 米。窗台標高 +0.9 米，底部仍約有 0.24 米高的窗受日照。再以 30° 作圖，便可看出單一入射角不能代表整個下午。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Arrange a 9 m east–west × 6 m deep reading room for twelve in a 9 × 9 m pavilion. Put a 3 m deep support band on either side of the room, choosing north or south, and keep a continuous air route through any intervening band. South faces an open courtyard, north a quiet garden. West is noisy and closed. Assume a southeast breeze and a 3.3 m clear ceiling. Compare two canopy projections at the south opening.",
+        "zh": "在 9 × 9 米小館內布置一間東西闊 9 米、進深 6 米的十二人閱覽室。餘下 3 米深的輔助區可設在房間北面或南面，須在穿越輔助區的位置保持通風。南臨開揚庭院，北向安靜花園，西面嘈雜，須保持封閉。假設吹東南風，樓底淨高 3.3 米。比較南面開口兩種不同的出簷深度。"
+      },
+      "deliverable": {
+        "en": "Draw a furnished 1:100 plan with opening positions and an air path at desk height. At 1:50 section through the south opening and a desk, showing sill, canopy edge, sun rays at 60° and 30°, seated eye level and a line to visible sky. State which angle the canopy serves best.",
+        "zh": "繪畫 1:100 家具平面，標示開口及書枱高度的通風路徑。沿南面開口及書枱畫 1:50 剖面，畫出窗台、簷邊、60° 及 30° 入射線、坐姿眼高及可見天空的視線，說明簷篷在哪個角度較有效。"
+      },
+      "review": {
+        "en": "Check both shadow lines against the glazing. Follow the breeze past the occupied desks to an openable outlet with doors shut. Confirm a desk at the back has a view of sky and identify a period or weather condition the strategy serves poorly.",
+        "zh": "將兩道陰影下緣與窗玻璃核對。在內門關閉的情況下，沿氣流經有人使用的書枱追蹤至可開啟的出風口。確認後排書枱仍可見天空，並指出方案在哪個時段或天氣條件下效果較差。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "South window section and a plan through the reading desks",
+        "zh": "閱覽室南窗剖面及書枱平面"
+      },
+      "alt": {
+        "en": "A marks a 0.9 m horizontal canopy, B the point where the 60° ray meets the south window above the sill. C shows a plan with air passing from a southeast inlet past desks to a north outlet.",
+        "zh": "A 標示 0.9 米水平簷篷，B 是 60° 入射線與南窗的交點，高於窗台。C 的平面顯示氣流由東南開口經書枱流往北面出口。"
+      },
+      "notes": [
+        {
+          "en": "A · Measure projection horizontally from the glazing plane.",
+          "zh": "A · 由玻璃面水平量度出簷深度。"
+        },
+        {
+          "en": "B · The glazing below the limiting ray still receives direct sun under the stated geometry.",
+          "zh": "B · 按題設幾何關係，界線以下的窗玻璃仍有陽光直射。"
+        },
+        {
+          "en": "C · The north outlet completes the path across the desks. Keep it open to outside air.",
+          "zh": "C · 北面出風口令氣流可穿過書枱區，須保持與室外相通。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why check the seated reader’s view after deepening the canopy?",
+      "zh": "加深簷篷後，為何要再檢查讀者坐下時的視野？"
+    },
+    "recallAnswer": {
+      "en": "A deeper canopy reduces direct sun but also masks more sky. I would draw a sightline from the rear reader under its edge and compare both canopy depths at the same two sun angles. That lets me decide whether desk placement or an adjustable shade would achieve more.",
+      "zh": "較深的簷篷可減少直射光，也會遮去更多天空。我會由後排讀者畫一條掠過簷邊下方的視線，再以相同的兩個太陽角度比較兩種簷深，判斷調整書枱位置或採用活動遮陽裝置是否更合適。"
+    },
+    "followUp": {
+      "en": "How would you redraw the air path if the north outlet had to close during heavy rain?",
+      "zh": "若大雨期間北面出風口須關閉，你會如何重畫氣流路徑？"
+    },
+    "scenario": {
+      "en": "The support band is moved to the north and a full-height storage wall now seals the former outlet. Which revision preserves the intended cross-flow with doors closed?",
+      "zh": "輔助區移到北面後，全高儲物牆封住原來的出風口。內門關閉時，哪項修改能維持原定對流？"
+    },
+    "choices": [
+      {
+        "en": "Increase the thickness of the canopy.",
+        "zh": "增加簷篷厚度。"
+      },
+      {
+        "en": "Put an arrow through the closed storage wall.",
+        "zh": "在封閉的儲物牆上畫一道氣流箭嘴。"
+      },
+      {
+        "en": "Leave an external breezeway through the band to an openable room outlet facing north.",
+        "zh": "在輔助區留一道通往室外的通風廊，接到房間向北的可開啟出風口。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "Canopy thickness changes the section locally and does not reconnect the outlet.",
+        "zh": "簷篷厚度只改變局部剖面，未有重新接通出風口。"
+      },
+      {
+        "en": "A flow arrow needs a continuous physical opening to the exterior.",
+        "zh": "氣流箭嘴所經位置必須真正通向室外。"
+      },
+      {
+        "en": "The breezeway reconnects the occupied room to a second exterior face independently of internal doors.",
+        "zh": "通風廊把閱覽室重新接到第二個室外面，毋須打開內門。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "In the section at B the limiting ray ends 0.24 m above the sill. What does that show at the given sun angle?",
+        "zh": "在 B 的剖面，界線止於窗台以上 0.24 米。這代表在題設太陽角度下出現甚麼情況？"
+      },
+      "choices": [
+        {
+          "en": "A lower strip of glazing remains exposed to direct sunlight.",
+          "zh": "玻璃底部仍有一帶受陽光直射。"
+        },
+        {
+          "en": "The whole room has adequate illuminance.",
+          "zh": "整個房間的照度均已足夠。"
+        },
+        {
+          "en": "The top 0.24 m of glazing is the only exposed area.",
+          "zh": "只有玻璃頂部 0.24 米受直射。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "The overhang casts shade from its underside down to B. The sill lies below that limit.",
+          "zh": "簷底至 B 的窗面在陰影內，窗台則低於陰影下緣。"
+        },
+        {
+          "en": "The ray locates a shadow edge. Illuminance also depends on the sky, glass, finishes and room depth.",
+          "zh": "入射線只定位陰影下緣，照度還受天空狀況、玻璃、飾面及進深影響。"
+        },
+        {
+          "en": "The head is directly under the canopy, inside the shaded part.",
+          "zh": "窗頂正處簷篷下方，位於陰影範圍內。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "Appendix D, Paper 7, printed p. 40, environmental factors. The solar angles, breeze and geometry are exercise inputs.",
+      "zh": "附錄 D，試卷七，印頁 40，環境因素。太陽角度、風向及幾何尺寸均為題設。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "fitting-a-duct-beside-a-beam",
+    "topic": "hk-building-services",
+    "basis": "practice",
+    "aliases": [
+      "7.04 Structure and services integration",
+      "7.04 結構與屋宇裝備整合"
+    ],
+    "title": {
+      "en": "Can a supply duct reach the hall without lowering its ceiling?",
+      "zh": "送風管能否在大堂樓底不降低的情況下通往大堂？"
+    },
+    "objective": {
+      "en": "Coordinate a hall span, a plant replacement route and a duct zone in plan and section. Use levels to locate a specific clash and draw a feasible route around it.",
+      "zh": "以平面及剖面協調大堂跨度、機組更換路線及風管空間，按標高找出碰撞位置，再畫出可行走線。"
+    },
+    "body": [
+      {
+        "en": "Start at a column and follow the beam across the hall to the next support. Trace the duct separately from the plant through its riser to the supply grille. A crossing in plan needs a level check in section. Passing alongside a beam still needs horizontal space and access at the bend.",
+        "zh": "從一根柱沿樑橫越大堂至另一支承，再由機房追蹤風管，經管井至送風口。平面上交叉的位置要用剖面覆核標高。即使改走樑側，仍要為彎位預留橫向空間及檢修位置。"
+      },
+      {
+        "en": "Draw the plant replacement envelope from an exterior door through to the plant base. A generous plant room can still be unusable if a permanent column stands inside the removal route. Show which components can be reached from a corridor access panel.",
+        "zh": "由外門至機座畫出更換機組所需的搬運範圍。即使機房寬敞，永久支柱若佔用搬運路線，仍會妨礙更換。註明可從走廊檢修口觸及哪些部件。"
+      }
+    ],
+    "example": {
+      "en": "A beam soffit at +3.35 m over a hall ceiling at +3.00 m leaves 350 mm. The coordinated duct envelope needs 500 mm including insulation and installation space. It is short by 150 mm. Under a slab soffit at +3.85 m, a route parallel to the beam has 850 mm available at the same ceiling.",
+      "zh": "大堂樑底 +3.35 米，天花 +3.00 米，兩者相距 350 毫米。風管連保溫及安裝空間共需 500 毫米，欠 150 毫米。如沿樑側平行走線，樓板底為 +3.85 米，至相同天花則有 850 毫米可用。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Lay out an 18 × 12 m centre on a 6 m grid. The column-free 12 × 6 m hall occupies two bays with 6 m beams spanning its short dimension and columns on its perimeter. Reserve the adjacent strip for plant, a 1.5 × 1.5 m riser and service corridor. Keep 3 m clear in the hall. Use the worked levels and a 0.8 m wide duct envelope. A replacement unit needs a straight 1.6 m clear route from the east service door to the plant.",
+        "zh": "在 18 × 12 米樓面採用 6 米柱網。12 × 6 米無柱大堂佔兩個開間，樑沿短向跨 6 米，支柱全設於大堂邊緣。毗鄰一帶設機房、1.5 × 1.5 米管井及維修走廊。大堂淨高維持 3 米。採用示例標高及 0.8 米風管預留闊度。更換機組時，須由東面後勤門至機房留 1.6 米淨闊直線搬運通道。"
+      },
+      "deliverable": {
+        "en": "Draw a 1:100 coordinated plan showing grid lines, columns, beams, riser, duct bends, supply grille and the replacement route. Draw a 1:50 section through the failed crossing and a parallel section through the proposed alternative, using the same datum.",
+        "zh": "畫 1:100 綜合平面，標示軸線、柱、樑、管井、風管彎位、送風口及機組搬運路線。以相同基準標高，分別在原有碰撞處及替代走線畫兩幅平行的 1:50 剖面。"
+      },
+      "review": {
+        "en": "Prove vertical and horizontal fit using dimensions. Trace the duct from riser to grille without passing through a beam. Count the hall columns, measure the east replacement route at its narrowest point and mark a maintainable access panel.",
+        "zh": "標註尺寸，證明風管在垂直及水平方向均有足夠空間。由管井追蹤至送風口，核實風管不會穿樑。點算大堂內支柱、量度東面搬運路線最窄淨距，並標出可供維修的檢修口。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "A failed crossing beside a workable parallel duct run",
+        "zh": "不可行的樑底交叉位與樑側平行走線"
+      },
+      "alt": {
+        "en": "A marks a deep beam at +3.35 m soffit. B points to a 500 mm duct envelope crossing the +3.00 m ceiling line under the beam. C shows the same envelope beside the beam under the +3.85 m slab.",
+        "zh": "A 是樑底標高 +3.35 米的深樑，B 指向設於樑下而侵入 +3.00 米天花線的 500 毫米風管空間。C 把相同風管移至樑側，置於 +3.85 米樓板底之下。"
+      },
+      "notes": [
+        {
+          "en": "A · Take the clearance from the local beam soffit at the crossing.",
+          "zh": "A · 在交叉位應由該處樑底起計淨距。"
+        },
+        {
+          "en": "B · The duct would project 150 mm below the required hall ceiling.",
+          "zh": "B · 風管將比大堂規定天花線低 150 毫米。"
+        },
+        {
+          "en": "C · Under the slab there is room vertically. Verify the width between the beam side and the next obstruction.",
+          "zh": "C · 移到樓板下後垂直空間足夠，仍須核對樑側至下一障礙物的闊度。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why change the distribution route before asking for a beam opening?",
+      "zh": "為何在提出樑身開孔前先研究改動送風路線？"
+    },
+    "recallAnswer": {
+      "en": "The hall span and clear height can both survive a change to the duct approach. I would move the riser outlet into a clear bay, run along the beam and check bends and access. A beam penetration would introduce a separate structural design decision.",
+      "zh": "改動風管接入方向可保留大堂跨度及淨高。我會把管井出風位移入無阻的開間，沿樑敷設並核對彎位及檢修空間。如要穿樑，則須另行處理結構設計。"
+    },
+    "followUp": {
+      "en": "If the new bend sits above a fixed acoustic panel, how would a technician reach its damper?",
+      "zh": "若新彎位位於固定吸音板上方，技術人員可如何檢修風閘？"
+    },
+    "scenario": {
+      "en": "The rerouted duct fits, but a new riser wall leaves 1.4 m on the only straight plant replacement route. What is the best next revision?",
+      "zh": "風管改線後放得下，但新增管井牆令唯一的機組直線搬運通道只餘 1.4 米淨闊，下一步宜怎樣修改？"
+    },
+    "choices": [
+      {
+        "en": "Dimension the approach only where it is 2 m wide.",
+        "zh": "只在通道淨闊有 2 米的位置標尺寸。"
+      },
+      {
+        "en": "Move the riser wall, keep the 1.6 m clear strip throughout and recheck the duct connection.",
+        "zh": "調整管井牆，沿全段保留 1.6 米淨闊，再核對風管接駁。"
+      },
+      {
+        "en": "Shorten the hall by 1 m without checking the service corridor.",
+        "zh": "縮短大堂 1 米，毋須覆核維修走廊。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "The unit still has to pass the narrowest point.",
+        "zh": "機組仍須通過最窄處。"
+      },
+      {
+        "en": "The wall shift addresses the 200 mm shortfall at its source. It also changes the first duct bend.",
+        "zh": "移牆可直接補回欠缺的 200 毫米，也會改變首個風管彎位。"
+      },
+      {
+        "en": "A smaller hall does not in itself widen the pinch point at the riser wall.",
+        "zh": "縮短大堂本身無助擴闊管井牆旁的樽頸。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At C the 500 mm duct envelope is moved under the slab with its top at +3.85 m. What clearance remains between its bottom and the +3.00 m ceiling?",
+        "zh": "在 C，把高 500 毫米的風管預留空間移到樓板下，頂標高為 +3.85 米。其底部至 +3.00 米天花還有多少淨距？"
+      },
+      "choices": [
+        {
+          "en": "150 mm",
+          "zh": "150 毫米"
+        },
+        {
+          "en": "850 mm",
+          "zh": "850 毫米"
+        },
+        {
+          "en": "350 mm",
+          "zh": "350 毫米"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "150 mm was the shortage under the beam at B.",
+          "zh": "150 毫米是 B 處在樑下原本欠缺的淨距。"
+        },
+        {
+          "en": "850 mm is the total slab-to-ceiling void before placing the duct.",
+          "zh": "850 毫米是未安放風管前，板底至天花之間的全部空間。"
+        },
+        {
+          "en": "The duct bottom is +3.35 m, leaving 0.35 m above the hall ceiling.",
+          "zh": "風管預留空間底部為 +3.35 米，比大堂天花高 0.35 米。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "Appendix D, Paper 7, printed p. 40, integration of structure and building services. The grid, levels and equipment envelopes are exercise assumptions.",
+      "zh": "附錄 D，試卷七，印頁 40，結構與屋宇裝備的設計整合。柱網、標高及設備預留空間均為題設。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "a-civic-frontage-on-a-shop-street",
+    "topic": "hk-concept-design",
+    "basis": "practice",
+    "aliases": [
+      "7.05 Context and architectural expression",
+      "7.05 周邊環境與建築表達"
+    ],
+    "title": {
+      "en": "How can a public hall meet a street of narrow shops?",
+      "zh": "公共會堂如何融入窄舖面組成的街道？"
+    },
+    "objective": {
+      "en": "Compare two façades for the same rooms and site. Explain how entrance depth, bay width and material affect the person approaching on foot.",
+      "zh": "在相同場地和房間布局下比較兩個立面，說明入口深度、開間闊度及物料如何影響行人的進入體驗。"
+    },
+    "body": [
+      {
+        "en": "Survey three reference lines before drawing. Here the adjoining shopfronts divide the street every 3 m, their canopies sit at +3.2 m and the pavement provides a continuous route past the shops. Test what a first-time visitor sees from two doorways away.",
+        "zh": "畫圖前先記錄三項街道特徵。相鄰舖面每隔 3 米分一開間，簷篷標高 +3.2 米，行人沿行人路可連續經過各店。試從兩個舖位之外畫出初次到訪者能看見甚麼。"
+      },
+      {
+        "en": "A continuous canopy can relate the public building to its neighbours. A deeper central recess, a visible entrance soffit and a change in wall texture can identify the civic door. Show how the threshold works in rain and what remains visible when a class is using the hall.",
+        "zh": "連續簷篷可令公共建築與兩旁店舖互相呼應。中央入口內退、簷底可見及牆身質感改變，都可清楚標示公眾入口。畫出雨天的進入情況，以及會堂上課時從街上仍可看見的景象。"
+      }
+    ],
+    "example": {
+      "en": "On an 18 m frontage, six 3 m bays match the neighbours’ rhythm. Pairing the middle two makes a 6 m entrance bay. Recess its glazing 2 m inside the lot and continue the +3.2 m canopy to shelter people waiting without taking pavement space.",
+      "zh": "18 米長的臨街面可分六個 3 米開間，呼應鄰舖節奏。合併中央兩個開間便成為 6 米闊主入口。將玻璃門退入地界內 2 米，並延續 +3.2 米簷篷，讓輪候人士在地界內避雨。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Design the south face of an 18 m wide, 12 m deep, two-storey hall beside 3 m shop bays with +3.2 m canopies. Ground is +0, upper floor +4 m and roof +7.5 m. The ground-floor foyer must remain visible from the 3 m public pavement. Keep all new work and a six-person queue inside the site. Compare a continuous frontage against a recessed entrance using the same floor levels and room brief.",
+        "zh": "為臨街闊 18 米、進深 12 米的兩層會堂設計南立面。兩旁舖面開間 3 米，簷篷標高 +3.2 米。地面為 +0，上層 +4 米，屋頂 +7.5 米。從 3 米闊公共行人路須可看見地下門廳。所有新建部分及六人輪候空間均設於地界內。按相同樓層標高及房間要求，比較平直臨街面與入口內退兩個方案。"
+      },
+      "deliverable": {
+        "en": "Draw both elevations at 1:100 including two adjacent shop bays. Give each option a 1:100 street section and threshold plan showing the lot line, canopy edge, six waiting figures and door. Specify one base material and one upper-wall material with a reason for each.",
+        "zh": "繪畫兩個 1:100 立面，納入相鄰兩個舖面。每案附一幅 1:100 街道剖面及入口平面，畫出地界、簷邊、六名輪候者及門扇。各選一種基座及上層外牆物料，並說明理由。"
+      },
+      "review": {
+        "en": "Compare which entrance can be identified on the approach, where the queue stands and which horizontal or vertical line relates to the shops. Show the junction between the more durable base and the upper surface in section.",
+        "zh": "比較哪個入口在沿街走近時容易辨認、人龍設於何處，以及哪條水平線或垂直線呼應鄰舖。在剖面標示較耐磨基座與上層外牆的交接。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Three façade decisions along one street datum",
+        "zh": "同一街道基準上的三項立面決定"
+      },
+      "alt": {
+        "en": "A identifies repeated 3 m shop bays, B a +3.2 m canopy datum extending onto the hall frontage and C the 6 m paired entrance bay recessed behind the street wall.",
+        "zh": "A 標示重複的 3 米舖面開間，B 是延伸至會堂的 +3.2 米簷篷基準線，C 是由兩個開間合併而成、退入外牆後的 6 米闊入口。"
+      },
+      "notes": [
+        {
+          "en": "A · Set out the adjacent shop piers before placing the hall bays.",
+          "zh": "A · 先定位相鄰舖面的牆柱，再劃分會堂開間。"
+        },
+        {
+          "en": "B · Read the canopy height against the neighbouring shop canopy and the upper floor.",
+          "zh": "B · 比較簷篷標高與鄰舖簷篷及樓板的位置。"
+        },
+        {
+          "en": "C · Two bays frame one public door. The threshold plan tests whether the recess can hold a queue.",
+          "zh": "C · 兩個開間框出一個公共入口，以門檻平面核對凹位能否容納人龍。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why give a civic entrance the width of two neighbouring shops?",
+      "zh": "為何把公共入口設成相鄰舖面兩倍闊？"
+    },
+    "recallAnswer": {
+      "en": "The paired bay makes a principal door legible from along the street while its edges still line up with the 3 m rhythm. I would check in section that the recess shelters the queue and the canopy leaves a clear view of the entrance.",
+      "zh": "合併開間使沿街行人易於辨認主入口，而兩側邊緣仍與 3 米開間節奏對齊。我會在剖面檢驗凹位能否為人龍遮雨，以及簷篷會否遮擋入口視線。"
+    },
+    "followUp": {
+      "en": "If the near corner shop removes its canopy, which other street feature would still support your façade decision?",
+      "zh": "若近端轉角店舖拆除簷篷，還有哪項街道特徵能支持你的立面決定？"
+    },
+    "scenario": {
+      "en": "Two drawings have the same roof height. Which comparison best explains how visitors find the public entrance and stay sheltered?",
+      "zh": "兩方案屋頂同高，哪項比較最能解釋訪客如何辨認公共入口及避雨？"
+    },
+    "choices": [
+      {
+        "en": "Match approach views and threshold sections showing the doorway, canopy and queue in each option.",
+        "zh": "以相同觀察點的街景及相同切位的入口剖面，對照兩案的門口、簷篷及人龍。"
+      },
+      {
+        "en": "Compare roof area totals alone.",
+        "zh": "只比較屋頂面積總數。"
+      },
+      {
+        "en": "Count the number of façade materials.",
+        "zh": "點算立面物料種類。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "The views test recognition, while the section locates the visitor relative to the canopy edge.",
+        "zh": "街景可檢驗入口辨識度，剖面則顯示訪客相對簷邊的位置。"
+      },
+      {
+        "en": "Roof area alone gives no information about the entrance or cover at pavement level.",
+        "zh": "單憑屋頂面積無法判斷入口位置及行人層遮蔽情況。"
+      },
+      {
+        "en": "Material count does not locate the door or the shelter.",
+        "zh": "物料數目不能標明門口或避雨位置。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At C the entrance reads as a single 6 m opening. Which setting-out decision preserves its relation to A?",
+        "zh": "在 C，入口看似一個 6 米闊的開口。哪項定位決定能維持它與 A 的關係？"
+      },
+      "choices": [
+        {
+          "en": "Move the outer piers off the shop grid to accentuate both ends.",
+          "zh": "把外側柱墩移離舖面軸線，突出兩端。"
+        },
+        {
+          "en": "Place its outer edges on the 3 m grid and span two consecutive bays.",
+          "zh": "把入口兩側設在 3 米軸線上，橫跨連續兩個開間。"
+        },
+        {
+          "en": "Raise every pier head above the hall roof.",
+          "zh": "把所有柱墩頂升至會堂屋頂以上。"
+        }
+      ],
+      "correct": 1,
+      "feedback": [
+        {
+          "en": "Shifting both edges would remove the alignment that ties the paired opening to the shop bays.",
+          "zh": "兩側同時移離軸線，會失去與舖面開間的對齊關係。"
+        },
+        {
+          "en": "Two neighbouring intervals of 3 m give the civic door its width while retaining the street rhythm.",
+          "zh": "相鄰兩個 3 米開間構成公共入口闊度，同時保留街道節奏。"
+        },
+        {
+          "en": "Pier height has no bearing on the spacing of the opening in elevation.",
+          "zh": "柱墩高度不決定立面開口的橫向間距。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "Appendix D, Paper 7, printed p. 40, context and aesthetic issues. Shop rhythm, material choices and site dimensions are features of this exercise.",
+      "zh": "附錄 D，試卷七，印頁 40，環境脈絡與美學處理。舖面節奏、選材及場地尺寸均屬練習內容。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "moving-a-stair-off-the-window-wall",
+    "topic": "hk-fire-life-safety",
+    "basis": "practice",
+    "aliases": [
+      "7.06 Statutory principles shaping a building plan",
+      "7.06 法定原則如何影響平面布局"
+    ],
+    "title": {
+      "en": "Can two rooms keep their windows when the escape stair moves?",
+      "zh": "走火樓梯改位後，兩間房能否保留所需窗戶？"
+    },
+    "objective": {
+      "en": "Revise the position of a stair and two rooms together, then follow both escape routes to their ground-floor discharge and identify the statutory checks still needed.",
+      "zh": "一併調整樓梯與兩個房間的位置，沿兩條逃生路線追蹤至地下出口，再指出尚待核實的法定事項。"
+    },
+    "body": [
+      {
+        "en": "Draw the plan from both sides of the external wall. A window symbol inside a room tells you little until you draw the space or obstruction opposite. In this exercise the south street is the only accepted aspect for the two study-room windows. Treat that as a given site constraint.",
+        "zh": "同時畫出外牆內外兩側。只畫房間內的窗戶符號不足以判斷窗外情況，應畫出對外空間或對面障礙物。本題假設兩間自修室的窗只有向南街才符合題設的朝向要求。"
+      },
+      {
+        "en": "Use a different line for each escape branch. After relocating a stair, follow it through the storey below to its own discharge. For a real proposal the room use, occupant capacity, window geometry, travel distances, exit widths, separation, protection and final discharge each need the applicable check.",
+        "zh": "用不同線型畫出兩條逃生分支。樓梯移位後，須沿下層追蹤至其本身的地面出口。實際設計須按適用規定，逐項核對房間用途、容納人數、窗戶幾何條件、逃生距離、出口闊度、分隔、防護及最終出口。"
+      }
+    ],
+    "example": {
+      "en": "In the first plan the central south stair takes 3 m of the frontage allocated to study room 2, whose only window then faces the north wall. Moving that stair to the west end makes two south-facing rooms possible. Its ground exit must now lead into a west-side passage to the south street. A locked caretaker’s store occupying the passage invalidates this proposed route.",
+      "zh": "初稿的南面中央樓梯佔去自修室二原可使用的 3 米臨街面，使該室唯一的窗改向北面的牆。把樓梯移到西端後，兩室均可向南開窗。西梯的地下出口須接通沿西側通往南街的通道，如通道被上鎖的管理員儲物房佔用，便不能採用這條路線。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use two 18 × 12 m plates above the south street, levels +0 and +3.6 m. A tall blank wall stands 1 m beyond the north face. Upstairs fit two 4.5 × 4 m study rooms with south windows. Keep a fixed 3 × 5 m protected east stair and reposition the 3 × 5 m second stair from the south frontage. For this exercise provide two distinct escape directions off the common corridor and separate clear ground passages to the south street. Reserve 1.5 m clear for each passage as a brief allowance.",
+        "zh": "在南街旁採用兩層 18 × 12 米樓面，標高 +0 及 +3.6 米。北外牆外 1 米處有高大的無窗牆。樓上設兩間 4.5 × 4 米的自修室，兩室均要有南窗。保留東端 3 × 5 米受保護樓梯，另將南面臨街的 3 × 5 米第二道樓梯移位。本題要求公用走廊有兩個不同逃生方向，地下各有獨立暢通的通道往南街，每條按題設預留 1.5 米淨闊。"
+      },
+      "deliverable": {
+        "en": "Hand-draw the revised upper and discharge floors at 1:100 and a 1:100 section through a study window and the opposite surroundings. Show stair direction, doors, window aspect and clear passage widths. Mark the route from the far desk to each final exit and label the separate project-specific checks.",
+        "zh": "以 1:100 手繪修改後的上層及地下出口層平面，再以 1:100 畫一幅穿過自修室窗及窗外環境的剖面。標明梯級方向、門口、窗向及通道淨闊。由最遠書枱畫至兩個最終出口，並註明須另行核實的個別項目資料。"
+      },
+      "review": {
+        "en": "Prove that each room still has its scheduled area and its own south window. Test the two branches with staff rooms locked and both lower-level passages drawn. Identify the use and occupancy information needed to verify escape provisions and the exterior geometry needed to verify a prescribed window.",
+        "zh": "確認兩室均保留所需面積及各自的南窗。職員房上鎖後，在已畫出兩條地下通道的圖則上檢驗兩條分支。列明核對逃生設計所需的用途和人數資料，以及核對訂明窗戶所需的外部空間幾何資料。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "A wall outside the site, a recovered window frontage and a ground exit",
+        "zh": "地界外的牆、重新騰出的窗面及地下出口"
+      },
+      "alt": {
+        "en": "A points to a north window facing a wall 1 m away in the initial upper plan. B shows two south windows and end stairs on the revised upper plan. C shows the west stair discharging beside an enclosed store on the ground plan.",
+        "zh": "A 是原上層平面朝北的窗，距對面牆只有 1 米。B 為修訂上層平面的兩扇南窗及兩端樓梯。C 為地下平面，西梯下方的通道從封閉儲物房旁通往街道。"
+      },
+      "notes": [
+        {
+          "en": "A · Draw the wall outside the boundary. The north aspect fails the given window brief.",
+          "zh": "A · 畫出地界外的牆，向北的窗不符題設朝向。"
+        },
+        {
+          "en": "B · Both study rooms gain south windows and the common corridor reaches a stair at either end.",
+          "zh": "B · 兩間自修室均有南窗，公用走廊兩端各連接一道樓梯。"
+        },
+        {
+          "en": "C · Keep the store wall and its door swing outside the west discharge passage.",
+          "zh": "C · 儲物房牆身及門扇開啟範圍均須避開西梯的出口通道。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why draw the discharge floor when the window conflict occurs upstairs?",
+      "zh": "窗戶衝突出現在樓上，為何還要畫地下出口層？"
+    },
+    "recallAnswer": {
+      "en": "The upper-floor fix relocates the foot of the second stair. I would trace each route to the street with service doors shut and check the passage width at the tightest point. A clear upper corridor only proves the first part of the journey.",
+      "zh": "樓上的修訂同時改變第二道樓梯的梯腳位置。我會在後勤門關閉的情況下，沿兩條路線各自追蹤到街道，並核對通道最窄淨距。樓上走廊暢通只代表首段路線可行。"
+    },
+    "followUp": {
+      "en": "If the client changes a small study room into a lecture room, what input must be revised before checking the exits again?",
+      "zh": "若業主把小型自修室改作講課室，重新核對出口前須更新哪些資料？"
+    },
+    "scenario": {
+      "en": "The revision provides two south windows and the area schedule balances. What else is necessary before claiming the real building meets the relevant provisions?",
+      "zh": "修訂方案已提供兩扇南窗，面積表也相符。要判斷實際建築是否符合相關規定，還須做甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Accept the exercise passage allowance as the statutory width for every use.",
+        "zh": "把習題預留通道闊度視作所有用途均適用的法定闊度。"
+      },
+      {
+        "en": "Verify use, occupant load, window and external geometry, and the complete escape provisions against the applicable requirements.",
+        "zh": "根據適用規定核對用途、容納人數、窗戶及外部空間幾何條件，並檢驗整套逃生設計。"
+      },
+      {
+        "en": "Count the stair symbols on the upper plan.",
+        "zh": "點算上層平面的樓梯符號。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "The client’s allowance sizes this sketch. The actual escape width depends on the applicable design checks.",
+        "zh": "題設淨闊只供這張草圖使用，實際逃生通道闊度須按適用設計要求核實。"
+      },
+      {
+        "en": "These inputs allow each window and route to be checked in its actual setting and use.",
+        "zh": "有了這些資料，才可按實際環境及用途核實每扇窗及每條路線。"
+      },
+      {
+        "en": "The symbols leave route length, capacity, protection and discharge untested.",
+        "zh": "單憑符號尚未檢驗路徑長度、容量、防護及出口安排。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "At C a proposed enlarged store takes the whole dashed-outline passage below the west stair. Which drawing revision is necessary?",
+        "zh": "在 C，擬擴建的儲物房佔去西梯下方整條虛線框出的通道。圖則須怎樣修訂？"
+      },
+      "choices": [
+        {
+          "en": "Rotate the study-room desks.",
+          "zh": "轉動自修室書枱。"
+        },
+        {
+          "en": "Widen the upper corridor at B.",
+          "zh": "擴闊 B 的上層走廊。"
+        },
+        {
+          "en": "Retract the store boundary and swing its door clear so the west passage continues to the street.",
+          "zh": "退後儲物房界線並調整門扇，使西側通道可一直通往街道。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "The obstruction lies downstairs and remains in the discharge route.",
+          "zh": "障礙物位於樓下，仍然阻礙地下出口路線。"
+        },
+        {
+          "en": "Extra width upstairs does not restore the lost stretch of ground passage.",
+          "zh": "擴闊上層不能恢復被佔用的一段地下通道。"
+        },
+        {
+          "en": "The revised ground plan reinstates the missing link. Recheck its clear width and separation at the final exit.",
+          "zh": "修訂地下平面後可接回中斷路段，仍須覆核最終出口的淨闊及分隔。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "Appendix D, Paper 7, printed p. 40, prescribed-window orientation and means of escape. BD Fire Safety Code, Part B, section 2, covers escape provisions. The accepted aspect, passages and widths here are teaching assumptions.",
+      "zh": "附錄 D，試卷七，印頁 40，訂明窗戶的朝向及逃生安排。屋宇署《建築物消防安全守則》B 部第 2 節涵蓋逃生規定。本題指定的朝向、通道及闊度均為練習假設。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/fs_code2011.pdf"
+  },
+  {
+    "id": "six-hour-neighbourhood-making-centre",
+    "topic": "hk-building-typology",
+    "basis": "practice",
+    "aliases": [
+      "7.07 Integrated six-hour building-design vignette",
+      "7.07 六小時綜合建築設計題"
+    ],
+    "title": {
+      "en": "Six hours to design a neighbourhood making centre",
+      "zh": "六小時設計街坊工藝中心"
+    },
+    "objective": {
+      "en": "Integrate six building-design decisions in a single, scaled, hand-drawn submission. Use the same room boundaries, levels, structural lines and openings in plan, section and elevation.",
+      "zh": "在同一套按比例手繪的圖則中整合六項建築設計決定，確保平面、剖面及立面的房間界線、標高、結構線和洞口一致。"
+    },
+    "body": [
+      {
+        "en": "A hall opens to the garden for weekend exhibitions. An upstairs class can continue after the hall locks, and benches and display panels arrive from the east lane. Start by deciding where these three journeys meet the building. Reserve the height of the hall on the upper plan as soon as its footprint is drawn.",
+        "zh": "會堂周末向花園開放作展覽；會堂上鎖後樓上仍可上課，工作枱及展板則由東巷送入。先決定這三條路線如何接入建築。畫出會堂輪廓後，隨即在上層平面預留挑空範圍。"
+      },
+      {
+        "en": "One six-hour working programme allows 30 minutes for the site and schedule, 45 for two arrangements and a choice, 120 for the plans, 75 for section and elevation, 45 for annotation and 45 for reconciliation. Mark the section line through the hall and an upper room before spending time on façade detail.",
+        "zh": "六小時可分配為 30 分鐘分析場地及面積表、45 分鐘比較兩個布局並選案、120 分鐘畫平面、75 分鐘畫剖面及立面、45 分鐘加註，以及 45 分鐘核對圖則。繪畫立面細節前，先選一條同時切過會堂及上層房間的剖面線。"
+      }
+    ],
+    "example": {
+      "en": "A 24 × 18 m rectangular footprint gives 432 m² at ground level. A 12 × 9 m hall reserved as a double-height space removes 108 m² upstairs, leaving at most 324 m² of upper floor within the same outline. The upper scheduled rooms total 180 m², leaving 144 m² for walls, circulation, stairs, lift and other supporting space in this option. Carry the void edge vertically onto the section.",
+      "zh": "如用 24 × 18 米長方形輪廓，地下有 432 平方米。12 × 9 米會堂採雙層高度，上層便須扣起 108 平方米，同一輪廓內上層最多餘 324 平方米。上層指定房間共 180 平方米，此方案尚餘 144 平方米供牆身、通道、樓梯、升降機及配套空間。把挑空邊線垂直投影到剖面。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Allow six hours. The level lot is 36 m east–west × 30 m north–south. South is a shop street with 3 m bays, east a goods lane, north a quiet garden and west a blank party wall. Leave a 6 m north garden strip. Build up to two storeys inside a 24 × 18 m footprint, with floors at +0 and +4.0 m and roof at or below +8.5 m. Ground net areas in m² are hall 108 (12 × 9 m, column-free, 6 m clear), foyer 48, workshop 54, store 18, office 18, plant 18 and WCs 18. Upstairs provide two 54 m² studios, a 36 m² reading room, 18 m² staff room and 18 m² WCs. Include a step-free public lift, two separated escape stairs to the south street and an east delivery route. Give each studio an external window. Assume afternoon sun from the southwest and summer breeze from the southeast.",
+        "zh": "限時六小時。平坦地盤東西向 36 米、南北向 30 米。南臨舖面開間 3 米的街道，東為後勤巷，北接寧靜花園，西為無窗共用牆。北面留 6 米闊花園帶，建築最多兩層，佔地輪廓不大於 24 × 18 米。樓面標高 +0 及 +4.0 米，屋頂不高於 +8.5 米。地下實用面積（平方米）為會堂 108（12 × 9 米、無柱、淨高 6 米）、門廳 48、工藝室 54、物料房 18、辦公室 18、機房 18 及洗手間 18。樓上設兩間各 54 平方米的活動室、36 平方米閱覽室、18 平方米職員室及 18 平方米洗手間。設公眾無梯級升降機、兩道分隔而可通往南街的走火樓梯及東面運貨通道。每間活動室須有外窗。假設午後西南面受曬，夏季吹東南風。"
+      },
+      "deliverable": {
+        "en": "Hand-draw a 1:200 site plan, both floor plans at 1:100, a 1:100 section through the hall and an upper occupied room, and the south street elevation at 1:100 with an adjoining shop bay. Add north, scale bars, room areas, dimensions, grid lines, floor and soffit levels, openings, a supply route and the final exits. Include two small option sketches and mark one correction made after checking the drawings.",
+        "zh": "手繪 1:200 總平面、兩層 1:100 平面、穿過會堂及上層使用房間的 1:100 剖面，以及包括相鄰舖面開間的 1:100 南街立面。加北針、比例尺、房間面積、主要尺寸、軸線、樓面及結構底標高、洞口、送風路線和最終出口。附兩幅小方案草圖，註明核對後作出的一項修改。"
+      },
+      "review": {
+        "en": "Check six items on the drawings. Tick the room schedule and furnish one studio. Trace a wheelchair user to the evening class and a trolley to the store. Section a shaded window and indicate the occupied air path. Trace the hall span and ducts without losing its 6 m clearance. Align the civic entrance with the street elevation. Follow both stairs to discharge, locate the studio windows and identify checks needing actual code data. Overlay the plans, then project hall void, grids, windows and levels across the section and elevation. Circle and correct one inconsistency.",
+        "zh": "在圖上核對六項。逐項點算房間及面積，並畫一間活動室的家具。追蹤輪椅使用者前往夜班及手推車往物料房的路線。剖示一扇設遮陽的窗，標示氣流如何經過使用區。追蹤會堂結構跨度及風管，保留 6 米淨高。將公共入口與沿街立面對齊。沿兩道樓梯追蹤至最終出口，標出活動室窗戶及仍須按實際法規資料核對的項目。疊合兩層平面，把挑空、軸線、窗及標高投影到剖面和立面，圈出並修正一項矛盾。"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Registering the hall across three drawings",
+        "zh": "在三幅圖則上對準會堂"
+      },
+      "alt": {
+        "en": "A marks the 12 × 9 m ground-floor hall. B points to its crossed-out upper-floor void. C points to a proposed +4 m slab drawn across that void on the section, below the required +6 m clear line.",
+        "zh": "A 是地下 12 × 9 米會堂，B 是上層平面畫上對角線的挑空範圍，C 指向剖面誤畫穿過挑空的 +4 米樓板，低於所需的 +6 米淨空線。"
+      },
+      "notes": [
+        {
+          "en": "A · Fix the hall perimeter and its supports on the ground plan.",
+          "zh": "A · 先在地下平面定位會堂邊界及其支承。"
+        },
+        {
+          "en": "B · Upper rooms, walls and circulation must fit around the 108 m² void.",
+          "zh": "B · 上層房間、牆身及通道須繞開 108 平方米的挑空範圍。"
+        },
+        {
+          "en": "C · The dashed conflict crosses the hall at +4 m. Carry the void through the section and dimension to the lowest obstruction.",
+          "zh": "C · 虛線標示 +4 米處橫越會堂的矛盾樓板。把挑空反映到剖面，再由地面量度至最低障礙物的淨距。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why reserve time at the end to reconcile drawings when each one is already dimensioned?",
+      "zh": "每幅圖均已標示尺寸，為何仍要預留最後一段時間核對整套圖則？"
+    },
+    "recallAnswer": {
+      "en": "A dimensioned upper plan can still contain a room where the section needs a void. I would project the hall corners and stair landings between levels, then carry the windows and canopy through to the elevation. I would correct the underlying room or structure and recheck the other views affected by that change.",
+      "zh": "即使上層平面已標尺寸，也可能把房間畫在剖面必須留空之處。我會在兩層之間投影會堂角位及樓梯平台，再把窗及簷篷對到立面。修正房間或結構布局後，也要重查所有受影響的圖則。"
+    },
+    "followUp": {
+      "en": "If a roof beam drops into the hall’s 6 m clear zone, which dimensions and drawings must change together?",
+      "zh": "若屋頂樑侵入會堂的 6 米淨空，哪些尺寸及圖則須同步修改？"
+    },
+    "scenario": {
+      "en": "The hall is locked at 19:00 while an upstairs studio stays open. Which proposal preserves the public journey and the hall’s closure?",
+      "zh": "晚上七時會堂上鎖，但樓上仍有一間活動室開放。哪個方案能維持公眾路線，同時關閉會堂？"
+    },
+    "choices": [
+      {
+        "en": "Put the lift entrance inside the hall and rely on staff to unlock it.",
+        "zh": "把升降機入口設在會堂內，由職員臨時開鎖。"
+      },
+      {
+        "en": "Direct wheelchair users to the east goods door and send them up the stair.",
+        "zh": "引導輪椅使用者往東面收貨門後，再經樓梯上樓。"
+      },
+      {
+        "en": "Locate the public lift off an independently open foyer with a lockable door between foyer and hall.",
+        "zh": "把公眾升降機設於可獨立開放的門廳，門廳與會堂之間設可上鎖的門。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "Unlocking the hall for every arrival defeats the stated operating arrangement.",
+        "zh": "每次有訪客便開啟會堂，未能符合題設運作安排。"
+      },
+      {
+        "en": "The stair breaks the required step-free journey and the goods door mixes incompatible routes.",
+        "zh": "樓梯中斷無梯級路線，收貨門亦令兩種流線交織。"
+      },
+      {
+        "en": "The approach and lift remain public while the door to the unused hall can stay closed.",
+        "zh": "入口及升降機可繼續對公眾開放，停用的會堂仍可關門。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Compare B and C. Which correction reconciles the section with the drawn upper void and the hall brief?",
+        "zh": "比較 B 與 C。哪項修改能使剖面同時符合上層挑空及會堂要求？"
+      },
+      "choices": [
+        {
+          "en": "Stop the +4 m slab at the void edge and dimension 6 m clear to the lowest beam or service above the hall.",
+          "zh": "把 +4 米樓板收至挑空邊界，並標明會堂地面至上方最低樑底或設備有 6 米淨高。"
+        },
+        {
+          "en": "Erase the diagonal cross at B and leave the slab continuous.",
+          "zh": "擦去 B 的對角線，保留連續樓板。"
+        },
+        {
+          "en": "Move the section cut away from the hall.",
+          "zh": "把剖面切線移離會堂。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "Ending the slab at the plan edge restores the double-height volume. The clear dimension tests the roof structure and services as well.",
+          "zh": "樓板在平面挑空邊界收結，可恢復雙層空間。淨高尺寸亦同時檢驗屋頂結構及設備。"
+        },
+        {
+          "en": "That fills the hall at +4 m and sacrifices its 6 m clearance.",
+          "zh": "這會在 +4 米封掉會堂，無法保留 6 米淨高。"
+        },
+        {
+          "en": "Moving the cut would hide the contradiction and omit the required hall section.",
+          "zh": "移動切線只會隱藏矛盾，亦欠缺題設要求的會堂剖面。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "Appendix D, Paper 7, printed p. 40, six design aspects, scaled hand drawings and six-hour format. This centre, its programme, scales and self-review criteria are an original practice vignette.",
+      "zh": "附錄 D，試卷七，印頁 40，六項設計範疇、按比例手繪圖則及六小時考試形式。此中心的題目、空間要求、比例及自評準則均為本練習原創。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "reviewed": "2026-11-30"
+  }
+]

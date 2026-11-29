@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>Ground-floor refuse chamber section</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<rect class="solid" x="62" y="57" width="12" height="21"/>
+<rect class="solid" x="62" y="166" width="12" height="13"/>
+<rect class="part" x="74" y="77" width="9" height="89"/>
+<path class="line" d="M78 78v85"/>
+<rect class="solid" x="74" y="47" width="330" height="11"/>
+<rect class="solid" x="393" y="58" width="13" height="118"/>
+<path class="solid" d="M52 166l232 14 21-2 89-11v18l-88 11-22 1-232-16z"/>
+<path class="line" d="M117 112h55l-5 43h-44z M113 110h63m-49-6h31"/>
+<circle class="part" cx="129" cy="158" r="4"/>
+<circle class="part" cx="161" cy="159" r="4"/>
+<path class="fine" d="M84 165l151 9m112-4 41-5q5-1 5-9"/>
+<rect class="part" x="277" y="177" width="34" height="6"/>
+<path class="fine" d="M282 178v4m6-4v4m6-4v4m6-4v4"/>
+<path class="line" d="M289 184v13l116 8m-109-21v7l109 8"/>
+<path class="flow" d="M178 155l76 5"/>
+<path class="part" d="M317 63h75v11h-67v13h-8z"/>
+<path class="fine" d="M312 88h22m-21 4h20"/>
+<path class="flow" d="M328 68h51"/>
+<path class="line" d="M391 113h-22v10m-10-14h19"/>
+<path class="lead" d="M39 100L76 108"/><circle class="pin" cx="39" cy="100" r="12"/><text class="letter" x="39" y="105">A</text>
+<path class="lead" d="M241 208L287 178"/><circle class="pin" cx="241" cy="208" r="12"/><text class="letter" x="241" y="213">B</text>
+<path class="lead" d="M437 88L352 69"/><circle class="pin" cx="437" cy="88" r="12"/><text class="letter" x="437" y="93">C</text>
+</svg>

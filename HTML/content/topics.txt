@@ -1,0 +1,57 @@
+# Foundations, design and place | 基礎、設計與場所
+architect-foundations|Architectural foundations|建築實務基礎|How do the roles of registered architect and authorized person differ?|註冊建築師與認可人士的角色有何分別？
+design-theory|Design theory|建築設計理論|Which design principle explains the spatial choice?|哪個設計原則能解釋這項空間決定？
+urban-planning-history|Urban planning history|城市規劃歷史|Which historical decisions shaped the street pattern?|哪些歷史決策塑造了街道格局？
+urban-planning-theory|Urban planning theory|城市規劃理論|How does a planning idea affect the pedestrian experience?|規劃理念如何影響行人使用空間的體驗？
+building-programming|Building programming|建築空間策劃|Which activities and adjacencies belong in the brief?|設計綱要應列明哪些活動和空間鄰接關係？
+building-typology|Building typology|建築類型|How does the building use affect circulation?|建築用途如何影響流線？
+concept-design|Concept design|概念設計|Which diagram best tests the design brief?|哪種圖解最能檢驗設計是否切合綱要？
+# Land, planning and development controls | 土地、規劃與發展管制
+spatial-planning|Spatial planning|空間規劃|Which zoning plan and Notes apply to the site?|哪份分區計劃大綱圖及其《註釋》適用於此地盤？
+urban-space-statutory|Statutory controls on urban space|城市空間法定管制|Which controls govern the proposed public space?|擬議公共空間受哪些規定管限？
+lease-compliance|Lease compliance|地契合規|Where is the relevant grant condition recorded?|相關批地條款記錄在哪份文件？
+building-codes|Building codes|建築法規|Which instrument gives a design check its authority?|某項設計核對的依據來自哪份文件？
+heritage-conservation|Heritage conservation|文物保育|Which heritage designation applies to the building?|該建築物屬哪一類文物保護或評級？
+# Building design, technology and performance | 建築設計、技術與性能
+accessibility-design|Accessibility design|暢通易達設計|Can a visitor follow a continuous accessible route?|訪客能否沿暢通易達的通道前往目的地？
+fire-life-safety|Fire and life safety|消防與生命安全|How do the escape routes relate to the building layout?|逃生路線與建築布局有何關係？
+building-sustainability|Building sustainability|可持續建築|What evidence supports the environmental target?|哪些證據可支持環境表現目標？
+building-envelope|Building envelope|建築外殼|Where do envelope details manage rainwater?|外殼節點如何處理雨水？
+daylighting-design|Daylighting design|天然採光設計|Which rooms need a daylight check?|哪些房間需要核對天然採光？
+acoustic-design|Acoustic design|聲學設計|How does sound travel from its source to a room?|聲音從聲源經哪些路徑傳入房間？
+structural-systems|Structural systems|結構系統|What spatial information does the structural engineer need?|結構工程師需要哪些空間資料？
+building-services|Building services coordination|屋宇裝備協調|Which plant and maintenance spaces require coordination?|哪些機房及維修空間需要協調？
+material-selection|Material selection|物料選擇|Which exposure and maintenance conditions guide selection?|選材時應考慮哪些暴露環境及保養條件？
+mic-dfma|Modular construction and DfMA|組裝合成建築法與裝配設計|Which module interfaces must the design team coordinate?|設計團隊必須協調哪些組件接口？
+architect-calculator|Architectural calculations|建築計算|Which inputs and units support the calculation?|計算需要哪些輸入數據和單位？
+# Approvals, occupation and existing buildings | 審批、佔用與現有建築物
+consent-scheduling|Approval and consent scheduling|圖則批准與開工同意安排|What evidence belongs in the application to commence work?|申請展開工程時應備妥哪些證明文件？
+fsd-licensing-compliance|Fire Services licensing and compliance|消防牌照與合規|What evidence is needed for the relevant fire services inspection?|相關消防驗收需要哪些文件？
+op-submission-strategy|Occupation permit submissions|佔用許可證申請|What evidence belongs in the occupation file?|申請佔用許可證的檔案應載有哪些證明？
+certificate-of-compliance|Certificate of Compliance|合約完成證明書（滿意紙）|Which record demonstrates fulfilment of a grant condition?|哪份記錄能證明批地條款已獲履行？
+alterations-additions|Alterations and additions|改動及加建工程|What changes between the approved and proposed plans?|核准圖則與擬議圖則有何差異？
+minor-works|Minor works|小型工程|Which item description matches the proposed work?|哪項小型工程的描述符合擬議工程？
+mandatory-inspection|Mandatory inspection|強制驗樓及驗窗|Which inspection notice and record apply?|應查閱哪份檢驗通知及記錄？
+unauthorised-building-works|Unauthorised building works|僭建物|How does the existing work compare with approved records?|現況與核准記錄有何差異？
+# Project stages, documentation and site delivery | 工程階段、文件與工地實務
+plan-of-work|Plan of Work|工程階段計劃|Which decision closes this project stage?|哪項決定標誌本工程階段完成？
+deliverables-workstages|Deliverables by workstage|各階段交付文件|What must the design team issue at this stage?|設計團隊在本階段須發出哪些文件？
+construction-documentation|Construction documentation|施工文件|Which revision coordinates drawings and specifications?|哪個版本已協調圖則與規格？
+construction-programme|Construction programme|施工進度計劃|Which dependency governs the next activity?|哪項先決條件決定下一項工序？
+site-establishment|Site establishment|地盤設置|How will the contractor organise access and temporary facilities?|承建商會如何安排通道及臨時設施？
+site-supervision|Site supervision|地盤監督|Which inspection record identifies the work and its location?|哪份檢查記錄列明有關工序及位置？
+construction-health-safety|Construction health and safety|建造業職安健|Who records and follows up a site hazard?|誰負責記錄及跟進地盤危害？
+traffic-coordination|Traffic coordination|交通協調|How will deliveries interact with pedestrians?|運送物料的安排會如何影響行人？
+telecom-coordination|Telecom coordination|電訊設施協調|Where do equipment access and cable routes meet?|設備維修通道與電纜走線在哪裏交接？
+practical-completion-snagging|Practical completion and snagging|實質竣工與執漏|Which defects remain at contractual handover?|合約移交時尚有哪些缺陷有待修妥？
+# Procurement, practice and assessment | 採購、執業與專業評核
+procurement-strategy|Procurement strategy|採購策略|Who carries design responsibility under the proposed route?|在擬議採購方式下誰承擔設計責任？
+tender-contract-administration|Tender and contract administration|招標與合約管理|How are instructions and certificates recorded?|如何記錄指示及證明書？
+cost-consultancy|Cost consultancy|工料測量與造價顧問|Which cost information does the team need for this decision?|團隊需要哪些造價資料才能作決定？
+project-management|Project management|項目管理|Who owns the decision and when is it due?|誰負責作決定，限期為何？
+project-resource-levelling|Resource levelling|資源平衡|How do overlapping tasks affect staffing needs?|工序重疊如何影響人手需求？
+fee-proposal-strategy|Fee proposals|服務費建議|Which services and assumptions underpin the fee?|建議收費涵蓋哪些服務及假設？
+cashflow-debt-recovery|Cashflow and debt recovery|現金流與欠款追收|Which records support a fee payment claim?|哪些記錄可支持服務費申索？
+professional-indemnity|Professional indemnity|專業彌償保險|Which matter needs to be considered under the policy?|應按保單審視哪項事宜？
+professional-conduct|Professional conduct|專業操守|How should an architect handle a conflict of interest?|建築師應如何處理利益衝突？
+professional-assessment|Professional Assessment|專業評核|Which local readings support the chosen assessment paper?|哪些本地資料可用作溫習所選試卷？

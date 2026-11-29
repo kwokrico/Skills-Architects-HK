@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-labelledby="title">
+<title id="title">One garden frontage shared by a class and an interview</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#e1e7e6"/><path d="M-1 1l2-2m-2 8 8-8m-2 8 2-2" stroke="#809797" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0l8 4-8 4z" fill="#176b82"/></marker></defs>
+<style>.room{fill:#fffefa;stroke:#334c56;stroke-width:2}.pale{fill:#e2eeea;stroke:#34545c;stroke-width:2}.stair{fill:#edf2ed;stroke:#34545c;stroke-width:2}.solid{fill:url(#hatch);stroke:#334c56;stroke-width:2}.chair{fill:#b7c9c4;stroke:#39565a;stroke-width:1}.wall,.thin,.leader,.flow,.ghost,.bad,.window,.dim,.sun{fill:none}.wall{stroke:#354b54;stroke-width:3}.thin,.dim{stroke:#71868a;stroke-width:1.4}.window{stroke:#3991a4;stroke-width:5}.flow{stroke:#176b82;stroke-width:3;marker-end:url(#arr)}.ghost{stroke:#396a78;stroke-width:2;stroke-dasharray:5 4}.bad{stroke:#a84633;stroke-width:3;stroke-dasharray:6 3}.sun{stroke:#b28228;stroke-width:2.4}.leader{stroke:#7b582c;stroke-width:1.6}.pin{fill:#fff0cd;stroke:#7b582c;stroke-width:1.6}.letter,.txt,.sub{font:15px Arial,sans-serif;fill:#233e49;text-anchor:middle}.letter{font-weight:bold;fill:#593e1e}.sub{font-size:13px}</style>
+<rect width="600" height="270" rx="5" fill="#f5f7f5"/>
+<rect class="room" x="88" y="48" width="422" height="175"/>
+<path class="wall" d="M88 161h90m31 0h112V48m0 113v62M220 161v62"/>
+<path class="wall" d="M321 140h72m31 0h86"/>
+<path class="wall" d="M424 140v20h34"/>
+<path class="window" d="M101 48h154m97 0h127"/>
+<rect class="pale" x="128" y="77" width="21" height="53"/>
+<rect class="chair" x="120" y="87" width="7" height="11"/>
+<rect class="chair" x="150" y="87" width="7" height="11"/>
+<rect class="chair" x="120" y="114" width="7" height="11"/>
+<rect class="chair" x="150" y="114" width="7" height="11"/>
+<rect class="pale" x="190" y="77" width="21" height="53"/>
+<rect class="chair" x="182" y="87" width="7" height="11"/>
+<rect class="chair" x="212" y="87" width="7" height="11"/>
+<rect class="chair" x="182" y="114" width="7" height="11"/>
+<rect class="chair" x="212" y="114" width="7" height="11"/>
+<rect class="pale" x="252" y="77" width="21" height="53"/>
+<rect class="chair" x="244" y="87" width="7" height="11"/>
+<rect class="chair" x="274" y="87" width="7" height="11"/>
+<rect class="chair" x="244" y="114" width="7" height="11"/>
+<rect class="chair" x="274" y="114" width="7" height="11"/>
+<rect class="pale" x="392" y="72" width="53" height="28"/>
+<circle class="chair" cx="418" cy="64" r="5"/>
+<circle class="chair" cx="401" cy="108" r="5"/>
+<circle class="chair" cx="437" cy="108" r="5"/>
+<rect class="chair" x="462" y="186" width="34" height="10"/>
+<path class="bad" d="M478 185l-27-25"/>
+<path class="flow" d="M192 198v-46h-29"/>
+<path class="dim" d="M297 155v-19m0 25v20"/>
+<text class="txt" x="299" y="29">N ↑</text>
+<text class="sub" x="147" y="217">12 m²</text>
+<text class="sub" x="417" y="127">12 m²</text>
+<text class="sub" x="180" y="150">54 m²</text>
+<text class="txt" x="306" y="247">16 m</text>
+<path class="leader" d="M55 75L129 86"/>
+<circle class="pin" cx="55" cy="75" r="13"/>
+<text class="letter" x="55" y="80">A</text>
+<path class="leader" d="M65 224L191 160"/>
+<circle class="pin" cx="65" cy="224" r="13"/>
+<text class="letter" x="65" y="229">B</text>
+<path class="leader" d="M543 143L433 161"/>
+<circle class="pin" cx="543" cy="143" r="13"/>
+<text class="letter" x="543" y="148">C</text>
+</svg>

@@ -1,0 +1,594 @@
+[
+  {
+    "id": "occupation-permits",
+    "topic": "hk-op-submission-strategy",
+    "title": {
+      "en": "Occupation permits",
+      "zh": "佔用許可證"
+    },
+    "objective": {
+      "en": "Distinguish the evidence used at handover and identify the record that answers the client’s question.",
+      "zh": "分辨交樓時的各類文件，按委託人的問題找出相應證據。"
+    },
+    "body": [
+      {
+        "en": "For a new building, Form BA13 records completion and applies to the Building Authority for an occupation permit (OP). The authorized person coordinates the record plans, inspection evidence and test reports for the completed works. To confirm which part may be occupied, inspect the permit issued by the Building Authority and its scope.",
+        "zh": "新建樓宇以 BA13 表格證明工程完竣，並向建築事務監督申請佔用許可證（俗稱「入伙紙」）。認可人士統籌竣工圖則、巡查紀錄及測試報告。如要確認可佔用的範圍，應查閱建築事務監督已發出的許可證及其涵蓋範圍。"
+      },
+      {
+        "en": "Two other decisions may arise on the very same day. The contract administrator checks whether the works meet the contract’s completion requirements and records any outstanding minor defects. The landowner checks the grant conditions and obtains the handover records or departmental confirmations each condition requires.",
+        "zh": "交樓當日還可能涉及另外兩項決定。合約管理人按建築合約核實工程是否達到完工要求，並記錄尚待修妥的輕微欠妥之處。土地擁有人則須核對批地條款，按各項條款取得移交紀錄或部門確認。"
+      }
+    ],
+    "example": {
+      "en": "Practical completion has been recorded. At handover the client points to a land-grant condition requiring transfer of a completed footpath. The meeting pack contains a signed BA13 and a list of paint defects. Where is the receiving department’s confirmation for that footpath?",
+      "zh": "工程已記錄為實質完工。交樓時，委託人指出批地條款要求移交已建成的行人路。會議文件只有已簽署的 BA13 表格和油漆欠妥清單。應到哪份檔案查核接收部門對該段行人路的確認？"
+    },
+    "basis": "application",
+    "recall": {
+      "en": "Why is an issued occupation permit important when the project team has already certified completion?",
+      "zh": "工程團隊已簽署完工證明，為甚麼仍要查閱已發出的佔用許可證？"
+    },
+    "recallAnswer": {
+      "en": "The client needs to know whether the Building Authority has permitted occupation and which part of the building the decision covers. BA13 certifies completion of new-building works and requests permission to occupy. Check the issued occupation permit and the building or portion it covers.",
+      "zh": "委託人需要確定建築事務監督是否已准許佔用，以及有關決定涵蓋樓宇哪一部分。BA13 證明新建樓宇工程已完竣，並用以申請佔用許可。須查閱已發出的佔用許可證，核對它涵蓋整幢樓宇還是其中一部分。"
+    },
+    "followUp": {
+      "en": "The file contains a copy of the submitted BA13. What does it record, and what would establish the permitted extent of occupation?",
+      "zh": "檔案內有一份已提交的 BA13 表格副本。這份表格記錄甚麼？要確定獲准佔用的範圍，還須查閱甚麼？"
+    },
+    "scenario": {
+      "en": "The contract administrator has recorded practical completion. The client asks whether the footpath handover condition in the land grant is settled. Which record would you inspect first?",
+      "zh": "合約管理人已記錄工程實質完工。委託人想知道，批地條款所訂的行人路移交責任是否已履行。你會先查閱哪份紀錄？"
+    },
+    "choices": [
+      {
+        "en": "Occupation permit application",
+        "zh": "佔用許可證申請文件"
+      },
+      {
+        "en": "Contractual snag list",
+        "zh": "建築合約欠妥事項清單"
+      },
+      {
+        "en": "Lease closeout file",
+        "zh": "地契履約檔案"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "The application records the request to occupy the new building. Open the lease closeout file and match the footpath condition to the receiving department’s written handover record.",
+        "zh": "申請文件記錄的是佔用新樓的申請。應查閱地契履約檔案，把行人路條款與接收部門的書面移交紀錄逐項核對。"
+      },
+      {
+        "en": "The snag list tells the contractor which defects still need attention. For the footpath transfer, find the grant condition and the receiving department’s confirmation in the lease closeout file.",
+        "zh": "欠妥事項清單讓承建商跟進仍須修妥的項目。要查證行人路移交，應在地契履約檔案找出相關批地條款及接收部門的確認。"
+      },
+      {
+        "en": "Match the actual grant condition and its plan to the department’s handover confirmation. If confirmation is missing, identify the outstanding evidence before telling the client that the condition has been met.",
+        "zh": "按批地條款及其附圖，核對部門的移交確認。如尚欠書面確認，應向委託人交代欠缺哪項證據，並繼續跟進。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Occupation permit submission strategy",
+      "zh": "佔用許可證申請實務"
+    },
+    "sourceLocator": {
+      "en": "Sections 2–4 · Selecting the form, preparing for inspection and coordinating records. See also Buildings Department practice note APP-13.",
+      "zh": "第 2 至 4 節 · 選用表格、巡查準備及紀錄統籌。另見屋宇署作業備考 APP-13。"
+    },
+    "aliases": [
+      "OP",
+      "入伙紙",
+      "佔用許可證",
+      "occupation permit",
+      "BA13",
+      "APP-13",
+      "handover",
+      "交樓"
+    ],
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP013.pdf",
+    "sourceFile": "hk-architect-master/subskills/hk-op-submission-strategy/hk-op-submission-strategy.md",
+    "reviewed": "2026-11-28",
+    "sourceHash": "86a7fa412c7712bf2e5fb6e76a4ca23a79051ae8a4f30b6b68ea45a55a5cda62",
+    "extraSources": [
+      {
+        "sourceFile": "hk-architect-master/subskills/hk-certificate-of-compliance/hk-certificate-of-compliance.md",
+        "sourceTitle": {
+          "en": "Certificate of Compliance and Consent to Assign",
+          "zh": "合約完成證明書及轉讓同意書"
+        },
+        "sourceLocator": {
+          "en": "Sections 2–6 · Meaning of the certificate, grant conditions, Green Area handover and submission records.",
+          "zh": "第 2 至 6 節 · 證明書的意義、批地條款、綠色範圍移交及呈交紀錄。"
+        },
+        "sourceHash": "4e40a7d51ce4ea4e51d8767b0c89a07c6459843894f272b3046980e05f5b8d51"
+      },
+      {
+        "sourceFile": "hk-architect-master/subskills/hk-practical-completion-snagging/hk-practical-completion-snagging.md",
+        "sourceTitle": {
+          "en": "Practical completion and snagging",
+          "zh": "實質完工及欠妥事項管理"
+        },
+        "sourceLocator": {
+          "en": "Sections 2–5 and 11 · Completion criteria, inspections, verification and operational handover.",
+          "zh": "第 2 至 5 節及第 11 節 · 完工條件、巡查、覆核及營運交接。"
+        },
+        "sourceHash": "1001d56bade3122d0c4146faf4af1e9e8ae1d2a14fab0be06d0c10c54643dd81"
+      }
+    ]
+  },
+  {
+    "id": "practical-completion",
+    "topic": "hk-practical-completion-snagging",
+    "title": {
+      "en": "Practical completion",
+      "zh": "實質完工"
+    },
+    "objective": {
+      "en": "Use the contract and inspection evidence to distinguish a minor snag from a failure that prevents completion.",
+      "zh": "按合約及巡查證據，判斷哪些是輕微欠妥事項，哪些問題會妨礙確認完工。"
+    },
+    "body": [
+      {
+        "en": "Start with the signed contract. Identify the work or section being certified, the tests it must pass, and the person empowered to certify. Forms can use different names for this milestone, including substantial completion. Against those terms, ask whether the client can use the works safely for their intended purpose and what remains to be done.",
+        "zh": "先查閱已簽訂的合約，確認擬發證的工程範圍或分段、必須通過的測試及有權發證的人。不同合約對這個階段的用語可以有別，例如 substantial completion。應按條款核實工程能否安全地作預定用途，並列明未完事項。"
+      },
+      {
+        "en": "Trace each outstanding item to its location and its effect on use. For a minor finish defect, record the responsible trade, target date and acceptance standard. Reinspect the work and retain evidence of the repair. For a failure affecting safety or essential operation, establish its extent and verify the remedy before deciding on certification.",
+        "zh": "逐項記錄欠妥事項的位置及對使用的影響。輕微飾面問題應註明負責工種、修繕期限及驗收標準，並在修理後覆查及保留紀錄。如問題涉及安全或必要功能，先查明影響範圍，核實修復成效，再決定能否發證。"
+      }
+    ],
+    "example": {
+      "en": "A lobby has a scuffed skirting board. Mark its location, agree the finish standard and reinspect after touching up. Water entering the only occupied entrance during rain calls for a different response. Establish where it enters, protect the route and verify the repair against the contract requirements.",
+      "zh": "大堂的一段牆腳線有刮痕，可標示位置、議定飾面標準，待補修後覆查。若雨水從唯一供人使用的入口滲入，便須查明滲水位置、保障通道安全，並按合約要求驗證修復效果。"
+    },
+    "basis": "application",
+    "recall": {
+      "en": "Why keep a snag record after practical completion if the contractor has agreed to return?",
+      "zh": "承建商已答應回來執修，為甚麼實質竣工後仍須保留欠妥事項紀錄？"
+    },
+    "recallAnswer": {
+      "en": "At handover, an agreement to return leaves open which defects remain and how the team will verify the repairs. A traceable record lets the next inspector close each item against the agreed standard. Give the item an ID and exact location, describe the defect and acceptance standard, and identify the responsible trade. Record the repair, dated reinspection result and supporting photographs or test evidence against that same ID.",
+      "zh": "移交時，承建商答應回來，仍未能說明哪些欠妥之處尚待修理，以及如何核實修理成效。可追溯的紀錄讓接手的巡查人員按議定標準逐項覆核。為事項編號，列明確實位置、問題、驗收標準及負責工種。在同一編號下記錄修補情況、覆查日期與結果，並附照片或測試證據。"
+    },
+    "followUp": {
+      "en": "What would let another inspector verify that a specific snag has been made good?",
+      "zh": "另一位巡查人員需要哪些資料，才能核實某項欠妥之處已修妥？"
+    },
+    "scenario": {
+      "en": "The signed contract requires the emergency lighting test before completion. One escape stair failed the test yesterday. The contractor has replaced a component and supplied a photograph. What should the certifier do?",
+      "zh": "合約訂明完工前必須通過緊急照明測試。昨日一條逃生樓梯測試不合格，承建商已更換零件並提交照片。發證人應如何處理？"
+    },
+    "choices": [
+      {
+        "en": "Obtain the retest result before deciding on completion.",
+        "zh": "取得重測結果後才決定能否確認完工。"
+      },
+      {
+        "en": "Certify now and list the failed test as a minor snag.",
+        "zh": "先確認完工，再把測試不合格列作輕微欠妥事項。"
+      },
+      {
+        "en": "Accept the replacement photograph as proof of performance.",
+        "zh": "以更換零件的照片作為系統性能合格的證據。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "The test is an express completion requirement. Verify that the installed system passes, record the result for that stair, and then review the remaining completion criteria.",
+        "zh": "合約明訂該測試為完工條件。須驗證已安裝的系統通過測試，記錄該樓梯的結果，再核對其餘完工條件。"
+      },
+      {
+        "en": "A snag entry allocates a repair. The escape stair still lacks a passing result for the required safety test. Verify the retest before deciding on the certificate.",
+        "zh": "列入清單只是安排跟進。該逃生樓梯仍欠指定安全測試的合格紀錄，應先核實重測結果，再決定是否發證。"
+      },
+      {
+        "en": "The photograph can identify the replacement part. A passing retest establishes that the repaired installation performs as required on the affected stair.",
+        "zh": "照片可顯示更換了哪個零件。要確定受影響樓梯的裝置修妥後達到規定性能，仍須取得合格的重測結果。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Practical completion and snagging",
+      "zh": "實質完工及欠妥事項管理"
+    },
+    "sourceLocator": {
+      "en": "Sections 2–5 and 11 · Completion criteria, inspections, verification and operational handover.",
+      "zh": "第 2 至 5 節及第 11 節 · 完工條件、巡查、覆核及營運交接。"
+    },
+    "aliases": [
+      "PC",
+      "substantial completion",
+      "snagging",
+      "DLP",
+      "實質完工",
+      "大致完工",
+      "欠妥事項",
+      "執漏"
+    ],
+    "officialUrl": "https://www.hkis.org.hk/ufiles/Explanatory-Notes_Building-Contracts-wo-Quantities.pdf",
+    "sourceFile": "hk-architect-master/subskills/hk-practical-completion-snagging/hk-practical-completion-snagging.md",
+    "reviewed": "2026-11-28",
+    "sourceHash": "1001d56bade3122d0c4146faf4af1e9e8ae1d2a14fab0be06d0c10c54643dd81"
+  },
+  {
+    "id": "lease-closeout",
+    "topic": "hk-certificate-of-compliance",
+    "title": {
+      "en": "Lease closeout",
+      "zh": "地契履約核實"
+    },
+    "objective": {
+      "en": "Trace a positive obligation in a land grant from its wording to the evidence of compliance.",
+      "zh": "由批地條款所訂須履行的責任入手，找出證明履約的紀錄。"
+    },
+    "body": [
+      {
+        "en": "Read the grant together with its plans and any executed modifications. For each obligation, record the work required, its boundary, the party responsible and the evidence of acceptance. Lands Department issues a Certificate of Compliance when the Government is satisfied that the positive obligations in the grant or sale conditions have been met.",
+        "zh": "一併查閱批地文件、附圖及已簽立的修訂文件。逐項記下須完成的工程、界線、負責人及證明獲接納的文件。政府信納土地擁有人已履行批地或賣地條款所訂的各項積極責任後，地政總署才會發出合約完成證明書（俗稱「滿意紙」）。"
+      },
+      {
+        "en": "Where the grant requires a Green Area handover, identify the receiving department for each asset. Link the as-built survey, outstanding comments, handover record and maintenance arrangements to the relevant condition. A drawing showing work inside the boundary establishes its location. The department’s acceptance record answers the separate question of handover.",
+        "zh": "如批地條款要求移交圖則上以綠色顯示的範圍（綠色範圍），先確認各項設施由哪個部門接收。把竣工測量資料、待回覆意見、移交紀錄及保養安排連繫至有關條款。圖則可確定工程位置，是否完成移交則須查閱部門的接收紀錄。"
+      }
+    ],
+    "example": {
+      "en": "A grant requires a footpath and planting strip to be handed over. The footpath has a signed handover minute. The landscape inspection sheet requests two replacement trees. Record progress against each item and obtain the missing landscape acceptance before reporting the whole area as handed over.",
+      "zh": "地契要求移交一段行人路及一條種植帶。行人路已有簽署的移交紀錄，但園景巡查紀錄要求補種兩棵樹。應分項記錄進度，並取得種植帶的接收確認，才可匯報整個範圍已完成移交。"
+    },
+    "basis": "application",
+    "recall": {
+      "en": "Why seek evidence of the receiving department’s acceptance when the footpath is already built?",
+      "zh": "行人路已建成，為甚麼仍要查核接收部門的接納紀錄？"
+    },
+    "recallAnswer": {
+      "en": "The grant may require both construction and handover. A completed path shows the physical work, while the acceptance record helps establish whether the specified handover obligation has been fulfilled. Identify the condition and grant plan, check the as-built boundary and scope, then find the named recipient’s handover record and any conditions on acceptance or maintenance. Record unresolved differences against that condition.",
+      "zh": "批地條款可能同時規定建造及移交責任。建成的行人路可證明實體工程已完成，而接納紀錄有助核實指定的移交責任是否已履行。找出條款和批地附圖，核對竣工界線與工程範圍，再查閱指定接收部門的移交紀錄，以及接收或保養的附帶條件。把未解決的差異記在相應條款之下。"
+    },
+    "followUp": {
+      "en": "How would you connect a drawing of a completed Green Area to the lease condition it is supposed to satisfy?",
+      "zh": "怎樣將已建成綠色範圍的圖則，與須履行的地契條款核對？"
+    },
+    "scenario": {
+      "en": "The grant requires a landscaped strip to be completed and handed over to a named department. The planting is in place. The department’s last letter asks for a revised as-built survey. What status should appear in the client’s report?",
+      "zh": "批地條款要求建成一條園景帶，並移交指定部門。現場已完成種植，該部門最近一次來函要求修訂竣工測量圖。向委託人匯報時，應記錄甚麼狀況？"
+    },
+    "choices": [
+      {
+        "en": "Close the condition using the contractor’s completion photographs.",
+        "zh": "憑承建商的完工照片將該條款列作已履行。"
+      },
+      {
+        "en": "Record planting as complete and handover as outstanding. Follow up the survey and acceptance.",
+        "zh": "記錄種植已完成、移交待辦，並跟進測量圖及接收確認。"
+      },
+      {
+        "en": "Close the condition once the building’s occupation permit is issued.",
+        "zh": "待樓宇取得佔用許可證後，將該條款列作已履行。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "Photographs show physical progress. The department still awaits a survey, and its acceptance of the handover remains to be evidenced.",
+        "zh": "照片顯示現場進度。部門仍在等候測量圖，檔案也仍欠其接納移交的紀錄。"
+      },
+      {
+        "en": "This records both facts accurately. Link the revised survey to the grant boundary, respond to the letter, and obtain the required handover confirmation.",
+        "zh": "這樣能準確反映兩項進度。應按批地界線核對修訂的測量圖，回覆來函，並取得所需的移交確認。"
+      },
+      {
+        "en": "The occupation permit deals with occupation under the buildings regime. The grant separately requires that this department receive the strip. Obtain evidence of that transfer.",
+        "zh": "佔用許可證處理建築物的法定佔用事宜。地契另有指定部門接收園景帶的要求，須取得該項移交的證據。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Certificate of Compliance and Consent to Assign",
+      "zh": "合約完成證明書及轉讓同意書"
+    },
+    "sourceLocator": {
+      "en": "Sections 2–6 · Meaning of the certificate, grant conditions, Green Area handover and submission records.",
+      "zh": "第 2 至 6 節 · 證明書的意義、批地條款、綠色範圍移交及呈交紀錄。"
+    },
+    "aliases": [
+      "CC",
+      "certificate of compliance",
+      "consent to assign",
+      "Green Area",
+      "滿意紙",
+      "合約完成證明書",
+      "轉讓同意書",
+      "綠色範圍"
+    ],
+    "officialUrl": "https://www.landsd.gov.hk/en/dev-control-compliance/compliance.html",
+    "sourceFile": "hk-architect-master/subskills/hk-certificate-of-compliance/hk-certificate-of-compliance.md",
+    "reviewed": "2026-11-28",
+    "sourceHash": "4e40a7d51ce4ea4e51d8767b0c89a07c6459843894f272b3046980e05f5b8d51"
+  },
+  {
+    "id": "building-controls",
+    "topic": "hk-building-codes",
+    "title": {
+      "en": "Building controls and practice notes",
+      "zh": "建築管制與作業備考"
+    },
+    "objective": {
+      "en": "Identify the sources that govern a site’s development intensity and explain how a joint practice note helps you read them together.",
+      "zh": "辨認管制地盤發展密度的文件，並說明如何借助聯合作業備考核對各項要求。"
+    },
+    "body": [
+      {
+        "en": "Start the building-control check with the Building (Planning) Regulations (Cap. 123F). For plot ratio, identify the site class, relevant height and proposed domestic or non-domestic use before applying regulation 21 and the First Schedule. For site coverage, open regulation 20. Record the basis used so another reader can reproduce the check.",
+        "zh": "先按《建築物（規劃）規例》（第 123F 章）核對建築管制要求。核算地積比率時，先確定地盤類別、有關高度，以及擬作住用或非住用的部分，再按第 21 條及附表 1 計算。上蓋面積則查閱第 20 條。記錄所採用的依據，以便他人覆核。"
+      },
+      {
+        "en": "Check the applicable statutory plan and Notes, then the lease and any modifications. Joint Practice Note No. 4 describes how the Buildings, Lands and Planning Departments coordinate checks of plot ratio and gross floor area. When comparing figures, identify which floor spaces each regime counts and which restrictions apply to the lot.",
+        "zh": "再核對適用的法定圖則及《註釋》，以及地契和修訂文件。《聯合作業備考》第 4 號說明屋宇署、地政總署及規劃署如何協調地積比率和總樓面面積的核算。比較數字時，須查明各制度計入哪些樓面，以及哪些限制適用於該地段。"
+      }
+    ],
+    "example": {
+      "en": "For a sketch scheme, three limits have already been checked on the same floor-area basis. The regulations permit 8,000 m², the statutory plan permits 7,500 m² and the lease permits 6,900 m². The starting envelope is 6,900 m², subject to the other design controls. Keep all three calculations with the drawing.",
+      "zh": "一個初步設計已按相同樓面計算基準核實三項上限：規例容許 8,000 平方米，法定圖則容許 7,500 平方米，地契容許 6,900 平方米。設計先以 6,900 平方米為上限，並須符合其他設計管制。三份計算紀錄均應隨圖保存。"
+    },
+    "basis": "application",
+    "recall": {
+      "en": "Why check the statutory plan and the lease when the scheme already meets the building regulation limit on floor area?",
+      "zh": "方案已符合建築規例的樓面面積上限，為甚麼還要核對法定圖則及地契？"
+    },
+    "recallAnswer": {
+      "en": "Plot ratio and gross floor area limits control development intensity. The site’s planning restrictions and lease conditions can each affect the floor area available for the client’s scheme. Check the Building (Planning) Regulations, the applicable statutory plan and Notes, and the lease including modifications. JPN 4 explains the departments’ coordinated approach to limits and floor-area accounting. Apply the restrictions to the actual site and scheme.",
+      "zh": "地積比率及總樓面面積上限用以管制發展密度。適用的規劃限制及地契條款均可能影響委託人方案可用的樓面面積。應核對《建築物（規劃）規例》、適用的法定圖則及《註釋》，以及地契連修訂文件。第 4 號備考說明三個部門如何協調上限及樓面面積的核算。最終仍要按實際地盤及方案核實各項限制。"
+    },
+    "followUp": {
+      "en": "Which three sources would you check before advising a client on maximum gross floor area, and what does JPN 4 contribute?",
+      "zh": "向委託人說明最高總樓面面積之前，應查閱哪三方面的文件？《聯合作業備考》第 4 號有甚麼作用？"
+    },
+    "scenario": {
+      "en": "A feasibility schedule cites JPN 4 and shows that a proposal fits the Building (Planning) Regulations. The lease and outline zoning plan Notes are missing. What can you substantiate in a client meeting?",
+      "zh": "可行性研究的計算表引用《聯合作業備考》第 4 號，顯示方案符合《建築物（規劃）規例》。檔案欠缺地契及分區計劃大綱圖《註釋》。在委託人會議上，你能證實甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Report the checked regulatory result and reserve the overall figure until the planning and lease limits are verified.",
+        "zh": "匯報已核實的規例計算結果，待核對規劃及地契限制後才確認最終數字。"
+      },
+      {
+        "en": "Report the regulatory result as the final permissible floor area because JPN 4 coordinates all three departments.",
+        "zh": "由於第 4 號備考協調三個部門，直接以規例結果作最終准許樓面面積。"
+      },
+      {
+        "en": "Use a neighbouring lot’s lease cap to complete the schedule.",
+        "zh": "以毗鄰地段的地契上限補全計算表。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "The calculation supports the result under the regulations on its stated assumptions. Obtain the applicable plan, Notes and lease for this lot, check their accounting bases and identify the governing limit.",
+        "zh": "該計算可支持在所列假設下的規例結果。須再取得適用於本地段的圖則、《註釋》及地契，核對其計算基準，才能確定具約束力的上限。"
+      },
+      {
+        "en": "JPN 4 describes coordinated procedures. It gives no project-specific evidence of the lease provisions or the controls in the statutory plan. Those documents still have to be checked.",
+        "zh": "第 4 號備考說明部門之間的協調程序。它並無列出本項目的地契條款或法定圖則限制，仍須查閱相關文件。"
+      },
+      {
+        "en": "The adjoining lot may have different grant conditions. Obtain this lot’s grant, applicable modifications and statutory plan Notes before confirming its capacity.",
+        "zh": "毗鄰地段可能受不同批地條款約束。要確認本地段的可建樓面，應取得本身的批地文件、適用修訂及法定圖則《註釋》。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Hong Kong building codes",
+      "zh": "香港建築法例及作業備考"
+    },
+    "sourceLocator": {
+      "en": "Sections 2.2, 7 and 8 · Cap. 123F, regulations 20–21 and the First Schedule. JPN 4, paragraphs 1–2, introduces the three regimes.",
+      "zh": "第 2.2、7 及 8 節 · 第 123F 章第 20、21 條及附表 1。《聯合作業備考》第 4 號第 1 至 2 段介紹三套管制制度。"
+    },
+    "aliases": [
+      "JPN 4",
+      "JPN04",
+      "PNAP",
+      "Cap. 123F",
+      "plot ratio",
+      "GFA",
+      "地積比率",
+      "總樓面面積",
+      "聯合作業備考"
+    ],
+    "officialUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN04.pdf",
+    "sourceFile": "hk-architect-master/subskills/hk-building-codes/hk-building-codes.md",
+    "reviewed": "2026-11-28",
+    "sourceHash": "5583bc465b9d23c58011cfd237b4742fa2f6e528a49996c258aaf38ea521ee15"
+  },
+  {
+    "id": "contract-instructions",
+    "topic": "hk-tender-contract-administration",
+    "title": {
+      "en": "Contract instructions and certificates",
+      "zh": "合約指示與證明書"
+    },
+    "objective": {
+      "en": "Trace a change from the employer’s request to an authorised instruction, valuation and payment certificate.",
+      "zh": "追蹤工程更改由僱主提出要求，到正式授權、發出指示、估值以至發出付款證明書的過程。"
+    },
+    "body": [
+      {
+        "en": "Read the signed contract and its amendments to establish who can instruct a change and how the instruction must be communicated. A drawing can describe exactly what to build while leaving authority unresolved. Record the original requirement, the revised scope, the employer’s approval where required and the formal instruction reference.",
+        "zh": "先查閱已簽訂的合約及修訂，確定誰有權指示更改，以及合約規定如何傳達指示。圖則即使清楚說明做法，仍須核實更改是否獲授權。記錄原有要求、更改範圍、所需的僱主批准，以及正式指示編號。"
+      },
+      {
+        "en": "In a traditional architect-administered contract, the quantity surveyor assesses the value of the work on the contract basis. The architect uses that valuation and supporting records when certifying the amount due. Keep the instruction, measurement, quotation and certificate connected so the employer can trace a certified sum back to the work.",
+        "zh": "在由建築師管理的傳統合約中，工料測量師按合約為工程估值。建築師據此估值及相關紀錄，核證應付款額。應把指示、量度紀錄、報價和證明書相互對照，讓僱主可由核證金額追溯至相應工程。"
+      }
+    ],
+    "example": {
+      "en": "The employer requests stone in place of the specified tiles in one lobby. Mark the affected area and drawing revision, establish the approval and instruction required, and obtain cost and programme information. When the work is valued, compare the measured area and omitted tiles with the scope actually instructed.",
+      "zh": "僱主要求將某一大堂原訂的地磚改為石材。先標明範圍及圖則版本，查清所需批准和指示，並取得造價及工期資料。估值時，把實際鋪設面積及刪減的地磚工程與正式指示的範圍核對。"
+    },
+    "basis": "application",
+    "recall": {
+      "en": "Why keep an instruction and the subsequent valuation when the contractor has already built the change?",
+      "zh": "承建商已完成更改工程，為甚麼仍要保存指示及其後的估值紀錄？"
+    },
+    "recallAnswer": {
+      "en": "The employer needs to know who authorised the change and how its cost was assessed. The instruction fixes the scope to be valued, and the valuation records the basis for certification. Look for an instruction issued by the authorised person in the form required by the contract. Trace the amount through evidence of work, the quantity surveyor’s valuation and the architect’s payment certificate. Check the signed terms for each role.",
+      "zh": "僱主需要知道誰授權更改，以及費用如何評定。指示界定須估值的範圍，估值紀錄則說明付款核證的依據。應找出由獲授權人士按合約方式發出的指示。款額則由工程紀錄、工料測量師的估值及建築師的付款證明書逐項核對。各方職權以已簽訂的合約為準。"
+    },
+    "followUp": {
+      "en": "Which record authorises a change in this type of contract, and which records support the amount due for the work?",
+      "zh": "在這類合約中，更改工程要憑哪份紀錄獲授權？應付款額又憑哪些紀錄核實？"
+    },
+    "scenario": {
+      "en": "The contract requires the architect’s written instruction for variations. A contractor has priced a change discussed at a meeting. The marked-up sketch says ‘for costing’, and no instruction appears in the register. What should happen before the contractor proceeds?",
+      "zh": "合約訂明工程更改必須有建築師的書面指示。承建商已就會上討論的更改報價，草圖註明「供估價用」，指示登記冊亦沒有相應紀錄。承建商動工前應怎樣處理？"
+    },
+    "choices": [
+      {
+        "en": "Treat the priced sketch as the instruction and record its value at the next valuation.",
+        "zh": "以已報價的草圖當作指示，待下次估值時記帳。"
+      },
+      {
+        "en": "Ask the quantity surveyor to certify the quotation as authority to start.",
+        "zh": "請工料測量師核證報價，作為動工授權。"
+      },
+      {
+        "en": "Confirm authority and scope, then have the architect issue the required written instruction.",
+        "zh": "核實授權及範圍，再由建築師按合約發出書面指示。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "Pricing a sketch gives the employer cost information. The contract expressly requires a written instruction from the architect before this change proceeds.",
+        "zh": "就草圖報價可供僱主掌握造價。這份合約明訂須由建築師發出書面指示，才可進行該項更改。"
+      },
+      {
+        "en": "The quantity surveyor assesses the cost within the assigned role. The architect holds the instruction power in this contract. Obtain the authorised instruction and link it to the valuation.",
+        "zh": "工料測量師的職責是評估造價。這份合約把發出指示的權力交予建築師，應先取得正式指示，再將估值與之對照。"
+      },
+      {
+        "en": "This resolves the authority and scope before commitment. Record the formal instruction, then use it when assessing the work, valuation and any time effect under the contract.",
+        "zh": "這樣可在承諾更改前確定權限及範圍。記錄正式指示，其後按合約據此核實工程、估值及任何工期影響。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Tender and contract administration",
+      "zh": "招標及合約管理"
+    },
+    "sourceLocator": {
+      "en": "Sections 6–8, 12.1–12.4 and 12.9 · Instructions, changes, valuation and certification.",
+      "zh": "第 6 至 8、12.1 至 12.4 及 12.9 節 · 指示、工程更改、估值及發證。"
+    },
+    "aliases": [
+      "AI",
+      "architect’s instruction",
+      "variation",
+      "interim certificate",
+      "QS",
+      "建築師指示",
+      "工程更改",
+      "中期付款證明書",
+      "工料測量師"
+    ],
+    "officialUrl": "https://www.hkis.org.hk/ufiles/QS_PN-for-Variations2025.pdf",
+    "sourceFile": "hk-architect-master/subskills/hk-tender-contract-administration/hk-tender-contract-administration.md",
+    "reviewed": "2026-11-28",
+    "sourceHash": "0e56c512eb8aa73c5a508dea13eeac8e5fe6e8854799ba3149c4665df26bdc6d"
+  },
+  {
+    "id": "professional-conduct",
+    "topic": "hk-professional-conduct",
+    "title": {
+      "en": "Professional conduct",
+      "zh": "專業操守"
+    },
+    "objective": {
+      "en": "Recognise a private interest that could affect a professional decision and act before taking part in the assessment.",
+      "zh": "辨認可能影響專業判斷的私人利益，並在參與評審前妥善處理。"
+    },
+    "body": [
+      {
+        "en": "A registered architect administering a contract has a duty to act impartially. Ask who might benefit privately from the decision you have been asked to make. A financial stake or family relationship can matter even if all tenderers receive the same questionnaire and nobody has offered a gift.",
+        "zh": "註冊建築師在管理合約時有責任秉公行事。作決定之前，應考慮誰可能從中獲取私人利益。即使所有投標者填寫同一份問卷，也無人送禮，持有股份或親屬關係仍可能影響專業判斷。"
+      },
+      {
+        "en": "The Architects Registration Board’s Code requires full disclosure of an interest inconsistent with professional obligations to those likely to be affected. Describe the relationship and your part in the decision. Where your own family would benefit from a tender award, step aside from the discussions and scoring, and record who will take over the assessment.",
+        "zh": "按照建築師註冊管理局的專業守則，如所涉利益與專業責任有衝突，須向可能受影響的各方全面申報。說明有關關係及自己在決策中的角色。如家人會因獲批合約而得益，應避席並退出評分，記錄由誰接手評審。"
+      }
+    ],
+    "example": {
+      "en": "An architect preparing a shortlist learns that her brother owns one of the tendering firms. Tell the practice and affected client before the shortlist discussion, identify the firm, and record the independent assessor appointed to consider the bids.",
+      "zh": "建築師擬備入圍名單時，得悉其中一家投標公司由其兄長持有。她應在討論名單前，向所屬事務所及受影響的委託人申報，指明有關公司，並記錄由哪位獨立評審人接手審標。"
+    },
+    "basis": "application",
+    "recall": {
+      "en": "Why disclose a family connection to a bidder before you help score the tenders?",
+      "zh": "參與評標前，為甚麼須披露你與投標者的親屬關係？"
+    },
+    "recallAnswer": {
+      "en": "The relationship could influence the scoring or reasonably call its impartiality into question. Early disclosure gives the team time to assign an independent assessor and document how the decision was made. Identify the bidder and relationship, your assessment duties, whom you informed and when. Record how you withdrew from the discussion and scoring, who took over and how the decision was documented.",
+      "zh": "親屬關係可能影響評分，亦可能令人合理地質疑評標是否公正。及早披露讓團隊有時間另行委派獨立評核人，並記錄決策過程。列明投標公司、親屬關係、自己負責的評審工作、申報對象及日期。記錄避席和退出評分的安排、接手人，以及審議結果如何記錄在案。"
+    },
+    "followUp": {
+      "en": "If a close relative owns a bidder, what information belongs in the conflict declaration and decision record?",
+      "zh": "如近親持有一家投標公司，利益申報及處理紀錄應列明哪些資料？"
+    },
+    "scenario": {
+      "en": "You are about to score façade contractors for a client. Your spouse is a shareholder in one bidder. Your scores affect the shortlist, although another architect signs the recommendation. What should you do?",
+      "zh": "你正準備為委託人評核外牆承建商。你的配偶持有其中一家投標公司的股份。雖然由另一位建築師簽署推薦書，你的評分仍影響入圍名單。你應怎樣處理？"
+    },
+    "choices": [
+      {
+        "en": "Score all firms and disclose the interest if the bidder reaches the shortlist.",
+        "zh": "先為各公司評分，待該公司入圍才申報利益。"
+      },
+      {
+        "en": "Disclose the shareholding to the affected parties now and withdraw from discussion and scoring.",
+        "zh": "立即向受影響各方申報配偶持股，並避席及退出評分。"
+      },
+      {
+        "en": "Give the scores privately and rely on the signatory to make the decision.",
+        "zh": "私下提供評分，由簽署推薦書的人決定。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "The scores shape the shortlist itself. Disclosure after shortlisting leaves the conflicted assessor involved in the very decision that could benefit the family.",
+        "zh": "評分本身決定哪些公司入圍。待名單確定後才申報，便已參與可能令家人得益的決定。"
+      },
+      {
+        "en": "The shareholding makes the outcome a matter of family financial interest. Early disclosure and an independent assessor allow the client to trace how the recommendation was reached.",
+        "zh": "配偶持股令評審結果涉及家庭經濟利益。及早申報並交由獨立人士評核，委託人便可追查推薦決定如何作出。"
+      },
+      {
+        "en": "Private scores still influence the recommendation. Another person’s signature leaves that influence in place. Declare the interest and remove yourself from the assessment.",
+        "zh": "私下提供的分數仍會影響推薦結果，即使由別人簽署，這份影響依然存在。應申報利益並退出評審。"
+      }
+    ],
+    "sourceTitle": {
+      "en": "Hong Kong professional conduct",
+      "zh": "香港建築師專業操守"
+    },
+    "sourceLocator": {
+      "en": "Sections 4 and 7 · ARB Code on impartiality and conflicts of interest, and the ICAC lecture handout of 18 July 2025 on handling conflicts.",
+      "zh": "第 4 及 7 節 · 建築師註冊管理局守則有關公正及利益衝突的規定，以及廉政公署 2025 年 7 月 18 日講座教材中的利益衝突處理方法。"
+    },
+    "aliases": [
+      "ARB",
+      "HKIA",
+      "conflict of interest",
+      "professional conduct",
+      "專業操守",
+      "利益衝突",
+      "利益申報",
+      "避席"
+    ],
+    "officialUrl": "https://www.arb.org.hk/en/regulations/code_of_professional_conduct?menu=21",
+    "sourceFile": "hk-architect-master/subskills/hk-professional-conduct/hk-professional-conduct.md",
+    "reviewed": "2026-11-28",
+    "sourceHash": "f3e4c7a41b2221dc668a31fc88613b5713d246610d51c884a3bfa792f6b3a763"
+  }
+]

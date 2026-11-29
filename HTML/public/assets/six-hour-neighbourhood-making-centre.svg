@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-labelledby="title">
+<title id="title">Registering the hall across three drawings</title>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#e1e7e6"/><path d="M-1 1l2-2m-2 8 8-8m-2 8 2-2" stroke="#809797" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0l8 4-8 4z" fill="#176b82"/></marker></defs>
+<style>.room{fill:#fffefa;stroke:#334c56;stroke-width:2}.pale{fill:#e2eeea;stroke:#34545c;stroke-width:2}.stair{fill:#edf2ed;stroke:#34545c;stroke-width:2}.solid{fill:url(#hatch);stroke:#334c56;stroke-width:2}.chair{fill:#b7c9c4;stroke:#39565a;stroke-width:1}.wall,.thin,.leader,.flow,.ghost,.bad,.window,.dim,.sun{fill:none}.wall{stroke:#354b54;stroke-width:3}.thin,.dim{stroke:#71868a;stroke-width:1.4}.window{stroke:#3991a4;stroke-width:5}.flow{stroke:#176b82;stroke-width:3;marker-end:url(#arr)}.ghost{stroke:#396a78;stroke-width:2;stroke-dasharray:5 4}.bad{stroke:#a84633;stroke-width:3;stroke-dasharray:6 3}.sun{stroke:#b28228;stroke-width:2.4}.leader{stroke:#7b582c;stroke-width:1.6}.pin{fill:#fff0cd;stroke:#7b582c;stroke-width:1.6}.letter,.txt,.sub{font:15px Arial,sans-serif;fill:#233e49;text-anchor:middle}.letter{font-weight:bold;fill:#593e1e}.sub{font-size:13px}</style>
+<rect width="600" height="270" rx="5" fill="#f5f7f5"/>
+<rect class="room" x="23" y="91" width="156" height="117"/>
+<path class="thin" d="M101 91v117M23 150h156"/>
+<rect class="stair" x="147" y="167" width="23" height="36"/>
+<path class="thin" d="M147 171.5h23"/>
+<path class="thin" d="M147 176h23"/>
+<path class="thin" d="M147 180.5h23"/>
+<path class="thin" d="M147 185h23"/>
+<path class="thin" d="M147 189.5h23"/>
+<path class="thin" d="M147 194h23"/>
+<path class="thin" d="M147 198.5h23"/>
+<rect class="room" x="219" y="91" width="156" height="117"/>
+<path class="thin" d="M297 91v117M219 150h156"/>
+<rect class="stair" x="343" y="167" width="23" height="36"/>
+<path class="thin" d="M343 171.5h23"/>
+<path class="thin" d="M343 176h23"/>
+<path class="thin" d="M343 180.5h23"/>
+<path class="thin" d="M343 185h23"/>
+<path class="thin" d="M343 189.5h23"/>
+<path class="thin" d="M343 194h23"/>
+<path class="thin" d="M343 198.5h23"/>
+<rect class="pale" x="23" y="91" width="78" height="59"/>
+<rect class="pale" x="219" y="91" width="78" height="59"/>
+<path class="ghost" d="M219 91l78 59m0-59-78 59"/>
+<path class="dim" d="M23 78h78m-78-4v8m78-8v8"/>
+<text class="sub" x="62" y="66">12 m</text>
+<text class="sub" x="62" y="126">108 m²</text>
+<text class="sub" x="260" y="170">108 m²</text>
+<text class="txt" x="101" y="237">+0.0 m</text>
+<text class="txt" x="297" y="237">+4.0 m</text>
+<path class="dim" d="M397 65v151"/>
+<rect class="solid" x="421" y="85" width="149" height="8"/>
+<path class="wall" d="M423 93v114h144V93"/>
+<rect class="solid" x="512" y="145" width="56" height="7"/>
+<path class="bad" d="M425 148h86"/>
+<path class="ghost" d="M427 116h78"/>
+<path class="dim" d="M414 116v90m-5-90h10m-10 90h10"/>
+<text class="sub" x="463" y="108">+6.0</text>
+<text class="sub" x="540" y="137">+4.0</text>
+<text class="txt" x="499" y="238">+0.0 m</text>
+<path class="leader" d="M126 39L77 107"/>
+<circle class="pin" cx="126" cy="39" r="13"/>
+<text class="letter" x="126" y="44">A</text>
+<path class="leader" d="M298 43L251 125"/>
+<circle class="pin" cx="298" cy="43" r="13"/>
+<text class="letter" x="298" y="48">B</text>
+<path class="leader" d="M548 47L471 148"/>
+<circle class="pin" cx="548" cy="47" r="13"/>
+<text class="letter" x="548" y="52">C</text>
+</svg>

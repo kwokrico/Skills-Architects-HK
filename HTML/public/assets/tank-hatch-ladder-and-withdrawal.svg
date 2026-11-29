@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>Potable tank inspection and withdrawal</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<rect class="solid" x="67" y="104" width="72" height="13"/>
+<rect class="solid" x="249" y="104" width="156" height="13"/>
+<rect class="solid" x="67" y="117" width="14" height="82"/>
+<rect class="solid" x="391" y="117" width="14" height="82"/>
+<rect class="solid" x="67" y="199" width="338" height="12"/>
+<path class="water" d="M82 169q17-4 35 0t35 0t35 0t35 0t35 0t35 0t35 0t35 0t35 0v29H82z"/>
+<rect class="solid" x="137" y="94" width="13" height="23"/>
+<rect class="solid" x="237" y="94" width="13" height="23"/>
+<path class="line" d="M149 95l-39-59 6-3 39 58"/>
+<circle class="part" cx="148" cy="94" r="3"/>
+<path class="line" d="M161 102v89m23-89v89m-23-72h23m-23 15h23m-23 15h23m-23 15h23m-23 15h23"/>
+<path class="line" d="M160 110V92q0-7 5-7"/>
+<rect class="part" x="200" y="39" width="124" height="8"/>
+<path class="fine" d="M209 39V26m108 13V26m-119 19h128"/>
+<rect class="ghost" x="202" y="51" width="28" height="72"/>
+<path class="flow" d="M216 115V59"/>
+<path class="fine" d="M267 51v40m-4-40h8m-8 40h8"/>
+<text class="dim" x="311" y="77">810 mm</text>
+<path class="lead" d="M70 62L131 67"/><circle class="pin" cx="70" cy="62" r="12"/><text class="letter" x="70" y="67">A</text>
+<path class="lead" d="M113 170L178 151"/><circle class="pin" cx="113" cy="170" r="12"/><text class="letter" x="113" y="175">B</text>
+<path class="lead" d="M369 44L309 43"/><circle class="pin" cx="369" cy="44" r="12"/><text class="letter" x="369" y="49">C</text>
+</svg>

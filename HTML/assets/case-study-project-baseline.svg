@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" role="img" aria-labelledby="title desc">
+<title id="title">From brief to section to completion record</title>
+<desc id="desc">A shows the floor-area and cost brief, B a 12 m roof and piles to rock, C the comparable outturn cost and completion date.</desc>
+<style>text{font-family:Arial,"Microsoft JhengHei",sans-serif;fill:#213e4b}.head,.value{font-size:16px;font-weight:700}.label{font-size:15px}.small,.sub{font-size:13px}.letter{font-size:15px;font-weight:700;fill:#593d0e}.pin{fill:#fff0c9;stroke:#8c6724;stroke-width:1.4}.pale{fill:#e1edea;stroke:#2a6065;stroke-width:2}.solid{fill:#3d707b;stroke:#2c515b;stroke-width:1.5}.blue{fill:#d9e7f8;stroke:#275d9a;stroke-width:2}.alert{fill:#ffdfbf;stroke:#a4512a;stroke-width:2}.line,.fine,.dash,.dim,.warm{fill:none;stroke:#284854;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.5}.dash{stroke:#748c92;stroke-width:1.6;stroke-dasharray:5 4}.dim{stroke:#275d9a;stroke-width:2}.warm{stroke:#a4512a;stroke-width:2.7}.marker{fill:#275d9a}.white{fill:white;stroke:#395b66;stroke-width:1.6}</style>
+<rect width="600" height="252" rx="5" fill="#f5f8f7"/>
+<path d="M201 12v229m198-229v229" stroke="#cedad9"/>
+<g transform="translate(4 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">A</text><text x="39" y="26" class="head" text-anchor="start">Signed brief</text><text x="39" y="46" class="sub" text-anchor="start">已簽綱要</text>
+<rect x="36" y="67" width="124" height="118" class="white"/><text x="98" y="92" class="head" text-anchor="middle">B01</text><path d="M49 102h98" class="fine"/><text x="98" y="126" class="label" text-anchor="middle">980 m²</text><text x="98" y="150" class="value" text-anchor="middle">HK$42.0m</text><text x="98" y="174" class="small" text-anchor="middle">31 MAR 2025</text><text x="98" y="216" class="value" text-anchor="middle">17 JAN 2023</text><text x="98" y="239" class="small" text-anchor="middle">原定竣工及預算</text>
+</g>
+<g transform="translate(202 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">B</text><text x="39" y="26" class="head" text-anchor="start">Structural section</text><text x="39" y="46" class="sub" text-anchor="start">結構剖面</text>
+<path d="M25 106l73-35 74 35zM25 106h147M37 104v48m123-48v48M23 152h153M36 151v27l5 8 5-8v-27m105 0v27l5 8 5-8v-27" class="line"/><path d="M31 124h132m-124-4-8 4 8 4m116-8 8 4-8 4" class="dim"/><text x="98" y="145" class="head" text-anchor="middle">12 m</text><path d="M20 186l30-4 28 5 35-5 39 4 25-4" class="fine"/><text x="98" y="216" class="value" text-anchor="middle">S02</text><text x="98" y="239" class="small" text-anchor="middle">無柱禮堂 · 樁承於岩層</text>
+</g>
+<g transform="translate(400 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">C</text><text x="39" y="26" class="head" text-anchor="start">Outturn</text><text x="39" y="46" class="sub" text-anchor="start">實際結果</text>
+<rect x="31" y="71" width="136" height="112" class="blue"/><text x="99" y="95" class="head" text-anchor="middle">F01</text><path d="M43 104h112" class="fine"/><text x="99" y="132" class="value" text-anchor="middle">HK$42.6m</text><text x="99" y="160" class="label" text-anchor="middle">15 APR 2025</text><text x="98" y="216" class="value" text-anchor="middle">+ HK$0.6m</text><text x="98" y="239" class="small" text-anchor="middle">15 日後實質竣工</text>
+</g>
+</svg>

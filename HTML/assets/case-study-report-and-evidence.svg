@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 252" role="img" aria-labelledby="title desc">
+<title id="title">Exhibits for the design, the test and everyday use</title>
+<desc id="desc">A is a two-door plan P1, B a two-reading test chart T15, C an anonymised U06 tally of four complaint sessions among twelve.</desc>
+<style>text{font-family:Arial,"Microsoft JhengHei",sans-serif;fill:#213e4b}.head,.value{font-size:16px;font-weight:700}.label{font-size:15px}.small,.sub{font-size:13px}.letter{font-size:15px;font-weight:700;fill:#593d0e}.pin{fill:#fff0c9;stroke:#8c6724;stroke-width:1.4}.pale{fill:#e1edea;stroke:#2a6065;stroke-width:2}.solid{fill:#3d707b;stroke:#2c515b;stroke-width:1.5}.blue{fill:#d9e7f8;stroke:#275d9a;stroke-width:2}.alert{fill:#ffdfbf;stroke:#a4512a;stroke-width:2}.line,.fine,.dash,.dim,.warm{fill:none;stroke:#284854;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}.fine{stroke-width:1.5}.dash{stroke:#748c92;stroke-width:1.6;stroke-dasharray:5 4}.dim{stroke:#275d9a;stroke-width:2}.warm{stroke:#a4512a;stroke-width:2.7}.marker{fill:#275d9a}.white{fill:white;stroke:#395b66;stroke-width:1.6}</style>
+<rect width="600" height="252" rx="5" fill="#f5f8f7"/>
+<path d="M201 12v229m198-229v229" stroke="#cedad9"/>
+<g transform="translate(4 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">A</text><text x="39" y="26" class="head" text-anchor="start">Plan · P1</text><text x="39" y="46" class="sub" text-anchor="start">雙門平面圖</text>
+<path d="M18 87h64m31 0h63M18 87v78h65m30 0h63V87M83 87v30m0-1a29 29 0 0 0 29-29m1 78v-30m0 0a30 30 0 0 0-30 30" class="line"/><path d="M97 66v17m0 29v38m0 21v14" class="dim"/><text x="98" y="216" class="value" text-anchor="middle">2 door lines</text><text x="98" y="239" class="small" text-anchor="middle">兩道門 · 空間位置</text>
+</g>
+<g transform="translate(202 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">B</text><text x="39" y="26" class="head" text-anchor="start">Sound test · T15</text><text x="39" y="46" class="sub" text-anchor="start">受控測試</text>
+<rect x="34" y="124" width="46" height="55" class="blue"/><rect x="113" y="87" width="46" height="92" class="alert"/><path d="M23 113h149" class="dash"/><path d="M23 180h147" class="line"/><text x="56" y="107" class="value" text-anchor="middle">41</text><text x="136" y="80" class="value" text-anchor="middle">55</text><text x="56" y="197" class="small" text-anchor="middle">關閉</text><text x="136" y="197" class="small" text-anchor="middle">敞開</text><text x="98" y="216" class="value" text-anchor="middle">dB(A)</text><text x="98" y="239" class="small" text-anchor="middle">目標 45 dB(A)</text>
+</g>
+<g transform="translate(400 0)">
+<circle cx="18" cy="29" r="13" class="pin"/><text x="18" y="34" class="letter" text-anchor="middle">C</text><text x="39" y="26" class="head" text-anchor="start">Diary · U06</text><text x="39" y="46" class="sub" text-anchor="start">匿名營運日誌</text>
+<rect x="26" y="83" width="26" height="18" class="alert"/><rect x="63" y="83" width="26" height="18" class="alert"/><rect x="100" y="83" width="26" height="18" class="alert"/><rect x="137" y="83" width="26" height="18" class="alert"/><rect x="26" y="112" width="26" height="18" class="pale"/><rect x="63" y="112" width="26" height="18" class="pale"/><rect x="100" y="112" width="26" height="18" class="pale"/><rect x="137" y="112" width="26" height="18" class="pale"/><rect x="26" y="141" width="26" height="18" class="pale"/><rect x="63" y="141" width="26" height="18" class="pale"/><rect x="100" y="141" width="26" height="18" class="pale"/><rect x="137" y="141" width="26" height="18" class="pale"/><text x="94" y="178" class="value" text-anchor="middle">4 / 12</text><text x="98" y="216" class="value" text-anchor="middle">4 complaints</text><text x="98" y="239" class="small" text-anchor="middle">十二節中有四節收到投訴</text>
+</g>
+</svg>

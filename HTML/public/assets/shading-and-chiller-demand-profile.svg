@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#d7e4ef"/>
+      <path d="M-1 1l2-2M0 6l6-6m-1 7 2-2" stroke="#a4c1d4" fill="none"/>
+    </pattern>
+  </defs>
+  <style>
+    text{fill:#243d4a;font:14px Arial,sans-serif;text-anchor:middle}.value,.key{font-weight:bold}.time{font-size:14px}.tick{text-anchor:end;font-size:13px}.baseline{fill:#d8dfdf;stroke:#546772}.shade{fill:#c7dec9;stroke:#48704c}.chiller{fill:url(#hatch);stroke:#376a8c}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <text x="32" y="24">kW</text>
+  <path d="M43 48h369M43 108h369" fill="none" stroke="#c2cccf"/>
+  <path d="M43 34v134h369" fill="none" stroke="#526874" stroke-width="1.6"/>
+  <g class="axis"><text class="tick" x="36" y="52">120</text><text class="tick" x="36" y="112">60</text><text class="tick" x="36" y="172">0</text></g>
+  <g>
+    <rect class="baseline" x="57" y="108" width="29" height="60"/>
+    <text class="value" x="71.5" y="129">60</text>
+    <text class="key" x="71.5" y="185">A</text>
+    <rect class="shade" x="89" y="108" width="29" height="60"/>
+    <text class="value" x="103.5" y="129">60</text>
+    <text class="key" x="103.5" y="185">B</text>
+    <rect class="chiller" x="121" y="116" width="29" height="52"/>
+    <text class="value" x="135.5" y="137">52</text>
+    <text class="key" x="135.5" y="185">C</text>
+    <text class="time" x="103.5" y="211">08:00–12:00</text>
+  </g>
+  <g>
+    <rect class="baseline" x="183" y="48" width="29" height="120"/>
+    <text class="value" x="197.5" y="63">120</text>
+    <text class="key" x="197.5" y="185">A</text>
+    <rect class="shade" x="215" y="78" width="29" height="90"/>
+    <text class="value" x="229.5" y="99">90</text>
+    <text class="key" x="229.5" y="185">B</text>
+    <rect class="chiller" x="247" y="68" width="29" height="100"/>
+    <text class="value" x="261.5" y="94">100</text>
+    <text class="key" x="261.5" y="185">C</text>
+    <text class="time" x="229.5" y="211">12:00–16:00</text>
+  </g>
+  <g>
+    <rect class="baseline" x="309" y="88" width="29" height="80"/>
+    <text class="value" x="323.5" y="109">80</text>
+    <text class="key" x="323.5" y="185">A</text>
+    <rect class="shade" x="341" y="88" width="29" height="80"/>
+    <text class="value" x="355.5" y="109">80</text>
+    <text class="key" x="355.5" y="185">B</text>
+    <rect class="chiller" x="373" y="100" width="29" height="68"/>
+    <text class="value" x="387.5" y="121">68</text>
+    <text class="key" x="387.5" y="185">C</text>
+    <text class="time" x="355.5" y="211">16:00–20:00</text>
+  </g>
+  <path d="M43 73h374" fill="none" stroke="#915922" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <rect x="418" y="61" width="59" height="23" rx="4" fill="#fff2d5" stroke="#a47543"/>
+  <text x="447" y="77">95 kW</text>
+</svg>

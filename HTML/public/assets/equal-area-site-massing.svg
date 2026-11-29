@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" role="img" aria-labelledby="title desc">
+<title id="title">One floor-area budget, two street sections</title>
+<desc id="desc">A identifies the pair of six-storey bars, B the four-storey street block beside the opposite nine-metre frontage in the second section, and C its taller eight-storey rear block.</desc>
+<defs><pattern id="earth" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ebdfca"/><path d="M0 8L8 0" stroke="#ccb899"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#196a7a"/></marker></defs>
+<style>.block{fill:#dae4e4;stroke:#304e5c;stroke-width:2}.fill{fill:#e5eedf;stroke:#66865b;stroke-width:1.5}.sheet{fill:#fffdf7;stroke:#84948f;stroke-width:1.5}.ground{fill:url(#earth);stroke:#73674f;stroke-width:1.5}.water{fill:#e2f0f1;stroke:#347e8a;stroke-width:1.5}.warn{fill:#f7daca;stroke:#9a553f;stroke-width:2}.dash{fill:none;stroke:#a1583d;stroke-width:2;stroke-dasharray:6 4}.thin{fill:none;stroke:#4b6470;stroke-width:1.4}.edge{fill:none;stroke:#304e5c;stroke-width:3;stroke-linejoin:round}.flow{fill:none;stroke:#196a7a;stroke-width:3;marker-end:url(#arr);stroke-linejoin:round}.sight{fill:none;stroke:#598645;stroke-width:2;stroke-dasharray:4 4}.sun{fill:none;stroke:#b76c25;stroke-width:2.5}.leader{fill:none;stroke:#735a2c;stroke-width:1.5}.pin{fill:#fff2c9;stroke:#735a2c;stroke-width:1.7}.letter,.label,.measure{font:600 15px Arial,sans-serif;fill:#263f4b}.measure,.letter{text-anchor:middle}.letter{font-weight:bold;fill:#59411c}.label{stroke:none}.measure{font-size:14px}</style>
+<rect width="640" height="386" fill="#f6f8f5"/>
+<rect class="ground" x="34" y="154" width="494" height="7"/>
+<rect class="block" x="40" y="109" width="58" height="45"/><path class="thin" d="M40 139h58"/><path class="thin" d="M40 124h58"/>
+<rect class="block" x="208" y="64" width="100" height="90"/><path class="thin" d="M208 139h100"/><path class="thin" d="M208 124h100"/><path class="thin" d="M208 109h100"/><path class="thin" d="M208 94h100"/><path class="thin" d="M208 79h100"/>
+<rect class="block" x="358" y="64" width="100" height="90"/><path class="thin" d="M358 139h100"/><path class="thin" d="M358 124h100"/><path class="thin" d="M358 109h100"/><path class="thin" d="M358 94h100"/><path class="thin" d="M358 79h100"/>
+<path class="dash" d="M158 101v61m300 -61v61"/>
+<path class="thin" d="M98 177v10m0 -5H158m0 -5v10"/><text class="measure" x="128" y="176">12 m</text>
+<path class="thin" d="M158 177v10m0 -5H208m0 -5v10"/><text class="measure" x="183" y="176">10 m</text>
+<path class="thin" d="M308 177v10m0 -5H358m0 -5v10"/><text class="measure" x="333" y="176">10 m</text>
+<text class="label" x="228" y="57">18 m</text>
+<text class="label" x="371" y="57">18 m</text>
+<rect class="ground" x="34" y="337" width="494" height="7"/>
+<rect class="block" x="40" y="292" width="58" height="45"/><path class="thin" d="M40 322h58"/><path class="thin" d="M40 307h58"/>
+<rect class="block" x="208" y="277" width="100" height="60"/><path class="thin" d="M208 322h100"/><path class="thin" d="M208 307h100"/><path class="thin" d="M208 292h100"/>
+<rect class="block" x="358" y="217" width="75" height="120"/><path class="thin" d="M358 322h75"/><path class="thin" d="M358 307h75"/><path class="thin" d="M358 292h75"/><path class="thin" d="M358 277h75"/><path class="thin" d="M358 262h75"/><path class="thin" d="M358 247h75"/><path class="thin" d="M358 232h75"/>
+<path class="dash" d="M158 284v61m300 -61v61"/>
+<path class="thin" d="M98 360v10m0 -5H158m0 -5v10"/><text class="measure" x="128" y="359">12 m</text>
+<path class="thin" d="M158 360v10m0 -5H208m0 -5v10"/><text class="measure" x="183" y="359">10 m</text>
+<path class="thin" d="M308 360v10m0 -5H358m0 -5v10"/><text class="measure" x="333" y="359">10 m</text>
+<text class="label" x="228" y="270">12 m</text>
+<text class="label" x="371" y="210">24 m</text>
+<text class="label" x="39" y="100">9 m</text>
+<text class="label" x="39" y="284">9 m</text>
+<path class="leader" d="M486 57L453 77"/><circle class="pin" cx="486" cy="57" r="14"/><text class="letter" x="486" y="62">A</text>
+<path class="leader" d="M279 244L265 278"/><circle class="pin" cx="279" cy="244" r="14"/><text class="letter" x="279" y="249">B</text>
+<path class="leader" d="M491 221L432 234"/><circle class="pin" cx="491" cy="221" r="14"/><text class="letter" x="491" y="226">C</text>
+<path class="thin" d="M433 365v10m0 -5H458m0 -5v10"/><text class="measure" x="445.5" y="364">5 m</text>
+</svg>

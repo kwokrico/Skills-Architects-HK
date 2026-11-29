@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 335" role="img" aria-labelledby="title desc">
+<title id="title">Initial window gap and approach conflict after repositioning</title>
+<desc id="desc">A marks the 2 m gap to the east boundary in the upper plan. B marks the overlap between the shifted block and original approach below. C marks the westward replacement approach beside the west block.</desc>
+<defs><pattern id="earth" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ebdfca"/><path d="M0 8L8 0" stroke="#ccb899"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#196a7a"/></marker></defs>
+<style>.block{fill:#dae4e4;stroke:#304e5c;stroke-width:2}.fill{fill:#e5eedf;stroke:#66865b;stroke-width:1.5}.sheet{fill:#fffdf7;stroke:#84948f;stroke-width:1.5}.ground{fill:url(#earth);stroke:#73674f;stroke-width:1.5}.water{fill:#e2f0f1;stroke:#347e8a;stroke-width:1.5}.warn{fill:#f7daca;stroke:#9a553f;stroke-width:2}.dash{fill:none;stroke:#a1583d;stroke-width:2;stroke-dasharray:6 4}.thin{fill:none;stroke:#4b6470;stroke-width:1.4}.edge{fill:none;stroke:#304e5c;stroke-width:3;stroke-linejoin:round}.flow{fill:none;stroke:#196a7a;stroke-width:3;marker-end:url(#arr);stroke-linejoin:round}.sight{fill:none;stroke:#598645;stroke-width:2;stroke-dasharray:4 4}.sun{fill:none;stroke:#b76c25;stroke-width:2.5}.leader{fill:none;stroke:#735a2c;stroke-width:1.5}.pin{fill:#fff2c9;stroke:#735a2c;stroke-width:1.7}.letter,.label,.measure{font:600 15px Arial,sans-serif;fill:#263f4b}.measure,.letter{text-anchor:middle}.letter{font-weight:bold;fill:#59411c}.label{stroke:none}.measure{font-size:14px}</style>
+<rect width="640" height="335" fill="#f6f8f5"/>
+<rect class="sheet" x="103" y="17" width="300" height="128"/>
+<rect class="block" x="103" y="145" width="300" height="10"/>
+<rect class="block" x="128" y="49" width="100" height="38"/>
+<rect class="block" x="293" y="49" width="100" height="38"/>
+<path class="flow" d="M393 53v29"/>
+<rect class="water" x="253" y="42" width="30" height="103"/>
+<path class="thin" d="M393 106v10m0 -5H403m0 -5v10"/><text class="measure" x="398" y="105">2 m</text>
+<path class="leader" d="M482 61L398 66"/><circle class="pin" cx="482" cy="61" r="14"/><text class="letter" x="482" y="66">A</text>
+<text class="label" x="138" y="74">W</text>
+<text class="label" x="323" y="74">E</text>
+<text class="label" x="506" y="117">x = 30–36</text>
+<rect class="sheet" x="103" y="179" width="300" height="128"/>
+<rect class="block" x="103" y="307" width="300" height="10"/>
+<rect class="block" x="128" y="211" width="100" height="38"/>
+<rect class="block" x="273" y="211" width="100" height="38"/>
+<path class="flow" d="M373 215v29"/>
+<rect class="dash" x="253" y="204" width="30" height="103"/>
+<rect class="water" x="238" y="204" width="30" height="103"/>
+<rect class="warn" x="273" y="211" width="10" height="38"/>
+<path class="leader" d="M478 215L278 228"/><circle class="pin" cx="478" cy="215" r="14"/><text class="letter" x="478" y="220">B</text>
+<path class="leader" d="M63 279L253 295"/><circle class="pin" cx="63" cy="279" r="14"/><text class="letter" x="63" y="284">C</text>
+<path class="thin" d="M373 267v10m0 -5H403m0 -5v10"/><text class="measure" x="388" y="266">6 m</text>
+<text class="label" x="138" y="236">W</text>
+<text class="label" x="303" y="236">E</text>
+<text class="label" x="506" y="279">x = 27–33</text>
+</svg>

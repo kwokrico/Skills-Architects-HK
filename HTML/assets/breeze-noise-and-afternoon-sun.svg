@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 307" role="img" aria-labelledby="title desc">
+<title id="title">Two court layouts and a west-sun section</title>
+<desc id="desc">A shows a block across the incoming wind, B shows a gap admitting it with a block between road and court, and C shows a low sun ray passing from the top of a screen to the ground short of the bench.</desc>
+<defs><pattern id="earth" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ebdfca"/><path d="M0 8L8 0" stroke="#ccb899"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#196a7a"/></marker></defs>
+<style>.block{fill:#dae4e4;stroke:#304e5c;stroke-width:2}.fill{fill:#e5eedf;stroke:#66865b;stroke-width:1.5}.sheet{fill:#fffdf7;stroke:#84948f;stroke-width:1.5}.ground{fill:url(#earth);stroke:#73674f;stroke-width:1.5}.water{fill:#e2f0f1;stroke:#347e8a;stroke-width:1.5}.warn{fill:#f7daca;stroke:#9a553f;stroke-width:2}.dash{fill:none;stroke:#a1583d;stroke-width:2;stroke-dasharray:6 4}.thin{fill:none;stroke:#4b6470;stroke-width:1.4}.edge{fill:none;stroke:#304e5c;stroke-width:3;stroke-linejoin:round}.flow{fill:none;stroke:#196a7a;stroke-width:3;marker-end:url(#arr);stroke-linejoin:round}.sight{fill:none;stroke:#598645;stroke-width:2;stroke-dasharray:4 4}.sun{fill:none;stroke:#b76c25;stroke-width:2.5}.leader{fill:none;stroke:#735a2c;stroke-width:1.5}.pin{fill:#fff2c9;stroke:#735a2c;stroke-width:1.7}.letter,.label,.measure{font:600 15px Arial,sans-serif;fill:#263f4b}.measure,.letter{text-anchor:middle}.letter{font-weight:bold;fill:#59411c}.label{stroke:none}.measure{font-size:14px}</style>
+<rect width="640" height="307" fill="#f6f8f5"/>
+<rect class="sheet" x="17" y="29" width="291" height="132"/>
+<rect class="block" x="17" y="29" width="291" height="15"/>
+<path class="dash" d="M27 36h270"/>
+<text class="label" x="26" y="63">X</text>
+<rect class="fill" x="113" y="89" width="70" height="39"/>
+<rect class="sheet" x="331" y="29" width="291" height="132"/>
+<rect class="block" x="331" y="29" width="291" height="15"/>
+<path class="dash" d="M341 36h270"/>
+<text class="label" x="340" y="63">Y</text>
+<rect class="fill" x="427" y="89" width="70" height="39"/>
+<rect class="block" x="47" y="54" width="117" height="32"/>
+<rect class="block" x="163" y="129" width="117" height="29"/>
+<path class="flow" d="M304 160l-23-13"/>
+<rect class="block" x="411" y="52" width="119" height="29"/>
+<rect class="block" x="350" y="131" width="116" height="28"/>
+<path class="flow" d="M606 153q-48-35-108-43"/>
+<path class="dash" d="M473 42v8"/>
+<path class="leader" d="M258 77L244 129"/><circle class="pin" cx="258" cy="77" r="14"/><text class="letter" x="258" y="82">A</text>
+<path class="leader" d="M565 76L547 123"/><circle class="pin" cx="565" cy="76" r="14"/><text class="letter" x="565" y="81">B</text>
+<text class="label" x="602" y="23">N ↑</text>
+<rect class="sheet" x="17" y="180" width="605" height="111"/>
+<rect class="ground" x="69" y="258" width="495" height="8"/>
+<rect class="block" x="183" y="200" width="5" height="58"/>
+<path class="sun" d="M151 181l133 77"/>
+<path class="edge" d="M188 255h96"/>
+<path class="edge" d="M292 248h36m-34 0v10m32-10v10"/>
+<path class="thin" d="M188 279v10m0 -5H308m0 -5v10"/><text class="measure" x="248" y="278">6 m</text>
+<text class="label" x="141" y="220">3 m</text>
+<text class="label" x="248" y="250">30°</text>
+<path class="leader" d="M378 206L285 258"/><circle class="pin" cx="378" cy="206" r="14"/><text class="letter" x="378" y="211">C</text>
+</svg>

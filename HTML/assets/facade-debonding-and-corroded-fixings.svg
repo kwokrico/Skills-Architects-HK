@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<title>Tile debonding, corroded bracket and drainage</title>
+<defs><pattern id="cut" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e0e5e4"/><path d="M-1 1l3-3m-2 9 7-7m-2 9 4-4" fill="none" stroke="#a4b3b4" stroke-width="1"/></pattern><pattern id="grit" patternUnits="userSpaceOnUse" width="11" height="9"><rect width="11" height="9" fill="#e8dfc9"/><path d="M2 3h2m4 4h1" stroke="#aa956d" stroke-width="1.6"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#215bb1"/></marker></defs>
+<style>.solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#d4e7e3;stroke:#244952;stroke-width:2}.soil{fill:url(#grit);stroke:#755e40;stroke-width:1.5}.line,.fine,.flow,.ghost,.lead,.green,.rust{fill:none;stroke-linejoin:round;stroke-linecap:round}.line{stroke:#243d4a;stroke-width:3}.fine{stroke:#637782;stroke-width:1.6}.flow{stroke:#215bb1;stroke-width:3;marker-end:url(#arrow)}.ghost{stroke:#637b86;stroke-width:1.7;stroke-dasharray:6 4}.green{stroke:#38755c;stroke-width:3}.rust{stroke:#a3522c;stroke-width:3}.water{fill:#d2e8f7;stroke:#277ab0;stroke-width:1.6}.lead{stroke:#89662d;stroke-width:1.4}.pin{fill:#fff4d8;stroke:#77541d;stroke-width:1.5}.letter{fill:#563b15;font:bold 15px Arial,sans-serif;text-anchor:middle}.dim{fill:#344953;font:13px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+<path class="ghost" d="M165 45v143m154-143v143"/>
+<rect class="solid" x="49" y="80" width="29" height="87"/>
+<rect class="soil" x="79" y="80" width="9" height="87"/>
+<path class="part" d="M106 86l10 2-13 78-11-2z"/>
+<path class="fine" d="M91 89l5 3m-8 6 5 2m-5 6 4 2m-4 8 3 2"/>
+<rect class="solid" x="188" y="78" width="27" height="90"/>
+<rect class="part" x="261" y="86" width="20" height="62"/>
+<path class="line" d="M202 122h20v29h55v-7"/>
+<path class="rust" d="M219 123l5 4-6 4 6 3-5 4 6 4-4 7"/>
+<path class="rust" d="M227 153q-4 6 0 14m6-13 1 9"/>
+<path class="water" d="M244 110q3-5 5-11 4 10 4 13-4 6-9-2z"/>
+<rect class="solid" x="338" y="77" width="28" height="83"/>
+<rect class="part" x="399" y="82" width="20" height="56"/>
+<path class="line" d="M355 131h19v15h42v-6"/>
+<path class="part" d="M368 151l56 6 5 8-8 1-1-6-52-5z"/>
+<path class="flow" d="M378 151l37 4"/>
+<path class="flow" d="M432 163v19"/>
+<path class="lead" d="M127 60L99 105"/><circle class="pin" cx="127" cy="60" r="12"/><text class="letter" x="127" y="65">A</text>
+<path class="lead" d="M190 194L223 137"/><circle class="pin" cx="190" cy="194" r="12"/><text class="letter" x="190" y="199">B</text>
+<path class="lead" d="M415 54L424 159"/><circle class="pin" cx="415" cy="54" r="12"/><text class="letter" x="415" y="59">C</text>
+</svg>

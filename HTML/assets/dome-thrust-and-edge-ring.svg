@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs>
+    <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e2e6e5"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#aab6b8" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#215bb1"/></marker>
+  </defs>
+  <style>
+    .solid{fill:url(#cut);stroke:#233c4c;stroke-width:2}.part{fill:#e1ecea;stroke:#244952;stroke-width:2}.line{fill:none;stroke:#243d4a;stroke-width:3;stroke-linejoin:round}.fine{fill:none;stroke:#627984;stroke-width:1.6}.flow{fill:none;stroke:#215bb1;stroke-width:3.5;marker-end:url(#arrow)}.water{fill:#d5e9fb;stroke:#215bb1;stroke-width:2}.ghost{fill:none;stroke:#637b86;stroke-width:2;stroke-dasharray:7 5}.lead{fill:none;stroke:#725525;stroke-width:1.6}.pin{fill:#fff5db;stroke:#77541d;stroke-width:1.6}.letter{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}
+  </style>
+  <rect width="480" height="230" rx="5" fill="#f4f7f7"/>
+  <path class="fine" d="M143 29v170m151-170v170" opacity=".4"/>
+  <path class="solid" d="M17 116h111v9H17z"/>
+  <path class="part" d="M22 125l-6 9h12zm101 0-6 9h12z"/>
+  <path class="ghost" d="M22 126Q73 166 123 126"/>
+  <path class="flow" d="M51 74v34"/><path class="flow" d="M94 74v34"/>
+  <path class="part" d="M155 126Q217 47 280 126l-4 4Q217 56 159 130z"/>
+  <path class="flow" d="M208 87q-18 4-35 21"/><path class="flow" d="M228 87q19 6 34 21"/>
+  <g fill="#568183" stroke="#294e5a" stroke-width="1.7"><rect x="151" y="125" width="14" height="9"/><rect x="271" y="125" width="14" height="9"/></g>
+  <path class="solid" d="M154 140h9v22h-9zm119 0h9v22h-9z"/>
+  <g fill="#f7f9fa" stroke="#3d5763"><circle cx="155" cy="137" r="2.5"/><circle cx="162" cy="137" r="2.5"/><circle cx="274" cy="137" r="2.5"/><circle cx="281" cy="137" r="2.5"/></g>
+  <path class="line" d="M329 144a61 61 0 0 1 122 0"/>
+  <path class="flow" d="M390 83v-24"/><path class="flow" d="M347 100l-14-15"/><path class="flow" d="M433 100l14-15"/>
+  <path class="flow" d="M329 145v25"/><path class="flow" d="M451 145v25"/>
+  <path class="fine" d="M329 185v8m122-8v8m-122-4h122"/>
+  <text x="390" y="213" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#294651">16 m</text>
+  <path class="lead" d="M34 40L38 115"/><circle class="pin" cx="34" cy="40" r="12"/><text class="letter" x="34" y="45">A</text>
+  <path class="lead" d="M209 40L220 86"/><circle class="pin" cx="209" cy="40" r="12"/><text class="letter" x="209" y="45">B</text>
+  <path class="lead" d="M433 40L415 88"/><circle class="pin" cx="433" cy="40" r="12"/><text class="letter" x="433" y="45">C</text>
+</svg>

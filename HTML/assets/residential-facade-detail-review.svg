@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e4e9e6"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#a2b2ac"/></pattern><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#235fa3"/></marker></defs>
+  <style>.cut{fill:url(#cut);stroke:#2d4245;stroke-width:2}.steel{fill:#c5d6d9;stroke:#274752;stroke-width:2}.line,.fine,.dash,.water,.dim,.leader{fill:none;stroke-linejoin:round}.line{stroke:#274752;stroke-width:3}.fine,.dim{stroke:#51676c;stroke-width:1.5}.dash{stroke:#526c74;stroke-width:2;stroke-dasharray:6 4}.water{stroke:#235fa3;stroke-width:2.5}.flow{fill:none;stroke:#235fa3;stroke-width:2.5;marker-end:url(#tip)}.leader{stroke:#825b21;stroke-width:1.5}.pin{fill:#fff4d5;stroke:#825b21;stroke-width:1.5}.tag,.num{font:14px Arial,sans-serif;text-anchor:middle;fill:#233c46}.tag{font-weight:bold;fill:#593e11}</style>
+  <rect width="480" height="230" rx="6" fill="#f5f8f7"/>
+  <path class="fine" d="M245 22v186"/>
+  <path class="cut" d="M105 39h28v145h-28z"/><path fill="#e0edf6" stroke="#214e68" stroke-width="2" d="M106 88h25v70h-25z"/>
+  <path class="dash" d="M106 65H36v10h70"/><path class="steel" d="M106 65H71v10h35z"/>
+  <path class="dim" d="M36 40v13m70-13v13M36 47h70M71 98v13m35-13v13M71 105h35"/>
+  <text class="num" x="70" y="34">600 mm</text><text class="num" x="75" y="132">300 mm</text>
+  <rect x="275" y="57" width="155" height="130" class="cut"/><rect x="302" y="82" width="103" height="80" class="steel"/><path class="dash" d="m305 158 47-72 49 72"/>
+  <path class="leader" d="M169 32 L37 66"/><circle class="pin" cx="169" cy="32" r="12"/><text class="tag" x="169" y="37">A</text>
+  <path class="leader" d="M182 119 L73 73"/><circle class="pin" cx="182" cy="119" r="12"/><text class="tag" x="182" y="124">B</text>
+  <path class="leader" d="M432 35 L373 107"/><circle class="pin" cx="432" cy="35" r="12"/><text class="tag" x="432" y="40">C</text>
+</svg>

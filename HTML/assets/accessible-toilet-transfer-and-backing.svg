@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+<defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e1e7e6"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#b2c0bd"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#21649e"/></marker></defs>
+<style>.cut{fill:url(#cut);stroke:#2a4148;stroke-width:2}.part{fill:#c9ded9;stroke:#284b4b;stroke-width:2}.glass{fill:#d5eaf2;stroke:#367394;stroke-width:2}.line,.fine,.dash,.flow,.seal,.lead{fill:none;stroke-linecap:round;stroke-linejoin:round}.line{stroke:#2a4148;stroke-width:3}.fine{stroke:#667d82;stroke-width:1.5}.dash{stroke:#65808b;stroke-width:2;stroke-dasharray:5 4}.flow{stroke:#21649e;stroke-width:2.8;marker-end:url(#arrow)}.seal{stroke:#2671a5;stroke-width:3.5}.lead{stroke:#8a632a;stroke-width:1.5}.pin{fill:#fff5db;stroke:#795323;stroke-width:1.6}text{fill:#513712;font:bold 15px Arial,sans-serif;text-anchor:middle}</style>
+<rect width="480" height="230" rx="5" fill="#f5f8f7"/>
+<path class="cut" d="M40 37h217v151h-91v-7h84V44H47v137h46v7H40z"/>
+<path class="part" d="M62 49h45v16H62z M66 65h37v28q0 24-18 24t-19-24z"/>
+<path class="dash" d="M121 52h68v97h-68z"/>
+<path class="line" d="M114 49v62"/>
+<path class="part" d="M213 103h35v47h-35q-21-24 0-47z"/>
+<path class="fine" d="M94 182v-61a61 61 0 0 1 61 61"/>
+<path class="cut" d="M355 45h59v12h-59z M355 159h59v13h-59z"/>
+<path class="part" d="M367 57h15v102h-15z"/>
+<path class="part" d="M350 45h4v129h-4z"/>
+<path class="line" d="M344 91v38m0-31h30m-30 23h30 M344 110h-27v23h-16v-34h40"/>
+
+<path class="lead" d="M149 92L132 105"/><circle class="pin" cx="149" cy="92" r="13"/><text x="149" y="97">A</text>
+<path class="lead" d="M222 75L222 123"/><circle class="pin" cx="222" cy="75" r="13"/><text x="222" y="80">B</text>
+<path class="lead" d="M422 86L373 99"/><circle class="pin" cx="422" cy="86" r="13"/><text x="422" y="91">C</text>
+</svg>

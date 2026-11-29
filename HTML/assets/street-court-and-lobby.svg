@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 257" role="img" aria-labelledby="title desc">
+<title id="title">A court in section, from the private sill to the activity room</title>
+<desc id="desc">A marks a planted strip outside a flat, B a clear walking line beside the planting and C a glazed activity room overlooking a bench and play space.</desc>
+<defs><pattern id="earth" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ebdfca"/><path d="M0 8L8 0" stroke="#ccb899"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#196a7a"/></marker></defs>
+<style>.block{fill:#dae4e4;stroke:#304e5c;stroke-width:2}.fill{fill:#e5eedf;stroke:#66865b;stroke-width:1.5}.sheet{fill:#fffdf7;stroke:#84948f;stroke-width:1.5}.ground{fill:url(#earth);stroke:#73674f;stroke-width:1.5}.water{fill:#e2f0f1;stroke:#347e8a;stroke-width:1.5}.warn{fill:#f7daca;stroke:#9a553f;stroke-width:2}.dash{fill:none;stroke:#a1583d;stroke-width:2;stroke-dasharray:6 4}.thin{fill:none;stroke:#4b6470;stroke-width:1.4}.edge{fill:none;stroke:#304e5c;stroke-width:3;stroke-linejoin:round}.flow{fill:none;stroke:#196a7a;stroke-width:3;marker-end:url(#arr);stroke-linejoin:round}.sight{fill:none;stroke:#598645;stroke-width:2;stroke-dasharray:4 4}.sun{fill:none;stroke:#b76c25;stroke-width:2.5}.leader{fill:none;stroke:#735a2c;stroke-width:1.5}.pin{fill:#fff2c9;stroke:#735a2c;stroke-width:1.7}.letter,.label,.measure{font:600 15px Arial,sans-serif;fill:#263f4b}.measure,.letter{text-anchor:middle}.letter{font-weight:bold;fill:#59411c}.label{stroke:none}.measure{font-size:14px}</style>
+<rect width="640" height="257" fill="#f6f8f5"/>
+<rect class="sheet" x="19" y="37" width="602" height="157"/>
+<rect class="ground" x="19" y="184" width="602" height="12"/>
+<rect class="block" x="19" y="99" width="118" height="6"/>
+<rect class="block" x="19" y="105" width="8" height="79"/>
+<rect class="block" x="129" y="105" width="8" height="18"/>
+<rect class="block" x="129" y="145" width="8" height="39"/>
+<path class="thin" d="M133 123v22"/>
+<path class="edge" d="M58 170v-14h33v14m-38 0h45v12m-45-12v12"/>
+<rect class="fill" x="137" y="177" width="72" height="7"/>
+<path class="fill" d="M148 177q-13-17 0-21q-4-18 11-16q11-25 23-9q19-6 18 14q15 11 1 27l-2 5Z"/>
+<path class="thin" d="M176 175v-27"/>
+<rect class="water" x="209" y="178" width="48" height="6"/>
+<rect class="fill" x="257" y="179" width="216" height="5"/>
+<path class="edge" d="M284 173h42m-42-13v13m4 0v10m34-10v10"/>
+<path class="thin" d="M350 181l15-26l16 26m-21-15h11"/>
+<circle cx="393" cy="162" r="5" fill="#6b8058"/>
+<path class="thin" d="M393 167v8l-5 7m5-7l5 7m-5-13l-7 4"/>
+<rect class="block" x="473" y="98" width="148" height="7"/>
+<rect class="block" x="473" y="105" width="8" height="14"/>
+<rect class="block" x="473" y="166" width="8" height="18"/>
+<path class="thin" d="M477 119v47"/>
+<rect class="block" x="613" y="105" width="8" height="79"/>
+<circle cx="528" cy="147" r="6" fill="#4b6470"/>
+<path class="thin" d="M528 153v20l-4 10m4-10l5 10m-5-27l-8 10"/>
+<path class="sight" d="M524 146L393 161"/>
+<path class="sight" d="M259 149L158 150"/>
+<path class="thin" d="M137 211v10m0 -5H209m0 -5v10"/><text class="measure" x="173" y="210">3 m</text>
+<path class="thin" d="M209 232v10m0 -5H257m0 -5v10"/><text class="measure" x="233" y="231">2 m</text>
+<path class="thin" d="M257 211v10m0 -5H473m0 -5v10"/><text class="measure" x="365" y="210">9 m</text>
+<path class="leader" d="M147 61L173 137"/><circle class="pin" cx="147" cy="61" r="14"/><text class="letter" x="147" y="66">A</text>
+<path class="leader" d="M238 80L235 176"/><circle class="pin" cx="238" cy="80" r="14"/><text class="letter" x="238" y="85">B</text>
+<path class="leader" d="M537 62L480 139"/><circle class="pin" cx="537" cy="62" r="14"/><text class="letter" x="537" y="67">C</text>
+</svg>

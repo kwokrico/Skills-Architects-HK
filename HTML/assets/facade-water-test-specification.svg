@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <defs><pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e4e9e6"/><path d="M-2 2l4-4m-2 10 8-8m-2 10 4-4" stroke="#a2b2ac"/></pattern><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#235fa3"/></marker></defs>
+  <style>.cut{fill:url(#cut);stroke:#2d4245;stroke-width:2}.steel{fill:#c5d6d9;stroke:#274752;stroke-width:2}.line,.fine,.dash,.water,.dim,.leader{fill:none;stroke-linejoin:round}.line{stroke:#274752;stroke-width:3}.fine,.dim{stroke:#51676c;stroke-width:1.5}.dash{stroke:#526c74;stroke-width:2;stroke-dasharray:6 4}.water{stroke:#235fa3;stroke-width:2.5}.flow{fill:none;stroke:#235fa3;stroke-width:2.5;marker-end:url(#tip)}.leader{stroke:#825b21;stroke-width:1.5}.pin{fill:#fff4d5;stroke:#825b21;stroke-width:1.5}.tag,.num{font:14px Arial,sans-serif;text-anchor:middle;fill:#233c46}.tag{font-weight:bold;fill:#593e11}</style>
+  <rect width="480" height="230" rx="6" fill="#f5f8f7"/>
+  <path class="cut" d="M127 155h301v39H127z"/>
+  <path class="steel" d="M170 43h13v94h63v-13h13v14h31v-15h9v30H170z"/>
+  <path class="fine" d="M174 44v90m6-90v90"/><path class="water" d="M186 132q6-4 12 0t12 0t12 0t12 0t12 0"/>
+  <path class="flow" d="M209 141q-11 7-26 7h-35"/><path class="line" d="M291 123l6-11 6 11"/>
+  <g class="flow"><path d="M76 69l78 17"/><path d="M76 87l78 17"/><path d="M76 105l78 17"/></g>
+  <path d="M321 123q-12 16 0 17q12-1 0-17" fill="#3779aa"/>
+  <path class="leader" d="M58 47 L110 78"/><circle class="pin" cx="58" cy="47" r="12"/><text class="tag" x="58" y="52">A</text>
+  <path class="leader" d="M215 80 L215 131"/><circle class="pin" cx="215" cy="80" r="12"/><text class="tag" x="215" y="85">B</text>
+  <path class="leader" d="M365 87 L322 135"/><circle class="pin" cx="365" cy="87" r="12"/><text class="tag" x="365" y="92">C</text>
+</svg>
