@@ -10,6 +10,8 @@ Open [the local site](http://127.0.0.1:8765/). Use the language link in the head
 
 For a short session, choose **Practise occupation permits · 2 questions** or **佔用許可證練習 · 2 道題目** on the homepage. After the recall and scenario questions, you can retry outstanding misses from that attempt. **My revision** keeps the backlog across all sets.
 
+The [five-minute timing pilot](outputs/five-minute-timing-pilot/Facilitator-guide.md) compares this set with the illustrated offset-column session in English and Traditional Chinese. The facilitator guide includes the four study conditions and a blank timing scorecard.
+
 ## Site map · 網站導覽
 
 Follow either revision path to the same lesson. The language switch opens the corresponding page in English or Traditional Chinese and keeps your place during practice.
