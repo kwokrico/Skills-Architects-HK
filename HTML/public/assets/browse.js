@@ -7,6 +7,10 @@
   const menu = document.querySelector(".menu-b");
   const rootURL = new URL(root + "/", location.href);
   const params = new URLSearchParams(location.search);
+  document.querySelector("[data-reload-practice]")?.addEventListener("click", event => {
+    event.preventDefault();
+    location.reload();
+  });
   if (route.startsWith("sources/") && ["stages","documents","handover"].includes(params.get("view")) &&
       /^[0-7]$/.test(params.get("item") || "")) {
     const back = document.createElement("a");
@@ -134,6 +138,10 @@
     return el;
   }
   function inspect(trigger) {
+    if (!window.ATLAS) {
+      location.assign(new URL("sources/" + encodeURIComponent(trigger.dataset.source) + "/index.html", rootURL));
+      return;
+    }
     const record = window.ATLAS[trigger.dataset.source];
     if (!record) return;
     if (activeTrigger === trigger) return closePanel(true);

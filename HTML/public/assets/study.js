@@ -89,8 +89,18 @@
     return [...bank.values()].filter(q => set === "all" || slugs.includes(q.slug));
   }
 
-  function start(state, bank, set, id) {
-    const questions = questionsFor(set, bank, state.missed);
+  function retryQuestions(session, bank, missed) {
+    if (!session || session.cursor !== session.items.length) return [];
+    return session.items
+      .filter(item => ["missed", "review"].includes(item.outcome) &&
+        missed[item.id] === item.revision && bank.get(item.id)?.revision === item.revision)
+      .map(item => bank.get(item.id));
+  }
+
+  function start(state, bank, set, id, sourceId) {
+    const questions = set === "attempt-retry"
+      ? retryQuestions(state.sessions.find(s => s.id === sourceId), bank, state.missed)
+      : questionsFor(set, bank, state.missed);
     if (!questions.length || state.sessions.some(s => s.id === id)) return false;
     state.sessions.unshift({
       id, set, cursor: 0, items: questions.map(q => ({
@@ -147,7 +157,7 @@
 
   const model = { fresh, questionBank, createStore, questionsFor, start, apply, summary };
   if (typeof module !== "undefined" && module.exports) module.exports = model;
-  if (typeof window === "undefined" || !window.ATLAS) return;
+  if (typeof window === "undefined" || !window.ATLAS || !Object.keys(window.ATLAS).length) return;
   window.AtlasStudy = model;
 
   const lessons = window.ATLAS;
@@ -215,6 +225,7 @@
     if (set === "all") return t("All lessons", "全部課節");
     if (set === "interview") return t("Interview · explain the reasoning", "口試 · 解釋背後原因");
     if (set === "missed") return t("Questions to retry", "待重練題目");
+    if (set === "attempt-retry") return t("Retry from a completed set", "已完成練習組的重練題目");
     return unique(set.split(",")).map(title).join(t(", ", "、"));
   };
   const incomplete = s => s.cursor < s.items.length;
@@ -293,6 +304,7 @@
 
   function summaryView(s) {
     const n = summary(s);
+    const retryCount = retryQuestions(s, bank, state.missed).length;
     const items = s.items.map(i => {
       const q = bank.get(i.id);
       const name = q ? title(q.slug) + " · " + typeLabel(q.type) : escape(i.id);
@@ -316,7 +328,7 @@
       <div class="panel"><p>${scoreLine(s)}</p>${s.items.some(i => !i.id.endsWith(".recall")) ? `<p>${t(`Recall cards: ${n.recalled} recalled · ${n.review} to review`, `記憶卡：${n.recalled} 題記得，${n.review} 題需要重溫`)}</p>` : ""}
       <p>${t(`Skipped: ${n.skipped}`, `已略過：${n.skipped} 題`)}</p></div>
       <h3>${t("Results for this attempt", "本次練習結果")}</h3><ol>${items}</ol>
-      ${availableMisses().length ? retryRow(availableMisses().length) : ""}
+      ${retryCount ? actionButton("retry", t(`Retry this attempt’s misses (${retryCount})`, `重練本次待溫題目（${retryCount} 題）`)) : ""}
       ${row(path("revision"), t("My revision", "我的溫習"))}${row(path("practice"), t("Choose another set", "選擇其他練習組"))}</section>`;
   }
 
@@ -393,7 +405,11 @@
     if (route === "practice") {
       const params = viewParams();
       const s = session(params);
-      main.innerHTML = s ? (incomplete(s) ? questionView(s) : summaryView(s)) : setPicker(params);
+      if (params.has("session") && !s) {
+        main.replaceChildren(document.getElementById("missing-session").content.cloneNode(true));
+      } else {
+        main.innerHTML = s ? (incomplete(s) ? questionView(s) : summaryView(s)) : setPicker(params);
+      }
     }
     if (focus) main.querySelector(focus)?.focus();
   }
@@ -424,11 +440,12 @@
       return;
     }
     if (!action || !main?.contains(button)) return;
-    if (action === "start") {
-      const set = main.querySelector("#practice-set").value;
+    if (action === "start" || action === "retry") {
+      const set = action === "retry" ? "attempt-retry" : main.querySelector("#practice-set").value;
+      const sourceId = viewParams().get("session");
       const id = Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
-      save(state => start(state, bank, set, id));
-      if (!state.sessions.some(s => s.id === id)) return;
+      save(state => start(state, bank, set, id, sourceId));
+      if (!state.sessions.some(s => s.id === id)) return render("[data-focus]");
       try { history.pushState(null, "", "?session=" + id); }
       catch { location.hash = "session=" + id; }
       render("[data-focus]");

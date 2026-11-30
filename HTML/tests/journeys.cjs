@@ -69,9 +69,9 @@ async function runJourney(browser, lang, path, width) {
   await language();await page.locator("#source-panel").waitFor({state:"visible"});
   await page.keyboard.press("Escape");
   const firstSession = page.url();
-  await page.locator('a[href*="set=missed"]').first().click();await action("start");
+  await action("retry");
   await page.getByRole("radio").nth(2).check();await action("submit");await action("next");
-  assert.equal(await page.locator('a[href*="set=missed"]').count(),0);
+  assert.equal(await page.locator('[data-action="retry"]').count(),0);
   await page.goto(firstSession);assert.match(await page.locator("#study").innerText(),/0 correct out of 1|已作答 1 題，答對 0 題/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   assert.deepEqual(errors,[]);

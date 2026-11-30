@@ -8,6 +8,8 @@ python -m http.server 8765 --bind 127.0.0.1 --directory public
 
 Open [the local site](http://127.0.0.1:8765/). Use the language link in the header at any point. Bookmarks, self-ratings and scored answers belong to the browser profile and site address.
 
+For a short session, choose **Practise occupation permits · 2 questions** or **佔用許可證練習 · 2 道題目** on the homepage. After the recall and scenario questions, you can retry outstanding misses from that attempt. **My revision** keeps the backlog across all sets.
+
 ## Site map · 網站導覽
 
 Follow either revision path to the same lesson. The language switch opens the corresponding page in English or Traditional Chinese and keeps your place during practice.
@@ -66,6 +68,8 @@ node --test tests/progress.test.cjs
 For the browser checks, start the local server above and run `node tests/journeys.cjs` with Playwright and Chromium available. `PLAYWRIGHT_MODULE` can point to an existing Playwright installation, `CHROME_BINARY` can select a local Chrome executable, and `ATLAS_BASE` can select another site address. The checks follow both revision routes in both languages and switch languages during an active question.
 
 Run `node tests/integrated-mock.cjs` against the same server to check the bilingual timed sitting, scoring and automatic submission.
+
+Run `node --test tests/short-practice.cjs` with the same browser settings to check the homepage starter, attempt-specific retry and practice recovery in both languages.
 
 The Python generator uses the standard library. Keep this folder alongside the original skill sources when rebuilding. Publish only `public/`. The build checks reviewed source fingerprints and emits separate, linked English and Traditional Chinese pages with shared lesson and question identifiers.
 

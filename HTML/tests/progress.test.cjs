@@ -95,6 +95,31 @@ test("skips remain independent of scored attempts and recall ratings", () => {
   assert.deepEqual(s.missed, {});
 });
 
+test("a result retries only its own unresolved, current misses in a separate attempt", () => {
+  const state = fresh();
+  start(state, bank, "occupation", "first");
+  const questions = state.sessions[0].items;
+  apply(state, bank, "first", questions[0].id, "reveal");
+  apply(state, bank, "first", questions[0].id, "review");
+  assert.equal(start(state, bank, "attempt-retry", "too-early", "first"), false);
+  apply(state, bank, "first", questions[0].id, "next");
+  apply(state, bank, "first", questions[1].id, "select", 0);
+  apply(state, bank, "first", questions[1].id, "submit");
+  apply(state, bank, "first", questions[1].id, "next");
+  state.missed["conduct.recall"] = "2";
+  const revised = new Map(bank);
+  revised.delete(questions[1].id);
+  assert.equal(start(state, revised, "attempt-retry", "retry", "first"), true);
+  assert.deepEqual(state.sessions[0].items.map(i => i.id), ["occupation.recall"]);
+  apply(state, revised, "retry", "occupation.recall", "reveal");
+  apply(state, revised, "retry", "occupation.recall", "recalled");
+  apply(state, revised, "retry", "occupation.recall", "next");
+  assert.equal(start(state, revised, "attempt-retry", "cleared", "first"), false);
+  assert.equal(start(state, revised, "attempt-retry", "missing", "unknown"), false);
+  assert.deepEqual(questions.map(i => i.outcome), ["review", "missed"]);
+  assert.deepEqual(questionsFor("missed", revised, state.missed).map(q => q.id), ["conduct.recall"]);
+});
+
 test("updated and withdrawn questions stay in old sessions but cannot be scored or retried", () => {
   const s = fresh();
   start(s, bank, "occupation", "s");

@@ -215,6 +215,24 @@ class Page:
             return ""
         return f'<a class="button primary" href="{self.url("practice")}?set={",".join(ids)}">{self.t("Practise this set","開始本組練習")} {ARROW.replace("arrow","next")}</a>'
 
+    def short_practice_link(self):
+        label = self.t("Practise occupation permits · 2 questions", "佔用許可證練習 · 2 道題目")
+        return f'<a class="button primary" href="{self.url("practice")}?set=occupation-permits">{label}</a>'
+
+    def practice_page(self):
+        message = self.t("If the questions do not appear, reload the page or open the lesson below.",
+                         "如果練習題未能顯示，請重新載入此頁或閱讀以下課節。")
+        reading = self.a("lessons/occupation-permits", self.t("Read the occupation permits lesson", "閱讀佔用許可證課節"))
+        reload_link = f'<a href="" data-reload-practice>{self.t("Reload practice", "重新載入練習")}</a>'
+        no_script = self.t("Enable JavaScript for interactive practice.", "請啟用 JavaScript 以使用互動練習。")
+        fallback = (f'<div id="study"><p>{message}</p><noscript>{no_script}</noscript>'
+                    f'<div class="actions">{reload_link}{reading}</div></div>')
+        missing = self.t("This saved session is unavailable in this browser.", "此瀏覽器找不到這次練習的進度。")
+        recovery = f'<template id="missing-session"><p class="notice">{missing}</p>{self.short_practice_link()}</template>'
+        figures = "".join(f'<template id="figure-{slug}">{self.lesson_figure(r)}</template>'
+                          for slug, r in LESSONS.items() if "diagram" in r)
+        return fallback + recovery + self.mock_link() + figures
+
     def search_form(self):
         label = self.t("Search topics, papers, terms or sources", "搜尋主題、試卷、詞彙或資料來源")
         return f'<form class="search-bar" action="{self.url("search")}"><button aria-label="{self.t("Search","搜尋")}">{SEARCH_ICON}</button><input type="search" name="q" aria-label="{label}" placeholder="{label}"></form>'
@@ -243,7 +261,8 @@ class Page:
                 ("topics","topic","By topic","按主題","Explore 51 topics in six subject groups.","六個範疇，涵蓋 51 個主題。","Start with a design or practice question.","從設計或實務問題開始。"),
                 ("papers","paper","By paper","按試卷","Browse eight assessment papers and the interview.","瀏覽八份專業評核試卷及面試。","Find mapped lessons and reading for each.","查閱每份試卷的對應課節與閱讀資料。")]:
             cards += self.a(k,drawing(kind)+f'<h2>{t(title,zh)}{ARROW}</h2><p>{t(desc,desc_zh)}<span><br>{t(extra,extra_zh)}</span></p>',"route "+kind)
-        return f'<h1 class="home-title"><span>{t("Hong Kong architecture","香港建築")}</span>{t("Revision atlas","溫習圖集")}</h1>'+self.search_form()+f'<div class="routes">{cards}</div><section id="home-progress" class="home-section"></section><section class="home-section"><h2>{t("Explore the atlas","瀏覽圖解")}</h2>'+self.row("explore/handover",t("Three records at handover","移交工程的三類記錄"),t("Compare occupation, contractual completion and lease obligations.","比較佔用、合約竣工及地契責任。"))+'</section>'
+        starter = f'<div class="actions">{self.short_practice_link()}</div>'
+        return f'<h1 class="home-title"><span>{t("Hong Kong architecture","香港建築")}</span>{t("Revision atlas","溫習圖集")}</h1>'+starter+self.search_form()+f'<div class="routes">{cards}</div><section id="home-progress" class="home-section"></section><section class="home-section"><h2>{t("Explore the atlas","瀏覽圖解")}</h2>'+self.row("explore/handover",t("Three records at handover","移交工程的三類記錄"),t("Compare occupation, contractual completion and lease obligations.","比較佔用、合約竣工及地契責任。"))+'</section>'
 
     def topics(self):
         t=self.t
@@ -496,6 +515,9 @@ class Page:
 def build_site(output):
     global LESSONS
     LESSONS = load_lessons()
+    starter = LESSONS.get("occupation-permits", {})
+    if "scenario" not in starter or "diagramQuestion" in starter or "interviewObjective" in starter:
+        raise ValueError("The homepage Occupation permits set requires one recall and one scenario question")
     output=Path(output)
     assets=output/"assets"
     assets.mkdir(parents=True,exist_ok=True)
@@ -544,12 +566,10 @@ def build_site(output):
             else:
                 title=next((p.t(en,zh) for k,en,zh in NAV if k==route),p.t("Search & reference","搜尋及參考資料"))
                 if route=="explore": body=p.atlas("")
-                elif route in ("practice","revision"):
+                elif route == "practice":
+                    body = f'<h1>{title}</h1>' + p.practice_page()
+                elif route == "revision":
                     body=f'<h1>{title}</h1><div id="study"></div><noscript>{p.t("Enable JavaScript to save answers and track revision.","請啟用 JavaScript 以儲存答案及溫習進度。")}</noscript>'
-                    if route == "practice":
-                        body += p.mock_link()
-                        body += "".join(f'<template id="figure-{slug}">{p.lesson_figure(r)}</template>'
-                                        for slug, r in LESSONS.items() if "diagram" in r)
                 else: body=getattr(p,route or "home")()
             target=output/p.directory/"index.html"
             target.parent.mkdir(parents=True,exist_ok=True)
