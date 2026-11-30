@@ -272,14 +272,27 @@ class Page:
             body+=self.a(f"groups/{i+1}",f'<h2>{self.v(g)}</h2><span>{t(f"{n} topics",f"{n} 個主題")} →</span>',"card")
         return body+'</div>'
 
+    def topic_lesson_ids(self, topic):
+        return [slug for slug, lesson in LESSONS.items() if lesson["topic"] == topic]
+
+    def practice_label(self, lesson_ids):
+        if lesson_ids:
+            return self.t("Practice available", "附練習題")
+        return self.t("Reading only", "只供閱讀")
+
     def group(self, i):
         group=GROUPS[i]
-        return self.crumb(("topics",self.t("By topic","按主題")))+f'<h1>{self.v(group)}</h1>'+''.join(self.row("topics/"+k,self.v(v["title"]),self.v(v["question"])) for k,v in TOPICS.items() if v["group"]==i)
+        rows = []
+        for slug, topic in TOPICS.items():
+            if topic["group"] == i:
+                label = self.practice_label(self.topic_lesson_ids(slug))
+                rows.append(self.row("topics/" + slug, self.v(topic["title"]), label + " · " + self.v(topic["question"])))
+        return self.crumb(("topics",self.t("By topic","按主題")))+f'<h1>{self.v(group)}</h1>'+''.join(rows)
 
     def topic(self, k):
         t=self.t
         obj=TOPICS[k]
-        ids=[i for i,r in LESSONS.items() if r["topic"]==k]
+        ids=self.topic_lesson_ids(k)
         gi=obj["group"]
         body=self.crumb(("topics",t("By topic","按主題")),(f"groups/{gi+1}",self.v(GROUPS[gi])))+f'<h1>{self.v(obj["title"])}</h1><p class="intro">{self.v(obj["question"])}</p>'
         if ids:
@@ -291,7 +304,9 @@ class Page:
             body+=f'<div class="band">{t("Topic overview · 0 pilot lessons","主題概覽 · 暫有 0 個試行課節")}</div><h2>{t("Reading route","閱讀指引")}</h2><p>{t("Use the study question above to identify a decision, who owns it, and the evidence you would need. Compare it with a worked lesson in this subject group or use the reference index.","從上方問題找出待作的決定、負責人及所需證據，再參閱同一範疇的課節或參考索引。")}</p>'
             body+=self.lessons([i for i,r in LESSONS.items() if TOPICS[r["topic"]]["group"]==gi])+self.a("search",t("Open reference index","開啟參考索引"),"button")
         if k=="hk-op-submission-strategy":
-            body+=f'<h2>{t("Related topics","相關主題")}</h2>'+''.join(self.row("topics/"+i,self.v(TOPICS[i]["title"])) for i in ["hk-practical-completion-snagging","hk-certificate-of-compliance"])
+            body+=f'<h2>{t("Related topics","相關主題")}</h2>'
+            for slug in ["hk-practical-completion-snagging", "hk-certificate-of-compliance"]:
+                body += self.row("topics/" + slug, self.v(TOPICS[slug]["title"]), self.practice_label(self.topic_lesson_ids(slug)))
         return body
 
     def papers(self):
@@ -430,12 +445,15 @@ class Page:
                 aliases.extend([r["caseNumber"], *INTERVIEW_OBJECTIVES[r["interviewObjective"]].values()])
             add("lessons","lessons/"+k,self.v(r["title"]),self.v(r["objective"]),aliases,r["topic"],papers,"lesson")
             add("sources","sources/"+k,self.v(r["sourceTitle"]),self.v(r["publication"]),aliases+list(r["sourceTitle"].values())+list(r["sourceLocator"].values())+list(r["publication"].values()),r["topic"],papers,"lesson")
+        topic_options = []
         for k,r in TOPICS.items():
-            ids=[i for i,l in LESSONS.items() if l["topic"]==k]
+            ids = self.topic_lesson_ids(k)
+            label = self.practice_label(ids)
+            topic_options.append((k, self.v(r["title"]) + " · " + label))
             papers=[p for p,vals in MAPPINGS.items() if any(i in ids for i,_,_ in vals)]
             if any("interviewObjective" in LESSONS[i] for i in ids):
                 papers.append("interview")
-            add("topics","topics/"+k,self.v(r["title"]),self.v(r["question"]),list(r["title"].values()),k,papers,"lesson" if ids else "overview")
+            add("topics","topics/"+k,self.v(r["title"]),label + " · " + self.v(r["question"]),list(r["title"].values()),k,papers,"lesson" if ids else "overview")
         for k,r in PAPERS.items():
             add("papers","papers/"+k,self.paper_title(k),self.count(k),[k,"Paper "+k,"試卷 "+k,*r.values()],papers=[k],coverage="lesson" if k in MAPPINGS or k=="interview" else "overview")
         add("papers", MOCK_ROUTE, self.v(MOCK_TITLE), self.v(MOCK_FORMAT),
@@ -450,7 +468,7 @@ class Page:
         opts=lambda pairs: ''.join(f'<option value="{k}">{s}</option>' for k,s in pairs)
         filters=""
         for name,label,values in [
-            ("topic",t("Topic","主題"),[(k,self.v(v["title"])) for k,v in TOPICS.items()]),
+            ("topic",t("Topic","主題"),topic_options),
             ("paper",t("Paper","試卷"),[(k,self.paper_title(k)) for k in PAPERS]),
             ("coverage",t("Coverage","收錄情況"),[("lesson",t("With lesson","附課節")),("overview",t("Overview","概覽"))])]:
             filters+=f'<label>{label}<select name="{name}"><option value="">{t("All","全部")}</option>{opts(values)}</select></label>'
