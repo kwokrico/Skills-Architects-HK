@@ -473,6 +473,46 @@
         "Identifies the project drawing and original illustration as needed for a visual match"
       ],
       "files": []
+    },
+    {
+      "id": 38,
+      "slug": "ads-concept-freeze",
+      "prompt": "What should we freeze at concept, and which sheets explain the remaining lobby options?",
+      "expected_output": "Concept Design leads the recommendation and uses an ADS storyboard.",
+      "assertions": [
+        "Distinguishes agreed design decisions from unresolved options",
+        "Uses the storyboard to identify key GA views and option-specific information",
+        "Preserves Concept Design ownership of the freeze recommendation"
+      ],
+      "files": []
+    },
+    {
+      "id": 39,
+      "slug": "ads-release",
+      "prompt": "Can we issue this lobby tender package, and what should go on the transmittal?",
+      "expected_output": "Deliverables by Workstage leads and uses the technical QA disposition.",
+      "assertions": [
+        "Reconciles sheets, revisions and issue purpose against the register before release",
+        "Identifies the open door conflict and missing partition detail",
+        "Names recipients, issue status and outstanding exclusions in the transmittal and conditions any release on the technical disposition"
+      ],
+      "files": [
+        "evals/fixtures/ads-lobby-extracts.md"
+      ]
+    },
+    {
+      "id": 40,
+      "slug": "ads-statutory-basis",
+      "prompt": "Does this door mark prove that the fire rating is adequate for our statutory submission?",
+      "expected_output": "Construction Documentation coordinates statutory evidence and applicable fire-safety review.",
+      "assertions": [
+        "Identifies a door mark as a documentation reference",
+        "Calls for project fire strategy and applicable criteria before drawing a conclusion",
+        "Routes to Construction Documentation and the relevant fire-safety reviewer under the master referrals"
+      ],
+      "files": [
+        "evals/fixtures/ads-lobby-extracts.md"
+      ]
     }
   ]
 }

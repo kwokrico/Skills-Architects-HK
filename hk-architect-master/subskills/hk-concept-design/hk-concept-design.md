@@ -18,6 +18,8 @@ For early landscape/building coordination, use section 7 before freezing podium 
 
 Massing, schematic design, BHR compliance, BD submission concept stage.
 
+For a concept review or freeze, record agreed design decisions, options still open and the evidence needed to choose between them. Use the [ADS storyboard](../hk-ads-drawing-package/hk-ads-drawing-package.md#plan-and-develop-a-drawing-set) to identify the key GA plans and sections, the decision each view supports and the missing information. This topic owns the concept recommendation.
+
 | Question type | Use this skill | Use instead |
 |---------------|----------------|-------------|
 | Concept / schematic design decisions | `hk-concept-design` | `—` |

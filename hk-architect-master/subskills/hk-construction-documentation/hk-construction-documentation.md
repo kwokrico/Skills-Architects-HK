@@ -95,6 +95,8 @@ Use for a Hong Kong statutory, tender or construction package, including refurbi
 
 For each compliance-critical criterion, identify its applicable instrument/edition/clause or project requirement and reviewer. Summary tables are orientation, not automatic acceptance criteria: verify their applicability and currency before using figures. A supplier detail does not establish statutory acceptance.
 
+For drawing-led checks use the [ADS element trace](../hk-ads-drawing-package/hk-ads-drawing-package.md#trace-an-element-or-check-a-package). Check [doors and ironmongery](../../references/ads/doors-and-ironmongery.md), [schedules](../../references/ads/schedules.md) and [specification links](../../references/ads/drawing-specification-links.md) as applicable. Enter each conflict and missing input in the QA record below. Verify statutory adequacy against the applicable project basis and competent review.
+
 ### Review sequence
 
 1. Freeze the dated document/revision list for review. Distinguish submission, tender and construction status.
@@ -123,6 +125,8 @@ For each compliance-critical criterion, identify its applicable instrument/editi
 Statuses: `Open`, `Awaiting information`, `Resolved — pending recheck`, `Closed`, `Not checked`. Record severity separately: safety/statutory, functional/buildability or editorial. Open safety/statutory or critical interface issues block affected construction information. A bounded information-only issue needs explicit exclusions and dependency checks so it cannot be mistaken for construction instructions.
 
 ### 6.1 Architectural detail coordination
+
+For a junction called up from a plan, use [partition marks and setting out](../../references/ads/partitions.md) or [GA-to-detail references](../../references/ads/drawing-setup.md) to verify the source view and destination before checking the interface.
 
 For roof/parapet, facade/slab edge, wet-area, threshold, movement-joint and penetration details, check:
 

@@ -224,6 +224,8 @@ Minimum recommendation: keep this table in **both** the transmittal PDF and a **
 
 ## 4. How to Clearly Present Deliverables (Practical Rules)
 
+Define the stage, audience and decision first. Assemble the drawing list from the [ADS storyboard](../hk-ads-drawing-package/hk-ads-drawing-package.md#plan-and-develop-a-drawing-set). For client decisions, use the [sheet-by-sheet presentation brief](../hk-ads-drawing-package/hk-ads-drawing-package.md#brief-a-drawing-led-presentation) to select and annotate the relevant extracts.
+
 - **One pack = one purpose**: don’t mix “for approval” and “for construction” in the same transmittal.
 - **Declare what is not included**: exclusions prevent disputes more than extra details do.
 - **Use a stable sheet numbering system** early (don’t renumber midstream unless unavoidable).
@@ -335,6 +337,8 @@ Monthly minimum contents:
 - At each stage gate, run PoW checklist then update deliverables register for any new issue packs.
 
 ## 7. Package release after technical review
+
+Reconcile the [ADS working set](../hk-ads-drawing-package/hk-ads-drawing-package.md) with the controlled drawing register. Confirm which technical findings have been rechecked and carry unresolved items into the release decision and transmittal under this procedure.
 
 Use for pre-submission, tender and construction gates. The checking procedure and issue fields live in [construction documentation](../hk-construction-documentation/hk-construction-documentation.md#6-pre-issue-drawing-schedule-and-specification-qa); keep one technical checklist.
 
