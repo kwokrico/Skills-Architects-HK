@@ -1456,5 +1456,216 @@
     "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
     "reviewed": "2026-11-30",
     "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/Registration%20Guide_Oct%202026_Papers%201-8_PA2027%20-%20updated.pdf?v11.61237697219=#page=1"
+  },
+  {
+    "id": "case-study-description-to-appraisal",
+    "topic": "hk-professional-assessment",
+    "basis": "practice",
+    "aliases": [
+      "8.11",
+      "Paper 8 descriptive and analytical passages",
+      "Case study appraisal",
+      "個案研究描述與評析",
+      "場地轉換時間"
+    ],
+    "title": {
+      "en": "Did moving the chair store shorten hall changeovers?",
+      "zh": "把座椅儲物室移近禮堂，是否縮短了轉場時間？"
+    },
+    "objective": {
+      "en": "Compare two accounts of the same design decision. Use the brief, drawing and operations log to judge the outcome and explain how much of it the evidence attributes to the layout.",
+      "zh": "比較兩段就同一設計決定撰寫的文字。根據項目綱要、圖則及營運紀錄評析成效，並判斷有多少改善可歸因於布局。"
+    },
+    "body": [
+      {
+        "en": "At a fictional Hong Kong community hall, the operator wants to hold a talk immediately after an exercise class. Brief B1 allows up to 20 minutes between the last participant leaving and all 60 chairs being ready. During the refurbishment, the architect proposed a store beside the hall doors. As-built plan P2 shows it occupies 6 m² of former foyer space. The original remote store remains available.",
+        "zh": "在這個虛構的香港社區禮堂，營辦方希望運動班結束後能隨即舉行講座。項目綱要 B1 規定，由最後一名參加者離場至 60 張座椅全部排好，轉場時間上限為 20 分鐘。翻新期間，建築師建議在禮堂門旁增設儲物室。竣工平面圖 P2 顯示，新儲物室佔用原有大堂 6 m²；原來較遠的儲物室仍可使用。"
+      },
+      {
+        "en": "The duty manager timed the same 60-chair arrangement before and after the work. Log L3 records three changeovers using the remote store with one attendant, then three using the adjacent store with two attendants. Use the same six observations for both passages. As you read, identify the first sentence that makes a judgement you can test.",
+        "zh": "當值經理在工程前後，為相同的 60 張座椅擺位計時。紀錄 L3 的首三次由一名場務員從遠端儲物室搬椅，後三次則由兩名場務員從門旁儲物室搬椅。以下兩段採用同一組六次觀察。閱讀時，找出首句可用紀錄核證的判斷。"
+      }
+    ],
+    "diagram": {
+      "caption": {
+        "en": "Changeover times in the duty manager’s log L3",
+        "zh": "當值經理紀錄 L3 的轉場時間"
+      },
+      "alt": {
+        "en": "Three timings for the remote store with one attendant are 28, 30 and 32 minutes. Three for the adjacent store with two attendants are 16, 18 and 20 minutes. A vertical line marks the 20-minute target.",
+        "zh": "遠端儲物室配一名場務員的三次紀錄為 28、30、32 分鐘；門旁儲物室配兩名場務員則為 16、18、20 分鐘。垂直線標示 20 分鐘上限。"
+      },
+      "notes": [
+        {
+          "en": "A · Before the work, one attendant fetched chairs from the remote store.",
+          "zh": "A · 工程前由一名場務員從較遠的儲物室取椅。"
+        },
+        {
+          "en": "B · After the work, two attendants fetched chairs from the new store beside the hall.",
+          "zh": "B · 工程後由兩名場務員從禮堂門旁的新儲物室取椅。"
+        },
+        {
+          "en": "C · B1 sets a maximum for each changeover. A point on the 20-minute line meets the brief.",
+          "zh": "C · B1 為每次轉場訂下時間上限；剛好落在 20 分鐘線上亦屬達標。"
+        }
+      ]
+    },
+    "example": {
+      "en": "Read the two passages as extracts from a candidate’s appraisal of the completed hall.",
+      "zh": "以下兩段均以考生評析已竣工禮堂的角度撰寫。"
+    },
+    "passages": [
+      {
+        "heading": {
+          "en": "Descriptive passage",
+          "zh": "描述式段落"
+        },
+        "text": {
+          "en": "Before the refurbishment, the chairs were kept in a remote store. The architect drew a new store beside the hall, taking up 6 m² of foyer (P2). The duty manager recorded 28, 30 and 32 minutes with one attendant before the work and 16, 18 and 20 minutes with two attendants afterwards (L3). The brief allowed 20 minutes for each changeover (B1).",
+          "zh": "翻新前，座椅存放在距離禮堂較遠的儲物室。建築師在禮堂門旁設計了新儲物室，佔用大堂 6 m²（P2）。當值經理記錄，工程前一名場務員的轉場時間為 28、30 及 32 分鐘，工程後兩名場務員則用了 16、18 及 20 分鐘（L3）。項目綱要訂明每次轉場可用 20 分鐘（B1）。"
+        }
+      },
+      {
+        "heading": {
+          "en": "Analytical passage",
+          "zh": "分析式段落"
+        },
+        "text": {
+          "en": "The hall met B1’s 20-minute changeover target on all three observed occasions after the refurbishment. Previously it missed the target three times (L3). Locating the chairs at the hall doors shortened the carrying route (P2), but the second attendant could also have saved time. I would keep the new store in use while testing whether its 6 m² of foyer space earns its keep. I would time the same two attendants setting out the same chairs from each store before recommending this layout for another hall.",
+          "zh": "翻新後的三次轉場全部符合 B1 的 20 分鐘上限，翻新前三次均超時（L3）。圖則 P2 顯示，把座椅放在禮堂門旁縮短了搬運路線，但增派一名場務員亦可能節省時間。我會暫時保留新儲物室，同時檢視是否值得為它撥出 6 m² 大堂空間。我會安排同一組兩名場務員分別從兩個儲物室取椅，按同一擺位計時，再決定是否向其他禮堂推薦這個布局。"
+        }
+      },
+      {
+        "heading": {
+          "en": "What changed in the writing?",
+          "zh": "改寫後多交代了甚麼？"
+        },
+        "text": {
+          "en": "The opening sentence judges performance against the client’s brief. The next two use L3 to show the change and P2 to explain a possible reason. Naming the staffing change puts a limit on that explanation. The final sentences turn the cost in foyer space into a decision and identify the comparison that could change it.",
+          "zh": "首句按客戶綱要判斷轉場是否達標，接着兩句用 L3 說明前後差異，再據 P2 提出一個可能原因。交代人手變動，讓讀者知道這個解釋的局限。末段把犧牲大堂面積的代價納入取捨，並提出可影響決定的比較方法。"
+        }
+      }
+    ],
+    "exercise": {
+      "heading": {
+        "en": "Revise the judgement when another record arrives",
+        "zh": "取得新紀錄後，修訂你的判斷"
+      },
+      "brief": {
+        "en": "The duty manager repeats the remote-store trial with the same two attendants and the same 60-chair layout. L4 gives 18, 20 and 22 minutes. No foyer crowding observations were taken. Reread the analytical passage with this evidence.",
+        "zh": "當值經理安排同一組兩名場務員從遠端儲物室取椅，按相同的 60 張座椅擺位再測試。L4 記錄為 18、20 及 22 分鐘，期間沒有觀察大堂的人流擠迫情況。試用這項新證據重新審視分析式段落。"
+      },
+      "deliverable": {
+        "en": "Write a replacement closing paragraph. Compare the two equally staffed arrangements against B1, decide what the trial supports and name one observation still needed to judge the loss of foyer space.",
+        "zh": "重寫結尾一段。按 B1 比較人手相同的兩種布置，說明這次測試可以支持甚麼判斷，並指出要衡量大堂面積減少的影響，還須觀察甚麼。"
+      },
+      "review": {
+        "en": "One possible revision: With the same two attendants, the remote store met the limit twice in three runs (L4). The adjacent store met it three times in three (L3). I would retain the adjacent store for now. Its two-minute advantage in median time is modest, and three runs at each location give little evidence about a busy season. Before making the change permanent, I would observe queues in the smaller foyer during simultaneous arrivals and departures.",
+        "zh": "改寫示例：同樣由兩名場務員搬椅，遠端儲物室三次有兩次達標（L4），門旁儲物室則三次均達標（L3）。我會暫時保留門旁儲物室。它的轉場時間中位數只快兩分鐘，而且每處僅有三次紀錄，仍難以推斷旺季表現。決定是否永久保留前，我會在兩批使用者同時進出時，觀察大堂縮小後的排隊情況。"
+      },
+      "criteria": [
+        {
+          "en": "Count runs at or below 20 minutes. Compare the two-person groups. Their median times are 20 minutes (remote) and 18 minutes (adjacent).",
+          "zh": "把剛好 20 分鐘的場次計為達標。比較兩組均由兩人搬椅的紀錄：遠端的中位數為 20 分鐘，門旁為 18 分鐘。"
+        },
+        {
+          "en": "Give your own recommendation, cite the record that supports it, and explain how further timing or foyer observations could change it.",
+          "zh": "提出自己的建議，引用支持它的紀錄，並說明進一步計時或觀察大堂人流後，甚麼結果會令你改變判斷。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "What can you attribute to the architect when the store location and the staffing both changed?",
+      "zh": "儲物室位置及人手同時改變時，哪些成效可以歸因於建築師？"
+    },
+    "recallAnswer": {
+      "en": "P2 establishes the architect’s layout and the shorter route. L3 shows the combined arrangement met the brief in the observed runs. I would reserve judgement on the time saved by the layout until I had compared runs with the same crew and task.",
+      "zh": "P2 可證明建築師所採用的布局及縮短了的路線。L3 顯示，在所觀察的場次，新的布局配合增加人手能夠達標。要判斷單憑布局省卻了多少時間，我會先比較由同一組人員執行相同工作的紀錄。"
+    },
+    "followUp": {
+      "en": "If the foyer queues lengthen, how would you weigh that effect against the recorded changeover times?",
+      "zh": "若大堂輪候隊伍變長，你會如何權衡這項影響與轉場時間的改善？"
+    },
+    "scenario": {
+      "en": "The client attributes the entire 12-minute drop in median time to moving the store. Which sentence belongs in your appraisal of L3?",
+      "zh": "客戶表示，轉場時間中位數縮短了 12 分鐘，全因儲物室移近禮堂。按 L3，你會在評析寫哪一句？"
+    },
+    "choices": [
+      {
+        "en": "The architect saved 12 minutes per changeover by shortening the route.",
+        "zh": "建築師縮短搬運路線，每次轉場節省 12 分鐘。"
+      },
+      {
+        "en": "The combined changes met the target in the three later runs. L3 cannot separate the effects of layout and staffing.",
+        "zh": "布局及人手一併改動後，三次轉場均達標；單憑 L3 無法分辨兩者的作用。"
+      },
+      {
+        "en": "The records show nothing about whether the client’s target was met.",
+        "zh": "這些紀錄無法反映轉場有否符合客戶目標。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "The median fell from 30 to 18 minutes. The crew doubled at the same time, so that difference cannot all be assigned to the drawing.",
+        "zh": "中位數由 30 分鐘降至 18 分鐘，同期人手增加了一倍，不能把整項差異都歸功於布局。"
+      },
+      {
+        "en": "B1 and L3 support a finding about performance. P2 and the staffing record identify two plausible contributors.",
+        "zh": "B1 和 L3 足以判斷是否達標，P2 及人手紀錄則顯示有兩項可能起作用的因素。"
+      },
+      {
+        "en": "Each time can be checked directly against B1’s maximum of 20 minutes.",
+        "zh": "每次紀錄均可直接對照 B1 的 20 分鐘上限。"
+      }
+    ],
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Compare B in L3 (16, 18, 20 minutes) with the new remote-store trial L4 (18, 20, 22). Both use two attendants. Which sentence uses the evidence correctly?",
+        "zh": "比較 L3 中的 B 組（16、18、20 分鐘）與遠端儲物室新測試 L4（18、20、22 分鐘），兩者均由兩名場務員搬椅。哪一句正確運用證據？"
+      },
+      "choices": [
+        {
+          "en": "Both arrangements met the brief on every occasion because both medians were within 20 minutes.",
+          "zh": "兩組的中位數均在 20 分鐘以內，因此每次轉場均達標。"
+        },
+        {
+          "en": "The two minutes saved establish that the loss of foyer space is acceptable.",
+          "zh": "節省兩分鐘，已足以證明減少大堂空間可以接受。"
+        },
+        {
+          "en": "The adjacent store met the limit three times and the remote store twice. The comparison says nothing about queueing in the foyer.",
+          "zh": "門旁儲物室三次均達標，遠端有兩次達標。這項比較沒有量度大堂的排隊情況。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "B1 applies to each changeover. The 22-minute remote run missed the target.",
+          "zh": "B1 的上限適用於每次轉場；遠端有一次用了 22 分鐘，未達標。"
+        },
+        {
+          "en": "The two-minute median difference concerns changeover time. Foyer performance needs its own observation.",
+          "zh": "兩分鐘是轉場時間中位數的差距。大堂使用情況須另作觀察。"
+        },
+        {
+          "en": "Exactly 20 minutes meets B1. These small trials support a limited operational judgement, while foyer performance remains an open question.",
+          "zh": "剛好 20 分鐘亦符合 B1。這兩組小規模測試可支持有限度的營運判斷，大堂表現仍待觀察。"
+        }
+      ]
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook, Appendix D, Paper 8, printed pp. 41–42, appraisal items 4.1–4.5 and guidance on personal judgement. The brief, plan, logs and passages in this lesson are fictional teaching material.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》附錄 D，試卷八，印本第 41–42 頁：評析項目 4.1–4.5 及個人判斷指引。本課的綱要、圖則、紀錄及段落均為虛構教材。"
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=43",
+    "reviewed": "2026-12-02"
   }
 ]

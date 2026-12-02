@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-labelledby="title">
+<title id="title">Site boundary and a typical floor plate on A01 · A01 地界及標準樓層</title>
+<style>text{font:600 17px Arial,sans-serif;fill:#183e38;text-anchor:middle}.site{fill:#fffbef;stroke:#56665a;stroke-width:2}.floor{fill:#d5e8df;stroke:#315d53;stroke-width:2}.dim,.dash{fill:none;stroke:#325b53;stroke-width:2}.dash{stroke:#a35728;stroke-dasharray:6 4}</style>
+<rect x="50" y="45" width="240" height="180" class="site"/>
+<rect x="50" y="45" width="192" height="180" class="floor"/>
+<text x="170" y="28">40 m</text>
+<text x="330" y="145">30 m</text>
+<path d="M50 198H242" class="dim"/>
+<text x="144" y="188">32 m</text>
+<text x="270" y="77">A</text>
+<text x="144" y="135">B</text>
+<g class="floor">
+<rect x="408" y="58" width="148" height="19"/>
+<rect x="408" y="88" width="148" height="19"/>
+<rect x="408" y="118" width="148" height="19"/>
+<rect x="408" y="148" width="148" height="19"/>
+<rect x="408" y="178" width="148" height="19"/>
+</g>
+<text x="480" y="231">C · × 5</text>
+</svg>

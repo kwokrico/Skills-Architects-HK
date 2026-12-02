@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <style>
+    text { font: 16px Arial,sans-serif; fill: #183c43 }
+    .tag { font-weight: bold; text-anchor: middle }
+    .axis { stroke: #647c80; fill: none }
+  </style>
+  <rect width="480" height="230" fill="#f5f8f7"/>
+  <g class="axis">
+    <path d="M72 75h345 M72 135h345" opacity=".4"/>
+    <path d="M82 165h320 M82 165v5 M178 165v5 M274 165v5 M370 165v5"/>
+  </g>
+  <path d="M178 38v123" stroke="#9e5430" stroke-width="2" stroke-dasharray="5 4"/>
+  <g text-anchor="middle">
+    <text class="tag" x="178" y="30">C · 20 min</text>
+    <text class="tag" x="32" y="81">A</text><text class="tag" x="32" y="141">B</text>
+    <text x="306" y="62">28</text><text x="338" y="62">30</text><text x="370" y="62">32</text>
+    <text x="114" y="122">16</text><text x="146" y="122">18</text><text x="178" y="122" stroke="#f5f8f7" stroke-width="4" paint-order="stroke">20</text>
+    <text x="82" y="192">14</text><text x="178" y="192">20</text><text x="274" y="192">26</text><text x="370" y="192">32</text>
+    <text x="242" y="215">min</text>
+  </g>
+  <g fill="#405967"><circle cx="306" cy="75" r="6"/><circle cx="338" cy="75" r="6"/><circle cx="370" cy="75" r="6"/></g>
+  <g fill="#197469"><circle cx="114" cy="135" r="6"/><circle cx="146" cy="135" r="6"/><circle cx="178" cy="135" r="6"/></g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 418">
+  <title>East and west core options · 東置及西置核心筒方案</title>
+  <defs>
+    <pattern id="core" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#dfded4"/><path d="m-1 1 2-2m-1 8 7-7m-1 8 2-2" stroke="#776c54"/></pattern>
+    <marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="m0 0 6 3-6 3z" fill="#176a65"/></marker>
+    <g id="plan">
+      <rect x="9" y="10" width="159" height="72" class="floor"/>
+      <path d="M9 40h159m-117 0v42m76-42v42" class="line"/>
+      <path d="M172 9v75" stroke="#718c51" stroke-width="4"/>
+      <path d="M20 38h30" class="lock"/>
+      <text x="89" y="67" text-anchor="middle">12 × 10</text>
+    </g>
+    <g id="section">
+      <path d="M8 76h161M10 76V12h156v64M51 12v64m76-64v64" class="line"/>
+      <path d="M10 36h41m76 0h39" class="slab"/>
+      <path d="M54 22h70" class="lock"/>
+      <text x="90" y="54" text-anchor="middle">5.4 m</text>
+      <path d="M12 36H4v49l8 5" stroke="#637576" fill="none"/><text x="14" y="96">+4.0 m</text>
+    </g>
+    <g id="windows">
+      <rect x="0" y="0" width="71" height="21" class="glass"/>
+      <path d="M24 0v21M48 0v21" class="line"/>
+    </g>
+    <g id="elevation">
+      <rect x="9" y="7" width="159" height="58" class="floor"/>
+      <path d="M88 7v58M9 36h159" class="line"/>
+      <use href="#windows" x="92" y="11"/><use href="#windows" x="92" y="40"/>
+      <text x="12" y="84">S</text><text x="155" y="84">N</text>
+    </g>
+    <style>
+      text {font:14px Arial,sans-serif;fill:#224144}
+      .label {font-weight:bold;text-anchor:middle}
+      .floor {fill:#fbfaf3;stroke:#43575a;stroke-width:1.6}
+      .solid {fill:url(#core);stroke:#635e50;stroke-width:1.5}
+      .line,.slab {stroke:#43575a;stroke-width:1.5;fill:none}.slab {stroke-width:3}
+      .lock {fill:none;stroke:#a15830;stroke-width:1.5;stroke-dasharray:3 2}
+      .route {fill:none;stroke:#176a65;stroke-width:2;marker-end:url(#arrow)}
+      .glass {fill:#cce9eb;stroke:#476c73;stroke-width:1.2}
+    </style>
+  </defs>
+  <rect width="480" height="418" fill="#f5f8f6"/>
+  <path d="M243 15v385M12 160h454m-454 126h454" stroke="#c5ceca" fill="none"/>
+  <text class="label" x="129" y="25">1 · E</text><text class="label" x="358" y="25">2 · W</text>
+  <text class="label" x="17" y="92">A</text><text class="label" x="17" y="221">B</text><text class="label" x="17" y="340">C</text>
+  <g transform="translate(41 40)">
+    <use href="#plan"/><rect x="127" y="40" width="41" height="42" class="solid"/>
+    <path class="route" d="M146 99V72"/><text x="15" y="102">W</text><text x="160" y="102">E</text>
+  </g>
+  <g transform="translate(264 40)">
+    <use href="#plan"/><rect x="9" y="40" width="42" height="42" class="solid"/>
+    <path class="route" d="M32 99V72M0 29h36"/><path d="M10 36h37" class="line"/>
+    <text x="10" y="102">W</text><text x="160" y="102">E</text>
+  </g>
+  <g transform="translate(41 173)">
+    <rect x="127" y="12" width="39" height="64" class="solid"/><use href="#section"/>
+  </g>
+  <g transform="translate(264 173)">
+    <rect x="10" y="12" width="41" height="64" class="solid"/><use href="#section"/>
+  </g>
+  <g transform="translate(41 300)">
+    <use href="#elevation"/><rect x="10" y="8" width="77" height="56" class="solid"/>
+  </g>
+  <g transform="translate(264 300)">
+    <use href="#elevation"/><use href="#windows" x="13" y="11"/><use href="#windows" x="13" y="40"/>
+  </g>
+</svg>

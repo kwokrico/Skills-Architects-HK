@@ -1,0 +1,899 @@
+[
+  {
+    "id": "three-controls-site-appraisal",
+    "topic": "hk-building-codes",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "development potential",
+      "client memo",
+      "發展潛力",
+      "論述題"
+    ],
+    "correct": 1,
+    "sourceTitle": {
+      "en": "HKIA/ARB · Paper 1 Study Guide (2022)",
+      "zh": "香港建築師學會／建築師註冊管理局 · 試卷一學習指南（2022）"
+    },
+    "officialUrl": "https://hkia.net/en/whats-on/3/information/detail/416",
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/HKIA-ARB PA Paper 1 Study Guide_2022.pdf",
+    "sourceHash": "1acb8a8e20d419a0885695258c9e4547f1cd46e222249b3886d532ae7996a02f",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN04.pdf",
+    "title": {
+      "en": "Written practice · How much floor area can the client rely on?",
+      "zh": "筆試練習 · 業主可按多少樓面面積作預算？"
+    },
+    "objective": {
+      "en": "Advise a client on a sketch scheme by reconciling three independently imposed floor-area limits.",
+      "zh": "綜合三項獨立的樓面面積限制，就草圖方案向業主提供意見。"
+    },
+    "body": [
+      {
+        "en": "Use the same site boundary, use class and accountable area when comparing limits. Record who controls each figure and which document establishes it.",
+        "zh": "比較限值時，先統一地界、用途分類及計入的樓面範圍。逐項記下由誰管制，以及數字的文件依據。"
+      },
+      {
+        "en": "A change under one regime can leave a different limit in place. Joint Practice Note 4 explains how the three departments approach plot ratio and gross floor area.",
+        "zh": "即使其中一套制度的限制有所改變，方案仍可能受另一限值約束。聯合作業備考第4號說明三個部門如何處理地積比率及總樓面面積。"
+      }
+    ],
+    "example": {
+      "en": "Drawing A01 shows a rectangular 40 m × 30 m lot and five identical floors, each 32 m × 30 m. The sales team has used all five floors in its estimate. For this fictional exercise, all floors count in full under all three regimes; the proposed use is permitted under each.",
+      "zh": "草圖 A01 顯示地段為40米 × 30米長方形，五層樓面各為32米 × 30米。營業部已按五層全數編製預算。本虛構練習假設三套制度均把所有樓面全數計算，亦均准許擬議用途。"
+    },
+    "recall": {
+      "en": "Why might a signed lease modification yield less extra floor area than the increase written into it?",
+      "zh": "為甚麼完成修契後，實際增加的樓面可能少於契約上調的幅度？"
+    },
+    "recallAnswer": {
+      "en": "A different control can become binding. Raising this lease ceiling by 900 m² releases at most 600 m² because the plan caps the scheme at 4,800 m².",
+      "zh": "另一項管制可能成為限制因素。即使地契上限提高900平方米，規劃上限仍是4,800平方米，因此最多只能增加600平方米。"
+    },
+    "followUp": {
+      "en": "Which site documents would you request if the three schedules used different area definitions?",
+      "zh": "若三份附表的面積定義不同，你會索取哪些地盤文件作核對？"
+    },
+    "scenario": {
+      "en": "Assume the lease modification is executed and the plan still caps plot ratio at 4.0. What ceiling can the appraisal use on these facts?",
+      "zh": "假設修契已完成，圖則仍規定地積比率不超過4.0。本題的評估可採用哪個上限？"
+    },
+    "choices": [
+      {
+        "en": "4,200 m²",
+        "zh": "4,200平方米"
+      },
+      {
+        "en": "4,800 m²",
+        "zh": "4,800平方米"
+      },
+      {
+        "en": "5,100 m²",
+        "zh": "5,100平方米"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This uses the superseded lease figure.",
+        "zh": "這是修契前的地契數字。"
+      },
+      {
+        "en": "The planning limit is now the tightest of the three.",
+        "zh": "此時三項限制中以規劃上限最嚴。"
+      },
+      {
+        "en": "The amended lease allows this much, but the plan caps this lot at 4,800 m².",
+        "zh": "修訂地契容許此面積，但該地段的規劃上限仍是4,800平方米。"
+      }
+    ],
+    "sourceLocator": {
+      "en": "Part A, development potential. JPN 4, paragraphs 1–3, explains the three regimes. All drawing dimensions, control extracts and marks are original teaching assumptions.",
+      "zh": "A部「發展潛力」。聯合作業備考第4號第1至3段說明三套管制制度。圖則尺寸、管制摘錄及評分均為本練習設定。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Use these case extracts. Building-control schedule B gives a maximum plot ratio of 5.0. The applicable zoning Notes P cap plot ratio at 4.0. Executed lease L caps accountable GFA at 4,200 m². The client says a draft lease modification to 5,100 m² makes A01 deliverable. It has not been executed. No other concessions or approvals are assumed.",
+        "zh": "採用以下題設摘錄。建築管制附表 B 的最高地積比率為5.0；適用分區圖則《註釋》P 的上限為4.0；已簽立的地契 L 規定總樓面面積不多於4,200平方米。業主指契約修訂草案把上限提高至5,100平方米，因此 A01 可行。修訂尚未簽立，題目亦沒有給予其他寬免或批准。"
+      },
+      "deliverable": {
+        "en": "In 30 minutes, write a client memo. Show the drawing take-off and a three-row capacity schedule. Recommend a revision, assess the draft separately, and state what you would verify before the client commits to a yield.",
+        "zh": "限時30分鐘撰寫業主備忘錄。列出按圖量度所得面積，以及三行發展容量計算表。建議改圖方案，另行評估契約修訂草案，並指出業主確定樓面收益前須查證的事項。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Award one mark for each of the two checks in each item. The resulting capacity is an upper bound for this exercise. A viable layout still needs the remaining design checks.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分。所得面積是本題的上限，方案能否落實仍須核對其他設計要求。"
+      },
+      "criteria": [
+        {
+          "en": "Measure 1,200 m² of site and 4,800 m² of proposed GFA (5 × 960 m²).",
+          "zh": "算出地盤面積1,200平方米，以及擬議總樓面面積4,800平方米（5 × 960）。"
+        },
+        {
+          "en": "Calculate the building ceiling of 6,000 m² and the planning ceiling of 4,800 m². Name the source of each.",
+          "zh": "分別算出建築管制上限6,000平方米及規劃上限4,800平方米，並註明各自依據。"
+        },
+        {
+          "en": "Identify the executed lease as binding at 4,200 m² and quantify the 600 m² excess.",
+          "zh": "指出現行地契的4,200平方米是限制因素，並算出超額600平方米。"
+        },
+        {
+          "en": "Give a dimensioned revision, e.g. five 28 m × 30 m floors. If the modification is executed as drafted, identify planning as the new limit at 4,800 m².",
+          "zh": "提出有尺寸的改圖，例如五層各28米 × 30米。如按草案完成修契，指出規劃上限4,800平方米成為限制因素。"
+        },
+        {
+          "en": "Tell the client to budget on the executed terms today. Identify a further check that could reduce achievable area, e.g. testing the revised floor plate for escape or daylight.",
+          "zh": "建議業主現階段按已簽立的條款作預算。指出一項可能進一步減少可建樓面的查核，例如改圖後樓層的逃生或採光要求。"
+        }
+      ],
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      }
+    },
+    "diagram": {
+      "caption": {
+        "en": "Site boundary and a typical floor plate on A01",
+        "zh": "A01 地界及標準樓層"
+      },
+      "alt": {
+        "en": "Plan of a 40 by 30 metre site. A 32 by 30 metre floor plate occupies one side and repeats on five floors.",
+        "zh": "地盤為40米乘30米，靠一側的標準樓層為32米乘30米，共五層。"
+      },
+      "notes": [
+        {
+          "en": "A · Survey boundary encloses the full rectangular lot.",
+          "zh": "A · 測量地界圍合整個長方形地段。"
+        },
+        {
+          "en": "B · Shade represents the footprint of each typical floor.",
+          "zh": "B · 色塊表示每個標準樓層的平面範圍。"
+        },
+        {
+          "en": "C · The schedule repeats that plate five times.",
+          "zh": "C · 面積表把這個樓層重複計算五次。"
+        }
+      ]
+    },
+    "diagramQuestion": {
+      "scenario": {
+        "en": "Which area should the drawing take-off compare with all three controls?",
+        "zh": "從圖則量得哪個面積後，應與三項限制逐一比較？"
+      },
+      "choices": [
+        {
+          "en": "960 m²",
+          "zh": "960平方米"
+        },
+        {
+          "en": "4,800 m²",
+          "zh": "4,800平方米"
+        },
+        {
+          "en": "6,000 m²",
+          "zh": "6,000平方米"
+        }
+      ],
+      "correct": 1,
+      "feedback": [
+        {
+          "en": "This counts one plate only.",
+          "zh": "這只計了一層。"
+        },
+        {
+          "en": "32 × 30 × 5 is 4,800 m².",
+          "zh": "32 × 30 × 5 等於4,800平方米。"
+        },
+        {
+          "en": "This multiplies the full site rather than the drawn floor plate.",
+          "zh": "這把整幅地盤當作每層樓面。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "occupied-alterations-tender-advice",
+    "topic": "hk-tender-contract-administration",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "remeasurement",
+      "tender acceptance",
+      "按實量計算",
+      "批標"
+    ],
+    "correct": 2,
+    "sourceTitle": {
+      "en": "HKIA/ARB · Paper 2 Study Guide (2021)",
+      "zh": "香港建築師學會／建築師註冊管理局 · 試卷二學習指南（2021）"
+    },
+    "officialUrl": "https://www.hkia.net/en/whats-on/3/information/detail/417",
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/HKIA-ARB PA Paper 2 Study Guide_2021.pdf",
+    "sourceHash": "da52a717e4a7a267f882d7b3f7049c3f4461d1c66c2dcea226e652d1031d88a3",
+    "reviewed": "2026-11-30",
+    "purposeUrl": "https://www.hkia.net/en/whats-on/3/information/detail/899",
+    "title": {
+      "en": "Written practice · Who authorised the occupied-shop repairs?",
+      "zh": "筆試練習 · 誰有權批准營業中店舖的修葺工程？"
+    },
+    "objective": {
+      "en": "Recommend a pricing basis for concealed repairs and trace the authority to award, instruct, value and close out the work.",
+      "zh": "就隱蔽修葺工程建議計價基礎，並釐清批標、發指示、估值及跟進修補的權限。"
+    },
+    "body": [
+      {
+        "en": "Separate the decision to enter a contract from the authority to administer it later. Read the tender conditions, appointment, correspondence and subsequent conduct in date order.",
+        "zh": "須分開處理訂立合約的決定及其後執行合約的權限。按日期查閱招標條件、委任文件、往來信函及各方其後的行為。"
+      },
+      {
+        "en": "Price known work separately from quantities that can only be established after opening up. Agree how the team will measure, authorise and value the uncertain element while the premises remain occupied.",
+        "zh": "把已知工程與揭開飾面後才可確定數量的項目分開計價。處所仍在使用時，須先議定未知部分的量度、授權及估值方法。"
+      }
+    ],
+    "example": {
+      "en": "For the tender exercise use the HKSAR Private Edition 2025, With Quantities option, with the fictional tender and pricing provisions below. Those provisions are supplied facts for the exercise. Consult the executed documents for an actual appointment.",
+      "zh": "本題以《香港特別行政區建築合約標準格式》私人版2025年版（附工程量）為背景，並採用下列虛構招標及計價條款。實際項目須查閱已簽立的文件。"
+    },
+    "recall": {
+      "en": "Why can a jointly signed measurement still leave an instruction outstanding?",
+      "zh": "為甚麼共同簽署的量度紀錄仍未必足以授權變更？"
+    },
+    "recallAnswer": {
+      "en": "The record establishes quantity. Compare the item with the awarded scope; a different repair method or additional work may require a separate authorised instruction and valuation.",
+      "zh": "量度紀錄確立數量。須與已批工程範圍比較；如改用其他修葺方式或增加工程，可能須另發獲授權的指示及進行估值。"
+    },
+    "followUp": {
+      "en": "How would your advice change if the director had expressly authorised the architect to award and told the bidder?",
+      "zh": "如董事已明確授權建築師批標並告知投標者，你的意見會有何改變？"
+    },
+    "scenario": {
+      "en": "All 44 m² are the tendered repair, correctly instructed and measured. What amount belongs in the valuation for this item before other adjustments?",
+      "zh": "44平方米全屬標書所列修葺，已按規定發出指示及完成量度。計入其他調整前，這個項目的估值是多少？"
+    },
+    "choices": [
+      {
+        "en": "HK$11,200",
+        "zh": "11,200港元"
+      },
+      {
+        "en": "HK$24,000",
+        "zh": "24,000港元"
+      },
+      {
+        "en": "HK$35,200",
+        "zh": "35,200港元"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "This is only the increase over the allowance.",
+        "zh": "這只是超出暫列款項的增幅。"
+      },
+      {
+        "en": "This retains the original provisional quantity.",
+        "zh": "此金額仍按原暫列數量計算。"
+      },
+      {
+        "en": "44 × HK$800 gives HK$35,200. The signed record supports the measured quantity.",
+        "zh": "44 × 800港元等於35,200港元，數量有已簽署的紀錄支持。"
+      }
+    ],
+    "sourceLocator": {
+      "en": "Tender and contract administration examples. HKIA separately identifies the 2025 private forms with and without quantities. The emails, rates, authority limits and marking guide are teaching materials.",
+      "zh": "參閱招標及合約管理示例。學會另列2025年私人版附工程量及不附工程量兩款合約。本題電郵、單價、權限及評分均為教學設定。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "The occupied shop must reopen each morning. Tender T prices 30 m² of concealed repair provisionally at HK$800/m². It requires joint measurement and written instructions for extra work. The invitation tells all bidders that award requires the employer director’s signed letter; the architect may recommend only. On Monday the architect emails “preferred bidder, reserve Tuesday”. The bidder replies “accepted”. No one attends site and the director makes no representation before issuing the signed award on Friday. After award, 44 m² is exposed and jointly measured. A leak appears during the defects period; the cause is unknown.",
+        "zh": "店舖每天早上須恢復營業。標書 T 暫列隱蔽修葺30平方米，單價每平方米800港元，並規定共同量度，額外工程須有書面指示。招標文件已告知所有投標者，須由僱主董事簽署批標函，建築師只可作推薦。周一建築師電郵稱「屬首選投標者，請預留周二」，對方回覆「接受」。董事周五簽發批標函前並無任何表示，亦無人進場。批標後，揭開飾面並共同量得44平方米。其後保修期內發現滲漏，原因未明。"
+      },
+      "deliverable": {
+        "en": "Write a 30-minute advice note to the employer. Compare a fixed lump sum with measured rates, advise whether Monday's exchange awarded the work, quantify the change, and set out who should do what about the leak before final certification.",
+        "zh": "限時30分鐘向僱主撰寫意見。比較固定總價與按實量單價計算，判斷周一往來是否已批標，計算金額變動，並交代最終發證前各方應如何處理滲漏。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Award one mark for each of the two checks in each item. Give credit for a different procurement proposal if it explains who bears quantity risk and how price and authority will be recorded.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分。如其他採購建議能交代數量風險由誰承擔，以及如何記錄價格與授權，亦可給分。"
+      },
+      "criteria": [
+        {
+          "en": "Use lump sums for defined work and measured rates for uncertain quantities. Specify signed before-cover measurements and a hold point before the shop reopens.",
+          "zh": "已界定工程可採總價，數量未明部分按實量單價計算。訂明覆蓋前共同簽認數量，並設重開店舖前的查驗點。"
+        },
+        {
+          "en": "Identify the communicated limit on the architect’s authority. Explain why Monday’s reservation and reply fall short of the specified award on these facts; Friday’s signed letter is the relevant acceptance.",
+          "zh": "指出各投標者已獲告知建築師的權限。按本題事實，解釋周一的預留日期及回覆為何未符合批標條件，並指出周五簽函才是有關的承約。"
+        },
+        {
+          "en": "Distinguish remeasurement of the same repair from a change in scope requiring instruction. At the agreed rate the measured item is HK$35,200, an increase of HK$11,200 over HK$24,000.",
+          "zh": "區分同一修葺項目的重新量度與須發指示的範圍變更。按協定單價，實量金額為35,200港元，較暫列的24,000港元增加11,200港元。"
+        },
+        {
+          "en": "Make the affected area safe and notify the relevant parties under the executed form. Arrange a witnessed inspection with dated records before attributing the leak or directing a remedy.",
+          "zh": "先令受影響範圍回復安全，按已簽合約通知相關各方。安排共同見證檢查及註明日期的紀錄，再判定滲漏成因及發出修補指示。"
+        },
+        {
+          "en": "If attributable to the contractor, document the instruction, repair and retest. Reconcile the measured valuation and outstanding defects against the contract before certifying; a complaint alone cannot fix a deduction.",
+          "zh": "如屬承建商責任，記錄指示、修補及重測結果。發證前按合約核對實量估值及尚未修妥的缺陷，單憑投訴無法釐定扣款。"
+        }
+      ],
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      }
+    }
+  },
+  {
+    "id": "four-hour-market-and-housing",
+    "topic": "hk-concept-design",
+    "basis": "application",
+    "aliases": [
+      "urban mixed use",
+      "market",
+      "site design",
+      "街市",
+      "綜合用途"
+    ],
+    "correct": 0,
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "reviewed": "2026-11-30",
+    "title": {
+      "en": "Four-hour site design · Market and housing on a tram street",
+      "zh": "四小時地盤設計 · 電車街旁的街市與住宅"
+    },
+    "objective": {
+      "en": "Fit a morning market, two housing blocks and a public square on one urban site. Keep all three in use during deliveries.",
+      "zh": "在市區地盤安排早市、兩幢住宅及公眾廣場，使三者在送貨時仍可正常使用。"
+    },
+    "body": [
+      {
+        "en": "Set a common datum before laying out the blocks. Test a delivery in progress on each option, then follow a resident and a wheelchair user from the tram stop to both lobbies.",
+        "zh": "在布置樓座前先定出共同標高。把送貨車放入兩個方案，再從電車站追蹤住戶及輪椅使用者到兩個大堂的路線。"
+      }
+    ],
+    "example": {
+      "en": "The south tram street is busy from 07:00; the morning market starts at 06:00. Flats face a quieter north lane, which also takes the market deliveries. The client wants a square that stays open after the market closes.",
+      "zh": "南面電車街從早上七時起繁忙，早市六時開市。北面後巷較寧靜，住宅面向該處，但後巷亦須接收街市送貨。業主希望收市後廣場仍然開放。"
+    },
+    "recall": {
+      "en": "Why test the public route after the market shutters close?",
+      "zh": "為甚麼要在街市落閘後再檢查公眾路線？"
+    },
+    "recallAnswer": {
+      "en": "A route drawn through a stall aisle can disappear at closing time. Trace a separate public path to both lobbies and the square and show who controls each gate.",
+      "zh": "經攤檔通道的路線可能隨收市封閉。須另畫通往兩個大堂及廣場的公眾通道，並標明各閘門由誰管理。"
+    },
+    "followUp": {
+      "en": "Where would a longer delivery vehicle first conflict with your layout?",
+      "zh": "若改用較長的貨車，最先會在哪裏與你的布局產生衝突？"
+    },
+    "scenario": {
+      "en": "An option uses 1,600 m² of footprint. Which revision directly addresses the brief?",
+      "zh": "某方案上蓋面積為1,600平方米。哪項修改能直接符合題設？"
+    },
+    "choices": [
+      {
+        "en": "Move at least 44.8 m² of footprint to upper floors, retaining total floor area.",
+        "zh": "把至少44.8平方米上蓋轉置上層，保留總樓面面積。"
+      },
+      {
+        "en": "Reduce only the unroofed square.",
+        "zh": "只縮小露天廣場。"
+      },
+      {
+        "en": "Change the section scale.",
+        "zh": "更改剖面比例。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The 40% cap is 1,555.2 m². Retest height and privacy after the move.",
+        "zh": "40%上限為1,555.2平方米，改動後須重驗高度及私隱。"
+      },
+      {
+        "en": "This leaves the covered footprint unchanged.",
+        "zh": "這不會改變有蓋部分的面積。"
+      },
+      {
+        "en": "A drawing scale cannot change the proposed areas.",
+        "zh": "圖則比例不會改變擬建面積。"
+      }
+    ],
+    "sourceLocator": {
+      "en": "HKIA/ARB handbook, Appendix D, Paper 6, printed p. 39. The market, assumed controls, timetable and rubric are original practice material.",
+      "zh": "專業評核手冊附錄D試卷六，印頁39。街市題目、假設限值、時間分配及自評準則均為原創練習。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Allow four hours. Draw a 72 m east–west by 54 m site, rising evenly from +4.0 m at the south stop to +5.2 m at the north lane. Use two residential blocks totalling 3,600 m² and a single-storey 900 m² market. Keep a 20 × 16 m public square. For this exercise use a 40% footprint limit, a 2 m clear accessible path no steeper than 1:20, a 6 m clear emergency approach to each block and a separate 4 × 12 m loading bay off the north lane. West sun reaches the square; summer breezes arrive from the east. All dimensions are brief assumptions.",
+        "zh": "限時四小時。地盤東西長72米、南北深54米，地面由南面車站 +4.0米均勻升至北巷 +5.2米。兩幢住宅共3,600平方米，另設單層900平方米街市，保留20 × 16米公眾廣場。本題假設上蓋面積不多於40%，無障礙通道淨闊2米、坡度不陡於1:20，各座均有6米淨闊緊急車輛通道，北巷另設4 × 12米上落貨位。廣場受西斜日照，夏季風從東面吹來。尺寸均為題設。"
+      },
+      "deliverable": {
+        "en": "Use 35 minutes for two massing options, 100 for a 1:500 plan, 65 for two 1:250 sections and an axonometric, and 40 to check. Show floor areas and heights, the public/private thresholds, levels, market shutters, vehicle paths and users’ routes with the bay occupied.",
+        "zh": "用35分鐘比較兩個體量方案，100分鐘繪製1:500平面，65分鐘繪製兩張1:250剖面及軸測圖，40分鐘核對。標明樓面及樓高、公私空間界線、標高、街市捲閘、車輛路線及貨車停泊時的行人路線。"
+      },
+      "review": {
+        "en": "Use the same five design objectives as the hillside exercise. Score each from 0 to 2: 0 for missing evidence, 1 for an annotation, 2 for a dimensioned or drawn test. Revise the lowest-scoring drawing and repeat the test.",
+        "zh": "沿用山坡住宅練習的五項設計目標。每項0至2分：欠證據0分，只作註解1分，以尺寸或圖面驗證2分。修改得分最低的一幅圖並重新核對。"
+      },
+      "criteria": [
+        {
+          "en": "Space: show how the square stays publicly accessible after the shutters close and how homes retain privacy.",
+          "zh": "空間：顯示街市落閘後公眾如何進出廣場，以及住宅如何保持私隱。"
+        },
+        {
+          "en": "Circulation: keep the accessible route and emergency approach clear with a vehicle in the bay.",
+          "zh": "交通：畫出貨車停泊時仍暢通的無障礙路線及緊急車輛通道。"
+        },
+        {
+          "en": "Environment: use one section to test west shading and one plan arrow to trace an open east breeze path.",
+          "zh": "環境：以剖面核對西面遮陽，並在平面以箭嘴追蹤東面來風的暢通路徑。"
+        },
+        {
+          "en": "Massing: reconcile 4,500 m² across all floors. For example, two six-storey blocks of 300 m² per floor plus the market give a 1,500 m² footprint if freestanding.",
+          "zh": "體量：各層合計4,500平方米。例如兩幢六層住宅，每層各300平方米，加上街市，三者獨立落地時上蓋共1,500平方米。"
+        },
+        {
+          "en": "Controls: cap the footprint at 1,555.2 m². A continuous 1.2 m rise needs at least 24 m horizontal run at 1:20, before any level landings.",
+          "zh": "管制：上蓋面積上限為1,555.2平方米。按1:20上升1.2米，至少需要24米水平長度，另計水平平台。"
+        }
+      ]
+    },
+    "diagram": {
+      "caption": {
+        "en": "Market site and access points",
+        "zh": "街市地盤及出入口"
+      },
+      "alt": {
+        "en": "Rectangular site with north at the top. A marks the south tram stop, B the north delivery entrance and C the east breeze.",
+        "zh": "長方形地盤，圖上方為北。A為南面電車站，B為北面送貨入口，C為東面來風。"
+      },
+      "notes": [
+        {
+          "en": "A · Tram stop, +4.0 m. Start the public route here.",
+          "zh": "A · 電車站標高+4.0米，公眾路線由此開始。"
+        },
+        {
+          "en": "B · North lane, +5.2 m. Check the occupied loading bay here.",
+          "zh": "B · 北面後巷標高+5.2米，須核對貨車停泊時的情況。"
+        },
+        {
+          "en": "C · Test how wind reaches the square from the east.",
+          "zh": "C · 測試東面來風如何到達廣場。"
+        }
+      ]
+    },
+    "diagramQuestion": {
+      "scenario": {
+        "en": "A path climbs from A to B in a horizontal run of 18 m. How much more run does the exercise require at 1:20, excluding landings?",
+        "zh": "A至B的通道在18米水平長度內完成爬升。按題設1:20且未計平台，尚欠多少水平長度？"
+      },
+      "choices": [
+        {
+          "en": "6 m",
+          "zh": "6米"
+        },
+        {
+          "en": "12 m",
+          "zh": "12米"
+        },
+        {
+          "en": "24 m",
+          "zh": "24米"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "The 1.2 m rise needs 24 m; 24 − 18 = 6 m.",
+          "zh": "上升1.2米須走24米，尚欠24 − 18 = 6米。"
+        },
+        {
+          "en": "Calculate the run from the difference between the two levels.",
+          "zh": "須按兩端標高之差計算水平長度。"
+        },
+        {
+          "en": "24 m is the entire run, not the additional length.",
+          "zh": "24米是全段所需長度。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "six-hour-library-and-reading-hall",
+    "topic": "hk-building-typology",
+    "basis": "application",
+    "aliases": [
+      "library",
+      "six-hour drawing",
+      "core relocation",
+      "圖書館",
+      "核心筒"
+    ],
+    "correct": 1,
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "reviewed": "2026-11-30",
+    "title": {
+      "en": "Six-hour building design · A public library after hours",
+      "zh": "六小時建築設計 · 閉館後的公共圖書館"
+    },
+    "objective": {
+      "en": "Design a library whose evening hall can operate independently. Test a core relocation across plan, section and elevation.",
+      "zh": "設計一所多用途廳可於晚間獨立開放的圖書館，在平面、剖面及立面核對核心筒移位的影響。"
+    },
+    "body": [
+      {
+        "en": "Run two occupancy tests on the same plan: a full daytime library and an evening event with the book collection secured. Draw the staff delivery route on both.",
+        "zh": "在同一張平面圖測試兩種情境：日間全館開放，以及晚間鎖起館藏後舉辦活動。兩個情境均須畫出職員收貨路線。"
+      }
+    ],
+    "example": {
+      "en": "A library occupies a 42 m east–west × 30 m corner lot. A public street runs south, a delivery lane west and a quiet garden east. The south entrance level is +0.0 m. Two storeys are permitted by the exercise brief.",
+      "zh": "圖書館地段位於街角，東西長42米、南北深30米。南臨街道、西接送貨巷、東鄰寧靜花園。南面入口標高為+0.0米，題設容許兩層。"
+    },
+    "recall": {
+      "en": "Why redraw the elevation after moving a circulation core?",
+      "zh": "核心筒移位後，為甚麼要重畫立面？"
+    },
+    "recallAnswer": {
+      "en": "A core brings solid walls, landings and door levels to a new façade bay. Reconcile those with the windows and daylight promised to the reading room.",
+      "zh": "核心筒把實牆、樓梯平台及門口標高帶到另一個立面跨間，須與閱覽室原擬的窗戶及採光安排協調。"
+    },
+    "followUp": {
+      "en": "How would you keep the evening hall open if book deliveries moved to the same hour?",
+      "zh": "如送書時間改為晚間活動時段，你會如何讓活動廳繼續開放？"
+    },
+    "scenario": {
+      "en": "Moving the lift puts the evening toilet behind the locked library. What should the designer test first?",
+      "zh": "升降機移位後，晚間使用的洗手間落在閉館分隔線內。設計者應先測試甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Enlarge the signage.",
+        "zh": "加大指示牌。"
+      },
+      {
+        "en": "Trace a step-free route in the evening security layout and revise the lock line or toilet access.",
+        "zh": "在晚間保安布局追蹤無梯級路線，修改分隔線或洗手間入口。"
+      },
+      {
+        "en": "Increase the daytime library area.",
+        "zh": "增加日間圖書館面積。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Signs cannot provide access through a locked door.",
+        "zh": "鎖門後，指示牌無法提供通道。"
+      },
+      {
+        "en": "Test the actual evening journey while protecting the secured collection.",
+        "zh": "須按晚間實際路線測試，並保障已封閉的館藏區。"
+      },
+      {
+        "en": "This does not address the evening route.",
+        "zh": "這項改動未處理晚間路線。"
+      }
+    ],
+    "sourceLocator": {
+      "en": "HKIA/ARB handbook, Appendix D, Paper 7, printed p. 40. The library programme, drawings, time allocation and marks are original practice assumptions.",
+      "zh": "專業評核手冊附錄D試卷七，印頁40。圖書館空間要求、圖則、時間分配及評分均為本練習設定。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Allow six hours. Provide reading rooms 360 m², children's library 140 m², lending and returns 100 m², a 12 × 10 m hall with 5.4 m clear height, staff/processing 100 m² and stores 50 m². Add 330 m² for circulation, cores, toilets, walls and plant (1,200 m² total enclosed floor area). Show a lift and two independent escape routes in your concept. Upper floor level is +4.0 m. Hall users must reach accessible toilets when the library is locked. Compare a core by the east garden with a core on the west service side, keeping the programme constant.",
+        "zh": "限時六小時。設閱覽室360平方米、兒童圖書館140平方米、借還書處100平方米、12 × 10米且淨高5.4米的活動廳、職員及圖書處理區100平方米、儲物室50平方米。另預留330平方米作交通、核心筒、洗手間、牆身及機房，合共1,200平方米室內樓面。概念方案須有升降機及兩條獨立逃生路線。上層標高+4.0米。閉館後活動廳使用者仍須可到達暢通易達洗手間。保持面積要求一致，比較核心筒設於東面花園旁及西面後勤區的方案。"
+      },
+      "deliverable": {
+        "en": "Spend 45 minutes comparing the east and west cores in plan, section and garden elevation at sketch scale, 150 on two 1:200 plans, 100 on a 1:200 section through hall and core and the garden elevation, and 65 on a 1:20 façade junction, area schedule and coordination check. Draw the lock line, clear height below structure, book trolley path, daylight and water shedding.",
+        "zh": "先用45分鐘以平面、剖面及花園立面草圖比較東置和西置核心筒，150分鐘畫兩層1:200平面，100分鐘畫穿過活動廳及核心筒的1:200剖面和花園立面，65分鐘完成1:20外牆節點、面積表及協調檢查。標示閉館分隔線、結構下淨高、書車路徑、採光及排水。"
+      },
+      "review": {
+        "en": "One worked comparison: an east core gives direct access from the hall but consumes quiet garden frontage. A west core gives that frontage back to readers but can send evening visitors across deliveries. A separately entered west lobby with a screened trolley passage can resolve that crossing. Other solutions can earn full credit if the drawings demonstrate them. Score 0–2 per item for absent, stated or drawn evidence.",
+        "zh": "一個比較例子：東面核心筒方便活動廳使用者到達，卻佔用寧靜的花園面。移至西面可把花園面留給讀者，但晚間訪客可能與送貨路線相交。西側大堂另設入口，並把書車通道分隔，可化解衝突。其他方案如有圖面支持亦可獲滿分。下列每項欠證據0分，有說明1分，有圖面證明2分。"
+      },
+      "workedDiagram": {
+        "caption": {
+          "en": "Library core options in three views · 1 east core, 2 west core",
+          "zh": "圖書館核心筒方案三圖對照 · 1 東置，2 西置"
+        },
+        "alt": {
+          "en": "Two columns compare the same hall. In row A the hatched core moves from the garden side to the service side. In row B the upper floor ends at the double-height hall in both sections. In row C the opaque southern bay on the garden elevation becomes a glazed reading bay.",
+          "zh": "兩欄均為同一活動廳。A 行平面圖的斜線核心筒由花園側移至後勤側；B 行的兩幅剖面圖均顯示上層樓板止於挑空的活動廳；C 行花園立面南端的一跨，由實牆改為閱覽區窗戶。"
+        },
+        "notes": [
+          {
+            "en": "Plan · In option 1 the evening hall and toilets share the east lobby. In option 2 the lift and toilets move west. Give the hall its own south entrance into that lobby, outside the library lock line. Screen the book-trolley route from the west lane so deliveries cannot cut across the evening queue.",
+            "zh": "平面 · 方案 1 的活動廳與洗手間共用東面大堂。方案 2 把升降機及洗手間移至西面。活動廳從南面另設入口通往西面大堂，整段路線位於圖書館閉館分隔線以外。西面後巷的書車通道須用屏障分隔，避免送貨時橫過晚間輪候人龍。"
+          },
+          {
+            "en": "Section · Cut west–east through the hall and core. In option 1 the +4.0 m slab meets the east core. In option 2 it meets the west core and serves reading space on the garden side. In both schemes the floor stops at the hall walls. Keep the underside of the lowest beam or service at or above +5.4 m over the hall floor at +0.0 m.",
+            "zh": "剖面 · 由西向東剖過活動廳及核心筒。方案 1 的 +4.0 米樓板接東面核心筒；方案 2 則接西面核心筒，花園側可用作閱覽空間。兩個方案的樓板均止於活動廳兩側。廳內地台為 +0.0 米，最低的樑底或屋宇裝備底須達 +5.4 米或以上。"
+          },
+          {
+            "en": "Garden elevation · Look west, with south on the left. The southern bay in option 1 is the solid east core shown on plan. In option 2 that same bay can have reading-room windows on both floors. Align the window heads and shading with the +4.0 m floor in section. The additional garden frontage depends on resolving the west-side delivery conflict.",
+            "zh": "花園立面 · 向西望，左方為南。方案 1 南端一跨的實牆，對應平面圖上的東面核心筒。方案 2 同一跨的上下層均可設閱覽室窗戶。按剖面的 +4.0 米樓板標高協調窗頂及遮陽構件。西面送貨流線的衝突須先解決，才可採用此方案，讓閱覽室享用更多花園面。"
+          }
+        ]
+      },
+      "criteria": [
+        {
+          "en": "Plan: show all rooms and area totals, plus independent day and evening access.",
+          "zh": "平面：齊備各房間及面積合計，並畫出獨立的日夜出入安排。"
+        },
+        {
+          "en": "Section: an upper slab at +4.0 m cannot cross the 5.4 m clear hall. Show the void, supports and underside of the lowest service.",
+          "zh": "剖面：+4.0米的上層樓板不可穿越淨高5.4米的活動廳。畫出挑空、支承及最低機電裝置底標高。"
+        },
+        {
+          "en": "Elevation: carry the moved core's solid wall and the reading-room windows onto the same grid as the plan.",
+          "zh": "立面：把移位後核心筒的實牆及閱覽室窗戶，按與平面一致的網格繪出。"
+        },
+        {
+          "en": "Environment and construction: connect daylight control, structure and rainwater disposal at the drawn junction.",
+          "zh": "環境及構造：在節點圖交代採光控制、結構及雨水排放的關係。"
+        },
+        {
+          "en": "Use and safety: trace a step-free route, both escape routes and cart movement during deliveries. Identify a remaining conflict and draw a correction.",
+          "zh": "使用及安全：追蹤無梯級路線、兩條逃生路線及送貨時的書車流線。指出一項尚存衝突並畫出修正。"
+        }
+      ]
+    },
+    "diagram": {
+      "caption": {
+        "en": "The same library bay in plan and section",
+        "zh": "同一個圖書館跨間的平面與剖面"
+      },
+      "alt": {
+        "en": "A denotes the 12 by 10 metre hall, B the upper floor datum at +4.0 m and C the required 5.4 m clear height.",
+        "zh": "A為12米乘10米的活動廳，B為上層標高+4.0米，C為所需淨高5.4米。"
+      },
+      "notes": [
+        {
+          "en": "A · Set out the hall perimeter on the ground plan.",
+          "zh": "A · 在地下平面定出活動廳周界。"
+        },
+        {
+          "en": "B · Check where the upper floor stops.",
+          "zh": "B · 核對上層樓板的終止位置。"
+        },
+        {
+          "en": "C · Measure up to the lowest structure or service.",
+          "zh": "C · 量度至最低結構或機電裝置的高度。"
+        }
+      ]
+    },
+    "diagramQuestion": {
+      "scenario": {
+        "en": "What does drawing a +4.0 m floor continuously across A do to the design?",
+        "zh": "若把+4.0米樓板連續畫過A，對設計有何影響？"
+      },
+      "choices": [
+        {
+          "en": "It meets the hall clearance.",
+          "zh": "符合廳內淨高。"
+        },
+        {
+          "en": "It resolves the trolley crossing.",
+          "zh": "解決書車流線交叉。"
+        },
+        {
+          "en": "It cuts through the required clear volume.",
+          "zh": "樓板侵佔活動廳所需淨空。"
+        }
+      ],
+      "correct": 2,
+      "feedback": [
+        {
+          "en": "The required clearance is 5.4 m.",
+          "zh": "所需淨高為5.4米。"
+        },
+        {
+          "en": "Floor height does not establish delivery access.",
+          "zh": "樓板高度無法確定送貨路線。"
+        },
+        {
+          "en": "Carry the void through plan and section and check the lowest obstruction.",
+          "zh": "須在平面及剖面貫通挑空，並核對最低障礙物。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "case-study-evidence-to-panel",
+    "topic": "hk-plan-of-work",
+    "basis": "application",
+    "aliases": [
+      "case study evidence",
+      "peer feedback",
+      "oral defence",
+      "個案答辯",
+      "資料登記表"
+    ],
+    "correct": 2,
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "reviewed": "2026-11-30",
+    "title": {
+      "en": "From your own case study to the interview panel",
+      "zh": "由自己的個案研究到面試答辯"
+    },
+    "objective": {
+      "en": "Defend one design or contract decision on a project you can study with permission, and use peer feedback to improve the appraisal.",
+      "zh": "以獲准研究的項目為例，就一項設計或合約決定作答辯，並按同儕回饋改善評析。"
+    },
+    "body": [
+      {
+        "en": "Select a completed local building or a substantially completed phase of a large local project in line with the handbook. Confirm permission to inspect, quote, reproduce and discuss records. Record any restrictions against each exhibit.",
+        "zh": "依手冊選取已落成的本地樓宇，或大型本地項目中已大致完成的一期。確認查閱、引述、複製及討論紀錄的權限，並逐項記錄使用限制。"
+      },
+      {
+        "en": "Start with a decision someone could reasonably have made differently. Record the original brief, options and decision-maker, then seek evidence of what happened in use.",
+        "zh": "選取一項當時有合理替代方案的決定。先記下原有要求、可行選項及決策者，再找出使用後的結果證據。"
+      }
+    ],
+    "example": {
+      "en": "Descriptive: “We moved the delivery door and the lobby improved.” Analytical: “The approved sketch aimed to remove morning crossings. The caretaker recorded two crossings in ten observed deliveries after the move, compared with eight in ten before it. Staffing also changed. I can support a reduction in this sample, but cannot isolate the effect of the door.” This is fictional demonstration data.",
+      "zh": "描述：「我們移動了收貨門，大堂有所改善。」評析：「核准草圖的目標是減少早上的流線交叉。管理員在改動前後各觀察十次送貨，交叉由八次減至兩次。同期人手安排亦有改變。樣本顯示交叉減少，但未能單獨確定移門的影響。」數據為虛構示例。"
+    },
+    "recall": {
+      "en": "Why take evidence from someone outside the original decision team to the panel?",
+      "zh": "為甚麼要把原決策團隊以外人士提供的證據帶到面試？"
+    },
+    "recallAnswer": {
+      "en": "The team's minutes can show its intention and decision. An independently recorded observation can test the outcome. Explain the period, sample and alternative causes before drawing a conclusion.",
+      "zh": "團隊會議紀錄可證明意圖及決定。獨立觀察紀錄可用來檢驗實際結果。下結論前須交代時段、樣本及其他可能成因。"
+    },
+    "followUp": {
+      "en": "If permission to show the observation log is withdrawn, what evidence and conclusion could you still defend?",
+      "zh": "若展示觀察紀錄的許可被撤回，你仍可憑甚麼證據為哪些結論辯護？"
+    },
+    "scenario": {
+      "en": "Your minutes approve a new layout, but the only follow-up is a supplier's undated endorsement. What is the defensible appraisal?",
+      "zh": "會議紀錄確認採用新布局，後續資料只有供應商一則未註日期的好評。哪項評析有證據支持？"
+    },
+    "choices": [
+      {
+        "en": "The change achieved the target.",
+        "zh": "改動已達標。"
+      },
+      {
+        "en": "The supplier's endorsement proves the cause.",
+        "zh": "供應商的好評已證明因果關係。"
+      },
+      {
+        "en": "The decision is documented; seek comparable observations before claiming an improvement.",
+        "zh": "決定有紀錄可查；須取得可比較的觀察資料，才可聲稱有改善。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "The minutes establish the decision, not measured performance.",
+        "zh": "會議紀錄只證明當時的決定，未有量度表現。"
+      },
+      {
+        "en": "There is no dated comparison or independent outcome evidence.",
+        "zh": "欠缺有日期的對照及獨立的結果證據。"
+      },
+      {
+        "en": "Separate what was authorised from what the completed project delivered.",
+        "zh": "須分清獲授權的方案及項目完成後的實際表現。"
+      }
+    ],
+    "sourceLocator": {
+      "en": "HKIA/ARB handbook, Appendix D, Paper 8, printed pp. 41–44 and Professional Interview pp. 45–46. The example, peer questions and marks are atlas rehearsal material.",
+      "zh": "專業評核手冊附錄D試卷八，印頁41至44；專業面試，印頁45至46。示例、同儕提問及評分均為圖集演練材料。"
+    },
+    "exercise": {
+      "brief": {
+        "en": "Choose one decision from your own eligible project. Create a source register with exhibit ID, author, date or revision, what it can establish, permission and redactions. Include a dated brief, a decision record and independent evidence of the outcome. If access is restricted, reference a permitted alternative or narrow the claim. Keep identifiable material in your authorised project records.",
+        "zh": "從自己的合資格項目選一項決定，建立資料登記表，列出附件編號、作者、日期或版本、可證明的事項、使用許可及須遮蓋的資料。包括註明日期的綱要、決定紀錄，以及可獨立佐證結果的資料。若查閱受限，改用獲准的資料或收窄論點。可識別個人或項目的文件留在獲授權的項目檔案內。"
+      },
+      "deliverable": {
+        "en": "Write a one-page appraisal and give a two-minute opening in the personal case-study panel. Identify your role, who decided, one rejected alternative, the measured result and one uncertainty. Ask a peer to challenge authority and evidence, then change one fact. Record the challenge, revised answer and one follow-up enquiry. Repeat the opening without reading it.",
+        "zh": "撰寫一頁評析，在個案研究模擬面試以兩分鐘陳述開場。交代自己的職責、決策者、一個未採用的方案、量得的結果及一項不確定因素。請同儕追問權限與證據，再改變一項事實。記下追問、修訂答案及一項待查事項，然後不看稿重述。"
+      },
+      "review": {
+        "en": "Award one point per demonstrated check below. Ask your peer to identify the weakest claim, quote the sentence and say which exhibit would strengthen it. Revise the paragraph and repeat the question with a different project fact.",
+        "zh": "以下每項有證據得1分。請同儕指出最薄弱的論點，讀出原句，說明哪份附件能加強論證。修改段落，再以不同的項目事實重答。"
+      },
+      "criteria": [
+        {
+          "en": "Every exhibit you show has a recorded permission decision and an anonymised reference.",
+          "zh": "每份展示的附件均有使用許可紀錄及匿名編號。"
+        },
+        {
+          "en": "A dated record identifies who had authority and what you personally contributed.",
+          "zh": "有日期的紀錄能指出誰有決策權，以及你本人作了甚麼貢獻。"
+        },
+        {
+          "en": "A separate outcome source tests a specific objective against a comparable baseline.",
+          "zh": "以獨立的結果資料，對照可比較的基線，檢驗一項具體目標。"
+        },
+        {
+          "en": "The appraisal weighs an alternative and names one limitation that could alter the conclusion.",
+          "zh": "評析權衡一個替代方案，並指出一項足以改變結論的限制。"
+        },
+        {
+          "en": "The peer's changed fact appears in your revised answer and suggests a specific next check.",
+          "zh": "修訂答案有回應同儕改變的事實，並提出一項具體跟進查核。"
+        }
+      ]
+    },
+    "diagram": {
+      "caption": {
+        "en": "Evidence before and after moving a door",
+        "zh": "移門前後的證據"
+      },
+      "alt": {
+        "en": "Two sets of ten observations show eight crossings before and two after a move. A decision and a staffing change lie between the sets.",
+        "zh": "兩組各十次觀察，移門前有八次流線交叉，移門後有兩次；期間有移門決定及人手變更。"
+      },
+      "notes": [
+        {
+          "en": "A · Eight marked deliveries out of ten before the change.",
+          "zh": "A · 改動前十次送貨中有八次出現交叉。"
+        },
+        {
+          "en": "B · Record both the door decision and the staffing change.",
+          "zh": "B · 同時記錄移門決定及人手變更。"
+        },
+        {
+          "en": "C · Two marked deliveries out of ten afterwards.",
+          "zh": "C · 改動後十次送貨中有兩次出現交叉。"
+        }
+      ]
+    },
+    "diagramQuestion": {
+      "scenario": {
+        "en": "What can the two sets of observations establish?",
+        "zh": "這兩組觀察可以證明甚麼？"
+      },
+      "choices": [
+        {
+          "en": "A lower observed crossing rate during the second sample.",
+          "zh": "第二組樣本錄得較低的交叉比率。"
+        },
+        {
+          "en": "The door alone caused the change.",
+          "zh": "改變全由移門造成。"
+        },
+        {
+          "en": "All future deliveries will follow the same pattern.",
+          "zh": "日後所有送貨均會出現相同模式。"
+        }
+      ],
+      "correct": 0,
+      "feedback": [
+        {
+          "en": "The counts support that bounded comparison.",
+          "zh": "兩組數字支持這個限定範圍內的比較。"
+        },
+        {
+          "en": "Staffing changed during the same period.",
+          "zh": "同期的人手安排亦有變更。"
+        },
+        {
+          "en": "Two samples cannot establish future use for all periods.",
+          "zh": "兩組樣本無法確定日後所有時段的使用狀況。"
+        }
+      ]
+    }
+  }
+]

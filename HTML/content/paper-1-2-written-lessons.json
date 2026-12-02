@@ -1,0 +1,1296 @@
+[
+  {
+    "id": "supervision-failure-client-advice",
+    "topic": "hk-site-supervision",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "When an inspection was missed before concealment",
+      "zh": "隱蔽工程封閉前漏驗，認可人士應怎樣處理？"
+    },
+    "objective": {
+      "en": "Advise the owner after a supervision failure and distinguish immediate action, statutory duties and possible liability.",
+      "zh": "就監督失誤向業主提出意見，分清即時措施、法定責任及可能承擔的法律責任。"
+    },
+    "body": [
+      {
+        "en": "A signed inspection record is evidence of what the signatory observed. When an entry is missing, establish who attended, what is concealed and which approved detail and supervision duties applied.",
+        "zh": "簽署的檢查紀錄反映簽署人當時所見。若紀錄缺漏，先確認誰曾到場、哪些位置已被遮蓋，以及適用的核准詳圖和監督職責。"
+      }
+    ],
+    "example": {
+      "en": "On Friday a contractor lines a protected corridor. On Monday the AP finds an unsigned inspection entry. A delivery photograph appears to show an unapproved penetration seal, but gives no location.",
+      "zh": "承建商周五封閉防護走廊的內襯。周一，認可人士發現檢查表未有簽署；一張送貨相片似乎顯示未經批准的貫穿孔封堵做法，卻沒有位置資料。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "The wing remains occupied. The contractor wants to close the adjoining bay today and asks the AP to sign Friday’s record. The owner says only the contractor can be liable. The agreed inspection plan calls for a witnessed check before closing each bay.",
+        "zh": "該翼仍有人使用。承建商擬於今天封閉相鄰跨間，要求認可人士補簽周五的紀錄。業主認為只有承建商可能負責。已議定的檢查計劃規定每個跨間封閉前均須見證查驗。"
+      },
+      "deliverable": {
+        "en": "Write an incident note for the owner. Give today’s actions, the evidence needed to decide whether a contravention occurred, the limits of the AP’s powers and the conditions for releasing the next bay.",
+        "zh": "向業主撰寫事故報告，列明當天行動、判定有否違規所需的證據、認可人士的權限，以及相鄰跨間可以封閉的條件。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Identify the risk to the occupied corridor. Arrange with the contractor to protect the affected area and hold further concealment pending inspection.",
+          "zh": "指出對使用中走廊的風險；聯同承建商保護受影響範圍，在查驗前暫緩繼續封閉。"
+        },
+        {
+          "en": "Retain the unsigned entry and original photograph. Obtain dated witness accounts and match location, material and installation to the approved detail.",
+          "zh": "保存未簽署紀錄及相片原檔；收集註明日期的見證紀錄，並按核准詳圖核對位置、物料及安裝情況。"
+        },
+        {
+          "en": "Arrange witnessed opening-up or another technically justified check. Record what the AP actually saw, with the true date of inspection.",
+          "zh": "安排在見證下開啟檢查或採用有技術依據的查驗方法；按實際查驗日期記錄認可人士親眼所見。"
+        },
+        {
+          "en": "Explain when Cap. 123 s.4(3)(b) applies. The AP must notify the Building Authority if following the approved plans would breach the regulations. Identify who can suspend the affected work on site and who can issue a statutory order.",
+          "zh": "說明第123章第4(3)(b)條在甚麼情況下適用。如按已批准圖則施工會違反規例，認可人士須通知建築事務監督。指出誰有權在工地暫停相關工程，以及誰可發出法定命令。"
+        },
+        {
+          "en": "Explain that disciplinary action, civil liability and any offence depend on the duties, evidence and relevant legal tests. Release the next bay only after the defect and inspection arrangements have been addressed and recorded.",
+          "zh": "說明紀律處分、民事責任及是否構成罪行，均視乎相關職責、證據及法律準則；待缺陷及查驗安排獲處理並記錄後，才准封閉相鄰跨間。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "Cap. 123, section 4",
+            "zh": "第123章第4條"
+          },
+          "url": "https://www.elegislation.gov.hk/hk/cap123#sec4"
+        },
+        {
+          "title": {
+            "en": "BD disciplinary decision on supervision",
+            "zh": "屋宇署有關監督失誤的紀律決定"
+          },
+          "url": "https://www.bd.gov.hk/en/whats-new/press-releases/2025/0103-authorized-person-disciplined-for-professional-negligence.html"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why does a missing signature justify an enquiry before anyone allocates blame?",
+      "zh": "為甚麼欠缺簽署時須先調查才判定責任？"
+    },
+    "recallAnswer": {
+      "en": "The omission shows a gap in the record. Evidence of attendance, workmanship and the applicable duty is needed to establish what failed and who was responsible.",
+      "zh": "紀錄有缺漏；須查明到場情況、施工質素及各方職責，才能判斷哪個環節出錯及由誰負責。"
+    },
+    "followUp": {
+      "en": "What would you record if opening-up confirms compliant work but nobody witnessed the original installation?",
+      "zh": "若開啟檢查證實工程合規，但原先安裝無人見證，你會如何記錄？"
+    },
+    "scenario": {
+      "en": "A correctly located opening-up now shows a compliant seal. What should the AP sign?",
+      "zh": "已在正確位置開啟檢查，確認封堵合規。認可人士應簽署甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Friday’s witnessed inspection.",
+        "zh": "周五的見證檢查紀錄。"
+      },
+      {
+        "en": "A dated record of today’s opening-up and its limited findings.",
+        "zh": "註明今天日期及查驗範圍的開啟檢查紀錄。"
+      },
+      {
+        "en": "A declaration that every bay complies.",
+        "zh": "聲明所有跨間均合規。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "The AP did not witness Friday’s work.",
+        "zh": "認可人士並未見證周五的工程。"
+      },
+      {
+        "en": "This identifies the location, method, date and finding that can be supported.",
+        "zh": "可如實交代位置、方法、日期及有證據支持的結果。"
+      },
+      {
+        "en": "One opening does not establish the condition of every bay.",
+        "zh": "一個開口不足以證明所有跨間的情況。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 1, syllabus 1. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷一，範圍第1項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.elegislation.gov.hk/hk/cap123#sec4",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "coordinate-refused-building-plans",
+    "topic": "hk-building-codes",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "Correcting a refused plan submission",
+      "zh": "修正被拒批准的圖則"
+    },
+    "objective": {
+      "en": "Translate a refusal letter into coordinated amendments and tell the contractor when the revised work may proceed.",
+      "zh": "把拒批信轉化為各專業須協調的修訂，並向承建商交代何時可按新圖施工。"
+    },
+    "body": [
+      {
+        "en": "Read the reason in the decision letter against the drawing revision it cites. Resolve the physical conflict first, then carry the solution into every document that relies on it.",
+        "zh": "先按決定信所引的圖則版本核對拒批理由。解決實體衝突後，再把修改反映在所有相關文件。"
+      }
+    ],
+    "example": {
+      "en": "General plan A12 shows a 1,200 mm clear escape passage. Services plan M07 fixes a duct enclosure that takes 250 mm of that width. The project’s agreed fire strategy requires the full 1,200 mm at this point.",
+      "zh": "一般圖則A12顯示逃生通道淨闊1,200毫米。機電圖M07的風管圍封佔去當中250毫米。項目已議定的消防策略要求該處保持1,200毫米淨闊。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "The Building Authority declines approval, identifying the conflicting documents and inadequate means of escape under Building (Planning) Regulation 41. The team proposes putting a 1,200 mm dimension on A12 again. The contractor has an earlier approved scheme and asks to set out the new arrangement now.",
+        "zh": "建築事務監督拒絕批准，指出文件互相矛盾及逃生途徑不符合《建築物（規劃）規例》第41條。團隊提議再次在A12標上1,200毫米。承建商持有較早的核准方案，問可否立即按新布局放線。"
+      },
+      "deliverable": {
+        "en": "Write the AP’s response schedule and site instruction advice. State the effective width, the ground in Cap. 123 s.16, who must revise what, what the resubmission must demonstrate and how to control the site copies.",
+        "zh": "擬備認可人士的回覆表及地盤指示建議。列出有效淨闊、第123章第16條的拒批依據、各方須修改的文件、重交時須證明的事項，以及地盤圖則版本管制。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Calculate 950 mm clear. Identify the 250 mm shortfall against the case strategy and the conflict between A12 and M07.",
+          "zh": "算出淨闊950毫米；指出與題設消防策略相差250毫米，並標明A12與M07的矛盾。"
+        },
+        {
+          "en": "Connect the escape defect to regulation 41. Explain why section 16(1)(d) allows refusal if carrying out the works shown would contravene the Ordinance or another enactment.",
+          "zh": "指出逃生途徑的問題涉及第41條規例，並說明如按圖施工會違反該條例或其他成文法則，建築事務監督可根據第16(1)(d)條拒絕批准圖則。"
+        },
+        {
+          "en": "Have the services designer reroute or resize the enclosure with performance checks. Have the AP verify the resulting clear width at the tightest point on plan and section.",
+          "zh": "由機電設計人員移位或調整圍封並核對系統表現；認可人士須在平面及剖面核實最窄處淨闊。"
+        },
+        {
+          "en": "Issue matching revised general and services drawings with revisions marked. Answer each refusal item with its drawing and detail reference and submit the coordinated set.",
+          "zh": "發出版本一致並標示修訂的一般及機電圖則；逐項回應拒批理由，列明圖號及詳圖位置，再呈交整套協調圖則。"
+        },
+        {
+          "en": "Identify which approved revision and written consent cover the site works. Withhold the revised layout from construction until applicable approvals and consent are in place, then withdraw superseded site copies.",
+          "zh": "查明現場工程所依據的核准版本及書面同意；新布局取得所需批准及同意後才發作施工，並收回地盤的舊版本。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "Cap. 123, section 16",
+            "zh": "第123章第16條"
+          },
+          "url": "https://www.elegislation.gov.hk/hk/cap123#sec16"
+        },
+        {
+          "title": {
+            "en": "Building (Planning) Regulations, regulation 41",
+            "zh": "《建築物（規劃）規例》第41條"
+          },
+          "url": "https://www.elegislation.gov.hk/hk/cap123F#reg41"
+        },
+        {
+          "title": {
+            "en": "BD · ADM-19, Building Approval Process",
+            "zh": "屋宇署 · ADM-19 建築圖則審批程序"
+          },
+          "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/ADM/ADM019.pdf"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why show the duct enclosure in section when a plan dimension already exists?",
+      "zh": "平面圖已有尺寸，為甚麼仍要畫出風管圍封的剖面？"
+    },
+    "recallAnswer": {
+      "en": "The section locates the obstruction relative to the escape route. It lets the AP test the built clearance against the dimension claimed on plan.",
+      "zh": "剖面可確定障礙物與逃生路徑的相對位置，讓認可人士核對實際淨空與平面標示是否相符。"
+    },
+    "followUp": {
+      "en": "What changes if a site survey finds that the existing wall is 60 mm inside the drawn line?",
+      "zh": "若實地測量發現牆身比圖示位置向內移了60毫米，應如何跟進？"
+    },
+    "scenario": {
+      "en": "The revised enclosure still leaves 1,150 mm. What should accompany the response to the refusal?",
+      "zh": "修訂後圍封只留下1,150毫米。回覆拒批信前應怎樣做？"
+    },
+    "choices": [
+      {
+        "en": "Resolve the residual 50 mm shortfall and demonstrate the checked detail.",
+        "zh": "處理尚欠的50毫米，提交經核對的詳圖。"
+      },
+      {
+        "en": "Reuse the 1,200 mm schedule without changing the detail.",
+        "zh": "沿用1,200毫米的附表，保留原詳圖。"
+      },
+      {
+        "en": "Mark the submission as a site instruction.",
+        "zh": "把呈交圖則標作地盤指示。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "The residual conflict remains until a coordinated detail meets the project requirement.",
+        "zh": "須有符合項目要求的協調詳圖，才能解決餘下的矛盾。"
+      },
+      {
+        "en": "A schedule does not create the missing clearance.",
+        "zh": "附表不會增加實際淨空。"
+      },
+      {
+        "en": "An instruction does not decide a statutory submission.",
+        "zh": "地盤指示不能取代法定審批。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 1, syllabus 2. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷一，範圍第2項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.elegislation.gov.hk/hk/cap123#sec16",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "school-site-title-and-height",
+    "topic": "hk-spatial-planning",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "Can the school commit to this opening date?",
+      "zh": "學校能否承諾在這一天開課？"
+    },
+    "objective": {
+      "en": "Advise on an office conversion where school registration, land rights and airport height controls affect different parts of the proposal.",
+      "zh": "就辦公室改作學校提出建議，分別處理學校註冊、土地權益及機場高度限制。"
+    },
+    "body": [
+      {
+        "en": "Read the owner’s title documents alongside the plan for the use and the building records for the premises. A lease variation deals with the terms of an existing grant. Incorporating adjoining government land can require a different land transaction.",
+        "zh": "對照業權文件、用途分區圖及處所的建築紀錄。修契處理現有批地條款；若要納入相鄰政府土地，則可能涉及另一項土地交易。"
+      }
+    ],
+    "example": {
+      "en": "An operator wants to convert an office floor into a school. Its only proposed second exit crosses a strip outside the registered lot. The sales particulars describe that strip as part of the property.",
+      "zh": "營辦者擬把一層辦公室改作學校。建議的第二個出口須穿過註冊地段以外的狹長土地，但售樓資料卻把該處列入物業範圍。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "Assume the signed lease permits offices only, the statutory plan requires permission for school use and neither permission nor school registration has been obtained. The strip is government land. A teaching extract puts the local airport height limit at +72 mPD. The roof is +67 mPD and the proposed erection crane reaches 9 m above it.",
+        "zh": "假設已簽立的地契只准辦公室用途；法定圖則規定學校用途須取得許可，而營辦者尚未取得規劃許可或完成學校註冊。該狹長地帶為政府土地。題設機場高度限制為+72米（主水平基準）；屋頂標高為+67米，擬用起重機最高點再高9米。"
+      },
+      "deliverable": {
+        "en": "Write a go/no-go memo before the operator signs an unconditional tenancy. Show the height calculation, identify who must resolve each consent or land issue, and give a viable fallback and a release condition for announcing the opening.",
+        "zh": "在營辦者無條件簽租約前擬備決策備忘錄。列出高度計算、各項許可及土地問題的負責方、可行後備方案，以及何時才宜公布開課日期。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Obtain the land register, grant and lot plan and verify the exit boundary. Exclude the strip from the available escape route until an enforceable right and compliant route are established.",
+          "zh": "索取土地登記冊、批地文件及地段圖，核實出口與地界。在確立可執行權利及合規路線前，不能把該地帶計入可用的逃生途徑。"
+        },
+        {
+          "en": "Address permanent school use through the leaseholder and LandsD. Distinguish modifying the existing user clause from seeking a lot extension or land exchange for the extra strip, subject to government agreement.",
+          "zh": "由承租人聯同地政總署處理永久學校用途。分清修訂現有用途條款及就額外土地申請擴展地段或換地，後者須獲政府同意。"
+        },
+        {
+          "en": "Obtain the planning decision for school use and coordinate the AP’s building and fire-safety checks. Identify EDB school registration or provisional registration as a separate prerequisite to operation.",
+          "zh": "就學校用途取得規劃決定，由認可人士統籌樓宇及消防安全查核。指出開辦前另須向教育局辦妥學校註冊或臨時註冊。"
+        },
+        {
+          "en": "Calculate the crane tip at +76 mPD, 4 m above the case limit. Check the current restriction plan and seek a lower lifting arrangement or the relevant CAD exemption before crane operation.",
+          "zh": "算出機頂標高+76米，超出題設上限4米。核對現行高度限制圖，操作前改用較低吊運方案，或向民航處申請適用豁免。"
+        },
+        {
+          "en": "Sketch an exit contained on land with verified rights and have its safety assessed. Recommend conditional commitments until the land, approval, registration and construction programme can be evidenced.",
+          "zh": "草擬位於已確認使用權範圍內的出口，並評估安全性。土地、審批、註冊及施工時間表有文件支持前，只宜作有條件的承諾。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "EDB · Registration for non-purpose-built school premises",
+            "zh": "教育局 · 非專為學校而設計的校舍註冊指引"
+          },
+          "url": "https://www.edb.gov.hk/en/sch-admin/sch-registration/about-sch-registration/info-application-sch-registration.html"
+        },
+        {
+          "title": {
+            "en": "LandsD · Lease modification and land exchange",
+            "zh": "地政總署 · 契約修訂及換地"
+          },
+          "url": "https://www.landsd.gov.hk/en/land-disposal-transaction/land-transaction/lease-modification-land-exchange.html"
+        },
+        {
+          "title": {
+            "en": "CAD · Airport Height Restriction Plans",
+            "zh": "民航處 · 機場高度限制圖"
+          },
+          "url": "https://www.cad.gov.hk/english/obstructions.html"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why can the roof fit the height restriction while the works programme still fails?",
+      "zh": "為何屋頂符合高度限制，工程時間表仍可能無法落實？"
+    },
+    "recallAnswer": {
+      "en": "The restriction can also affect temporary equipment. Here the crane exceeds the mapped level during erection even though the roof is lower.",
+      "zh": "限制亦可適用於臨時設備；本題屋頂較低，但架設期間起重機會超出圖示標高。"
+    },
+    "followUp": {
+      "en": "Which parts of your advice survive if the school finds a compliant internal exit?",
+      "zh": "如找到合規的內部出口，哪些問題仍須處理？"
+    },
+    "scenario": {
+      "en": "A revised lifting plan caps the tip at +71 mPD. What is now resolved on the stated facts?",
+      "zh": "新吊運方案把機頂限於+71米。按題設，哪個問題已解決？"
+    },
+    "choices": [
+      {
+        "en": "Permanent school use under the lease.",
+        "zh": "地契對永久學校用途的限制。"
+      },
+      {
+        "en": "Registration of the school.",
+        "zh": "學校註冊。"
+      },
+      {
+        "en": "The crane-height conflict with the supplied limit.",
+        "zh": "起重機與題設高度限制的衝突。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "The lease still permits offices only.",
+        "zh": "地契仍只准辦公室用途。"
+      },
+      {
+        "en": "A lifting plan provides no EDB registration decision.",
+        "zh": "吊運方案並非教育局的註冊決定。"
+      },
+      {
+        "en": "The revised tip is 1 m below the case limit. The other permissions still require action.",
+        "zh": "機頂比題設上限低1米，其餘許可仍須跟進。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 1, syllabus 3. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷一，範圍第3項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.edb.gov.hk/en/sch-admin/sch-registration/about-sch-registration/info-application-sch-registration.html",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "tender-shortlist-to-final-certificate",
+    "topic": "hk-tender-contract-administration",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "From contractor shortlist to final certificate",
+      "zh": "由承建商入圍至發出最終證明書"
+    },
+    "objective": {
+      "en": "Allocate responsibilities across a project and advise on selection, default and final certification from the record available at each stage.",
+      "zh": "按各階段掌握的紀錄劃分項目責任，就甄選、失責及最終發證提出建議。"
+    },
+    "body": [
+      {
+        "en": "Keep the employer’s award decision, the design team’s evaluation and the contractor’s delivery obligations visible in the decision record. Revisit that record when the same package fails later.",
+        "zh": "在決策紀錄中列明僱主的批標決定、設計團隊的評審及承建商的履約責任。同一分項工程其後出問題時，回查這份紀錄。"
+      }
+    ],
+    "example": {
+      "en": "A clinic fit-out uses the HKSAR Private Edition 2025 With Quantities. Tender rules make two occupied-clinic references mandatory. Bid A is HK$9.0m with one reference; bid B is HK$9.4m with two verified references. The published rules prohibit adding new references after closing.",
+      "zh": "診所裝修採用香港私人建築合約2025年版（附工程量）。招標規則要求兩份營運中診所的工程證明。甲標900萬港元，只有一份；乙標940萬港元，有兩份已核實。公布的規則不容許截標後補交新證明。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "Only the employer can award. The architect coordinates design and certifies, the QS assesses valuation, and the main contractor manages its specialist installer. After award the installer leaves and progress stops. The project file has no served default notice. Later assume the contractor recovers, reaches practical completion and repairs an installation during the defects period.",
+        "zh": "只有僱主有權批標。建築師統籌設計及發證，工料測量師評估工程款，總承建商管理專業安裝分包商。批標後安裝商離場，工程停頓，檔案內無已送達的失責通知。其後假設承建商恢復施工、達至實質竣工，並在保修期內完成一項裝置修補。"
+      },
+      "deliverable": {
+        "en": "Prepare a stage-by-stage recommendation from brief to closeout. Name the decision-maker and record at each stage. Explain whether the cheaper bidder can qualify, whether the employer can determine immediately on this record and what must precede final certification.",
+        "zh": "由擬定綱要至結算逐階段提出建議，列出決策者及所需紀錄。說明較低標書能否入圍、僱主憑現有紀錄能否即時終止承建商的聘用，以及發出最終證明書前須完成的事項。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Have the client approve the brief, budget and selection criteria. Have the consultants coordinate the documents and record equal assessment of the mandatory references.",
+          "zh": "由客戶確認綱要、預算及甄選準則；由顧問協調招標文件，記錄如何按相同標準核對必須提交的工程證明。"
+        },
+        {
+          "en": "Exclude A under the published rule and explain the HK$0.4m difference. Recommend B subject to the remaining checks, reserving the signed award to the employer.",
+          "zh": "按公布規則剔除甲標並交代40萬港元差額；完成其他核查後推薦乙標，由僱主簽發批標文件。"
+        },
+        {
+          "en": "Require the main contractor to account for its specialist and propose recovery. Record the missed work, programme impact and independent site evidence.",
+          "zh": "要求總承建商交代分包商情況並提出趕工方案；記錄未完成工作、工期影響及獨立地盤證據。"
+        },
+        {
+          "en": "Check the signed form’s default ground, authorised sender, service and cure process. Advise against immediate determination on the stated record and reassess with the employer after any valid notice and response.",
+          "zh": "按已簽合約核對失責理由、獲授權發函者、送達及補救程序；現有紀錄不足以即時終止聘用，應在有效通知及回應後與僱主重新評估。"
+        },
+        {
+          "en": "Document inspection, retest and making good of defects. Have the QS reconcile the final account and the architect verify the contractual certification conditions and period before issuing the final certificate.",
+          "zh": "記錄缺陷修補、查驗及重測；由工料測量師核對最終帳目，建築師核實合約的發證條件及期限後才發出最終證明書。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "HKIA · Paper 2 study guide and worked problems",
+            "zh": "香港建築師學會 · 試卷二指南及實務例題"
+          },
+          "url": "https://www.hkia.net/en/whats-on/3/information/detail/417"
+        },
+        {
+          "title": {
+            "en": "HKIA · 2025 private building contract options",
+            "zh": "香港建築師學會 · 2025年私人建築合約選項"
+          },
+          "url": "https://www.hkia.net/en/whats-on/3/information/detail/899"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why retain the tender evaluation after appointing the contractor?",
+      "zh": "承建商獲委任後，為何仍須保留評標紀錄？"
+    },
+    "recallAnswer": {
+      "en": "It explains the basis of selection and the commitments checked at award. Later performance must be assessed on contract and site evidence as well.",
+      "zh": "紀錄說明甄選依據及批標時核對的承諾。其後仍須按合約與地盤證據評估履約表現。"
+    },
+    "followUp": {
+      "en": "What would you seek if the contractor says the delay arose from a late design change?",
+      "zh": "如承建商指延誤源於遲來的設計更改，你會索取甚麼紀錄？"
+    },
+    "scenario": {
+      "en": "The specialist has left and there is no served notice. What should the employer do first?",
+      "zh": "專業分包商已離場，但沒有已送達的通知。僱主應先怎樣做？"
+    },
+    "choices": [
+      {
+        "en": "Appoint the specialist’s replacement at the contractor’s expense immediately.",
+        "zh": "立即代聘分包商並向總承建商收費。"
+      },
+      {
+        "en": "Establish the facts, recovery proposal and applicable contractual steps.",
+        "zh": "核實事實、補救方案及適用合約程序。"
+      },
+      {
+        "en": "Issue the final certificate.",
+        "zh": "發出最終證明書。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "Verify the contractual entitlement and procedure before charging replacement costs.",
+        "zh": "先核實合約權利及程序，才可追討替補費用。"
+      },
+      {
+        "en": "This preserves the evidence and identifies the decision the employer can actually take.",
+        "zh": "這可保存證據，並釐清僱主實際可作的決定。"
+      },
+      {
+        "en": "The works and closeout requirements remain outstanding.",
+        "zh": "工程及結算條件尚未完成。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 2, syllabus 1, 2. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷二，範圍第1及2項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.hkia.net/en/whats-on/3/information/detail/417",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "plant-procurement-cost-and-risk",
+    "topic": "hk-procurement-strategy",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "Choosing a plant contract against a ten-year budget",
+      "zh": "按十年預算選擇機電採購方案"
+    },
+    "objective": {
+      "en": "Compare programme and whole-life cost, then allocate quantity and specialist-interface risks under a stated procurement route.",
+      "zh": "比較工期及全期成本，再按選定的採購方式分配工程量及專業分包界面風險。"
+    },
+    "body": [
+      {
+        "en": "A tender price pays for the initial installation. When both systems meet the performance brief, use a common operating period and include maintenance and replacement before recommending a route.",
+        "zh": "投標價反映初次安裝成本。兩套系統均符合性能要求時，應按相同營運期計入維修及更換費用，再建議採購方式。"
+      }
+    ],
+    "example": {
+      "en": "Route A is a consultant-designed tender at HK$8.0m taking 12 months. Energy costs HK$0.50m annually and maintenance HK$0.15m annually. Route B is design-and-build at HK$8.8m taking 9 months, with annual energy of HK$0.39m and maintenance of HK$0.11m.",
+      "zh": "甲方案由顧問設計後招標，造價800萬港元，需時12個月，每年能源及維修費分別為50萬和15萬港元。乙方案採設計及建造，造價880萬港元，需時9個月，每年能源及維修費分別為39萬和11萬港元。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "The employer needs handover in ten months and can fund up to HK$9m initially. Over ten years A needs one HK$0.30m replacement and B one HK$0.50m replacement. Ignore discounting, escalation and residual value for this comparison. For A compare the 2025 private With Quantities and Without Quantities options. The client also wants to name a controls installer while cable routes remain unmeasured.",
+        "zh": "僱主要求十個月內移交，初期資金上限為900萬港元。十年間甲、乙各須更換設備一次，分別花費30萬及50萬港元。本題不計折現、價格變動及殘值。就甲方案比較2025年私人版附工程量與不附工程量合約。電纜路徑仍未量度，客戶亦希望指定控制系統安裝商。"
+      },
+      "deliverable": {
+        "en": "Submit an options note with comparable ten-year totals, a recommendation against the deadline, and a sensitivity test if B’s annual energy increases by HK$0.10m. Explain what each form would require to price the cable risk and how nomination affects coordination.",
+        "zh": "撰寫方案建議，列出可比較的十年總成本，按期限作推薦，並測試乙方案每年能源費增加10萬港元的影響。說明兩種合約如何處理電纜數量風險，以及指定分包對協調的影響。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Calculate A at HK$14.80m (8.0 + 10 × 0.65 + 0.30). Calculate B at HK$14.30m (8.8 + 10 × 0.50 + 0.50).",
+          "zh": "甲方案為1,480萬港元（800 + 10 × 65 + 30）；乙方案為1,430萬港元（880 + 10 × 50 + 50）。"
+        },
+        {
+          "en": "Recommend B on the base assumptions because it meets the capital ceiling and deadline. Under the energy sensitivity B rises to HK$15.30m; identify the time advantage still to be valued.",
+          "zh": "按基本假設推薦乙方案，因其符合初期資金及限期要求。敏感度測試下乙升至1,530萬港元，須另行權衡提早移交的價值。"
+        },
+        {
+          "en": "For A with quantities, identify the uncertain cable item in the bills and specify its measurement and valuation basis. Avoid assuming every item in a bills contract is remeasured.",
+          "zh": "甲如採附工程量合約，須在清單標明數量未定的電纜項目及量度、估值方法；不能假定所有清單項目均按實量結算。"
+        },
+        {
+          "en": "For A without quantities, define scope and design information for comparable lump sums. For unresolved runs agree a quantified assumption or provisional item with an adjustment rule before award.",
+          "zh": "甲如採不附工程量合約，須界定範圍及設計資料，讓各方按同一基礎報總價；未定路段須在批標前議定數量假設或暫列項目及調整方法。"
+        },
+        {
+          "en": "Explain that a nominated subcontract supplements a main contract and does not settle cable risk by itself. Allocate builder’s work, controls design, integration testing and access in an interface schedule signed off by the relevant parties.",
+          "zh": "說明指定分包合約配合總合約使用，不能單憑指定分包解決電纜數量風險；以界面表劃分土建配合、控制設計、聯合測試及進場責任，交相關各方確認。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "HKIA · 2025 private building contract options",
+            "zh": "香港建築師學會 · 2025年私人建築合約選項"
+          },
+          "url": "https://www.hkia.net/en/whats-on/3/information/detail/899"
+        },
+        {
+          "title": {
+            "en": "HKIA · Paper 2 study guide and worked problems",
+            "zh": "香港建築師學會 · 試卷二指南及實務例題"
+          },
+          "url": "https://www.hkia.net/en/whats-on/3/information/detail/417"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why might the lower ten-year-cost option change when the contractor guarantees only capital price?",
+      "zh": "如承建商只保證建造價，為甚麼十年成本較低的方案可能改變？"
+    },
+    "recallAnswer": {
+      "en": "Operating assumptions drive the comparison. Obtain duty profiles, maintenance terms and evidence of achievable performance before relying on the saving.",
+      "zh": "比較結果取決於營運假設。須核對運行模式、維修條款及性能證據，方可採信節省金額。"
+    },
+    "followUp": {
+      "en": "Which employer requirement would you retain in a design-and-build tender to test predicted energy performance?",
+      "zh": "採設計及建造招標時，你會保留哪項僱主要求，以驗證預計能源表現？"
+    },
+    "scenario": {
+      "en": "B’s energy cost increases by HK$0.10m each year. What happens over ten years?",
+      "zh": "乙方案每年能源費增加10萬港元，十年後結果如何？"
+    },
+    "choices": [
+      {
+        "en": "B costs HK$0.50m more than A and still meets the handover target.",
+        "zh": "乙比甲貴50萬港元，但仍符合移交期限。"
+      },
+      {
+        "en": "B remains HK$0.50m cheaper.",
+        "zh": "乙仍便宜50萬港元。"
+      },
+      {
+        "en": "A meets the ten-month target.",
+        "zh": "甲符合十個月期限。"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "The extra HK$1.00m changes B from HK$14.30m to HK$15.30m.",
+        "zh": "額外100萬港元使乙由1,430萬增至1,530萬港元。"
+      },
+      {
+        "en": "The initial saving is reversed by ten years of higher energy costs.",
+        "zh": "十年能源費增加，抵銷了原有成本優勢。"
+      },
+      {
+        "en": "The change concerns cost. A still takes 12 months.",
+        "zh": "改變的是成本，甲仍需12個月。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 2, syllabus 3, 6. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷二，範圍第3及6項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.hkia.net/en/whats-on/3/information/detail/899",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "site-inspector-instruction-authority",
+    "topic": "hk-tender-contract-administration",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "Who can order a change on these two sites?",
+      "zh": "這兩個地盤由誰發出更改指示？"
+    },
+    "objective": {
+      "en": "Distinguish observation, delegated inspection, an instruction changing the works and independent certification under two appointments.",
+      "zh": "根據兩份委任文件，區分現場觀察、獲轉授的檢查、改動工程的指示及獨立發證。"
+    },
+    "body": [
+      {
+        "en": "Write down the act being requested and its effect on the contractor before deciding who can authorise it. Check the signed form, amendments and any written delegation actually communicated to the contractor.",
+        "zh": "先寫清楚所要求的行動及對承建商的影響，再確定誰有權授權。查閱已簽合約、修訂及已通知承建商的書面轉授文件。"
+      }
+    ],
+    "example": {
+      "en": "On both sites a delivery ticket describes the wrong door closer and an inspector suggests a dearer alternative. The contractor asks for an instruction and advance payment before closing the ceiling.",
+      "zh": "兩個地盤的送貨單均顯示閉門器型號不符，檢查人員建議改用較昂貴的替代品。承建商要求在封閉天花前取得指示及預付款。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "Private site P uses the HKSAR Private Edition 2025 Without Quantities. Its appointment limits the clerk of works to inspection and reporting. Public site G uses Government GCC for Building Works 1999. Its notified delegation permits the Architect’s Representative to require a specified test only. Both contracts reserve variations and certification to the Architect in this exercise.",
+        "zh": "私人地盤P採用2025年私人版不附工程量合約，工程監督的委任只涵蓋視察及報告。政府地盤G採用《政府建築工程一般合約條款》1999年版，已通知的轉授只容許建築師代表要求一項指明測試。本題兩份合約均把工程更改及發證權保留予建築師。"
+      },
+      "deliverable": {
+        "en": "Prepare a two-column authority note for the contractor. Contrast what can happen immediately on each site, identify the records needed and state how any substitution and payment should be decided.",
+        "zh": "以雙欄備忘錄向承建商交代兩個地盤可即時採取的行動、所需紀錄，以及替代物料及付款的決定程序。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "For both sites record the ticket, approved specification, location and photographs. Preserve the opportunity to inspect before concealment and report promptly.",
+          "zh": "兩個地盤均記錄送貨單、核准規格、位置及相片；保留在封閉前查驗的機會並及時報告。"
+        },
+        {
+          "en": "On P the clerk can witness and record the mismatch. Refer the proposed substitution to the Architect because the stated appointment gives no independent change or payment authority.",
+          "zh": "P的工程監督可見證並記錄不符情況；其委任沒有獨立更改或批准付款的權力，須把替代建議交建築師處理。"
+        },
+        {
+          "en": "On G identify the notified test delegation and require only that test within its terms. Refer a cost or scope change outside the delegation to the Architect.",
+          "zh": "G須核對已通知的測試權限，只能依條款要求該項測試；涉及費用或範圍而超出授權的改動須轉交建築師。"
+        },
+        {
+          "en": "Verify performance, compatibility and approval requirements before selecting a substitute. Issue any authorised variation through the contractual channel with its time and valuation basis recorded.",
+          "zh": "選定替代品前核實性能、相容性及審批要求；如獲授權更改，須按合約途徑發指示，記錄工期及估值依據。"
+        },
+        {
+          "en": "Seek the QS’s valuation and evidence of entitlement. The Architect must independently assess what is due under the applicable payment terms before certifying.",
+          "zh": "取得工料測量師的估值及付款權利依據；建築師須按適用付款條款獨立評估應付金額後才發證。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "Government GCC for Building Works (1999), clause 2",
+            "zh": "《政府建築工程一般合約條款》（1999），第2條"
+          },
+          "url": "https://www.devb.gov.hk/filemanager/en/content_188/gf541a.pdf"
+        },
+        {
+          "title": {
+            "en": "HKIA · 2025 private building contract options",
+            "zh": "香港建築師學會 · 2025年私人建築合約選項"
+          },
+          "url": "https://www.hkia.net/en/whats-on/3/information/detail/899"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why check the delegation itself when a representative has been present at every inspection?",
+      "zh": "代表每次都在場視察，為何仍須核對轉授文件？"
+    },
+    "recallAnswer": {
+      "en": "Attendance establishes involvement. The delegation identifies the powers, limits and conditions actually communicated on this contract.",
+      "zh": "出席只說明曾參與，轉授文件才列明這份合約已通知的權力、限制及條件。"
+    },
+    "followUp": {
+      "en": "What would change if a new delegation expressly covered instructions up to a stated value?",
+      "zh": "若新轉授明確容許發出指明金額以內的指示，情況有何不同？"
+    },
+    "scenario": {
+      "en": "G’s representative has required the authorised test. Who decides whether the dearer closer changes the contract price?",
+      "zh": "G的代表已要求進行獲授權的測試。誰決定較昂貴的閉門器會否改變合約價？"
+    },
+    "choices": [
+      {
+        "en": "The supplier who priced the closer.",
+        "zh": "為閉門器報價的供應商。"
+      },
+      {
+        "en": "The representative by virtue of witnessing the test.",
+        "zh": "見證測試的建築師代表。"
+      },
+      {
+        "en": "The Architect through the contractual instruction and valuation process.",
+        "zh": "建築師透過合約的指示及估值程序決定。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "A quotation gives a price but does not approve it.",
+        "zh": "報價列明價格，並不等於獲准。"
+      },
+      {
+        "en": "The stated delegation covers the test alone.",
+        "zh": "題設轉授只涵蓋測試。"
+      },
+      {
+        "en": "The reservation of powers controls the decision on this project.",
+        "zh": "本項目保留予建築師的權力決定了分工。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 2, syllabus 5. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷二，範圍第5項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.devb.gov.hk/filemanager/en/content_188/gf541a.pdf",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "dispute-remedy-and-urgent-evidence",
+    "topic": "hk-project-management",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "Which dispute route protects the evidence today?",
+      "zh": "哪種爭議處理途徑可在今天保全證據？"
+    },
+    "objective": {
+      "en": "Choose a process for a negotiated repair, a binding valuation decision and urgent preservation of evidence.",
+      "zh": "分別就協商修補、具約束力的估值裁決及緊急保全證據選擇合適程序。"
+    },
+    "body": [
+      {
+        "en": "Start with the remedy and how soon it is needed. Record the agreed dispute clause, who is bound by it and who can settle on each party’s behalf.",
+        "zh": "先界定所需濟助及時限，再記錄議定的爭議條款、受其約束的人士，以及各方有權和解的代表。"
+      }
+    ],
+    "example": {
+      "en": "A private 2025 With Quantities contract includes a project amendment referring final valuation disputes to Hong Kong arbitration. The parties can agree to mediate. A disputed façade panel is due to be disposed of tomorrow. No tribunal has yet been constituted.",
+      "zh": "一份2025年私人版附工程量合約經項目修訂，把最終估值爭議交香港仲裁。雙方可協議調解。一塊有爭議的外牆板將於明天棄置，目前尚未組成仲裁庭。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "The employer wants the panel retained, the contractor wants HK$600,000 and both want a practical repair sequence. A separate consultant, outside the assumed arbitration agreement, disputes responsibility. Assume contractual notice and statutory rights must be checked independently.",
+        "zh": "僱主要求保留外牆板，承建商追討60萬港元，雙方均希望議定可行的修補次序。另一顧問否認責任，題設的仲裁協議並不涵蓋該顧問。合約通知及法定權利須另行核對。"
+      },
+      "deliverable": {
+        "en": "Write a triage note for the employer. Set out today’s preservation steps, the scope for a negotiated agreement, and the binding route if valuation remains disputed. Explain the effect of the consultant’s position.",
+        "zh": "向僱主撰寫處理次序備忘錄，交代今天保全證據的步驟、可協商範圍，以及估值爭議未解決時取得具約束力裁決的途徑。說明該顧問的地位有何影響。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Request immediate written agreement to retain, label and jointly inspect the panel. Record condition, location and custody before removal.",
+          "zh": "即時書面要求保留、標識及共同查驗外牆板；移走前記錄狀況、位置及保管人。"
+        },
+        {
+          "en": "If voluntary preservation fails, obtain urgent legal advice on interim relief, including a court application in support of arbitration where available. Identify the threatened disposal and timing as the reason for urgency.",
+          "zh": "如未能自願保全，緊急徵詢法律意見，考慮適用的臨時措施，包括向法院申請支援仲裁的濟助；以即將棄置證物的時間說明緊迫性。"
+        },
+        {
+          "en": "Use mediation to explore repair access, sequence and settlement with authorised representatives. Record any agreed scope, payment and releases in a signed settlement.",
+          "zh": "由獲授權代表透過調解商議進場、修補次序及和解；把議定範圍、付款及解除責任條款寫入已簽和解協議。"
+        },
+        {
+          "en": "For unresolved employer–contractor valuation, check notice and referral steps and invoke the agreed arbitration route. Distinguish an arbitral award from a mediator’s proposals.",
+          "zh": "對未解決的僱主與承建商估值爭議，核對通知及轉介程序，按約進行仲裁；區分仲裁裁決與調解員的建議。"
+        },
+        {
+          "en": "Check the consultant’s own dispute agreement before proposing joinder or litigation. Obtain advice on court proceedings where no arbitration agreement applies and on parallel deadlines and statutory remedies.",
+          "zh": "建議合併處理或訴訟前，先查核顧問本身的爭議協議；如不受仲裁協議約束，須就法院程序、並行期限及法定濟助徵詢意見。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "Cap. 609, section 45 · Court interim measures",
+            "zh": "第609章第45條 · 法院的臨時措施"
+          },
+          "url": "https://www.elegislation.gov.hk/hk/cap609#sec45"
+        },
+        {
+          "title": {
+            "en": "Judiciary · Mediation FAQs",
+            "zh": "司法機構 · 調解常見問題"
+          },
+          "url": "https://mediation.judiciary.hk/en/mediation_faq.html"
+        },
+        {
+          "title": {
+            "en": "DOJ · Arbitration in Hong Kong",
+            "zh": "律政司 · 香港仲裁"
+          },
+          "url": "https://www.doj.gov.hk/en/legal_dispute/arbitration.html"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why might a party use the court while keeping the main dispute in arbitration?",
+      "zh": "為何當事人可在維持仲裁的同時求助法院？"
+    },
+    "recallAnswer": {
+      "en": "An urgent interim measure may preserve evidence until the agreed tribunal can determine the merits. Jurisdiction, urgency and the relief sought must be checked.",
+      "zh": "緊急臨時措施可在仲裁庭處理實質爭議前保全證據。仍須查核司法管轄權、迫切性及所求濟助。"
+    },
+    "followUp": {
+      "en": "How does your recommendation change if all parties sign a joint preservation undertaking today?",
+      "zh": "如各方今天共同簽署保全證據承諾，你的建議有何改變？"
+    },
+    "scenario": {
+      "en": "Both parties accept mediation but the panel will be discarded tomorrow. What comes first?",
+      "zh": "雙方同意調解，但外牆板明天將棄置。應先做甚麼？"
+    },
+    "choices": [
+      {
+        "en": "Wait for the mediator to issue a binding direction.",
+        "zh": "等候調解員發出具約束力的指令。"
+      },
+      {
+        "en": "Secure preservation by agreement or urgently seek advice on interim relief.",
+        "zh": "協議保全證據，必要時立即就臨時濟助徵詢意見。"
+      },
+      {
+        "en": "Assume mediation stops all notice periods.",
+        "zh": "假設調解會中止所有通知期限。"
+      }
+    ],
+    "correct": 1,
+    "feedback": [
+      {
+        "en": "A mediator facilitates agreement without imposing a binding order.",
+        "zh": "調解員協助達成共識，不能強加有約束力的命令。"
+      },
+      {
+        "en": "This addresses the imminent loss while keeping the merits route available.",
+        "zh": "這可處理證據即將滅失的風險，同時保留處理實質爭議的途徑。"
+      },
+      {
+        "en": "Check each deadline and any express standstill separately.",
+        "zh": "須逐項核對期限及有否明訂暫緩安排。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 2, syllabus 8. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷二，範圍第8項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.elegislation.gov.hk/hk/cap609#sec45",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "engagement-scope-and-fee-options",
+    "topic": "hk-fee-proposal-strategy",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "Pricing a two-stage appointment before accepting it",
+      "zh": "接受兩階段委任前如何訂定收費？"
+    },
+    "objective": {
+      "en": "Recommend a fee basis for defined and uncertain services and allocate specialist appointments in writing.",
+      "zh": "就已界定及未確定的服務建議收費基礎，並以書面釐清專業顧問的委任安排。"
+    },
+    "body": [
+      {
+        "en": "Separate what the practice can deliver for a fixed sum from work dependent on the survey findings. State deliverables, assumptions and the person authorised to commission a change.",
+        "zh": "把可按固定費完成的工作與視乎勘察結果的工作分開，列明成果、假設及有權委託更改的人士。"
+      }
+    ],
+    "example": {
+      "en": "A clinic owner seeks a feasibility report and “all approvals and construction services”. Your offer allows HK$64,000 for one survey visit, two options and one workshop. Additional workshops are estimated at six hours each at HK$1,200/hour.",
+      "zh": "診所業主要求可行性報告及「所有審批與施工服務」。你的報價為64,000港元，涵蓋一次勘察、兩個方案及一次工作坊。每次額外工作坊預計六小時，每小時1,200港元。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "Two additional workshops are requested. The owner will appoint the structural engineer directly. The remaining project scope and construction duration depend on the survey. The owner asks the architect to start today on a single fee and guarantee approval. No agreement has been signed.",
+        "zh": "業主要求多辦兩次工作坊，並會直接委任結構工程師。餘下服務範圍及工期視乎勘察結果。業主要求建築師今天按單一費用開工，並保證獲批。雙方尚未簽署協議。"
+      },
+      "deliverable": {
+        "en": "Draft the commercial terms of your reply before mobilisation. Price the additional workshops, propose a basis for each phase and define who pays whom, what triggers a further appointment and who owns each approval decision.",
+        "zh": "在開工前擬備商務回函，計算額外工作坊費用、建議各階段收費基礎、界定付款關係、後續委任的啟動條件及審批決策權。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Define the first-stage report, visit, two options and included workshop. Specify what falls outside the HK$64,000 fee, including later submissions and construction-stage work.",
+          "zh": "界定首階段報告、勘察、兩個方案及已包括的一次工作坊；列明64,000港元未涵蓋其後呈交文件及施工階段服務。"
+        },
+        {
+          "en": "Calculate HK$14,400 for 12 extra hours and HK$78,400 total on those assumptions. Obtain written approval of a cap or time-record basis before the extra work.",
+          "zh": "按12個額外工時計算14,400港元，按題設合共78,400港元；額外工作前須以書面批准上限或實報工時基礎。"
+        },
+        {
+          "en": "Have the client contract with and pay its structural engineer. Define the architect’s coordination deliverables and identify who provides and signs specialist design advice.",
+          "zh": "由客戶與結構工程師訂約及付款；界定建築師的協調成果，並確定由誰提供及簽署專業設計意見。"
+        },
+        {
+          "en": "Propose a separate post-survey scope, stages and fee with stated assumptions on visits and programme. Set review points and require written approval for additional services.",
+          "zh": "勘察後另訂服務範圍、階段及費用，列明巡查次數及工期假設；設定檢討節點，額外服務須先獲書面批准。"
+        },
+        {
+          "en": "Record deliverable-based invoicing, expenses and authority to instruct before mobilisation. Limit the undertaking to the agreed professional services and identify the approving authority as decision-maker.",
+          "zh": "動員前訂明按成果開票、開支及發指示權；承諾以議定專業服務為限，並指出批核由主管當局決定。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "HKIA Code of Professional Conduct",
+            "zh": "香港建築師學會《專業行為守則》"
+          },
+          "url": "https://www.hkia.net/en/about-us/code-of-professional-conduct"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why is an hourly rate alone insufficient to agree the fee for extra workshops?",
+      "zh": "為何只有時薪不足以議定額外工作坊費用？"
+    },
+    "recallAnswer": {
+      "en": "The scope, allowed hours or cap, evidence of time and authority to start still need agreement. Otherwise the final charge is open to dispute.",
+      "zh": "仍須議定範圍、工時或上限、工時紀錄及開工授權，否則最終收費可能有爭議。"
+    },
+    "followUp": {
+      "en": "What changes in the fee and responsibility schedule if the architect is asked to subcommission the engineer?",
+      "zh": "若改由建築師分判結構工程師服務，收費及責任表應如何修改？"
+    },
+    "scenario": {
+      "en": "The owner wants two extra six-hour workshops at HK$1,200 per hour. What sum should be agreed for the extras?",
+      "zh": "業主要求多辦兩次各六小時的工作坊，每小時1,200港元。額外服務應議定多少費用？"
+    },
+    "choices": [
+      {
+        "en": "HK$14,400",
+        "zh": "14,400港元"
+      },
+      {
+        "en": "HK$7,200",
+        "zh": "7,200港元"
+      },
+      {
+        "en": "HK$78,400",
+        "zh": "78,400港元"
+      }
+    ],
+    "correct": 0,
+    "feedback": [
+      {
+        "en": "Two sessions × six hours × HK$1,200 gives HK$14,400.",
+        "zh": "兩次 × 六小時 × 1,200港元 = 14,400港元。"
+      },
+      {
+        "en": "This covers one extra session only.",
+        "zh": "這只涵蓋一次額外工作坊。"
+      },
+      {
+        "en": "This includes the original fixed fee.",
+        "zh": "這包括原有固定費用。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 2, syllabus 9. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷二，範圍第9項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.hkia.net/en/about-us/code-of-professional-conduct",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "competition-conflict-and-project-credit",
+    "topic": "hk-professional-conduct",
+    "basis": "application",
+    "aliases": [
+      "essay",
+      "written practice",
+      "論述題",
+      "筆試練習"
+    ],
+    "title": {
+      "en": "A juror’s invitation and a disputed project credit",
+      "zh": "評審邀請與有爭議的項目署名"
+    },
+    "objective": {
+      "en": "Give written advice on eligibility, confidential information, permission and attribution before entering a competition.",
+      "zh": "在參賽前就資格、保密資料、使用許可及署名提出書面意見。"
+    },
+    "body": [
+      {
+        "en": "Read the conditions for this competition and identify whose relationships must be declared. Separately establish permission to reproduce each exhibit and an accurate account of who designed the work.",
+        "zh": "先讀本次比賽章程，查明須申報哪些人士的關係；再逐項釐清展示資料的轉載許可，以及實際設計者的署名。"
+      }
+    ],
+    "example": {
+      "en": "A director accepted a place on the judging panel yesterday and received a confidential briefing. Today the same director’s practice wants to enter. Its draft portfolio credits a completed library solely to the practice, although its team designed only the interior fit-out for another lead architect.",
+      "zh": "一名董事昨天接受評審委任並收到機密簡報，今天其事務所擬參賽。參賽作品集把一間已落成圖書館全數歸功於該所，但團隊其實只在另一總建築師主持下負責室內裝修。"
+    },
+    "exercise": {
+      "heading": {
+        "en": "Written exercise",
+        "zh": "筆試練習"
+      },
+      "brief": {
+        "en": "For this fictional competition the published conditions bar jurors and their practices from entry. Queries go through the organiser’s written channel. The portfolio includes a photographer’s image licensed for the client’s internal use only. The submission deadline is tomorrow.",
+        "zh": "本虛構比賽章程明訂評審及其事務所不得參賽，查詢須經主辦方書面渠道提交。作品集內一張攝影作品只獲准供客戶內部使用，截件日期為明天。"
+      },
+      "deliverable": {
+        "en": "Draft advice to the directors and a factual disclosure to the organiser. Decide whether to submit on these facts, how to handle the briefing and how to correct the portfolio for any future permitted use.",
+        "zh": "向董事撰寫意見，並擬備向主辦方作出的事實申報。按題設決定是否交件、如何處理簡報，以及日後如獲准使用時應怎樣修正作品集。"
+      },
+      "review": {
+        "en": "Atlas marking guide, 10 marks. Each numbered item has two checks worth one mark each. Award each mark for advice applied to the facts in the brief.",
+        "zh": "圖集自評準則，滿分10分。以下每項有兩個得分點，每點1分，須按題設事實提出具體意見才給分。"
+      },
+      "criteria": [
+        {
+          "en": "Identify the express eligibility bar and advise withholding the entry. A last-minute resignation does not itself restore eligibility or undo access to confidential material.",
+          "zh": "指出明訂的資格限制並建議不交件；最後一刻辭任不會自動恢復資格，也不能消除已接觸機密資料的事實。"
+        },
+        {
+          "en": "Disclose the appointment, dates and practice relationship through the organiser’s designated channel. Request a written determination and keep the correspondence.",
+          "zh": "循主辦方指定渠道申報委任、日期及事務所關係；要求書面決定並保存往來紀錄。"
+        },
+        {
+          "en": "Restrict and document access to the briefing. Follow the organiser’s instructions on return or deletion and prevent its use by any entrant.",
+          "zh": "限制並記錄簡報的接觸權限；按主辦方指示交還或刪除，防止任何參賽者取用。"
+        },
+        {
+          "en": "Replace the sole-author claim with a precise description of the fit-out role. Identify and credit the lead architect and other contributors accurately.",
+          "zh": "把獨力設計的說法改為準確描述室內裝修職責；如實列出總建築師及其他參與者的貢獻。"
+        },
+        {
+          "en": "Check client confidentiality and obtain a licence covering publication from the rights holder. Remove the image if permission is absent, even when the photographer is credited.",
+          "zh": "查核客戶保密要求，並向權利人取得涵蓋公開發表的授權；如未獲許可，即使已注明攝影師亦須移除相片。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "HKIA Code of Professional Conduct",
+            "zh": "香港建築師學會《專業行為守則》"
+          },
+          "url": "https://www.hkia.net/en/about-us/code-of-professional-conduct"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why can correcting the project credits still leave the portfolio unfit for publication?",
+      "zh": "為甚麼更正項目署名後，作品集仍可能不能公開發表？"
+    },
+    "recallAnswer": {
+      "en": "Attribution explains contributions. It does not extend the image licence or remove confidentiality obligations.",
+      "zh": "署名說明各方貢獻，並不會擴大影像使用授權或解除保密責任。"
+    },
+    "followUp": {
+      "en": "What material could the practice use if the photographer declines a publication licence?",
+      "zh": "如攝影師拒絕授權公開發表，事務所可改用甚麼資料？"
+    },
+    "scenario": {
+      "en": "The organiser confirms the practice is ineligible. Which response fits the facts?",
+      "zh": "主辦方確認事務所不具參賽資格。哪項行動適當？"
+    },
+    "choices": [
+      {
+        "en": "Submit through a colleague under another name.",
+        "zh": "借同事名義交件。"
+      },
+      {
+        "en": "Submit after crediting the juror.",
+        "zh": "註明該評審後交件。"
+      },
+      {
+        "en": "Withdraw the entry and document how the confidential material was handled.",
+        "zh": "撤回參賽並記錄機密資料的處理方式。"
+      }
+    ],
+    "correct": 2,
+    "feedback": [
+      {
+        "en": "Changing the name leaves the same prohibited relationship.",
+        "zh": "改名不能改變被禁止的關係。"
+      },
+      {
+        "en": "Attribution cannot cure the eligibility bar.",
+        "zh": "署名不能消除參賽資格限制。"
+      },
+      {
+        "en": "This follows the decision and preserves an account of the information received.",
+        "zh": "這符合主辦方決定，亦可追溯收到資料後的處理情況。"
+      }
+    ],
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/en/professional-assessment/hkia-arb-professional-assessment-handbook",
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025)",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）"
+    },
+    "sourceLocator": {
+      "en": "HKIA/ARB Professional Assessment Handbook (July 2025), Appendix D, Paper 2, syllabus 10. The project facts, commercial terms and marks are original teaching assumptions.",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》（2025年7月）附錄D，試卷二，範圍第10項。項目資料、商務條款及評分均為本練習設定。"
+    },
+    "purposeUrl": "https://www.hkia.net/en/about-us/code-of-professional-conduct",
+    "reviewed": "2026-11-30"
+  }
+]

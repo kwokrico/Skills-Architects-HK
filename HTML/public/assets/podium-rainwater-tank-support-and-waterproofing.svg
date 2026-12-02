@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230">
+  <style>
+    text {font: 14px Arial,sans-serif; fill: #193c44}
+    .key {font-weight:bold; text-anchor:middle; fill:white}
+    .tag {fill:#27535a}
+    .outline {stroke:#2b4852;stroke-width:2;fill:none}
+    .concrete {stroke:#526b71;stroke-width:1.4;fill:#d8e0df}
+    .water {fill:#c1e1f2}
+    .membrane {fill:none;stroke:#176d64;stroke-width:4;stroke-linejoin:round}
+    .guide {stroke:#64777a;fill:none;stroke-width:1.1}
+  </style>
+  <rect width="480" height="230" fill="#f7f9f8"/>
+  <path class="guide" d="M269 14v201" opacity=".5"/>
+  <!-- Section: the unusable water remains above the two beam bearings. -->
+  <rect x="54" y="29" width="162" height="82" fill="white"/>
+  <rect x="55" y="43" width="160" height="67" class="water"/>
+  <rect x="55" y="89" width="160" height="21" fill="#8fbfd9"/>
+  <rect x="54" y="29" width="162" height="82" class="outline"/>
+  <path class="guide" stroke-dasharray="4 3" d="M54 89h162"/>
+  <text x="109" y="73">3.6 m³</text><text x="109" y="105">0.4 m³</text>
+  <circle cx="24" cy="92" r="11" class="tag"/><text x="24" y="97" class="key">A</text>
+  <path class="guide" d="M35 92l19 8"/>
+  <path d="M74 112v9m121-9v9" stroke="#344951" stroke-width="6"/>
+  <rect x="32" y="122" width="211" height="9" fill="#344951"/>
+  <path class="concrete" d="M9 156h22v-24h26v24h155v-24h26v24h15v12h-14v21h-28v-21H58v21H30v-21H9z"/>
+  <path class="membrane" d="M9 155h18v-19m34 0v19h147v-19m34 0v19h11"/>
+  <path d="M43 137v38m182-38v38" stroke="#a04e25" stroke-width="2"/>
+  <path fill="#a04e25" d="m39 171 4 8 4-8zm182 0 4 8 4-8z"/>
+  <text x="21" y="209">24 kN</text><text x="201" y="209">24 kN</text>
+  <circle cx="24" cy="116" r="11" class="tag"/><text x="24" y="121" class="key">B</text>
+  <!-- Plinth detail: separate levels for the roof finish and membrane termination. -->
+  <circle cx="293" cy="26" r="11" class="tag"/><text x="293" y="31" class="key">C</text>
+  <path class="concrete" d="M286 47h44v112h128v19H286z"/>
+  <path d="M334 145h124v14H334z" fill="#dad4c6" stroke="#746e60"/>
+  <path class="membrane" d="M458 158H332V68h-7"/>
+  <path class="outline" d="M316 59h22v20l5 2"/>
+  <path class="guide" d="M347 68h102m-102 77h102m-92-77v77m-5-71 5-6 5 6m-10 65 5 6 5-6"/>
+  <text x="348" y="57">+100.260 m</text><text x="365" y="110">200 mm</text>
+  <text x="356" y="201">+100.060 m</text>
+  <path class="guide" d="M449 147l10 5v31l-10 6"/>
+</svg>

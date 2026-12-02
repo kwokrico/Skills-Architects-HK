@@ -45,19 +45,21 @@ flowchart LR
     explore --> maps["Project stages, statutory documents, handover records"]
 ```
 
-The atlas has **232 paper lessons and 18 dedicated interview cases** in English and Traditional Chinese. Paper 1 has 28 lessons and Paper 2 has 22. The technical papers cover structures (49), services and environmental controls (56), and materials and technology (55). Every illustrated lesson includes an annotated diagram, two scored questions with feedback and a “why” interview prompt. The [Professional Interview](public/papers/interview/index.html) and [專業面試](public/zh/papers/interview/index.html) pages offer all 250 oral prompts. Students can also open the dedicated cases from their subject topics or practise them in sets by interview objective.
+The atlas has **249 distinct paper lessons and 18 dedicated interview cases** in English and Traditional Chinese. Paper 1 has 32 lessons and Paper 2 has 29. The technical papers cover structures (50), services and environmental controls (57), and materials and technology (56). Papers 4 and 5 share the podium rainwater tank lesson. Every illustrated lesson includes an annotated diagram, two scored questions with feedback and a “why” interview prompt. The [Professional Interview](public/papers/interview/index.html) and [專業面試](public/zh/papers/interview/index.html) pages offer all 267 oral prompts. Students can also open the dedicated cases from their subject topics or practise them in sets by interview objective.
 
-[Paper 6 · Site Design](public/papers/6/index.html) has six lessons culminating in a four-hour site-design exercise. [Paper 7 · Building Design](public/papers/7/index.html) has seven culminating in a six-hour building-design exercise. [Paper 8 · Case Study](public/papers/8/index.html) has nine covering project selection, research, independent appraisal and report editing. Each includes a practical brief, a defined drawing or written output, and self-review criteria. 繁體中文入口：[場地設計](public/zh/papers/6/index.html) · [建築設計](public/zh/papers/7/index.html) · [個案研究](public/zh/papers/8/index.html)。
+[Paper 6 · Site Design](public/papers/6/index.html) has seven lessons including two four-hour site-design briefs. [Paper 7 · Building Design](public/papers/7/index.html) has eight including two six-hour building-design briefs. [Paper 8 · Case Study](public/papers/8/index.html) has eleven covering project selection, research, appraisal, report editing, a candidate-led panel rehearsal and a worked comparison of descriptive and analytical writing. Each includes a practical brief, a defined drawing or written output, and self-review criteria. 繁體中文入口：[場地設計](public/zh/papers/6/index.html) · [建築設計](public/zh/papers/7/index.html) · [個案研究](public/zh/papers/8/index.html)。
+
+Open **Written lessons with marking guides** on [Paper 1](public/papers/1/index.html) for four essays and [Paper 2](public/papers/2/index.html) for seven. Each includes an original case, a written deliverable and a ten-point self-marking guide. [試卷一](public/zh/papers/1/index.html) · [試卷二](public/zh/papers/2/index.html)
 
 The March 2027 integrated Paper 3/4/5 mock uses 75 existing MCQs and 15 new questions across three project briefs. Its 150-minute clock continues through reloads and language changes. [Start in English](public/papers/integrated-345/index.html) · [開啟繁體中文模擬試卷](public/zh/papers/integrated-345/index.html)
 
 The [assessment coverage review](ASSESSMENT-COVERAGE-REVIEW.md) compares all eight papers and the Professional Interview with HKIA objectives and records the status of the integrated mock and written practice.
 
-The [Papers 3–5 coverage map](PAPERS-3-5-COVERAGE.md) links all 160 published lessons across these papers to study-guide sections and handbook objectives.
+The [Papers 3–5 coverage map](PAPERS-3-5-COVERAGE.md) links all 162 distinct published lessons across these papers to study-guide sections and handbook objectives.
 
-The [Papers 6–8 coverage map](PAPERS-6-8-COVERAGE.md) links all 22 bilingual cases to handbook objectives, related material from Papers 1–5 and the work students produce.
+The [Papers 6–8 coverage map](PAPERS-6-8-COVERAGE.md) links all 25 bilingual cases to handbook objectives, related material from Papers 1–5 and the work students produce.
 
-The [Professional Interview coverage map](PROFESSIONAL-INTERVIEW-COVERAGE.md) indexes all 250 bilingual “why” questions and links the 18 dedicated cases, including the logbook exercise and 30-minute personal case-study panel.
+The [Professional Interview coverage map](PROFESSIONAL-INTERVIEW-COVERAGE.md) indexes all 267 bilingual “why” questions and links the 18 dedicated cases, including the logbook exercise and 30-minute personal case-study panel.
 
 ## Rebuild and check
 

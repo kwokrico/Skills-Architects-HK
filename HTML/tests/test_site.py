@@ -6,6 +6,7 @@ from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import build_site
@@ -84,6 +85,34 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(len(list((self.root/"zh/lessons").glob("*/index.html"))),len(build_site.LESSONS))
         self.assertTrue(all(p.suffix in (".html",".css",".js",".svg") for p in self.root.rglob("*") if p.is_file()))
 
+    def test_statutory_maps_and_evidence_correspond(self):
+        model = build_site.DOCUMENT_MAPS
+        self.assertEqual(len(model["diagrams"]), 7)
+        for lang, prefix in (("en", ""), ("zh", "zh")):
+            base = self.root / prefix
+            atlas = self.pages[base / "explore/documents/index.html"]
+            evidence = self.pages[base / "sources/document-map/index.html"]
+            for old in range(4):
+                self.assertIn(f"item-{old}", atlas.ids)
+            for graph in model["diagrams"]:
+                gid = graph["id"]
+                self.assertIn(gid, atlas.ids)
+                asset = build_site.document_maps.svg_name(graph, lang)
+                self.assertTrue(any(url.endswith("/" + asset) for url in atlas.urls))
+                svg = ElementTree.parse(self.root / "assets" / asset).getroot()
+                rendered = {el.get("data-id") for el in svg.iter() if el.get("data-edge")}
+                self.assertEqual(rendered, {f'L_{e["from"]}_{e["to"]}_0' for e in graph["data"]["edges"]})
+                self.assertEqual(svg.findtext("{http://www.w3.org/2000/svg}title"),
+                                 graph["titleZh" if lang == "zh" else "title"])
+                for edge in graph["data"]["edges"]:
+                    anchor = gid + "-" + edge["id"]
+                    self.assertIn(anchor, atlas.ids)
+                    self.assertIn(anchor, evidence.ids)
+                    self.assertTrue(any(url.endswith("/document-map/index.html#" + anchor) for url in atlas.urls))
+                    self.assertTrue(any(url.endswith("/documents/index.html#" + anchor) for url in evidence.urls))
+                    for key in edge["sources"]:
+                        self.assertIn(model["sources"][key]["url"], evidence.urls)
+
     def test_integrated_paper_entry_points(self):
         for prefix in ("", "zh"):
             base = self.root / prefix
@@ -94,8 +123,33 @@ class AtlasTests(unittest.TestCase):
             for asset in ("mock-data.js", "integrated-mock.js", "integrated-mock.css"):
                 self.assertIn((self.root / "assets" / asset).resolve(), self.destinations(mock))
 
+    def test_assessment_rehearsals(self):
+        written = [(paper, slug) for paper in ("1", "2")
+                   for slug, basis, _ in build_site.MAPPINGS[paper] if basis == "written"]
+        self.assertEqual([sum(paper == p for paper, _ in written) for p in ("1", "2")], [4, 7])
+        for paper, slug in written + [("6", "four-hour-market-and-housing"),
+                                      ("7", "six-hour-library-and-reading-hall"),
+                                      ("8", "case-study-evidence-to-panel")]:
+            lesson = build_site.LESSONS[slug]
+            for lang, prefix in (("en", ""), ("zh", "zh")):
+                base = self.root / prefix
+                page = base / "lessons" / slug / "index.html"
+                for route in ("papers/" + paper, "topics/" + lesson["topic"], "search"):
+                    self.assertIn(page, self.destinations(base / route / "index.html"))
+                html = page.read_text(encoding="utf-8")
+                criteria = lesson["exercise"]["criteria"]
+                self.assertEqual(len(criteria), 5)
+                for item in criteria:
+                    self.assertIn("<li>" + escape(item[lang]) + "</li>", html)
+                for ref in lesson["exercise"].get("references", []):
+                    self.assertIn(ref["url"], self.pages[page].urls)
+                if paper == "8":
+                    panel = base / "lessons/pi-18-personal-case-study-panel/index.html"
+                    self.assertIn(panel, self.destinations(page))
+                    self.assertIn(page, self.destinations(panel))
+
     def test_design_and_case_study_exercises(self):
-        for paper, count in (("6", 6), ("7", 7), ("8", 9)):
+        for paper, count in (("6", 7), ("7", 8), ("8", 11)):
             entries = build_site.MAPPINGS[paper]
             self.assertEqual(len(entries), count)
             for number, (slug, _, label) in enumerate(entries, 1):
@@ -107,6 +161,9 @@ class AtlasTests(unittest.TestCase):
                     html = page.read_text(encoding="utf-8")
                     for field in ("brief", "deliverable", "review"):
                         self.assertIn(escape(lesson["exercise"][field][lang]), html)
+                    for passage in lesson.get("passages", []):
+                        self.assertIn(escape(passage["heading"][lang]), html)
+                        self.assertIn(escape(passage["text"][lang]), html)
 
     def test_interview_cases_by_topic_and_objective(self):
         cases = [r for r in build_site.LESSONS.values() if "interviewObjective" in r]

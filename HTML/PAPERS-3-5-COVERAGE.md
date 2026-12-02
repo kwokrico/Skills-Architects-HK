@@ -1,23 +1,23 @@
 # Papers 3–5 study-guide coverage
 
-**30 November 2026 · 160 published bilingual lessons audited.** All planned cases for the three separate study-guide editions are published. Each figure below counts a lesson available in both languages once.
+**30 November 2026 · 162 published bilingual lessons audited.** All planned cases for the three separate study-guide editions are published. Each paper row counts the lessons reachable on that route. Papers 4 and 5 share one case, counted once in the overall total.
 
 | Paper | Existing | New for guide coverage | Additional handbook cases | New for both scopes | Total lessons for both scopes |
 |---|---:|---:|---:|---:|---:|
-| [3 · Structures](#paper-3) | 49 | 0 | 0 | 0 | 49 |
-| [4 · Services and environmental controls](#paper-4) | 56 | 0 | 0 | 0 | 56 |
-| [5 · Materials and technology](#paper-5) | 55 | 0 | 0 | 0 | 55 |
-| **Total** | **160** | **0** | **0** | **0** | **160** |
+| [3 · Structures](#paper-3) | 50 | 0 | 0 | 0 | 50 |
+| [4 · Services and environmental controls](#paper-4) | 57 | 0 | 0 | 0 | 57 |
+| [5 · Materials and technology](#paper-5) | 56 | 0 | 0 | 0 | 56 |
+| **Distinct lessons** | **162** | **0** | **0** | **0** | **162** |
 
 ### How to read the map
 
 **Covered** means a student can practise the stated decision or calculation in a published lesson. Each evidence row links to its lesson, including the diagram, interview prompt and scored questions. **Partly covered** means existing assessed work addresses a narrower task within the broader objective. **Missing** means the relevant paper route has no assessed case for that objective. An adjacent reading, a passing reference or a lesson available only under another paper earns no paper-route credit. The objective text in the evidence tables is the atlas author's wording. The guide references show the subject it supports.
 
-The handbook groups a range of abilities into each numbered syllabus strand. Across these strands, 25 are covered at the representative-case level. Paper 3 HB 5 is partly covered because project load combinations and quantitative dynamic response extend beyond its assessed cases.
+The handbook groups a range of abilities into each numbered syllabus strand. All 26 strands have representative assessed cases on their paper routes.
 
 The planning unit is one illustrated case, a bilingual “why” prompt and two scored questions, matching the current atlas. Each numbered case below counts once. Topics that can be taught through one drawing or project decision share a case. Cross-references, translations, further-reading lists and repeat examples add zero. The count targets representative coverage of the named guide families. More granular treatment of every sample question, product or appendix drawing would require a different budget. HKIA sets the assessment objectives. The groupings, ratings and lesson totals are editorial judgements for this website.
 
-**Assessment context.** The 160 lessons above remain available under their separate guide routes. The combined *Integrated Building Technologies* mock below draws on that bank and adds 15 cross-discipline questions. [HKIA study guides](https://www.hkia.net/en/professional-assessment/preparation) · [HKIA/ARB assessment update](https://www.hkia.net/en/whats-on/3/information/detail/1226)
+**Assessment context.** The 162 lessons above remain available under their separate guide routes. The combined *Integrated Building Technologies* mock below draws on that bank and adds 15 cross-discipline questions. [HKIA study guides](https://www.hkia.net/en/professional-assessment/preparation) · [HKIA/ARB assessment update](https://www.hkia.net/en/whats-on/3/information/detail/1226)
 
 **Sources and scope.** Guide section codes follow the archived PDFs linked for each paper below. “HB” numbers are the syllabus items for that particular paper in Appendix D of the July 2025 handbook (Paper 3 pp. 32–33, Paper 4 p. 34, Paper 5 pp. 37–38). The audit checked the paper mappings, lesson objectives and practice prompts. [Handbook PDF](../hk_s_reference/HKIA-ARB%20PA/PA%20Handbook_revised_2025%20July.pdf) · [Lesson records](content/paper-3-5-lessons.json) · [Paper mappings](catalogue.py)
 
@@ -32,13 +32,13 @@ One bilingual sitting follows the published 90-question, 150-minute format. Sect
 | 81–85 | Smoke extract duct at a transfer floor | Route the duct through a released opening, recalculate fan duty, check the fire-seal gap, reserve actuator withdrawal space and prove the replacement-air sequence. |
 | 86–90 | Stone façade repair at an occupied day centre | Phase the accessible entrance, support the panel during seat removal, check alternative outdoor-air intake capacity, repair the drained sill and record the evidence for handover. |
 
-The 15 Section B questions count once in both languages and sit outside the 160 lesson total. [Section B briefs, questions and rationales](content/integrated-mock-briefs.json)
+The 15 Section B questions count once in both languages and sit outside the 162 lesson total. [Section B briefs, questions and rationales](content/integrated-mock-briefs.json)
 
 ## Paper 3
 
 HKIA asks candidates to apply structural principles and relevant requirements when choosing and integrating a structural system. The guide’s A–F sections develop forms, mechanics, materials, ground, spanning systems and vertical structures. Its reading notes on p. 3 identify optional enrichment and worked case studies. Those do not each generate a new lesson. [Guide PDF](../hk_s_reference/HKIA-ARB%20PA/HKIA-ARB%20PA%20Paper%203%20Study%20Guide_2025.pdf)
 
-### Covered skills in the 49 published lessons
+### Covered skills in the 50 published lessons
 
 | Guide | HB | Published lesson | What students practise |
 |---|---|---|---|
@@ -91,6 +91,7 @@ HKIA asks candidates to apply structural principles and relevant requirements wh
 | Handbook application · 3.29 | 7, 9 | [Curtain-wall anchors and movement](public/lessons/curtain-wall-anchors-and-storey-drift/index.html) | Trace gravity and wind into the slab edge and check usable guide travel in each direction after installation. |
 | Handbook application · 3.30 | 9 | [Code-based assembly gallery barrier selection](public/lessons/assembly-gallery-barrier-selection/index.html) | Apply BD Table 3.13 by occupancy, compare two complete post and anchor details under line load, and identify the outstanding infill checks. |
 | Handbook application · 3.31 | 10 | [Opening an existing bearing wall](public/lessons/opening-an-existing-bearing-wall/index.html) | Reconcile conflicting records with site evidence, verify the temporary prop base and compare new beam reactions with each support’s spare capacity. |
+| Handbook application · 3.32 | 5 | Gallery floor load combinations and vibration · [English](public/lessons/gallery-floor-load-combinations-and-vibration/index.html) · [繁體中文](public/zh/lessons/gallery-floor-load-combinations-and-vibration/index.html) | Compare factored support reactions, calculate peak displacement at two forcing frequencies and specify which exhibit setting to verify on site. |
 
 ### Status against each handbook strand
 
@@ -100,7 +101,7 @@ HKIA asks candidates to apply structural principles and relevant requirements wh
 | 2 | Analyse basic elements | Covered | Cases 3.05–3.07 link reactions, shear and bending moments to a beam’s bending stress, deflection and lateral restraint. Case 3.10 traces prestress transfer, and 3.12 assesses the bare beam during the pour. Case 3.15 follows lintel reactions into masonry jambs. Cases 3.21–3.24 assess truss node loads, arch thrust, stay tension and membrane stability. Cases 3.25–3.26 add a two-way floor load estimate and a dome ring equilibrium check. Case 3.27 assesses lateral stiffness and torsion from eccentric floor shear. |
 | 3 | Recommend composite systems | Covered | Case 3.12 selects a composite reading-room floor against in-situ and precast alternatives and checks the unpropped construction stage. The stud lesson assesses the interface force path. |
 | 4 | Select connections | Covered | Cases 3.08, 3.11 and 3.13 assess steel fin and end plates, precast wall joints and timber bearing and uplift connections. Case 3.13 also asks what evidence a bamboo replacement joint requires. |
-| 5 | Determine building loads | Partly covered | Cases 3.03–3.04 assess occupancy-based gravity loads, wind pressure and suction, and seismic inertia paths. Case 3.27 uses a given shear and eccentricity to find a floor torsional moment. Project load combinations and quantitative dynamic response remain outside these cases. |
+| 5 | Determine building loads | Covered | Cases 3.03–3.04 assess gravity loads, wind and seismic inertia. Case 3.27 applies floor shear and eccentricity. Case 3.32 tests which combination governs after a layout change and how a larger harmonic force affects the proposed operating frequency. |
 | 6 | Relate ground evidence to foundation and excavation design | Covered | Cases 3.16–3.18 assess soil evidence and foundation selection. Cases 3.19–3.20 extend this to staged excavation support, slope reinforcement and the settlement effects of dewatering. |
 | 7 | Evaluate cladding fixings and movement | Covered | Case 3.29 assesses dead-load anchors, wind guides and in-plane drift allowances in an installed curtain-wall unit. |
 | 8 | Compare structural costs | Covered | Case 3.02 assesses material quantities, repetition, erection time and installed cost on an equal basis, including the break-even crane-and-crew rate. |
@@ -111,13 +112,13 @@ For a related Paper 5 example, compare the [stone-panel lesson](public/lessons/s
 
 ### Paper 3 completion
 
-**49 published lessons and 0 planned cases remaining.** All study-guide cases and the three additional handbook applications are published. HB 5 remains partly covered because project load combinations and quantitative dynamic response extend beyond the assessed cases.
+**50 published lessons and 0 planned cases remaining.** Case 3.32 completes representative coverage of HB 5 on the Paper 3 route.
 
 ## Paper 4
 
 The handbook asks candidates to apply the principles and requirements governing building services and environmental control. The guide develops six sections, A–F. Acoustics appears within A and B, while electrical services and vertical transport share F. HB 9 adds refuse, cost and intelligent buildings. [Guide PDF](../hk_s_reference/HKIA-ARB%20PA/HKIA-ARB%20PA%20Paper%204%20Study%20Guide_2023.pdf)
 
-### Covered skills in the 56 published lessons
+### Covered skills in the 57 published lessons
 
 | Guide | HB | Published lesson | What students practise |
 |---|---|---|---|
@@ -177,6 +178,7 @@ The handbook asks candidates to apply the principles and requirements governing 
 | Handbook only · 4.36 | 9 | [Capital and running costs of services options](public/lessons/services-capital-and-running-cost/index.html) | Compare two ventilation schemes over the same five years and identify the break-even point. |
 | Handbook only · 4.37 | 9 | [Building management control signals and feedback](public/lessons/bms-cooling-loop-feedback/index.html) | Trace a cooling control loop and compare valve command, actual position and measured supply-air temperature. |
 | Handbook · 4.38 | 1 | [Choosing environmental measurement methods](public/lessons/environmental-measurement-methods/index.html) | Select instruments and sampling positions for paired comfort and lighting measurements, interpret signed room pressure and choose tap-specific evidence for lead. |
+| Shared application · 4.39 | 2, 5 | Podium rainwater tank · [English](public/lessons/podium-rainwater-tank-support-and-waterproofing/index.html) · [繁體中文](public/zh/lessons/podium-rainwater-tank-support-and-waterproofing/index.html) | Size usable storage, calculate the full-tank reactions and check a proposed change in the support layout. |
 
 ### Status against each handbook strand
 
@@ -200,7 +202,7 @@ The four section E cases are indexed under Building services and Paper 4 in both
 
 ### Paper 4 coverage summary
 
-**56 published lessons · 0 planned cases remaining.** Cases 4.01–4.38 and 18 earlier lessons provide representative assessed coverage of all nine Paper 4 handbook strands. The final handbook case adds environmental measurement selection to the original 37-case plan. Its drinking-tap example draws on the [WSD enhanced monitoring programme](https://www.wsd.gov.hk/en/core-businesses/water-quality/action-plan-for-enhancing-of-drinking-water-safety/drinking-water-standards-enhanced-water-quality/index.html).
+**57 published lessons · 0 planned cases remaining.** Cases 4.01–4.39 and 18 earlier lessons provide representative assessed coverage of all nine Paper 4 handbook strands. Case 4.38 adds environmental measurement selection to the original 37-case plan. Its drinking-tap example draws on the [WSD enhanced monitoring programme](https://www.wsd.gov.hk/en/core-businesses/water-quality/action-plan-for-enhancing-of-drinking-water-safety/drinking-water-standards-enhanced-water-quality/index.html).
 
 ## Paper 5
 
@@ -231,7 +233,7 @@ Start from [Paper 5 in English](public/papers/5/index.html) or [試卷五（繁�
 | C7 | 1, 3 | [Moisture movement across timber grain](public/lessons/timber-panel-grain-movement/index.html) | Identify the direction of moisture movement that governs a framed solid-timber panel. |
 | C7, D9.3 | 1, 3, 6 | [Independent fixture hangers](public/lessons/suspended-ceiling-fixture-support/index.html) | Distinguish the ceiling grid load path from the independent suspension specified for a fitting. |
 
-### Published study-guide cases (37)
+### Published study-guide cases (37) and shared application (1)
 
 | Case | Guide | HB | Lesson | What students practise |
 |---|---|---|---|---|
@@ -272,6 +274,7 @@ Start from [Paper 5 in English](public/papers/5/index.html) or [試卷五（繁�
 | 5.35 | C19 | 1–3 | [Modular integrated construction interfaces](public/lessons/mic-delivery-joints-and-floor-cycle/index.html) · [繁中](public/zh/lessons/mic-delivery-joints-and-floor-cycle/index.html) | Sequence factory inspections, transport, lifting, temporary stability, permanent connections and closure at a module interface. |
 | 5.36 | A scope 6, appendix | 7 | [Diagnosing patterns of damp](public/lessons/damp-patterns-and-competing-causes/index.html) · [繁中](public/zh/lessons/damp-patterns-and-competing-causes/index.html) | Compare rising damp, surface condensation, trapped construction water and rain entry against location, timing and measured conditions. |
 | 5.37 | A scope 6, appendix | 7 | [Debonding, corrosion and repair checks](public/lessons/facade-debonding-and-corroded-fixings/index.html) · [繁中](public/zh/lessons/facade-debonding-and-corroded-fixings/index.html) | Distinguish a coating or tile bond failure from metal corrosion and verify the repaired load and weathering details. |
+| 5.38 (also 4.39) | C6, D4 | 1–3 | Tank supports and plinth waterproofing · [English](public/lessons/podium-rainwater-tank-support-and-waterproofing/index.html) · [繁體中文](public/zh/lessons/podium-rainwater-tank-support-and-waterproofing/index.html) | Revise the membrane termination for a higher roof finish and specify the evidence required before covering it. |
 
 ### Status against each handbook strand
 
@@ -285,4 +288,4 @@ Start from [Paper 5 in English](public/papers/5/index.html) or [試卷五（繁�
 | 6 | Use specifications, standards and tests in Hong Kong | Covered | Cases 5.01 and 5.17 distinguish performance of the complete installed assembly from a component test and connect the acceptance decision to recorded evidence. |
 | 7 | Diagnose defects and select repair and prevention | Covered | Cases 5.36–5.37 distinguish moisture sources, debonding and corrosion, then use inspection and retesting to verify the repair. |
 
-**Paper 5 total:** 55 published lessons, comprising 18 foundation lessons and all 37 planned study-guide cases. **0 planned cases remain.**
+**Paper 5 total:** 56 published lessons, comprising 18 foundation lessons, 37 study-guide cases and one application shared with Paper 4. **0 planned cases remain.**

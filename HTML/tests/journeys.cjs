@@ -89,7 +89,7 @@ async function illustratedPaperSets(browser) {
         await page.goto(root + "papers/" + paper + "/index.html");
         const link = page.locator('a[href*="practice/index.html?set="]');
         const ids = new URL(await link.getAttribute("href"), page.url()).searchParams.get("set").split(",");
-        assert.equal(ids.length, {3: 49, 4: 56, 5: 55, 6: 6, 7: 7, 8: 9}[paper]);
+        assert.equal(ids.length, {3: 50, 4: 57, 5: 56, 6: 7, 7: 8, 8: 11}[paper]);
         assert.equal(new Set(ids).size, ids.length);
         // Practice follows question-bank order, including papers grouped by guide and handbook on the index.
         const practiceOrder = await page.evaluate(selected =>
@@ -173,9 +173,10 @@ async function expandedCatalogue(browser) {
         await page.goto(link);
         const slug = link.split("/").at(-2);
         const topic = await page.locator(".crumb a").last().getAttribute("href");
-        const paper = await page.locator('.side a[href*="papers/"]').getAttribute("href");
+        const papers = await page.locator('.side a[href*="papers/"]').evaluateAll(rows => rows.map(a => a.href));
+        assert.ok(papers.length > 0);
         const expected = page.url().split("#")[0];
-        const origins = [topic,paper].map(href=>new URL(href,expected).href);
+        const origins = [topic,...papers].map(href=>new URL(href,expected).href);
         for (const origin of origins) {
           await page.goto(origin);
           await page.locator('a.row[href*="lessons/'+slug+'/"]').click();

@@ -7,15 +7,18 @@ import shutil
 from html import escape
 from pathlib import Path
 
-from catalogue import BASE, HANDBOOK, MAPPINGS, PAPERS, PUBLICATIONS, RELATIONS, STAGES, STAGE_READING, TERMS, bi, read_topics
+import document_maps
+from catalogue import BASE, HANDBOOK, MAPPINGS, PAPERS, PUBLICATIONS, STAGES, STAGE_READING, TERMS, bi, read_topics
 
 GROUPS, TOPICS = read_topics()
 NAV = [("", "Home", "首頁"), ("topics", "By topic", "按主題"), ("papers", "By paper", "按試卷"),
        ("explore", "Explore", "圖解"), ("practice", "Practise", "練習"), ("revision", "My revision", "我的溫習")]
-L10N = {"lecture": bi("Lecture-backed lessons", "講座對應課節"), "reading": bi("Related practice reading", "相關實務閱讀"),
+L10N = {"written": bi("Written lessons with marking guides", "附評分準則的筆試課節"),
+        "lecture": bi("Lecture-backed lessons", "講座對應課節"), "reading": bi("Related practice reading", "相關實務閱讀"),
         "guide": bi("Illustrated study guide lessons", "學習指南圖解課節"),
         "handbook": bi("Illustrated handbook lessons", "專業評核手冊圖解課節")}
 LESSONS = {}
+DOCUMENT_MAPS = {}
 MOCK_ROUTE = "papers/integrated-345"
 MOCK_TITLE = bi("Integrated Building Technologies · March 2027 mock", "綜合建築技術 · 2027 年 3 月模擬試卷")
 MOCK_FORMAT = bi("Paper 3/4/5 · 90 multiple-choice questions · 150 minutes", "試卷 3/4/5 · 90 道選擇題 · 150 分鐘")
@@ -33,13 +36,13 @@ REVIEWED_ROUTES = {
     "hk-architect-master/references/hk-pow-stages-0-7.md":
         ("1a1327963e6cc7dbbe09874278b70ef3609d49739d03b3e74246488220dbb025", "stage checklist readings"),
     "hk_s_reference/STATUTORY_READING_GUIDE.md":
-        ("9273afb325bafc68bba0f75f90a0efab69a2d8b4f0d54b3a8770d7be0f3058d3", "statutory reading notes"),
+        ("7cbadee4242f03a38ca64451b21a3ab4540035b9b36d3bda6436aeee897b3482", "statutory reading notes"),
     "hk-architect-master/subskills/hk-professional-assessment/hk-professional-assessment.md":
         ("bd6b2c0373bcb4e6fd0567c8c8a3e0499da7f92577cf8aa726c48ea5656d5d5a", "paper mappings"),
     "hk-architect-master/subskills/hk-plan-of-work/hk-plan-of-work.md":
         ("235fb01bcc32537b816522f89e6752fc26c4c449e26299590b29df4a56ec5d37", "stage timeline"),
     "hk_s_reference/statutory-document-relationships.canonical.json":
-        ("7e9f3b6046afb487b46e16484d72a342492746c699947a4600542a2a472ae32e", "document map"),
+        ("579f0dcbd6cad45cf9b479caf5d2165fcad37029e46ca9ae24e139b5ca75f895", "document map"),
 }
 
 
@@ -55,7 +58,8 @@ def load_lessons():
         check_source(path, fingerprint, dependent)
     records = []
     for filename in ("lessons.json", "paper-1-2-lessons.json", "paper-3-5-lessons.json",
-                     "paper-6-lessons.json", "paper-7-lessons.json", "paper-8-lessons.json"):
+                     "paper-6-lessons.json", "paper-7-lessons.json", "paper-8-lessons.json",
+                     "assessment-rehearsals.json", "paper-1-2-written-lessons.json"):
         records.extend(json.loads((BASE / "content" / filename).read_text(encoding="utf-8-sig")))
     expected = {entry[0] for entries in MAPPINGS.values() for entry in entries}
     if len(records) != len(expected) or {r["id"] for r in records} != expected:
@@ -89,6 +93,9 @@ def load_lessons():
             for field in ("brief", "deliverable", "review"):
                 if not all(r["exercise"].get(field, {}).get(lang) for lang in ("en", "zh")):
                     raise ValueError(f'Incomplete project exercise ({field}): {r["id"]}')
+            for criterion in r["exercise"].get("criteria", []):
+                if not all(criterion.get(lang) for lang in ("en", "zh")):
+                    raise ValueError(f'Incomplete marking criterion: {r["id"]}')
         if "diagram" in r:
             figure = r["diagram"]
             question = r["diagramQuestion"]
@@ -229,7 +236,7 @@ class Page:
                     f'<div class="actions">{reload_link}{reading}</div></div>')
         missing = self.t("This saved session is unavailable in this browser.", "此瀏覽器找不到這次練習的進度。")
         recovery = f'<template id="missing-session"><p class="notice">{missing}</p>{self.short_practice_link()}</template>'
-        figures = "".join(f'<template id="figure-{slug}">{self.lesson_figure(r)}</template>'
+        figures = "".join(f'<template id="figure-{slug}">{self.lesson_figure(slug, r["diagram"])}</template>'
                           for slug, r in LESSONS.items() if "diagram" in r)
         return fallback + recovery + self.mock_link() + figures
 
@@ -361,12 +368,14 @@ class Page:
             body+=f'<a class="button primary" href="{self.url("practice")}?set=interview">{t("Practise answering aloud","開始口試練習")}</a>'
             body+=self.interview_cases()
             body+=f'<h2>{t("Oral questions from the papers","各試卷的口試題")}</h2>'
+            listed = set()
             for paper, group in MAPPINGS.items():
                 body+=f'<h3>{self.paper_title(paper)}</h3>'
                 for slug,_,_ in group:
                     r=LESSONS[slug]
-                    if "basis" in r:
+                    if "basis" in r and slug not in listed:
                         body+=self.row("lessons/"+slug+"#interview",self.v(r["title"]),self.v(r["recall"]))
+                        listed.add(slug)
         if entries:
             body+=self.row("papers/interview",t("Practise explaining why","練習解釋背後原因"),t("Oral questions drawn from these lessons","取材自課節的口試問題"))
         if k in ("3","4"):
@@ -376,13 +385,29 @@ class Page:
             body+=f'<p>{t("The local lecture set covers conduct. For agreement clauses, consult the applicable agreement.","本地講座資料涵蓋專業操守。查閱協議條文時，請參閱適用的協議。")}</p>'
         return body+f'<h2>{t("Assessment reference","評核參考")}</h2><p>{t("Handbook §2.2 and Appendix D · July 2025. Check HKIA announcements for the arrangement of your sitting.","手冊第 2.2 節及附錄 D · 2025 年 7 月。請按應考期查閱學會公布的安排。")}</p><a href="{HANDBOOK}">{t("HKIA · handbook and registration documents","香港建築師學會 · 手冊及報考文件")} ↗</a>'
 
-    def lesson_figure(self, lesson):
-        figure = lesson["diagram"]
-        src = posixpath.relpath("assets/" + lesson["id"] + ".svg", self.directory or ".")
+    def lesson_figure(self, slug, figure):
+        src = posixpath.relpath("assets/" + slug + ".svg", self.directory or ".")
         notes = "".join(f'<li>{self.v(note)}</li>' for note in figure["notes"])
         return (f'<figure class="lesson-figure"><figcaption>{self.v(figure["caption"])}</figcaption>'
                 f'<img src="{src}" width="480" height="230" alt="{self.v(figure["alt"])}">'
                 f'<ol type="A">{notes}</ol></figure>')
+
+    def peer_feedback(self, guide):
+        t = self.t
+        prompts = "".join(
+            f'<details class="item"><summary>{self.v(prompt["title"])}</summary>'
+            f'<p>{self.v(prompt["change"])}</p><p><strong>{self.v(prompt["ask"])}</strong></p>'
+            f'<p><strong>{t("Listen for", "聆聽重點")}</strong> · {self.v(prompt["listen"])}</p></details>'
+            for prompt in guide["prompts"]
+        )
+        criteria = "".join(f'<li>{self.v(cue)}</li>' for cue in guide["criteria"])
+        return (f'<section class="case" id="peer-feedback"><h2>{self.v(guide["title"])}</h2>'
+                f'<p>{self.v(guide["setup"])}</p>'
+                f'<h3>{t("Minute 15 · Change one fact", "第 15 分鐘 · 改變一項事實")}</h3>'
+                f'<p>{self.v(guide["midpoint"])}</p>{prompts}'
+                f'<h3>{t("After the mock · Give feedback", "面試後 · 給予回饋")}</h3>'
+                f'<p>{self.v(guide["debrief"])}</p><ul>{criteria}</ul>'
+                f'<p>{self.v(guide["example"])}</p><p>{self.v(guide["retry"])}</p></section>')
 
     def lesson(self,k):
         t=self.t
@@ -395,19 +420,42 @@ class Page:
         if not is_case:
             body+=notes
         if "diagram" in r:
-            body+=self.lesson_figure(r)
+            body+=self.lesson_figure(k, r["diagram"])
         heading = t("Case brief", "個案情境") if is_case else t("Worked example", "實例研習")
         case_anchor = ' id="interview"' if is_case else ""
-        body+=f'<section class="case"{case_anchor}><h2>{heading}</h2><p>{self.v(r["example"])}</p>{src}</section>'
+        passages = "".join(
+            f'<h3>{self.v(p["heading"])}</h3><p>{self.v(p["text"])}</p>'
+            for p in r.get("passages", [])
+        )
+        body+=f'<section class="case"{case_anchor}><h2>{heading}</h2><p>{self.v(r["example"])}</p>{passages}{src}</section>'
         if is_case:
+            if "peerGuide" in r:
+                body += f'<p><a href="#peer-feedback">{self.v(r["peerGuide"]["title"])}</a></p>'
             body+=notes
         if "exercise" in r:
             exercise = r["exercise"]
-            body += (f'<section class="case" id="exercise"><h2>{t("Project exercise","項目練習")}</h2>'
+            heading = self.v(exercise.get("heading", bi("Project exercise", "項目練習")))
+            criteria = "".join(f'<li>{self.v(item)}</li>' for item in exercise.get("criteria", []))
+            rubric = f'<ol>{criteria}</ol>' if criteria else ""
+            if "workedDiagram" in exercise:
+                rubric = self.lesson_figure(k + "-worked", exercise["workedDiagram"]) + rubric
+            if exercise.get("references"):
+                links = "".join(f'<li><a href="{escape(ref["url"])}">{self.v(ref["title"])}</a></li>'
+                                for ref in exercise["references"])
+                rubric += f'<h3>{t("Check the sources", "查核依據")}</h3><ul>{links}</ul>'
+            body += (f'<section class="case" id="exercise"><h2>{heading}</h2>'
                      f'<p>{self.v(exercise["brief"])}</p><h3>{t("What to produce","練習成果")}</h3>'
                      f'<p>{self.v(exercise["deliverable"])}</p><details class="item">'
                      f'<summary>{t("Review your work","自評要點")}</summary>'
-                     f'<p>{self.v(exercise["review"])}</p></details></section>')
+                     f'<p>{self.v(exercise["review"])}</p>{rubric}</details></section>')
+        if "peerGuide" in r:
+            body += self.peer_feedback(r["peerGuide"])
+        if k == "case-study-evidence-to-panel":
+            body += self.row("lessons/pi-18-personal-case-study-panel#interview",
+                             t("Rehearse with the 30-minute panel", "進入30分鐘模擬面試"))
+        if k == "pi-18-personal-case-study-panel":
+            body += self.row("lessons/case-study-evidence-to-panel#exercise",
+                             t("Prepare your project evidence", "準備個案研究的佐證資料"))
         if k in ("occupation-permits","lease-closeout","practical-completion"):
             body+=self.row("explore/handover",t("Compare the three handover records","比較三類移交記錄"))
         if "basis" in r:
@@ -475,7 +523,9 @@ class Page:
         return f'<h1>{t("Search & reference","搜尋及參考資料")}</h1>'+self.search_form()+f'<div class="filters">{filters}<button id="clear">{t("Clear filters","清除篩選")}</button></div><p id="result-count" role="status"></p>'+''.join(f'<section class="results"><h2>{label}</h2>{"".join(items)}</section>' for label,items in groups.values())
 
     def source(self,k):
-        if k in ("plan-of-work","document-map","assessment"):
+        if k == "document-map":
+            return document_maps.render(self, DOCUMENT_MAPS, LESSONS, evidence=True)
+        if k in ("plan-of-work","assessment"):
             title, note, target, locator = self.reference_info(k)
             body=f'<h1>{title}</h1><article class="card"><h2>{self.t("Reading notes","研讀筆記")}</h2><p>{note}</p><p>{locator}</p></article>'
             if k=="plan-of-work":
@@ -497,7 +547,7 @@ class Page:
         if k=="plan-of-work":
             return (t("HK Plan of Work","香港工程階段計劃"),t("The suite adapts stages 0–7 to Hong Kong project decisions. Use the stage map to identify the decision, team member and evidence at each handover.","知識庫按香港項目的決策流程整理階段 0 至 7。利用階段對照辨認交接時所需的決定、負責人員及證據。"),"explore/stages",t("HK Architect suite · Plan of Work, §2 Stage mapping and §3 HK substitution guide.","香港建築師知識庫 · 工程階段計劃第 2 節階段對照及第 3 節本港實務對照。"))
         if k=="document-map":
-            return (t("Statutory document relationships","法定文件關係"),t("Read each link as a specific relationship. An ordinance can authorise a regulation. A practice note explains application. The site lease and planning controls also need their own checks.","每條連線代表一種關係：條例可授權訂立規例，作業備考說明實務應用。地契及規劃限制亦須分別核對。"),"explore/documents",t("HK Architect suite · Statutory reading guide, Legal force diagram.","香港建築師知識庫 · 法規閱讀指引，法律效力關係圖。"))
+            return (t("Statutory document relationships","法定文件關係"),t("Inspect the official source for each relationship.","查閱各項關係的官方依據。"),"explore/documents",t("Seven statutory relationship diagrams","七幅法定文件關係圖"))
         return (t("HKIA/ARB Professional Assessment Handbook","香港建築師學會／建築師註冊管理局專業評核手冊"),t("Use the handbook for the assessment structure and each paper’s scope. This atlas identifies the local lectures or practice readings used for its lesson mappings.","評核架構及各卷範圍以手冊為依據。圖集另列用作課節對照的本地講座或實務閱讀資料。"),"papers",t("HKIA/ARB · July 2025 · §2.2 and Appendix D","香港建築師學會及建築師註冊管理局 · 2025 年 7 月 · 第 2.2 節及附錄 D"))
 
     def atlas(self,view):
@@ -510,8 +560,7 @@ class Page:
             for i,(en,zh,desc,cz,topic) in enumerate(STAGES):
                 entries.append((str(i)+" · "+t(en,zh),t(desc,cz),"topics/hk-"+topic,self.v(TOPICS["hk-"+topic]["title"]),t("HK Plan of Work · §2 Stage mapping","香港工程階段計劃 · 第 2 節階段對照")))
         elif view=="documents":
-            for en,zh,desc,cz in RELATIONS:
-                entries.append((t(en,zh),t(desc,cz),"lessons/building-controls",self.v(LESSONS["building-controls"]["title"]),t("Statutory reading guide · legal force diagram","法規閱讀指引 · 法律效力關係圖")))
+            return document_maps.render(self, DOCUMENT_MAPS, LESSONS)
         else:
             for k,en,zh,desc,cz in [
                 ("occupation-permits","Statutory occupation","法定佔用","The authorized person coordinates completion evidence for the Buildings Department. Inspect the occupation permit file.","認可人士統籌向屋宇署提交的竣工證明。查閱佔用許可證檔案。"),
@@ -531,8 +580,9 @@ class Page:
 
 
 def build_site(output):
-    global LESSONS
+    global LESSONS, DOCUMENT_MAPS
     LESSONS = load_lessons()
+    DOCUMENT_MAPS = document_maps.load_maps(LESSONS)
     starter = LESSONS.get("occupation-permits", {})
     if "scenario" not in starter or "diagramQuestion" in starter or "interviewObjective" in starter:
         raise ValueError("The homepage Occupation permits set requires one recall and one scenario question")

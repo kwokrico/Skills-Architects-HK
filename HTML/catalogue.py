@@ -41,6 +41,7 @@ PUBLICATIONS = {
     "curtain-wall-anchors-and-storey-drift": bi("HKIA/ARB · Professional Assessment Handbook, Paper 3 · Curtain-wall anchors, wind restraint and interstorey movement", "香港建築師學會／建築師註冊管理局 ·《專業評核手冊》試卷三 · 幕牆錨固、抗風約束及層間位移"),
     "assembly-gallery-barrier-selection": bi("HKIA/ARB · Professional Assessment Handbook, Paper 3 · Code-based protective barrier selection and slab-edge anchorage", "香港建築師學會／建築師註冊管理局 ·《專業評核手冊》試卷三 · 按守則選擇防護欄障及板邊錨固"),
     "opening-an-existing-bearing-wall": bi("HKIA/ARB · Professional Assessment Handbook, Paper 3 · Existing-building appraisal, temporary support and altered load paths", "香港建築師學會／建築師註冊管理局 ·《專業評核手冊》試卷三 · 既有建築評估、臨時支撐及改動後的傳力路徑"),
+    "gallery-floor-load-combinations-and-vibration": bi("HKIA/ARB · Professional Assessment Handbook, Paper 3 · Building loads", "香港建築師學會／建築師註冊管理局 ·《專業評核手冊》試卷三 · 建築物荷載"),
     "courtyard-site-appraisal": bi("HKIA · Paper 4 Study Guide, Site appraisal and courtyard siting", "香港建築師學會 ·《試卷四學習指南》，庭院選址與場地評估"),
     "floor-finish-reuse-and-replacement": bi("HKIA · Paper 4 Study Guide, Floor finishes, reuse and replacement cycles", "香港建築師學會 ·《試卷四學習指南》，地板飾面、重用與更換周期"),
     "beam-plus-fit-out-evidence": bi("HKIA · Paper 4 Study Guide, BEAM Plus scope and indoor air quality evidence", "香港建築師學會 ·《試卷四學習指南》，綠建環評範圍與室內空氣質素證據"),
@@ -279,8 +280,19 @@ MAPPINGS = {
         ("monument-permit-boundary", "reading", bi("Paper 1 related reading · statutory protection of monuments", "試卷一相關閱讀 · 古蹟的法定保護")),
         ("fire-installation-acceptance", "reading", bi("Paper 1 practice reading · acceptance of new-building fire installations", "試卷一實務閱讀 · 新建樓宇消防裝置驗收")),
         ("demolition-adjoining-records", "reading", bi("Paper 1 practice reading · demolition and adjoining property", "試卷一實務閱讀 · 拆卸及毗鄰物業")),
+        ("three-controls-site-appraisal", "written", bi("Building, planning and lease limits", "建築、規劃及地契限制")),
+        ("supervision-failure-client-advice", "written", bi("AP supervision failure and liability", "認可人士監督失誤及責任")),
+        ("coordinate-refused-building-plans", "written", bi("Refusal grounds and coordinated resubmission", "拒批理由及協調重交圖則")),
+        ("school-site-title-and-height", "written", bi("School use, title and aviation limits", "學校用途、業權及航空限高")),
     ],
     "2": [
+        ("occupied-alterations-tender-advice", "written", bi("Tender authority and uncertain repair quantities", "批標權限及未確定修葺數量")),
+        ("tender-shortlist-to-final-certificate", "written", bi("Selection, default and final certification", "甄選、失責及最終發證")),
+        ("plant-procurement-cost-and-risk", "written", bi("Ten-year costs, programme and forms of contract", "十年成本、工期及合約選擇")),
+        ("site-inspector-instruction-authority", "written", bi("Public and private site authority", "公私營地盤的權限")),
+        ("dispute-remedy-and-urgent-evidence", "written", bi("Mediation, arbitration and urgent remedies", "調解、仲裁及緊急濟助")),
+        ("engagement-scope-and-fee-options", "written", bi("Appointment scope, specialist services and fees", "委任範圍、專業服務及收費")),
+        ("competition-conflict-and-project-credit", "written", bi("Competition independence, disclosure and attribution", "比賽獨立性、利益申報及署名")),
         ("professional-conduct", "lecture", bi("Lecture 2 · professional conduct", "講座二 · 專業操守")),
         ("contract-instructions", "reading", bi("Practice reading · instructions and certificates", "實務閱讀 · 指示及證明書")),
         ("practical-completion", "reading", bi("Related reading · contractual handover", "相關閱讀 · 合約移交")),
@@ -354,6 +366,7 @@ MAPPINGS = {
         ("curtain-wall-anchors-and-storey-drift", "handbook", bi("Curtain-wall anchors, wind restraint and interstorey movement", "幕牆錨固、抗風約束及層間位移")),
         ("assembly-gallery-barrier-selection", "handbook", bi("Code-based protective barrier selection and slab-edge anchorage", "按守則選擇防護欄障及板邊錨固")),
         ("opening-an-existing-bearing-wall", "handbook", bi("Existing-building appraisal, temporary support and altered load paths", "既有建築評估、臨時支撐及改動後的傳力路徑")),
+        ("gallery-floor-load-combinations-and-vibration", "handbook", bi("Load combinations and dynamic response of a gallery floor", "展廳樓面的荷載組合與動態反應")),
     ],
     "4": [
         ("ventilation-short-circuit", "guide", bi("Room ventilation", "室內通風")),
@@ -412,6 +425,7 @@ MAPPINGS = {
         ("services-capital-and-running-cost", "handbook", bi("Capital and running costs of services options", "屋宇裝備方案的初期及營運成本")),
         ("bms-cooling-loop-feedback", "handbook", bi("Building management control signals and feedback", "樓宇管理系統的控制訊號與回饋")),
         ("environmental-measurement-methods", "handbook", bi("Choosing environmental measurement methods", "選擇環境量測方法")),
+        ("podium-rainwater-tank-support-and-waterproofing", "handbook", bi("4.39 · Rainwater storage and full-tank support loads", "4.39 · 雨水儲存容量及滿缸支承荷載")),
     ],
     "5": [
         ("window-sill-drainage", "guide", bi("Windows and cladding", "窗戶及外牆")),
@@ -469,6 +483,7 @@ MAPPINGS = {
         ("mic-delivery-joints-and-floor-cycle", "guide", bi("5.35 · Modular integrated construction interfaces", "5.35 · 組裝合成建築法的組件接口")),
         ("damp-patterns-and-competing-causes", "guide", bi("5.36 · Diagnosing patterns of damp", "5.36 · 按潮濕分布診斷成因")),
         ("facade-debonding-and-corroded-fixings", "guide", bi("5.37 · Debonding, corrosion and repair checks", "5.37 · 剝離、鏽蝕及維修核查")),
+        ("podium-rainwater-tank-support-and-waterproofing", "handbook", bi("5.38 · Tank plinth waterproofing and inspection before covering", "5.38 · 水缸基座防水及遮蓋前檢查")),
     ],
     "6": [
         ("street-court-and-lobby", "handbook", bi("6.01 · Indoor and outdoor space", "6.01 · 室內外空間")),
@@ -477,6 +492,7 @@ MAPPINGS = {
         ("equal-area-site-massing", "handbook", bi("6.04 · Building disposition and massing", "6.04 · 樓宇布局及量體")),
         ("site-layout-constraint-overlay", "handbook", bi("6.05 · Statutory constraints on layout", "6.05 · 影響場地布局的法定要求")),
         ("four-hour-hillside-housing", "handbook", bi("6.06 · Four-hour site design", "6.06 · 四小時場地設計練習")),
+        ("four-hour-market-and-housing", "handbook", bi("6.07 · Second four-hour site brief", "6.07 · 第二個四小時地盤設計題")),
     ],
     "7": [
         ("rooms-around-a-shared-workshop", "handbook", bi("7.01 · Functional spaces", "7.01 · 功能空間")),
@@ -486,6 +502,7 @@ MAPPINGS = {
         ("a-civic-frontage-on-a-shop-street", "handbook", bi("7.05 · Context and architectural expression", "7.05 · 場地脈絡及建築表達")),
         ("moving-a-stair-off-the-window-wall", "handbook", bi("7.06 · Statutory planning principles", "7.06 · 影響平面布局的法定要求")),
         ("six-hour-neighbourhood-making-centre", "handbook", bi("7.07 · Six-hour building design", "7.07 · 六小時建築設計練習")),
+        ("six-hour-library-and-reading-hall", "handbook", bi("7.08 · Second six-hour building brief", "7.08 · 第二個六小時建築設計題")),
     ],
     "8": [
         ("case-study-project-and-synopsis", "handbook", bi("8.01 · Project selection and synopsis", "8.01 · 選擇項目及擬備綱要")),
@@ -497,6 +514,8 @@ MAPPINGS = {
         ("case-study-special-topic", "handbook", bi("8.07 · Special topic investigation", "8.07 · 專題研究")),
         ("case-study-project-appraisal", "handbook", bi("8.08 · Appraisal of the completed project", "8.08 · 竣工項目評析")),
         ("case-study-report-and-evidence", "handbook", bi("8.09 · Report and supporting evidence", "8.09 · 報告及佐證資料")),
+        ("case-study-evidence-to-panel", "handbook", bi("8.10 · Independent project appraisal and oral defence", "8.10 · 自選項目評析及口頭答辯")),
+        ("case-study-description-to-appraisal", "handbook", bi("8.11 · Descriptive and analytical case-study passages", "8.11 · 比較個案研究的描述式與分析式段落")),
     ],
 }
 
@@ -532,12 +551,6 @@ STAGES = [
     ("Construction", "施工", "Contract administrator checks instructions, inspection records and progress.", "合約管理人核對指示、檢查記錄及工程進度。", "site-supervision"),
     ("Handover", "移交", "Project team tracks occupation, contract completion and lease evidence separately.", "項目團隊分別跟進佔用、合約竣工及地契履行情況。", "practical-completion-snagging"),
     ("Use", "使用", "Facilities team and architect review occupant feedback and operational records.", "設施管理團隊與建築師檢視使用者意見及營運記錄。", "plan-of-work"),
-]
-RELATIONS = [
-    ("Ordinance → Regulation", "條例 → 規例", "An ordinance provides the power to make subsidiary regulations. Locate the applicable regulation for the detailed requirement.", "條例授權訂立附屬規例。核對具體規定時，應查閱適用規例。"),
-    ("Regulation → Code of practice", "規例 → 作業守則", "A code can describe an accepted way to meet a requirement. Check the scope of the relevant code.", "作業守則可說明獲接納的達標方法，應先核對適用範圍。"),
-    ("Practice note → Application", "作業備考 → 實務應用", "A practice note explains how the authority applies a requirement. Trace it back to the governing instrument.", "作業備考解釋主管當局如何執行規定，研讀時應追溯相關法規。"),
-    ("Site controls → Project", "用地限制 → 項目", "Read the site’s zoning Notes and lease conditions alongside building controls.", "除建築管制外，亦須查閱該用地的分區圖則《註釋》及地契條款。"),
 ]
 
 STAGE_READING = [

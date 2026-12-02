@@ -211,6 +211,124 @@
   },
   {
     "id": "pi-18-personal-case-study-panel",
+    "peerGuide": {
+      "title": {
+        "en": "Peer feedback guide",
+        "zh": "同伴回饋指引"
+      },
+      "setup": {
+        "en": "Before the timer starts, agree on one decision from the candidate’s case. Write down the page, the record they rely on, who made the decision and the candidate’s own role. Pick one prompt below whose starting point fits that account. Keep it to yourself until minute 15.",
+        "zh": "開始計時前，與考生選定個案中的一項決定，記下頁碼、所依據的紀錄、作決定的人及考生本人的角色。從下列追問中選一題，確認其前提符合個案，到第 15 分鐘才向考生讀出。"
+      },
+      "midpoint": {
+        "en": "At minute 15, read only the selected change and question aloud. Keep the location, people, dates and other facts as first described except for that one change. Give the candidate time to revise the answer. Use the listening note to judge their reasoning.",
+        "zh": "第 15 分鐘，只讀出所選題目的新情況及問題。除該項改動外，地點、人物、日期及其他事實均沿用原有設定。讓考生先修訂答案，再按聆聽重點評估其理據。"
+      },
+      "prompts": [
+        {
+          "title": {
+            "en": "Evidence · the test location",
+            "zh": "證據 · 測試地點"
+          },
+          "change": {
+            "en": "The test sheet you cited identifies a different entrance in the same building.",
+            "zh": "你引用的測試紀錄所指的是同一幢樓宇的另一個入口。"
+          },
+          "ask": {
+            "en": "Which sentence in your advice would you change? Which record or inspection would let you make that claim about this entrance?",
+            "zh": "你會修改剛才意見中的哪一句？哪份紀錄或哪項查驗可支持你對這個入口作出該項判斷？"
+          },
+          "listen": {
+            "en": "The candidate separates the documented design decision from the unverified performance claim and names a way to verify this location.",
+            "zh": "考生分清有紀錄支持的設計決定與仍待核實的實際表現，並指出如何核實這個入口。"
+          }
+        },
+        {
+          "title": {
+            "en": "Authority · the scope of delegation",
+            "zh": "權限 · 授權範圍"
+          },
+          "change": {
+            "en": "The written delegation you relied on covers inspections only.",
+            "zh": "你引用的書面授權只涵蓋檢查工作。"
+          },
+          "ask": {
+            "en": "Who could issue the instruction under this project’s appointment or contract? What would you personally do before the team acts on your advice?",
+            "zh": "按這個項目的聘任合約或工程合約，誰有權發出指示？團隊採納你的意見前，你本人會先做甚麼？"
+          },
+          "listen": {
+            "en": "The candidate identifies the relevant provision or says where they would check it, names the authorised role if known, and explains whom they would ask for a decision.",
+            "zh": "考生指出相關條款或查核條款的方法，說明已知的獲授權角色，並交代會請誰作決定。"
+          }
+        },
+        {
+          "title": {
+            "en": "Personal action · who witnessed the inspection",
+            "zh": "個人行動 · 誰在場見證"
+          },
+          "change": {
+            "en": "The attendance sheet identifies a colleague as the witness in your place.",
+            "zh": "出席紀錄顯示，在場見證的是你的同事。"
+          },
+          "ask": {
+            "en": "How would you now describe your own contribution to the panel? Which part of your account comes from someone else, and how would you check it?",
+            "zh": "你現在會怎樣向評審交代自己的貢獻？哪部分資料來自他人，你會如何核實？"
+          },
+          "listen": {
+            "en": "Listen for a specific action in the first person, clear credit to the witness and an honest account of how the candidate later obtained the information.",
+            "zh": "留意考生能否以第一人稱說明自己做過的具體工作，清楚指出見證人，並如實交代其後如何取得資料。"
+          }
+        },
+        {
+          "title": {
+            "en": "Reflection · one later user report",
+            "zh": "反思 · 一宗其後收到的使用者報告"
+          },
+          "change": {
+            "en": "After the test, the operator logged one report of rain entering the same entrance.",
+            "zh": "測試後，營辦方就同一個入口記錄了一宗雨水滲入的報告。"
+          },
+          "ask": {
+            "en": "What can you still tell the client about the test? How would you investigate this report, and what would you build into the next handover?",
+            "zh": "關於該次測試，你仍可向委託人確認甚麼？你會如何調查這宗報告？下次移交時會加入甚麼安排？"
+          },
+          "listen": {
+            "en": "The candidate keeps the original test result in context, treats the report as a reason to investigate and proposes a specific follow-up with the operator.",
+            "zh": "考生能按原有測試條件解釋結果，指出這宗報告有待調查，並提出與營辦方跟進的具體做法。"
+          }
+        }
+      ],
+      "debrief": {
+        "en": "After minute 30, compare the first answer with the revised one. For each question below, note a short quotation or an omission. Mark it “clear”, “after prompting” or “still missing”. These notes are for rehearsal.",
+        "zh": "30 分鐘結束後，對照考生最初及修訂後的答案。按下列四問，各記下一句原話或一項遺漏，並標示「清楚交代」、「追問後交代」或「仍未交代」。這些紀錄供練習回饋之用。"
+      },
+      "criteria": [
+        {
+          "en": "Authority — Did they distinguish who could recommend, who could decide and what gave that person authority?",
+          "zh": "權限：有否分清誰可建議、誰可決定，以及決策權從何而來？"
+        },
+        {
+          "en": "Evidence — Did they name a dated record, explain what it still supports and identify the claim that now needs checking?",
+          "zh": "證據：有否指明一份有日期的紀錄、解釋它仍支持甚麼，以及指出哪項判斷需要再核實？"
+        },
+        {
+          "en": "Personal action — Can you repeat one thing the candidate personally did and one thing they would do next?",
+          "zh": "個人行動：你能否複述一項考生親自做過的工作，以及下一步會採取的具體行動？"
+        },
+        {
+          "en": "Reflection — Did they revise their advice, or justify retaining it, and say what they would do earlier next time?",
+          "zh": "反思：有否修訂意見或解釋維持原有意見的理由，並指出下次會提早處理哪件事？"
+        }
+      ],
+      "example": {
+        "en": "Example peer comment: “You withdrew the claim that this entrance passed. I still couldn’t tell who would obtain the matching test sheet. Try the last sentence again and name that person.”",
+        "zh": "同伴回饋示例：「你收回了這個入口已通過測試的說法，但我仍未聽清楚由誰索取相應的測試紀錄。請再說一次最後一句，交代由誰跟進。」"
+      },
+      "retry": {
+        "en": "Give one strength and one change, each tied to words you heard. Let the candidate retry the weakest answer in one minute. For the next round, restore the original project facts and pick an unused prompt. Revisit the same feedback note and record what improved without prompting.",
+        "zh": "引用考生的原話，指出一項做得好的地方和一項須改善之處。讓考生用一分鐘重答最薄弱的一題。下一輪先回復個案的原有設定，再選一道未用過的追問。對照同一項回饋，記下考生今次毋須提示已能交代的內容。"
+      }
+    },
     "caseNumber": "PI.18",
     "interviewObjective": "maturity",
     "topic": "hk-professional-assessment",
@@ -245,12 +363,12 @@
         "zh": "第 12–15 分鐘：合約。按項目實際採用的聘任合約或工程合約，誰有權指示更改？哪份紀錄顯示團隊如何處理工期或費用？"
       },
       {
-        "en": "15–21 min · Read the changed fact in the follow-up aloud. Which earlier answer do you revise? What would you check on site or in the records before anyone relied on your advice?",
-        "zh": "第 15–21 分鐘：讀出追問中的新情況。你會修正剛才哪一項答案？在別人按你的意見行事前，你會到現場或翻查哪些紀錄加以核實？"
+        "en": "15–21 min · Ask the peer’s chosen follow-up. Which earlier answer would you keep or revise? What would you check before anyone relied on your advice?",
+        "zh": "第 15–21 分鐘：由同伴讀出所選追問。剛才哪項答案仍然成立，哪項需要修訂？在別人按你的意見行事前，你會先核實甚麼？"
       },
       {
-        "en": "21–26 min · Ethics. What can you tell the client today? Who needs to hear about the error, and how will you put the correction on record while respecting confidentiality?",
-        "zh": "第 21–26 分鐘：專業操守。今天你可以怎樣答覆委託人？哪些人需要知悉這項錯誤？如何在履行保密責任的同時留下更正紀錄？"
+        "en": "21–26 min · Ethics. What can you tell the client today? Who needs your update? How will you record it while respecting confidentiality?",
+        "zh": "第 21–26 分鐘：專業操守。今天你可以向委託人確認甚麼？哪些人需要知悉最新情況？如何在履行保密責任的同時留下紀錄？"
       },
       {
         "en": "26–30 min · Closing challenge. Which part of the outcome can you still substantiate? What would you do earlier next time, and whose agreement would you seek?",
@@ -258,8 +376,8 @@
       }
     ],
     "example": {
-      "en": "Pick a detail from your own case study whose performance mattered to the users. For example, a fictional candidate relied on a witnessed test to say a replacement entrance kept rain out. At minute 15 the panel reveals that the test covered a different entrance.",
-      "zh": "從自己的個案研習選一項會影響使用者的構造。舉例說，一名虛構考生根據有見證的測試，判斷更換後的入口可防雨。到第 15 分鐘，評審告知測試其實是在另一個入口進行。"
+      "en": "Choose a detail from your case study that mattered to users. In the example, the candidate uses a witnessed test to assess whether a replacement entrance kept rain out. Take the opening answer before introducing the changed fact.",
+      "zh": "從自己的個案研習選一項影響使用者的構造。示例中，考生根據有見證的測試，評估更換後的入口能否防雨。先聽取考生的初步判斷，再提出新情況。"
     },
     "exercise": {
       "brief": {
@@ -267,12 +385,12 @@
         "zh": "採用本人已提交的個案研習，選定一項決定，記下頁碼及兩份獲准討論並有日期的紀錄，隱去可辨認身分的資料。請同伴按時間表提問及讀出追問，獨自練習亦可計時錄音。以英語開始，有需要時可用粵語補充。"
       },
       "deliverable": {
-        "en": "Run the seven consecutive time blocks above with a 30-minute timer. At minute 15 apply the changed location or revision to the candidate’s own record. Keep the discussion on the same decision. Finish with the candidate’s revised advice and one outstanding check.",
-        "zh": "設定三十分鐘計時，依次完成上述七個時段。第 15 分鐘將位置或版本有變的假設套用到考生本人的紀錄，繼續就同一決定追問。最後請考生提出修訂後的意見，並指出一項仍須核實的事項。"
+        "en": "Run the seven time blocks with a 30-minute timer. At minute 15 apply one change from the peer guide to the candidate’s own decision. Finish with their revised advice and one outstanding check.",
+        "zh": "設定三十分鐘計時，依次完成七個時段。第 15 分鐘，按同伴指引選定一項變動，套用到考生本人的決定。最後請考生提出修訂後的意見，並指出一項仍須核實的事項。"
       },
       "review": {
-        "en": "After the timer, compare the first and final answers. Note the record that lost its value, one conclusion that still holds and who can verify the gap. Check that you identified your personal contribution, the statutory and contractual decision-makers, the effect on users and what you would disclose to the client. Replay the weakest answer in one minute.",
-        "zh": "計時結束後，比較首尾兩次答案。記下哪份紀錄已不能作為依據、哪項結論仍然成立，以及誰能協助查證。檢視自己有否說清個人貢獻、法定及合約上的決策人、對使用者的影響和須向委託人交代的事項，再用一分鐘重答最薄弱的一題。"
+        "en": "Compare your opening and closing advice. What can you still demonstrate? Which assertion needs a check, and who can help you verify it? Use the peer’s notes to retry one answer.",
+        "zh": "比較開首和結尾的意見：你仍可證明甚麼？哪項說法有待查證？誰能協助核實？按同伴的回饋重答一題。"
       }
     },
     "recall": {
@@ -284,8 +402,8 @@
       "zh": "以虛構的入口個案作答：「根據我的研習，團隊保留雨篷並改動門檻，因為加深雨篷會阻礙送貨。我比對兩份剖面圖，事後訪問了項目建築師。我沒有選定門檻做法，也沒有見證測試。我憑已簽署的測試紀錄評估改動成效。若紀錄指的是另一個入口，我會修正結論，索取正確的測試紀錄或要求重新查驗，並向委託人說明目前能確認甚麼。」練習時須按你在自己個案中的角色及紀錄作答。"
     },
     "followUp": {
-      "en": "At minute 15 the panel tells you that your strongest supporting record relates to a different location or revision. The client still wants a favourable statement today. Which conclusion can you defend now, and who needs the correction?",
-      "zh": "第 15 分鐘，評審告知你最倚重的紀錄其實涉及另一位置或版本。委託人仍希望今天得到正面結論。你現在有根據支持哪項結論？要向誰更正？"
+      "en": "Your strongest test record identifies a different entrance. Which conclusion about this entrance can you still defend, and what would you tell the client today?",
+      "zh": "你最倚重的測試紀錄所指的是另一個入口。關於這個入口，你仍能支持哪項結論？今天你會怎樣向委託人交代？"
     },
     "sourceTitle": {
       "en": "HKIA/ARB Professional Assessment Handbook",

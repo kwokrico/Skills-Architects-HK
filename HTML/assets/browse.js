@@ -39,7 +39,7 @@
     menu.setAttribute("aria-expanded", String(open));
   });
   function routeOf(link) {
-    const url = new URL(link.href);
+    const url = new URL(link.getAttribute("href"), link.baseURI);
     if (url.protocol !== rootURL.protocol || url.host !== rootURL.host || !url.pathname.startsWith(rootURL.pathname)) return null;
     return url.pathname.slice(rootURL.pathname.length).replace(/(?:^|\/)index\.html$/, "");
   }
@@ -183,6 +183,10 @@
   document.addEventListener("keydown",e=>{if(e.key==="Escape" && activeTrigger) closePanel(true);});
   function showItem() {
     const item=document.getElementById(location.hash.slice(1));
+    if (item?.matches(".statutory-edges li")) {
+      const list = item.closest("details");
+      if (list) list.open = true;
+    }
     if(item?.matches("details")) {
       item.open=true;
       document.querySelectorAll(".diagram a").forEach(a=>{

@@ -18139,6 +18139,164 @@
     "reviewed": "2026-11-30"
   },
   {
+    "id": "gallery-floor-load-combinations-and-vibration",
+    "topic": "hk-structural-systems",
+    "basis": "practice",
+    "aliases": [
+      "Load combinations and dynamic response",
+      "HB 5",
+      "荷載組合與動態反應",
+      "共振"
+    ],
+    "title": {
+      "en": "Can the moving exhibit operate on the gallery floor?",
+      "zh": "動態展品可否在展廳樓面運作？"
+    },
+    "objective": {
+      "en": "Find the governing support reaction, calculate the floor’s vibration at two exhibit speeds, and write an operating condition for the exhibition brief.",
+      "zh": "找出控制設計的支座反力，計算展品以兩個頻率運作時的樓面振幅，並在展覽設計綱要訂明運作條件。"
+    },
+    "body": [
+      {
+        "en": "A gallery will host visitors, movable display cases and a powered exhibit. The engineer gives unfactored downward reactions at the same support: G = 60 kN from permanent loads, Q = 24 kN from visitors and E = 12 kN from movable cases. Use the two combinations supplied for this exercise. The design resistance in compression is 135 kN. These factors and limits are project assumptions for practice.",
+        "zh": "展廳內有訪客、流動展櫃及一件機動展品。工程師提供同一支座各項未乘系數的向下反力：永久荷載 G = 60 kN、訪客荷載 Q = 24 kN、流動展櫃荷載 E = 12 kN。按本題給定的兩個組合核算。支座的設計抗壓承載力為 135 kN。系數和限值均為本練習的項目假設。"
+      },
+      {
+        "en": "Strength check. With visitors as the leading variable load, R₁ = 1.4G + 1.6Q + 0.8E = 84 + 38.4 + 9.6 = 132.0 kN. With the cases leading, R₂ = 1.4G + 0.8Q + 1.6E = 84 + 19.2 + 19.2 = 122.4 kN. R₁ governs compression. The support has 135 − 132 = 3 kN of design resistance in hand for this check.",
+        "zh": "承載力核算。以訪客為主導可變荷載，R₁ = 1.4G + 1.6Q + 0.8E = 84 + 38.4 + 9.6 = 132.0 kN。以展櫃為主導，R₂ = 1.4G + 0.8Q + 1.6E = 84 + 19.2 + 19.2 = 122.4 kN。R₁ 控制支座受壓設計，此項核算的承載力餘量為 135 − 132 = 3 kN。"
+      },
+      {
+        "en": "Vibration check. At the exhibit foot, model one vertical floor mode as a linear, viscously damped oscillator. Its natural frequency fₙ is 4 Hz, damping ratio ζ is 0.05 and effective stiffness k is 20 kN/mm. The exhibit applies a vertical sinusoidal force with peak F₀ = 1.0 kN at either speed. The project brief limits steady-state peak floor displacement here to 0.20 mm.",
+        "zh": "振動核算。在展品支腳處，以線性黏性阻尼單自由度模型分析樓面的一個豎向振型。固有頻率 fₙ 為 4 Hz，阻尼比 ζ 為 0.05，有效剛度 k 為 20 kN/mm。展品在兩個運作頻率下均施加峰值 F₀ = 1.0 kN 的豎向正弦力。項目綱要規定該處樓面的穩態位移振幅上限為 0.20 mm。"
+      },
+      {
+        "en": "Divide the forcing frequency f by fₙ to obtain r. The displacement amplification is M = 1 / √[(1 − r²)² + (2ζr)²]. Multiply the static displacement from the harmonic force, F₀/k = 1.0/20 = 0.050 mm, by M to get the peak vibration amplitude X.",
+        "zh": "以激振頻率 f 除以 fₙ 得頻率比 r。位移放大系數 M = 1 / √[(1 − r²)² + (2ζr)²]。將該諧波力峰值所對應的靜位移 F₀/k = 1.0/20 = 0.050 mm 乘以 M，即得位移振幅 X。"
+      }
+    ],
+    "example": {
+      "en": "At the proposed 4 Hz, r = 1 and M = 1/(2 × 0.05) = 10. The predicted amplitude is 0.050 × 10 = 0.50 mm, or 2.5 times the limit. At the alternative 2 Hz, r = 0.5 and M = 1/√(0.75² + 0.05²) ≈ 1.33, giving X ≈ 0.067 mm. Specify the 2 Hz setting for verification. Before opening, have the supplier confirm the forcing data and the engineer check the installed response at the exhibit foot through start-up and steady operation.",
+      "zh": "按原擬 4 Hz 運作，r = 1，M = 1/(2 × 0.05) = 10，預測振幅為 0.050 × 10 = 0.50 mm，達上限的 2.5 倍。若改用 2 Hz，r = 0.5，M = 1/√(0.75² + 0.05²) ≈ 1.33，故 X ≈ 0.067 mm。綱要可指定採用 2 Hz 設定作驗證。開放前，應請供應商確認激振力資料，並由工程師核實裝置啟動期間及穩定運作時展品支腳處的實際樓面反應。"
+    },
+    "diagram": {
+      "caption": {
+        "en": "Support demand and floor movement at the exhibit foot",
+        "zh": "支座所受荷載與展品支腳處的樓面振幅"
+      },
+      "alt": {
+        "en": "A compares two reactions below a 135 kN resistance line. On the frequency-response plot B at 4 Hz lies above the 0.20 mm limit and C at 2 Hz lies below it.",
+        "zh": "A 顯示兩個支座反力均低於 135 kN 承載力線。頻率反應圖上，4 Hz 的 B 點高於 0.20 mm 上限，2 Hz 的 C 點則低於上限。"
+      },
+      "notes": [
+        {
+          "en": "A · Both bars use the same support and compression resistance. The longer bar identifies the governing load combination.",
+          "zh": "A · 兩條橫棒均對應同一支座和抗壓承載力。較長的一條表示控制設計的荷載組合。"
+        },
+        {
+          "en": "B · At 4 Hz the forcing frequency matches the floor mode. Read 0.50 mm on the vertical axis.",
+          "zh": "B · 在 4 Hz，激振頻率與樓面的固有頻率相同。縱軸讀數為 0.50 mm。"
+        },
+        {
+          "en": "C · At 2 Hz the floor moves about 0.067 mm under the same force amplitude. The dashed horizontal line marks the project limit.",
+          "zh": "C · 在 2 Hz，同一激振力幅值引起的樓面振幅約為 0.067 mm。水平虛線表示項目上限。"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why would you change the exhibit speed when the support passes the strength check?",
+      "zh": "支座的承載力核算合格，為甚麼仍要更改展品的運作頻率？"
+    },
+    "recallAnswer": {
+      "en": "The support can resist the governing 132 kN reaction. At 4 Hz, repeated forcing excites the floor near resonance and the peak movement exceeds the exhibit limit. I would record the proposed 2 Hz setting, the assumed force and the commissioning measurement in the exhibition brief.",
+      "zh": "支座能承受控制設計的 132 kN 反力，但以 4 Hz 重複激振會令樓面接近共振，位移振幅超出展品限值。我會在展覽綱要列明建議的 2 Hz 設定、假設的激振力及試運時須量度的振幅。"
+    },
+    "followUp": {
+      "en": "If the supplier changes the drive, which force and frequency data must be confirmed before accepting the same setting?",
+      "zh": "若供應商更換驅動裝置，要沿用原設定，應先確認哪些激振力及頻率資料？"
+    },
+    "correct": 1,
+    "scenario": {
+      "en": "A heavier display layout raises E to 30 kN. Keep G, Q and both combinations as given. Which reaction governs and what should the architect do?",
+      "zh": "更換較重展櫃後，E 增至 30 kN。G、Q 及兩個組合均維持題設數值。哪個反力控制設計？建築師應如何跟進？"
+    },
+    "choices": [
+      {
+        "en": "R₁ = 146.4 kN. Use the visitor-leading case alone.",
+        "zh": "R₁ = 146.4 kN，只採用訪客主導的組合。"
+      },
+      {
+        "en": "R₂ = 151.2 kN. Hold the heavier layout and have the support or layout revised.",
+        "zh": "R₂ = 151.2 kN，暫緩採用較重的布置，安排修改支座或展櫃布置。"
+      },
+      {
+        "en": "The total is 114 kN. Accept the heavier cases on the existing support.",
+        "zh": "總值為 114 kN，可在現有支座上採用較重展櫃。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "146.4 kN is correct for R₁. Raising E also increases R₂, which now exceeds R₁.",
+        "zh": "R₁ 的確是 146.4 kN，但 E 增加亦會令 R₂ 上升，此時 R₂ 較大。"
+      },
+      {
+        "en": "R₁ = 84 + 38.4 + 24 = 146.4 kN. R₂ = 84 + 19.2 + 48 = 151.2 kN, exceeding 135 kN by 16.2 kN. The heavier layout needs a new structural decision.",
+        "zh": "R₁ = 84 + 38.4 + 24 = 146.4 kN；R₂ = 84 + 19.2 + 48 = 151.2 kN，超出 135 kN 承載力 16.2 kN。須重新評估較重布置的結構方案。"
+      },
+      {
+        "en": "114 kN is the unfactored sum. Compare each factored reaction with the design resistance.",
+        "zh": "114 kN 是未乘系數的總和。兩個已乘系數的反力均須與設計承載力比較。"
+      }
+    ],
+    "diagramQuestion": {
+      "correct": 2,
+      "scenario": {
+        "en": "Keep the original G, Q and E. A new supplier doubles F₀ to 2.0 kN. Using points B and C, which operating setting can go forward for site verification?",
+        "zh": "沿用原有 G、Q 及 E。新供應商的激振力峰值 F₀ 增至 2.0 kN。參照 B、C 兩點，哪個運作設定可進入現場驗證階段？"
+      },
+      "choices": [
+        {
+          "en": "Both, because the resistance at A stays at 135 kN.",
+          "zh": "兩者均可，因為 A 的承載力仍為 135 kN。"
+        },
+        {
+          "en": "Neither, because doubling the force doubles both frequencies.",
+          "zh": "兩者均不可，因為激振力加倍後兩個頻率亦會加倍。"
+        },
+        {
+          "en": "2 Hz only. The amplitudes become about 0.133 mm at C and 1.00 mm at B.",
+          "zh": "只有 2 Hz 可行。C 點振幅約為 0.133 mm，B 點則為 1.00 mm。"
+        }
+      ],
+      "feedback": [
+        {
+          "en": "A checks support compression. The operating decision also depends on the peak displacement limit of 0.20 mm.",
+          "zh": "A 核算支座受壓。選擇運作設定時，亦須符合 0.20 mm 位移振幅上限。"
+        },
+        {
+          "en": "The given frequencies stay fixed. In this linear model doubling F₀ doubles X at each frequency.",
+          "zh": "題設頻率維持不變。在此線性模型中，F₀ 加倍會令各頻率的 X 加倍。"
+        },
+        {
+          "en": "With F₀/k = 0.10 mm, multiply by 1.33 at C and by 10 at B. Only the 2 Hz prediction remains within 0.20 mm.",
+          "zh": "F₀/k = 0.10 mm，在 C 點乘以 1.33，在 B 點乘以 10。只有 2 Hz 的預測振幅仍在 0.20 mm 以內。"
+        }
+      ]
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://keten-group.github.io/StructuralDynamics/singledofforced.html",
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 3 item 5 (building loads). For harmonic displacement amplification see Structural Dynamics, chapter 3, equations 3.32–3.33. The gallery data, combinations, resistance and operating limit are supplied exercise values.",
+      "zh": "《專業評核手冊》附錄 D，試卷三第 5 項（建築物荷載）。諧波激振的位移放大系數見《Structural Dynamics》第 3 章式 3.32–3.33。展廳數據、荷載組合、承載力及運作限值均為題設數值。"
+    },
+    "reviewed": "2026-11-30"
+  },
+  {
     "id": "facade-water-test-specification",
     "topic": "hk-construction-documentation",
     "basis": "practice",
@@ -23445,6 +23603,216 @@
     "sourceFile": "hk_s_reference/HKIA-ARB PA/HKIA-ARB PA Paper 5 Study Guide_2023.pdf",
     "sourceHash": "e49f32fc6e5278a24856bc891670140fd6a571d9feda675988c498ec6415c8a6",
     "officialUrl": "https://www.hkia.net/upload/finder/file/PA/HKIA-ARB%20PA%20Paper%205%20Study%20Guide_2023.pdf?v9.5676128460=",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "podium-rainwater-tank-support-and-waterproofing",
+    "topic": "hk-building-services",
+    "basis": "practice",
+    "aliases": [
+      "Rainwater tank support and roof waterproofing",
+      "雨水收集缸承托與屋面防水",
+      "Paper 4.39",
+      "Paper 5.38"
+    ],
+    "title": {
+      "en": "Can the larger rainwater tank stay on the podium roof?",
+      "zh": "加大雨水收集缸後，還可把它放在平台屋頂嗎？"
+    },
+    "objective": {
+      "en": "Size the usable storage for irrigation, trace the full tank load into the structure, and revise the plinth detail before the waterproofing is covered.",
+      "zh": "按灌溉需求計算可用儲水量，追蹤滿缸荷載的傳力路徑，並在遮蓋防水層前修訂基座詳圖。"
+    },
+    "body": [
+      {
+        "en": "The landscape architect extends the planting over an occupied reading room. The irrigation system now needs 1.2 m³ a day for three dry days. Compare the existing tank, which holds 2.0 m³ at overflow level, with a replacement holding 4.0 m³. In either tank, 0.4 m³ lies below the pump cut-off. Assume the tank starts full, with no inflow during the three days. All loads, capacities and dimensions below are supplied for this project exercise.",
+        "zh": "園境建築師擴大閱覽室上方平台的種植範圍。灌溉系統須在連續三天無雨期間每天供水 1.2 m³。現有水缸儲至溢流水位時有 2.0 m³，擬更換的水缸有 4.0 m³；兩者在水泵停泵水位以下均有 0.4 m³。假設開始時滿缸，三天內沒有來水。下列荷載、承載餘量及尺寸均為本個案的題設數值。"
+      },
+      {
+        "en": "Paper 4. The planting needs 3 × 1.2 = 3.6 m³. The existing tank can supply 2.0 − 0.4 = 1.6 m³. The replacement supplies 4.0 − 0.4 = 3.6 m³, exactly meeting the brief. For operation, confirm that the catchment yield can refill it. Show the tank overflow discharging to the stormwater drain with backflow protection, and retain access to the roof outlet.",
+        "zh": "試卷四。灌溉需水量為 3 × 1.2 = 3.6 m³。現有水缸只可供應 2.0 − 0.4 = 1.6 m³，新水缸可供應 4.0 − 0.4 = 3.6 m³，剛好達標。投入使用前，須核實集水區的來水量能否補滿水缸。圖則應標示溢流接往雨水渠、防倒流措施，以及清理屋面雨水口的通道。"
+      },
+      {
+        "en": "At overflow level all 4.0 m³ bear on the roof, including the water below pump cut-off. Use 10 kN/m³ for water and 4 kN for the empty replacement tank and its feet. The full assembly weighs 4.0 × 10 + 4 = 44 kN. On four equally loaded feet that is 11 kN per foot. The engineer allows only 8 kN at each proposed slab bearing, so the tank cannot reuse that layout.",
+        "zh": "水位達溢流口時，整缸 4.0 m³ 的水（包括停泵水位以下的存水）均由屋頂承托。題設水的單位重為 10 kN/m³，新缸連支腳自重為 4 kN。滿缸總重為 4.0 × 10 + 4 = 44 kN。四隻支腳平均受力，每隻為 11 kN，超出工程師給予每個樓板支承位置的 8 kN 餘量，原有布置不能沿用。"
+      },
+      {
+        "en": "The structural engineer offers a frame spanning between two verified beam lines. The frame and new plinths together add 4 kN. With a centred tank and equal reactions, each beam takes (44 + 4) ÷ 2 = 24 kN of additional service load. Each has 26 kN available on the same basis. Mark both beam lines and the centred tank position on the setting-out plan. Obtain the engineer’s connection and bearing details before forming the plinths.",
+        "zh": "結構工程師建議加設承托架，跨在兩道已核實位置的樑上。承托架連新基座另重 4 kN。水缸置中而兩端反力相同，每道樑承受的額外使用荷載為 (44 + 4) ÷ 2 = 24 kN。按相同核算基準，每道樑均有 26 kN 餘量。在放線圖標出兩道樑線及水缸中心位置，並在建造基座前取得工程師的接駁與支承詳圖。"
+      }
+    ],
+    "example": {
+      "en": "Paper 5. The approved detail calls for the membrane termination to be at least 200 mm above the adjacent finished roof. It is drawn at +100.220 m. A revised paving build-up raises the finish to +100.060 m, leaving 160 mm. Raise the termination and its protective flashing by at least 40 mm to +100.260 m. Coordinate the plinth height and cast-in fixings with the frame. Return the membrane up the plinth and protect its termination. Leave the fall to the roof outlet clear between the plinths.",
+      "zh": "試卷五。按已批准的項目詳圖，防水層收口須高出毗鄰屋面完成面至少 200 mm。圖示收口標高為 +100.220 m。修訂鋪面構造後，完成面升至 +100.060 m，只餘 160 mm。收口及保護泛水板須提高至少 40 mm，至 +100.260 m。按承托架設計協調基座高度及預埋固定件，把防水層沿基座向上翻起，並保護收口。兩座之間通往屋面雨水口的排水坡道須保持暢通。"
+    },
+    "diagram": {
+      "caption": {
+        "en": "Section through the tank, beam bearings and waterproofed plinth",
+        "zh": "水缸、樑上支座及基座防水收口剖面"
+      },
+      "alt": {
+        "en": "A marks the water below pump cut-off. B shows the frame crossing between plinths over two beams. C enlarges the membrane return and flashing, dimensioned from the revised finished roof.",
+        "zh": "A 標出停泵水位以下的存水。B 顯示承托架跨在兩道樑上方的基座之間。C 放大防水層上翻及泛水收口，尺寸由修訂後的屋面完成面量起。"
+      },
+      "notes": [
+        {
+          "en": "A · The pump can draw 3.6 m³. The structure carries the full 4.0 m³ of water.",
+          "zh": "A · 水泵可抽取 3.6 m³，結構則須承托全部 4.0 m³ 的水。"
+        },
+        {
+          "en": "B · The frame delivers 24 kN to each beam line under the centred tank. Keep the drainage path open below the frame.",
+          "zh": "B · 水缸置中時，承托架向每道樑傳遞 24 kN。架底須留有暢通的排水路徑。"
+        },
+        {
+          "en": "C · Measure the 200 mm project upstand from the new finished surface to the membrane termination under the flashing.",
+          "zh": "C · 題設要求的 200 mm 上翻高度，由新屋面完成面量至泛水板下的防水層收口。"
+        }
+      ]
+    },
+    "exercise": {
+      "heading": {
+        "en": "Site decision before the frame goes in",
+        "zh": "安裝承托架前的現場決定"
+      },
+      "brief": {
+        "en": "The contractor has formed the plinths and applied the membrane. The frame arrives tomorrow. The survey still records a termination at +100.220 m. The delivery team asks to cover the detail today.",
+        "zh": "承建商已完成基座及鋪設防水層，承托架明日到場。實測收口標高仍為 +100.220 m。送貨團隊要求今日遮蓋收口。"
+      },
+      "deliverable": {
+        "en": "Mark the corrected levels and load path on a section. Write the sequence and evidence required before the frame and tank can be installed.",
+        "zh": "在剖面圖標出修正標高及傳力路徑，並寫出安裝承托架和水缸前所需的工序及驗收紀錄。"
+      },
+      "review": {
+        "en": "Keep the detail exposed. Check the coordinated section and the site evidence at each stage.",
+        "zh": "收口須暫時外露，按以下次序核對綜合剖面圖與現場紀錄。"
+      },
+      "criteria": [
+        {
+          "en": "Set out the plinths over the verified beam lines and confirm the frame bearings, fixings and tank position against the engineer’s detail.",
+          "zh": "按已核實的樑線定位基座，並依結構詳圖核對承托架的支承位置、固定件及水缸位置。"
+        },
+        {
+          "en": "Revise the plinth and flashing detail. Reinstate the continuous membrane return to at least +100.260 m using the compatible system detail. Survey from the finished roof datum and photograph the termination before covering.",
+          "zh": "修訂基座及泛水詳圖，按相容的防水系統做法重造連續上翻收口，標高至少為 +100.260 m。以屋面完成面標高為基準量度，遮蓋前拍照記錄收口。"
+        },
+        {
+          "en": "Complete the specified roof watertightness test before the frame restricts access. Record the result and inspect the room below. Repair and retest any leak before releasing the supports for installation.",
+          "zh": "在承托架妨礙檢查前完成項目指定的屋面水密測試，記錄結果並檢查下層閱覽室。若發現滲漏，須修妥並通過覆測才可安裝承托架。"
+        },
+        {
+          "en": "Protect the accepted membrane during erection. At commissioning, prove the tank overflow reaches the stormwater drain and check that surface runoff can reach the accessible roof outlet.",
+          "zh": "吊裝時保護已通過驗收的防水層。試運時測試水缸溢流能否排入雨水渠，並核對地面徑流可否順暢流往能夠清理的屋面雨水口。"
+        }
+      ],
+      "references": [
+        {
+          "title": {
+            "en": "Water Supplies Department · Rainwater collection tanks, §§2.3.19–2.3.24 (2024)",
+            "zh": "水務署《中水重用及雨水收集技術規格》第二版，第 2.3.19–2.3.24 節（2024）"
+          },
+          "url": "https://www.wsd.gov.hk/filemanager/en/content_1874/technical_spec_grey_water_reuse_rainwater_harvest.pdf"
+        },
+        {
+          "title": {
+            "en": "Architectural Services Department · Study on Green Roof Application in Hong Kong, §5.2.5, membrane junctions at plinths",
+            "zh": "建築署《香港綠化屋頂應用研究》第 5.2.5 節，基座防水層收口"
+          },
+          "url": "https://www.archsd.gov.hk/media/studies-and-report/study-on-green-roof-applications-in-hong-kong-final-report-by-architectural-service-department/green_roof_study_final_report.pdf"
+        }
+      ]
+    },
+    "recall": {
+      "en": "Why does the irrigation tank schedule alone give you too little information to release the roof works?",
+      "zh": "為甚麼單憑灌溉水缸設備表，仍未能批准屋面工程進入下一工序？"
+    },
+    "recallAnswer": {
+      "en": "Usable volume tells me whether the planting can be irrigated. Full water weight, tank and frame determine the reactions. I would coordinate the beam bearings, finished roof level, membrane return and drainage path, then check the survey and watertightness record before covering the junction.",
+      "zh": "可用儲水量決定是否足以灌溉，支座反力則取決於滿缸水重、缸身及承托架。我會協調樑上支座、屋面完成面標高、防水層上翻及排水路徑，並在遮蓋前查核測量及水密測試紀錄。"
+    },
+    "followUp": {
+      "en": "If the operator moves the tank sideways for maintenance access, which earlier decision must the engineer reopen?",
+      "zh": "若管理方為騰出維修空間而將水缸橫移，工程師須重新核算哪項決定？"
+    },
+    "correct": 2,
+    "scenario": {
+      "en": "After a layout change the engineer gives a 60:40 split of the 48 kN service load between the two beams. Each still has 26 kN available. Which layout can proceed?",
+      "zh": "布置更改後，工程師指出兩道樑將以 60:40 分擔 48 kN 使用荷載。每道樑餘量仍為 26 kN。哪個布置可繼續採用？"
+    },
+    "choices": [
+      {
+        "en": "Keep the offset tank. Together the beams have 52 kN available.",
+        "zh": "保留偏置水缸，兩道樑的總餘量有 52 kN。"
+      },
+      {
+        "en": "Keep the offset tank. The pump leaves 0.4 m³ unused, so deduct it from the load.",
+        "zh": "保留偏置水缸，計算時扣除水泵抽不到的 0.4 m³ 存水。"
+      },
+      {
+        "en": "Return to the checked centred layout or obtain a revised support design.",
+        "zh": "回復已核算的置中布置，或要求重新設計支承。"
+      }
+    ],
+    "feedback": [
+      {
+        "en": "Check each beam. Spare capacity on the lighter side cannot take the excess reaction on the other side through this frame layout.",
+        "zh": "須逐道樑核算。按此架設方式，較輕一側的餘量無法承擔另一側超出的反力。"
+      },
+      {
+        "en": "The water below cut-off still acts on the frame. Use the full 48 kN.",
+        "zh": "停泵水位以下的水仍由承托架承擔，應採用全部 48 kN。"
+      },
+      {
+        "en": "The offset reactions are 28.8 and 19.2 kN. One beam exceeds its allowance by 2.8 kN. The checked centred layout gives 24 kN on each beam.",
+        "zh": "偏置後兩端反力為 28.8 及 19.2 kN，其中一道樑超出餘量 2.8 kN。已核算的置中布置則為每道樑 24 kN。"
+      }
+    ],
+    "diagramQuestion": {
+      "correct": 1,
+      "scenario": {
+        "en": "At C, the contractor raises the metal flashing to +100.280 m but leaves the membrane termination at +100.220 m. The finished roof is +100.060 m. Can you release the detail for covering?",
+        "zh": "在 C 點，承建商把金屬泛水板提高至 +100.280 m，但防水層仍於 +100.220 m 收口。屋面完成面為 +100.060 m。可否批准遮蓋？"
+      },
+      "choices": [
+        {
+          "en": "Yes. The metal now rises 220 mm above the finished surface.",
+          "zh": "可以，金屬泛水板現高出完成面 220 mm。"
+        },
+        {
+          "en": "Hold. The membrane rises only 160 mm. Correct its termination, inspect and test before covering.",
+          "zh": "暫緩。防水層只高出 160 mm，須修正收口、檢查及測試後才可遮蓋。"
+        },
+        {
+          "en": "Yes, once the tank itself passes its leak test.",
+          "zh": "水缸本身通過試漏後即可遮蓋。"
+        }
+      ],
+      "feedback": [
+        {
+          "en": "The relevant upper datum is the membrane termination under the flashing. Raising the metal alone leaves the waterproofing short.",
+          "zh": "上方量度點是泛水板下的防水層收口。單獨提高金屬泛水板，防水層仍然不足高度。"
+        },
+        {
+          "en": "100.220 − 100.060 = 0.160 m. The membrane must reach at least +100.260 m to achieve the specified 200 mm. Record the corrected detail and the roof test.",
+          "zh": "100.220 − 100.060 = 0.160 m。要達到指定的 200 mm，防水收口須至少達 +100.260 m，並記錄修正詳情及屋面測試結果。"
+        },
+        {
+          "en": "A tank test checks its shell and fittings. The roof membrane and plinth junction require their own inspection and watertightness test.",
+          "zh": "水缸試漏是檢驗缸身和配件。屋面防水層與基座交接處仍須另行檢查及作水密測試。"
+        }
+      ]
+    },
+    "sourceTitle": {
+      "en": "HKIA/ARB Professional Assessment Handbook",
+      "zh": "香港建築師學會／建築師註冊管理局《專業評核手冊》"
+    },
+    "sourceFile": "hk_s_reference/HKIA-ARB PA/PA Handbook_revised_2025 July.pdf",
+    "sourceHash": "3983c33a43c218d721e2a13aea199cc8090315d1a095e41c1706971b6146e005",
+    "officialUrl": "https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=",
+    "purposeUrl": "https://www.wsd.gov.hk/filemanager/en/content_1874/technical_spec_grey_water_reuse_rainwater_harvest.pdf",
+    "sourceLocator": {
+      "en": "HKIA/ARB Handbook, Appendix D, Paper 4 items 2 and 5 and Paper 5 items 1–3. The site decision links to WSD guidance on storage and overflow and ArchSD guidance on membrane returns at plinths. The tank sizes, loads, levels and acceptance height are exercise data.",
+      "zh": "《專業評核手冊》附錄 D，試卷四第 2、5 項及試卷五第 1–3 項。現場決定練習附有水務署的儲水及溢流指引和建築署的基座防水層上翻指引。水缸容量、荷載、標高及驗收高度均為題設數值。"
+    },
     "reviewed": "2026-11-30"
   },
   {

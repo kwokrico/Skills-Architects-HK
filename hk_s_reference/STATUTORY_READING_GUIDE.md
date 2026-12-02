@@ -8,40 +8,27 @@ PNAP is saved here and is the daily working set, and it is absent from the inven
 
 Read the tiers below. The rest of the folder is a lookup shelf: open a file when a job needs that item. Roughly 400 inventory entries are individual minor-works web pages, and about 235 are Lands Department circulars.
 
-## Two different licences
+## Architect registration and Authorized Person registration
 
-This library covers both gates.
+Start with the role the project requires.
 
-- **Registered Architect** under [Cap 408 Architects Registration Ordinance](HKARB/Cap%20408%20Architects%20Registration%20Ordinance/Cap%20408%20%2830-09-2020%29_Architects%20Registration%20Ordinance_CS.md): who may use the title "architect", "registered architect", or the initials "R.A." (Registered Architect). This is the Architects Registration Board. It does not approve building plans.
-- **Authorized Person (AP)** under [Cap 123 Buildings Ordinance](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123%20%2801-03-2026%29_Buildings%20Ordinance_CS.md): the statutory coordinator who submits plans, supervises, and applies for an occupation permit (OP). An architect becomes an AP only after separate registration with the Building Authority (BA).
+- **Registered Architect** under [Cap 408 Architects Registration Ordinance](HKARB/Cap%20408%20Architects%20Registration%20Ordinance/Cap%20408%20%2830-09-2020%29_Architects%20Registration%20Ordinance_CS.md): who may use the title "architect", "registered architect", or the initials "R.A." (Registered Architect). The Architects Registration Board maintains the register. Section 30 sets out the protected descriptions and exceptions.
+- **Authorized Person (AP)** under [Cap 123 Buildings Ordinance](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123%20%2801-03-2026%29_Buildings%20Ordinance_CS.md): the statutory coordinator who submits plans, supervises, and applies for an occupation permit (OP). Architects, engineers and surveyors have separate routes onto the AP register. The appointed AP coordinates submissions. The Building Authority (BA) decides plan approval.
 
-Read Cap 408 for the title, then Cap 123 for the statutory job.
+The [seven statutory relationship diagrams](STATUTORY_DOCUMENT_RELATIONSHIPS.md) trace registration, statutory powers and the decisions on an ordinary new-building project. The [ARB title guidance](https://arb.org.hk/en/regulations/use_of_architect_title) and [BD registration guide](https://www.bd.gov.hk/en/resources/registration-guides/index_building_professionals.html) explain the two registers.
 
-```mermaid
-flowchart TD
-  title[Cap408_RegisteredArchitect]
-  job[Cap123_AuthorizedPerson]
-  design[Cap123F_and_codes]
-  how[PNAP_and_JPN]
-  parallel[PlanD_LandsD_FSD]
-  title --> job
-  job --> design
-  design --> how
-  how --> parallel
-```
-
-Legal force, strongest first: Ordinance, then subsidiary regulation (Cap 123A to Cap 123Q), then a Code of Practice accepted by the BA, then a practice note. A practice note states how the BA applies the law. A government lease and the site Outline Zoning Plan (OZP) can be stricter than the Buildings Ordinance. BEAM Plus (Building Environmental Assessment Method Plus) brochures in this folder are a voluntary assessment, outside the statutory core.
+Cap. 123 authorises subsidiary regulations. Read each code and practice note alongside its enabling provision or approval mechanism. APP-53 identifies accepted construction standards and provides for assessment of alternatives. The applicable statutory plan and the government lease impose separate site controls. BEAM Plus certification can be a condition of specified GFA concessions under APP-151. [APP-53](https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP053.pdf) · [APP-151](https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP151.pdf)
 
 ## Tier 1 — read in full
 
-Right to practise, and the path from appointment to occupation permit.
+For ordinary new building works, appoint the AP, an RSE where necessary and an RGE for geotechnical elements. The registered contractor carries out the works. Under s.14 the BA approves plans and separately gives written consent to commence. Lodge the supervision plan, where required, before or with the first consent application. Section 16 sets out grounds for refusal at each decision. At completion, submit the applicable certificates and record plans for the s.21 occupation permit. Where s.16(1)(b)(ii) applies, failure to produce the Director of Fire Services’ certificate can justify refusal under s.21(6)(d). [BD new building works](https://www.bd.gov.hk/en/building-works/new-building-works/index.html) · [FSD acceptance requirements](https://www.hkfsd.gov.hk/eng/source/safety/File2022.pdf)
 
 - [Cap 408 (30 September 2020)](HKARB/Cap%20408%20Architects%20Registration%20Ordinance/Cap%20408%20%2830-09-2020%29_Architects%20Registration%20Ordinance_CS.md) — qualification routes, one year of Hong Kong experience, ordinary residence, annual renewal (apply between 3 months and 28 days before expiry), title control, how a practice may be described, discipline.
 - [Cap 123 (1 March 2026)](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123%20%2801-03-2026%29_Buildings%20Ordinance_CS.md) — definitions, appointment of the AP, Registered Structural Engineer (RSE), Registered Geotechnical Engineer (RGE) and registered contractor, section 14 approval and consent, section 16 refusal, supervision plan, section 21 occupation permit, unauthorized building works (UBW), exemptions in section 41.
-- [Cap 121](Building%20Department%20(BD)/Cap%20121%20Buildings%20Ordinance%20%28Application%20to%20the%20New%20Territories%29%20Ordinance/Cap%20121%20%2802-08-2012%29_Buildings%20Ordinance%20%28Application%20to%20the%20New%20Territories%29%20Ordinance_CS.md) — Cap 123 applies in the New Territories only as this ordinance provides.
+- [Cap 121](Building%20Department%20(BD)/Cap%20121%20Buildings%20Ordinance%20%28Application%20to%20the%20New%20Territories%29%20Ordinance/Cap%20121%20%2802-08-2012%29_Buildings%20Ordinance%20%28Application%20to%20the%20New%20Territories%29%20Ordinance_CS.md) — applies Cap. 123 in the New Territories subject to its provisions. Check whether LandsD has issued the relevant building, site formation or drainage exemption certificate and whether the works meet its conditions.
 - [Cap 123A Building (Administration) Regulations](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123A%20%2830-06-2024%29_Building%20%28Administration%29%20Regulations_CS.md) — plan packages, specified forms, and the paperwork of submission.
-- [Cap 123F Building (Planning) Regulations](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123F%20%2816-06-2024%29_Building%20%28Planning%29%20Regulations_CS.md) — the architect's dimensional statute: site coverage, plot ratio, streets, lighting and ventilation, projections, means of escape.
-- [Cap 123Q Building (Construction) Regulation](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123Q%20%2824-06-2021%29_Building%20%28Construction%29%20Regulation_CS.md) — materials and construction performance. [Cap 123B](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123B%20%2801-02-2021%29_Building%20%28Construction%29%20Regulations_CS.md) is the older companion; use it when a project still cites that text.
+- [Cap 123F Building (Planning) Regulations](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123F%20%2817-09-2026%29_Building%20%28Planning%29%20Regulations_CS.md) — the architect's dimensional statute: site coverage, plot ratio, streets, lighting and ventilation, projections, means of escape.
+- [Cap 123Q Building (Construction) Regulation](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123Q%20%2824-06-2021%29_Building%20%28Construction%29%20Regulation_CS.md) — materials and construction performance. [Cap 123B](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123B%20%2801-02-2021%29_Building%20%28Construction%29%20Regulations_CS.md) was repealed on 1 February 2021. For historical work, check the commencement and consent records. Under Cap. 123 s.39(2), the previous law applies to works already underway or consented at commencement, subject to the s.20 proviso. [Repeal regulation](https://www.legco.gov.hk/yr19-20/english/subleg/negative/2020ln008-e.pdf)
 - PNAP administration, a short set inside the 222 summaries:
   - [ADM-2 Centralised Processing of Building Plans](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/ADM-2%20Centralised%20Processing%20of%20Building%20Plans.md)
   - [ADM-5 Submissions to the Buildings Department](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/ADM-5%20Submissions%20to%20the%20Buildings%20Department.md)
@@ -66,7 +53,7 @@ Development control and the codes an AP designs to.
 
 - [APP-151 Building Design to Foster a Quality and Sustainable Built Environment](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-151%20Building%20Design%20to%20Foster%20a%20Quality%20and%20Sustainable%20Built%20Environment.md)
 - [APP-152 Sustainable Building Design Guidelines](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-152%20Sustainable%20Building%20Design%20Guidelines.md)
-- Joint Practice Notes (JPN), all eight summaries:
+- Joint Practice Notes (JPN). The local collection includes the following eight summaries.
   - [JPN 1 Green and Innovative Buildings](Joint%20Practice%20Notes%20%28JPN%29/summaries/Joint%20Practice%20Note%20No.%201%20Green%20and%20Innovative%20Buildings_CS.md)
   - [JPN 2 Second Package of Incentives](Joint%20Practice%20Notes%20%28JPN%29/summaries/Joint%20Practice%20Note%20No.%202%20Second%20Package%20of%20Incentives%20for%20Green%20and%20Innovative%20Buildings_CS.md)
   - [JPN 3 Landscape and Site Coverage of Greenery](Joint%20Practice%20Notes%20%28JPN%29/summaries/Joint%20Practice%20Note%20No.%203%20Landscape%20and%20Site%20Coverage%20of%20Greenery_CS.md)
@@ -76,11 +63,11 @@ Development control and the codes an AP designs to.
   - [JPN 7 Site Coverage Restriction](Joint%20Practice%20Notes%20%28JPN%29/summaries/Joint%20Practice%20Note%20No.%207%20Development%20Control%20Parameters%20Site%20Coverage%20Restriction_CS.md)
   - [JPN 8 Modular Integrated Construction](Joint%20Practice%20Notes%20%28JPN%29/summaries/Joint%20Practice%20Note%20No.%208%20Enhanced%20Facilitation%20Measures%20for%20Modular%20Integrated%20Construction_CS.md)
 
-JPN 4, 5, 6 and 7 are the notes that change gross floor area (GFA), height, setback and site coverage.
+JPN 4 coordinates plot ratio and GFA checks, JPN 5 addresses height, JPN 6 covers separation and setback, and JPN 7 addresses site coverage. JPN 8 explains conditional MiC concessions across building, planning and lease procedures. JPN 9, issued in August 2026, covers the Bonus Plot Ratio Pilot Scheme for eligible redevelopment sites. [Official JPN index](https://www.bd.gov.hk/en/resources/codes-and-references/practice-notes-and-circular-letters/index_joint.html)
 
 ### Fire and escape
 
-Current code first:
+Use the Fire Safety Code for the relevant performance requirement. Cap. 123F covers means of escape and firefighting access. Cap. 123Q s.35 governs fire-resisting construction.
 
 - [Code of Practice for Fire Safety in Buildings 2011 (2024 Edition)](Building%20Department%20(BD)/Codes%20of%20Practice%20and%20Design%20Manuals/Planning%20and%20Construction/Code%20of%20Practice%20for%20Fire%20Safety%20in%20Buildings%202011%20%282024%20Edition%29_CS.md)
 - [APP-153 Code of Practice for Fire Safety in Buildings 2011](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-153%20Code%20of%20Practice%20for%20Fire%20Safety%20in%20Buildings%202011.md)
@@ -91,9 +78,9 @@ In the same [Planning and Construction](Building%20Department%20(BD)/Codes%20of%
 
 ### Access, energy, lighting, sanitary
 
-- Barrier-free access: [Design Manual: Barrier Free Access 2008 (2025 Edition)](Building%20Department%20(BD)/Codes%20of%20Practice%20and%20Design%20Manuals/Planning%20and%20Construction/Design%20Manual%20Barrier%20Free%20Access%202008%20%282025%20Edition%29_CS.md) with [APP-41](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-41%20Buildings%20to%20be%20Planned%20for%20Use%20by%20Persons%20with%20a%20Disability%20%E2%80%94%20B%28P%29R%20Regulation%2072%20-%20Design%20Manual%20-%20Barrier%20Free%20Access%202008.md).
+- Under Cap. 123F reg.72 and the Third Schedule, distinguish the mandatory and best-practice sections of the [Design Manual: Barrier Free Access 2008 (2025 Edition)](Building%20Department%20(BD)/Codes%20of%20Practice%20and%20Design%20Manuals/Planning%20and%20Construction/Design%20Manual%20Barrier%20Free%20Access%202008%20%282025%20Edition%29_CS.md) with [APP-41](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-41%20Buildings%20to%20be%20Planned%20for%20Use%20by%20Persons%20with%20a%20Disability%20%E2%80%94%20B%28P%29R%20Regulation%2072%20-%20Design%20Manual%20-%20Barrier%20Free%20Access%202008.md).
 - [Code of Practice on Access for External Maintenance 2021](Building%20Department%20(BD)/Codes%20of%20Practice%20and%20Design%20Manuals/Planning%20and%20Construction/Code%20of%20Practice%20on%20Access%20for%20External%20Maintenance%202021_CS.md).
-- Statutory energy: [Cap 123M Building (Energy Efficiency) Regulation](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123M%20%2801-12-2020%29_Building%20%28Energy%20Efficiency%29%20Regulation_CS.md), [Code of Practice for Overall Thermal Transfer Value in Buildings 1995](Building%20Department%20(BD)/Codes%20of%20Practice%20and%20Design%20Manuals/Planning%20and%20Construction/Code%20of%20Practice%20for%20Overall%20Thermal%20Transfer%20Value%20in%20Buildings%201995_CS.md), [APP-67](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-67%20Energy%20Efficiency%20of%20Buildings%20%E2%80%94%20Building%20%28Energy%20Efficiency%29%20Regulation.md), and [APP-156](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-156%20Design%20and%20Construction%20Requirements%20for%20Energy%20Efficiency%20of%20Residential%20Buildings.md).
+- For overall thermal transfer value, read [Cap 123M Building (Energy Efficiency) Regulation](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123M%20%2801-12-2020%29_Building%20%28Energy%20Efficiency%29%20Regulation_CS.md), [Code of Practice for Overall Thermal Transfer Value in Buildings 1995](Building%20Department%20(BD)/Codes%20of%20Practice%20and%20Design%20Manuals/Planning%20and%20Construction/Code%20of%20Practice%20for%20Overall%20Thermal%20Transfer%20Value%20in%20Buildings%201995_CS.md), [APP-67](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-67%20Energy%20Efficiency%20of%20Buildings%20%E2%80%94%20Building%20%28Energy%20Efficiency%29%20Regulation.md). For residential developments seeking applicable GFA concessions under APP-151, read [APP-156](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-156%20Design%20and%20Construction%20Requirements%20for%20Energy%20Efficiency%20of%20Residential%20Buildings.md).
 - Sanitary and refuse: [Cap 123I](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123I%20%2823-04-2020%29_Building%20%28Standards%20of%20Sanitary%20Fitments%2C%20Plumbing%2C%20Drainage%20Works%20and%20Latrines%29%20Regulations_CS.md), [Cap 123H](Building%20Department%20(BD)/Cap%20123%20Building%20Ordience/Cap%20123H%20%2809-02-2012%29_Building%20%28Refuse%20Storage%20and%20Material%20Recovery%20Chambers%20and%20Refuse%20Chutes%29%20Regulations_CS.md), and [Technical Requirements for Plumbing Works in Buildings (April 2026)](Water%20Authority%20%28WSD%29/Technical%20Requirements%20for%20Plumbing%20Works%20in%20Buildings%20%28April%202026%29_CS.md).
 - Lighting by performance: [APP-130 Lighting and Ventilation Requirements — Performance-based Approach](Building%20Department%20(BD)/Practice%20Notes%20for%20Authorized%20Persons%20(PNAP)/summaries/APP-130%20Lighting%20and%20Ventilation%20Requirements%20%E2%80%93%20Performance-based%20Approach.md). In this folder, APP-130 is lighting and ventilation.
 
@@ -107,14 +94,14 @@ In the saved PNAP summaries, APP-40 is hotel development, APP-130 is lighting an
 
 ## Tier 3 — parallel statutes
 
-These regimes can stop a scheme after Cap 123 is satisfied. Read the ordinance summary. Open the rest when the project type needs it.
+Screen these regimes during design. Use the site, building use, existing premises and proposed works to determine which permissions or certificates are required.
 
 ### Planning
 
 - [Cap 131 Town Planning Ordinance (2 November 2023)](Planning%20Department%20(PlanD)/Cap%20131%20Town%20Planning%20Ordinance/Cap%20131%20%2802-11-2023%29_CS.md). The inventory row for this summary has no source file.
 - Then the [OZP Master Schedule of Notes](Planning%20Department%20(PlanD)/OZP%20Master%20Schedule%20of%20Notes/summaries) for the zones in the scheme: Residential (Group A) through (Group E), Commercial, Industrial, Other Specified Uses (Business), Other Specified Uses (Mixed Use), Comprehensive Development Area, Government Institution or Community, Village Type Development, and the urban and rural covering notes.
 
-A master schedule is a standard form of Notes. It is not the site OZP. The site plan, its Notes, and the lease are checked outside this folder.
+The TPB Master Schedule supplies model wording. Use the applicable statutory plan and its Notes for the site, and the HKPSG for planning guidance. Cap. 123 s.16(1)(d) permits refusal for conflict with an approved, partly approved or draft statutory plan. Check the actual lease conditions separately. JPN 4 explains coordinated plot ratio checking and when the BA may consider a s.42 modification on application.
 
 ### Lease
 
@@ -158,10 +145,10 @@ Open these when the job names them. They are saved so a clause can be found. The
 - All 139 Legal Advisory and Conveyancing Office circular memoranda. They are conveyancing practice.
 - Lands Administration Office practice notes outside the lease list in Tier 3.
 - Fire Services Department circular letters outside 2/2022, the 4/2024 corrigendum, and 1/2020. Many are product notices, superseded letters, or maintenance checklists.
-- BEAM Plus brochures, and the two Construction Industry Council procedure notes on modular integrated construction (MiC) and multi-trade integrated mechanical, electrical and plumbing (MiMEP). A green or MiC brief can use them. The statutory GFA effect of MiC is JPN 8.
+- BEAM Plus brochures, and the two Construction Industry Council procedure notes on modular integrated construction (MiC) and multi-trade integrated mechanical, electrical and plumbing (MiMEP). A green or MiC brief can use them. For MiC floor-area and site-coverage concessions, check JPN 8, the applicable statutory plan and the specific lease.
 - [Cap 344 Building Management Ordinance](Building%20Department%20(BD)/Others/Cap%20344%20%2813-07-2025%29_Building%20Management%20Ordinance_CS.md), when the client is an owners' corporation.
 - Split Cap 123 part and schedule markdown files at the top of [`DOCUMENTS_WITHOUT_CS.md`](DOCUMENTS_WITHOUT_CS.md). The consolidated Cap 123 critical summary already covers that ordinance.
-- The remaining Cap 123 regulations when the building type needs them: lifts (Cap 123E), escalators (Cap 123D), demolition (Cap 123C), private streets (Cap 123G), ventilating systems (Cap 123J), oil storage (Cap 123K), appeals (Cap 123L), minor-works fees (Cap 123O).
+- The remaining Cap 123 regulations when the building type needs them: demolition (Cap 123C), private streets (Cap 123G), ventilating systems (Cap 123J), oil storage (Cap 123K), appeals (Cap 123L), minor-works fees (Cap 123O). Caps. 123D and 123E are repealed. For lift and escalator equipment and works check Cap. 618, and for associated building works check Cap. 123Q Part 11 Division 2. [BD legislation index](https://www.bd.gov.hk/en/resources/legal-matters/index.html)
 
 ## Still outside this folder
 
@@ -175,4 +162,4 @@ Still outside:
 - The HKIA Standard Form of Agreement between Client and Architect. The HKIA code of conduct is saved and names the agreement. The official pages that were opened do not link a PDF of it.
 - The site Outline Zoning Plan and the government lease.
 
-On a real site, the site OZP and the lease control the envelope. The master schedules and practice notes in this folder state the general rules those two documents can tighten.
+Establish the site envelope from the applicable statutory plan and Notes, the lease and the building regulations. Check the mapped airport height restriction for the location. Screen proposed monuments, declared monuments and archaeological searches under Cap. 53. Use Cap. 610 and the applicable Building Energy Code and Energy Audit Code for building-services energy duties. [CAD height plans](https://www.cad.gov.hk/english/obstructions.html) · [Antiquities and Monuments Ordinance](https://www.elegislation.gov.hk/hk/cap53) · [EMSD energy regime](https://www.emsd.gov.hk/beeo/en/mibec_beeo.html)

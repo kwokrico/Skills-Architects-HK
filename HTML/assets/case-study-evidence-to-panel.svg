@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-labelledby="title">
+<title id="title">Evidence before and after moving a door · 移門前後的證據</title>
+<style>text{font:600 17px Arial,sans-serif;fill:#183e38;text-anchor:middle}.site{fill:#fffbef;stroke:#56665a;stroke-width:2}.floor{fill:#d5e8df;stroke:#315d53;stroke-width:2}.dim,.dash{fill:none;stroke:#325b53;stroke-width:2}.dash{stroke:#a35728;stroke-dasharray:6 4}</style>
+<text x="131" y="58">A · 8 / 10</text>
+<text x="479" y="58">C · 2 / 10</text>
+<circle cx="69" cy="99" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="100" cy="99" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="131" cy="99" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="162" cy="99" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="193" cy="99" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="69" cy="135" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="100" cy="135" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="131" cy="135" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="162" cy="135" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="193" cy="135" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="417" cy="99" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="448" cy="99" r="11" fill="#296059" stroke="#296059" stroke-width="2"/>
+<circle cx="479" cy="99" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="510" cy="99" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="541" cy="99" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="417" cy="135" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="448" cy="135" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="479" cy="135" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="510" cy="135" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<circle cx="541" cy="135" r="11" fill="white" stroke="#296059" stroke-width="2"/>
+<path d="M232 117H363m-14 -8 14 8 -14 8" class="dim"/>
+<text x="299" y="99">B</text>
+</svg>

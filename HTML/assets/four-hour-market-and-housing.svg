@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-labelledby="title">
+<title id="title">Market site and access points · 街市地盤及出入口</title>
+<style>text{font:600 17px Arial,sans-serif;fill:#183e38;text-anchor:middle}.site{fill:#fffbef;stroke:#56665a;stroke-width:2}.floor{fill:#d5e8df;stroke:#315d53;stroke-width:2}.dim,.dash{fill:none;stroke:#325b53;stroke-width:2}.dash{stroke:#a35728;stroke-dasharray:6 4}</style>
+<rect x="124" y="38" width="240" height="180" class="site"/>
+<path d="M124 28H364 M124 229H364" class="dim"/>
+<text x="242" y="20">72 m</text>
+<text x="85" y="139">54 m</text>
+<text x="276" y="63">B · +5.2 m</text>
+<text x="196" y="206">A · +4.0 m</text>
+<path d="M534 122H371m18 -9 -18 9 18 9" class="dim"/>
+<text x="470" y="110">C</text>
+<path d="M555 77V43l-5 12m5 -12 5 12" class="dim"/>
+<text x="555" y="32">N</text>
+</svg>

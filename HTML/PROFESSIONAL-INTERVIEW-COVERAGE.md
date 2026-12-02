@@ -1,6 +1,6 @@
 # Professional Interview · HKIA objective coverage
 
-**30 November 2026 · 250 published bilingual oral prompts.** The bank contains 232 prompts from Papers 1–8 and 18 dedicated interview cases. Sixteen cases address the six syllabus areas. Two ask the candidate to defend decisions from their own logbook and case study. All 18 planned cases are published. Each English/繁體中文 pair counts once. [Interview bank in English](public/papers/interview/index.html) · [專業面試（繁體中文）](public/zh/papers/interview/index.html)
+**2 December 2026 · 267 published bilingual oral prompts.** The bank contains 249 prompts from Papers 1–8 and 18 dedicated interview cases. Sixteen cases address the six syllabus areas. Two ask the candidate to defend decisions from their own logbook and case study. All 18 planned cases are published. Each English/繁體中文 pair counts once. [Interview bank in English](public/papers/interview/index.html) · [專業面試（繁體中文）](public/zh/papers/interview/index.html)
 
 HKIA assesses professional knowledge, skill and maturity. Three interviewers consider the candidate’s practical experience against the submitted logbook and case study. The interview lasts about 30 minutes, primarily in English, with Cantonese if needed. The six subject areas appear on printed p. 45. Item 7 on p. 46 is an administrative reminder about changes of Office Supervisor or Adviser and the associated logbook nominations. It does not add a seventh subject. [HKIA/ARB Professional Assessment Handbook, Appendix D, pp. 45–46](https://www.hkia.net/upload/finder/file/PA/PA%20Handbook_revised_2025%20July.pdf?v9.5712664830=#page=46) · [Local handbook](../hk_s_reference/HKIA-ARB%20PA/PA%20Handbook_revised_2025%20July.pdf#page=46)
 
@@ -10,15 +10,15 @@ Each card is assigned once to the objective best represented by its oral questio
 
 | Interview objective | Total cards | Earlier practice from Papers 1–8 | Decisions in the dedicated cases | Dedicated cases |
 |---|---:|---|---|---:|
-| [1 · Buildings Ordinance](public/papers/interview/index.html#objective-1) | 9 | **Covered:** commencement versus plan approval, occupation, inspection, supervision before concealment and documenting compliance with a removal order. **Partial:** the AP’s duties once an unsafe condition or professional error is discovered. [Supervision](public/lessons/site-supervision-records/index.html#interview) · [Order closeout](public/lessons/removal-order-closeout/index.html#interview) | Respond to danger at a building or hillside, advise an owner on a contested notice and possible appeal, and account for liability, offences and disciplinary exposure after an omission. | **3** |
-| [2 · Building Regulations](public/papers/interview/index.html#objective-2) | 26 | **Covered:** escape, access, daylight, occupancy loads and fire-services acceptance. **Partial:** coordinating drawings and gathering approval evidence. [Window obstruction](public/lessons/daylight-facing-obstruction/index.html#interview) · [Fire-services acceptance](public/lessons/fire-installation-acceptance/index.html#interview) | Decide whether to release a submission when consultants’ drawings conflict, then manage a later site departure from the approved set. | **2** |
-| [3 · Other ordinances and codes](public/papers/interview/index.html#objective-3) | 16 | **Covered:** planning permission, temporary lease waiver, environmental permits, New Territories exemptions, public entertainment and heritage. **Partial:** checking concurrent planning and lease controls. [Planning permission](public/lessons/planning-permission/index.html#interview) · [Lease waiver](public/lessons/temporary-lease-waiver/index.html#interview) · [Land obligation after planning clearance](public/lessons/case-study-approval-decision-trail/index.html#interview) | Integrate aviation constraints and planning standards at different development scales, investigate a proposed school conversion, and compare title, lease modification and land exchange for permanent redevelopment. | **3** |
-| [4 · Construction knowledge](public/papers/interview/index.html#objective-4) | 107 | **Covered:** foundations and piling, wind load paths, temporary support, neighbour protection, demolition, cladding, waterproofing and fire-resisting assemblies. **Partial:** managing nuisance and discharge during construction. A dry excavation and a quieter completed room are narrower problems. [Excavation monitoring](public/lessons/basement-excavation-water-and-reinstatement/index.html#interview) · [Demolition](public/lessons/demolition-beside-an-occupied-shop/index.html#interview) · [Fire-resisting assembly](public/lessons/fire-doorset-at-lined-opening/index.html#interview) | Act on polluted runoff during site formation and on a noisy construction operation near an occupied receiver, then explain what evidence permits work to resume. | **2** |
-| [5 · HKIA building contract and contract administration](public/papers/interview/index.html#objective-5) | 19 | **Covered:** instructions, variations, extension of time, loss and expense, payment, practical completion, snagging and independent certification. **Partial:** objection to a nominee covers appointment; professional indemnity concerns a different insured risk. [Extension of time](public/lessons/extension-of-time/index.html#interview) · [Certification](public/lessons/impartial-certification/index.html#interview) · [Nomination](public/lessons/objection-to-nomination/index.html#interview) | Deal with non-completion and liquidated damages under the applicable form, a works/public-liability insurance incident, and a nominated subcontractor’s defective or late work after appointment. | **3** |
-| [6 · HKIA/ARB professional ethics](public/papers/interview/index.html#objective-6) | 13 | **Covered:** conflicts, tender inducements, protected title, scope and fees, consultants, drawing rights and project permission. **Partial:** a fee milestone tests an invoice; it leaves the basis of a new appointment and practice responsibility open. [Conflict declaration](public/lessons/professional-conduct/index.html#interview) · [Drawing rights](public/lessons/taking-over-drawings/index.html#interview) · [Appointment and fees](public/lessons/appointment-scope-and-fees/index.html#interview) | Evaluate a publicity claim, decide how to enter or withdraw from a competition, and explain who contracts, leads and bears responsibility when a practice offers a fee. | **3** |
-| [Professional maturity and personal experience · overarching objective](public/papers/interview/index.html#objective-maturity) | 6 | **Partial:** Paper 8 prompts teach candidates to distinguish records from inference and original intent from outcome in the fictional Willow Lane project. [Baseline](public/lessons/case-study-project-baseline/index.html#interview) · [Appraisal](public/lessons/case-study-project-appraisal/index.html#interview) | Defend an actual logbook entry, then sustain a cross-subject panel discussion tied to the candidate’s own case study. | **2** |
-| Supporting design, technical and other practice | 54 | Useful reasoning drills on design, analysis, building services and other contract forms. For example, NEC early warning can develop judgement while the HKIA contract objective calls for decisions under the applicable HKIA form. [NEC early warning](public/lessons/nec-early-warning/index.html#interview) | Use these cards as warm-ups or follow-ups to the dedicated cases. | **0** |
-| **Total** | **250** | **232 prompts from the paper lessons** | **16 subject cases and 2 personal-experience cases** | **18** |
+| [1 · Buildings Ordinance](public/papers/interview/index.html#objective-1) | 10 | **Covered:** commencement versus plan approval, occupation, inspection, supervision before concealment and documenting compliance with a removal order. **Partial:** the AP’s duties once an unsafe condition or professional error is discovered. [Supervision](public/lessons/site-supervision-records/index.html#interview) · [Order closeout](public/lessons/removal-order-closeout/index.html#interview) | Respond to danger at a building or hillside, advise an owner on a contested notice and possible appeal, and account for liability, offences and disciplinary exposure after an omission. | **3** |
+| [2 · Building Regulations](public/papers/interview/index.html#objective-2) | 27 | **Covered:** escape, access, daylight, occupancy loads and fire-services acceptance. **Partial:** coordinating drawings and gathering approval evidence. [Window obstruction](public/lessons/daylight-facing-obstruction/index.html#interview) · [Fire-services acceptance](public/lessons/fire-installation-acceptance/index.html#interview) | Decide whether to release a submission when consultants’ drawings conflict, then manage a later site departure from the approved set. | **2** |
+| [3 · Other ordinances and codes](public/papers/interview/index.html#objective-3) | 18 | **Covered:** planning permission, temporary lease waiver, environmental permits, New Territories exemptions, public entertainment and heritage. **Partial:** checking concurrent planning and lease controls. [Planning permission](public/lessons/planning-permission/index.html#interview) · [Lease waiver](public/lessons/temporary-lease-waiver/index.html#interview) · [Land obligation after planning clearance](public/lessons/case-study-approval-decision-trail/index.html#interview) | Integrate aviation constraints and planning standards at different development scales, investigate a proposed school conversion, and compare title, lease modification and land exchange for permanent redevelopment. | **3** |
+| [4 · Construction knowledge](public/papers/interview/index.html#objective-4) | 108 | **Covered:** foundations and piling, wind load paths, temporary support, neighbour protection, demolition, cladding, waterproofing and fire-resisting assemblies. **Partial:** managing nuisance and discharge during construction. A dry excavation and a quieter completed room are narrower problems. [Excavation monitoring](public/lessons/basement-excavation-water-and-reinstatement/index.html#interview) · [Demolition](public/lessons/demolition-beside-an-occupied-shop/index.html#interview) · [Fire-resisting assembly](public/lessons/fire-doorset-at-lined-opening/index.html#interview) | Act on polluted runoff during site formation and on a noisy construction operation near an occupied receiver, then explain what evidence permits work to resume. | **2** |
+| [5 · HKIA building contract and contract administration](public/papers/interview/index.html#objective-5) | 23 | **Covered:** instructions, variations, extension of time, loss and expense, payment, practical completion, snagging and independent certification. **Partial:** objection to a nominee covers appointment; professional indemnity concerns a different insured risk. [Extension of time](public/lessons/extension-of-time/index.html#interview) · [Certification](public/lessons/impartial-certification/index.html#interview) · [Nomination](public/lessons/objection-to-nomination/index.html#interview) | Deal with non-completion and liquidated damages under the applicable form, a works/public-liability insurance incident, and a nominated subcontractor’s defective or late work after appointment. | **3** |
+| [6 · HKIA/ARB professional ethics](public/papers/interview/index.html#objective-6) | 15 | **Covered:** conflicts, tender inducements, protected title, scope and fees, consultants, drawing rights and project permission. **Partial:** a fee milestone tests an invoice; it leaves the basis of a new appointment and practice responsibility open. [Conflict declaration](public/lessons/professional-conduct/index.html#interview) · [Drawing rights](public/lessons/taking-over-drawings/index.html#interview) · [Appointment and fees](public/lessons/appointment-scope-and-fees/index.html#interview) | Evaluate a publicity claim, decide how to enter or withdraw from a competition, and explain who contracts, leads and bears responsibility when a practice offers a fee. | **3** |
+| [Professional maturity and personal experience · overarching objective](public/papers/interview/index.html#objective-maturity) | 8 | **Partial:** Paper 8 prompts teach candidates to distinguish records from inference and original intent from outcome in the fictional Willow Lane project. [Baseline](public/lessons/case-study-project-baseline/index.html#interview) · [Appraisal](public/lessons/case-study-project-appraisal/index.html#interview) | Defend an actual logbook entry, then sustain a cross-subject panel discussion tied to the candidate’s own case study. | **2** |
+| Supporting design, technical and other practice | 58 | Useful reasoning drills on design, analysis, building services and other contract forms. For example, NEC early warning can develop judgement while the HKIA contract objective calls for decisions under the applicable HKIA form. [NEC early warning](public/lessons/nec-early-warning/index.html#interview) | Use these cards as warm-ups or follow-ups to the dedicated cases. | **0** |
+| **Total** | **267** | **249 prompts from the paper lessons** | **16 subject cases and 2 personal-experience cases** | **18** |
 
 ## The 18 published cases
 
@@ -43,14 +43,14 @@ Use each case to rehearse an opening answer and then respond to the panel’s ch
 | PI.15 | [Competition independence](public/lessons/pi-15-competition-independence/index.html#interview) · [建築設計比賽的獨立性](public/zh/lessons/pi-15-competition-independence/index.html#interview) | A team member has a connection to a juror and the entry terms transfer design rights. Explain what to disclose, what conditions to examine and when withdrawal is appropriate. |
 | PI.16 | [Practice structure, engagement and fees](public/lessons/pi-16-practice-engagement-and-fees/index.html#interview) · [事務所架構、聘任條款及酬金](public/zh/lessons/pi-16-practice-engagement-and-fees/index.html#interview) | Two practices submit a joint fee. Identify the contracting party, responsible architect, scope, fee basis, exclusions and insurance interfaces; explain to the client which terms or fee guidance are applicable. |
 | PI.17 | [Defend a logbook decision](public/lessons/pi-17-defend-a-logbook-decision/index.html#interview) · [闡釋實務經驗紀錄中的決定](public/zh/lessons/pi-17-defend-a-logbook-decision/index.html#interview) | Choose an anonymised entry. Separate what you observed, recommended, were authorised to do and actually did. Identify corroborating evidence, the outcome and what you would now change. |
-| PI.18 | [Personal case-study panel](public/lessons/pi-18-personal-case-study-panel/index.html#interview) · [以本人個案研究進行模擬面試](public/zh/lessons/pi-18-personal-case-study-panel/index.html#interview) | Run a 30-minute mock from the candidate’s own records. Change one fact midway and probe technical judgement, statutory duties, contractual authority and ethics. Review whether the candidate explained their personal contribution and acknowledged uncertainty. |
+| PI.18 | [Personal case-study panel](public/lessons/pi-18-personal-case-study-panel/index.html#interview) · [以本人個案研究進行模擬面試](public/zh/lessons/pi-18-personal-case-study-panel/index.html#interview) | Rehearse for 30 minutes using the candidate’s own records. The peer introduces one change at minute 15 and gives feedback on authority, evidence, personal action and reflection. Repeat from the original facts with an unused prompt. [English peer guide](public/lessons/pi-18-personal-case-study-panel/index.html#peer-feedback) · [繁體中文同伴指引](public/zh/lessons/pi-18-personal-case-study-panel/index.html#peer-feedback) |
 
 ## Published oral questions by primary objective
 
 The index below accounts for each current card exactly once. Links open the interview question on the lesson page; the model answer and panel follow-up sit alongside it. A technical card can also support another strand. For example, impartial certification has ethical implications as well as a contractual basis. It is counted under contract administration here.
 
 <details>
-<summary>1 · Buildings Ordinance (9)</summary>
+<summary>1 · Buildings Ordinance (10)</summary>
 
 **Dedicated interview cases**
 
@@ -59,6 +59,8 @@ The index below accounts for each current card exactly once. Links open the inte
 - PI.03 · [Why issue a dated correction immediately, and how would you explain the possible consequences to the client?](public/lessons/pi-03-supervision-record-omission/index.html#interview) · [繁中](public/zh/lessons/pi-03-supervision-record-omission/index.html#interview)
 
 **Paper 1**
+
+- [Why does a missing signature justify an enquiry before anyone allocates blame?](public/lessons/supervision-failure-client-advice/index.html#interview) · [繁中](public/zh/lessons/supervision-failure-client-advice/index.html#interview)
 
 - [Why is an issued occupation permit important when the project team has already certified completion?](public/lessons/occupation-permits/index.html#interview) · [繁中](public/zh/lessons/occupation-permits/index.html#interview)
 - [Why ask for separate evidence of consent when the plans have been approved?](public/lessons/approval-and-consent/index.html#interview) · [繁中](public/zh/lessons/approval-and-consent/index.html#interview)
@@ -70,7 +72,7 @@ The index below accounts for each current card exactly once. Links open the inte
 </details>
 
 <details>
-<summary>2 · Building Regulations (26)</summary>
+<summary>2 · Building Regulations (27)</summary>
 
 **Dedicated interview cases**
 
@@ -78,6 +80,8 @@ The index below accounts for each current card exactly once. Links open the inte
 - PI.05 · [Why hold this pour, and what would you check before allowing the revised detail to proceed?](public/lessons/pi-05-escape-stair-plan-departure/index.html#interview) · [繁中](public/zh/lessons/pi-05-escape-stair-plan-departure/index.html#interview)
 
 **Paper 1**
+
+- [Why show the duct enclosure in section when a plan dimension already exists?](public/lessons/coordinate-refused-building-plans/index.html#interview) · [繁中](public/zh/lessons/coordinate-refused-building-plans/index.html#interview)
 
 - [Why introduce a simplified route for minor works if building safety is the objective?](public/lessons/minor-works-route/index.html#interview) · [繁中](public/zh/lessons/minor-works-route/index.html#interview)
 - [Why examine the escape path when the number of exits has stayed the same?](public/lessons/means-of-escape/index.html#interview) · [繁中](public/zh/lessons/means-of-escape/index.html#interview)
@@ -122,7 +126,7 @@ The index below accounts for each current card exactly once. Links open the inte
 </details>
 
 <details>
-<summary>3 · Other ordinances and codes (16)</summary>
+<summary>3 · Other ordinances and codes (18)</summary>
 
 **Dedicated interview cases**
 
@@ -131,6 +135,10 @@ The index below accounts for each current card exactly once. Links open the inte
 - PI.08 · [Why exclude the strip from a firm development appraisal until title, access rights and lease terms are established?](public/lessons/pi-08-title-and-land-exchange/index.html#interview) · [繁中](public/zh/lessons/pi-08-title-and-land-exchange/index.html#interview)
 
 **Paper 1**
+
+- [Why can the roof fit the height restriction while the works programme still fails?](public/lessons/school-site-title-and-height/index.html#interview) · [繁中](public/zh/lessons/school-site-title-and-height/index.html#interview)
+
+- [Why might a signed lease modification yield less extra floor area than the increase written into it?](public/lessons/three-controls-site-appraisal/index.html#interview) · [繁中](public/zh/lessons/three-controls-site-appraisal/index.html#interview)
 
 - [Why check the statutory plan and the lease when the scheme already meets the building regulation limit on floor area?](public/lessons/building-controls/index.html#interview) · [繁中](public/zh/lessons/building-controls/index.html#interview)
 - [Why seek evidence of the receiving department’s acceptance when the footpath is already built?](public/lessons/lease-closeout/index.html#interview) · [繁中](public/zh/lessons/lease-closeout/index.html#interview)
@@ -152,7 +160,7 @@ The index below accounts for each current card exactly once. Links open the inte
 </details>
 
 <details>
-<summary>4 · Construction knowledge (107)</summary>
+<summary>4 · Construction knowledge (108)</summary>
 
 **Dedicated interview cases**
 
@@ -208,6 +216,7 @@ The index below accounts for each current card exactly once. Links open the inte
 
 **Paper 4**
 
+- [Why does the irrigation tank schedule alone give you too little information to release the roof works?](public/lessons/podium-rainwater-tank-support-and-waterproofing/index.html#interview) · [繁中](public/zh/lessons/podium-rainwater-tank-support-and-waterproofing/index.html#interview)
 - [Why keep water in the bend when the purpose of a drain is to remove water?](public/lessons/drain-trap-water-seal/index.html#interview) · [繁中](public/zh/lessons/drain-trap-water-seal/index.html#interview)
 - [Why trace the board hierarchy before agreeing a refurbishment programme?](public/lessons/electrical-distribution-branches/index.html#interview) · [繁中](public/zh/lessons/electrical-distribution-branches/index.html#interview)
 - [Why detail the insulation and vapour-control layer through a pipe support?](public/lessons/cold-pipe-dew-point/index.html#interview) · [繁中](public/zh/lessons/cold-pipe-dew-point/index.html#interview)
@@ -285,7 +294,7 @@ The index below accounts for each current card exactly once. Links open the inte
 </details>
 
 <details>
-<summary>5 · Contract administration (19)</summary>
+<summary>5 · Contract administration (23)</summary>
 
 **Dedicated interview cases**
 
@@ -294,6 +303,12 @@ The index below accounts for each current card exactly once. Links open the inte
 - PI.13 · [Why would you direct the main contractor to act, and how would you decide what to do about the windows, time and payment?](public/lessons/pi-13-default-after-nomination/index.html#interview) · [繁中](public/zh/lessons/pi-13-default-after-nomination/index.html#interview)
 
 **Paper 2**
+
+- [Why retain the tender evaluation after appointing the contractor?](public/lessons/tender-shortlist-to-final-certificate/index.html#interview) · [繁中](public/zh/lessons/tender-shortlist-to-final-certificate/index.html#interview)
+- [Why check the delegation itself when a representative has been present at every inspection?](public/lessons/site-inspector-instruction-authority/index.html#interview) · [繁中](public/zh/lessons/site-inspector-instruction-authority/index.html#interview)
+- [Why might a party use the court while keeping the main dispute in arbitration?](public/lessons/dispute-remedy-and-urgent-evidence/index.html#interview) · [繁中](public/zh/lessons/dispute-remedy-and-urgent-evidence/index.html#interview)
+
+- [Why can a jointly signed measurement still leave an instruction outstanding?](public/lessons/occupied-alterations-tender-advice/index.html#interview) · [繁中](public/zh/lessons/occupied-alterations-tender-advice/index.html#interview)
 
 - [Why keep an instruction and the subsequent valuation when the contractor has already built the change?](public/lessons/contract-instructions/index.html#interview) · [繁中](public/zh/lessons/contract-instructions/index.html#interview)
 - [Why keep a snag record after practical completion if the contractor has agreed to return?](public/lessons/practical-completion/index.html#interview) · [繁中](public/zh/lessons/practical-completion/index.html#interview)
@@ -321,7 +336,7 @@ The index below accounts for each current card exactly once. Links open the inte
 </details>
 
 <details>
-<summary>6 · Professional ethics (13)</summary>
+<summary>6 · Professional ethics (15)</summary>
 
 **Dedicated interview cases**
 
@@ -330,6 +345,9 @@ The index below accounts for each current card exactly once. Links open the inte
 - PI.16 · [Why does the client need more than two signatures and a total before accepting the fee?](public/lessons/pi-16-practice-engagement-and-fees/index.html#interview) · [繁中](public/zh/lessons/pi-16-practice-engagement-and-fees/index.html#interview)
 
 **Paper 2**
+
+- [Why is an hourly rate alone insufficient to agree the fee for extra workshops?](public/lessons/engagement-scope-and-fee-options/index.html#interview) · [繁中](public/zh/lessons/engagement-scope-and-fee-options/index.html#interview)
+- [Why can correcting the project credits still leave the portfolio unfit for publication?](public/lessons/competition-conflict-and-project-credit/index.html#interview) · [繁中](public/zh/lessons/competition-conflict-and-project-credit/index.html#interview)
 
 - [Why disclose a family connection to a bidder before you help score the tenders?](public/lessons/professional-conduct/index.html#interview) · [繁中](public/zh/lessons/professional-conduct/index.html#interview)
 - [Why does the identity of the person granting permission matter when an advantage is offered?](public/lessons/advantages-in-tendering/index.html#interview) · [繁中](public/zh/lessons/advantages-in-tendering/index.html#interview)
@@ -348,7 +366,7 @@ The index below accounts for each current card exactly once. Links open the inte
 </details>
 
 <details>
-<summary>Professional maturity and appraisal (6)</summary>
+<summary>Professional maturity and appraisal (8)</summary>
 
 **Dedicated interview cases**
 
@@ -356,6 +374,9 @@ The index below accounts for each current card exactly once. Links open the inte
 - PI.18 · [Why did the team select the option in your case, and what evidence supports your assessment of how it performed?](public/lessons/pi-18-personal-case-study-panel/index.html#interview) · [繁中](public/zh/lessons/pi-18-personal-case-study-panel/index.html#interview)
 
 **Paper 8**
+
+- [What can you attribute to the architect when the store location and the staffing both changed?](public/lessons/case-study-description-to-appraisal/index.html#interview) · [繁中](public/zh/lessons/case-study-description-to-appraisal/index.html#interview)
+- [Why take evidence from someone outside the original decision team to the panel?](public/lessons/case-study-evidence-to-panel/index.html#interview) · [繁中](public/zh/lessons/case-study-evidence-to-panel/index.html#interview)
 
 - [Why does access to accounts matter when the special topic is acoustics?](public/lessons/case-study-project-and-synopsis/index.html#interview) · [繁中](public/zh/lessons/case-study-project-and-synopsis/index.html#interview)
 - [Why retain a superseded design drawing in the case study?](public/lessons/case-study-project-baseline/index.html#interview) · [繁中](public/zh/lessons/case-study-project-baseline/index.html#interview)
@@ -365,14 +386,17 @@ The index below accounts for each current card exactly once. Links open the inte
 </details>
 
 <details>
-<summary>Supporting practice (54)</summary>
+<summary>Supporting practice (58)</summary>
 
 **Paper 2**
+
+- [Why might the lower ten-year-cost option change when the contractor guarantees only capital price?](public/lessons/plant-procurement-cost-and-risk/index.html#interview) · [繁中](public/zh/lessons/plant-procurement-cost-and-risk/index.html#interview)
 
 - [Why give an early warning before anyone knows whether the late switchboard will affect completion?](public/lessons/nec-early-warning/index.html#interview) · [繁中](public/zh/lessons/nec-early-warning/index.html#interview)
 
 **Paper 3**
 
+- [Why would you change the exhibit speed when the support passes the strength check?](public/lessons/gallery-floor-load-combinations-and-vibration/index.html#interview) · [繁中](public/zh/lessons/gallery-floor-load-combinations-and-vibration/index.html#interview)
 - [Why reserve the whole truss depth when the space between its members looks empty?](public/lessons/roof-truss-depth/index.html#interview) · [繁中](public/zh/lessons/roof-truss-depth/index.html#interview)
 - [Why keep the tie continuous when the arch already spans the hall?](public/lessons/tied-arch-thrust/index.html#interview) · [繁中](public/zh/lessons/tied-arch-thrust/index.html#interview)
 - [Why check the anchors when a suspended fitting is raised without adding weight?](public/lessons/suspension-cable-sag/index.html#interview) · [繁中](public/zh/lessons/suspension-cable-sag/index.html#interview)
@@ -422,6 +446,8 @@ The index below accounts for each current card exactly once. Links open the inte
 
 **Paper 6**
 
+- [Why test the public route after the market shutters close?](public/lessons/four-hour-market-and-housing/index.html#interview) · [繁中](public/zh/lessons/four-hour-market-and-housing/index.html#interview)
+
 - [Why section the court through a room on each side?](public/lessons/street-court-and-lobby/index.html#interview) · [繁中](public/zh/lessons/street-court-and-lobby/index.html#interview)
 - [Why test the layout with a delivery under way?](public/lessons/routes-to-three-blocks/index.html#interview) · [繁中](public/zh/lessons/routes-to-three-blocks/index.html#interview)
 - [Why keep the two plans at the same scale and court size?](public/lessons/breeze-noise-and-afternoon-sun/index.html#interview) · [繁中](public/zh/lessons/breeze-noise-and-afternoon-sun/index.html#interview)
@@ -429,6 +455,8 @@ The index below accounts for each current card exactly once. Links open the inte
 - [Why would you spend the last 25 minutes checking levels and areas?](public/lessons/four-hour-hillside-housing/index.html#interview) · [繁中](public/zh/lessons/four-hour-hillside-housing/index.html#interview)
 
 **Paper 7**
+
+- [Why redraw the elevation after moving a circulation core?](public/lessons/six-hour-library-and-reading-hall/index.html#interview) · [繁中](public/zh/lessons/six-hour-library-and-reading-hall/index.html#interview)
 
 - [Why keep two very different activities on the garden side?](public/lessons/rooms-around-a-shared-workshop/index.html#interview) · [繁中](public/zh/lessons/rooms-around-a-shared-workshop/index.html#interview)
 - [Why test the evening journey separately when the daytime circulation works?](public/lessons/two-doors-to-an-upper-studio/index.html#interview) · [繁中](public/zh/lessons/two-doors-to-an-upper-studio/index.html#interview)

@@ -1,257 +1,2243 @@
 {
   "version": 2,
   "title": "Relationships between Hong Kong statutory documents for architects",
-  "description": "How the instruments in hk_s_reference relate. Legal force runs from ordinance to regulation to an accepted code of practice to a practice note. A government lease and the site outline zoning plan can be stricter than the Buildings Ordinance. Practice notes state how the authority applies the law. They do not replace it.",
+  "description": "Read each arrow as a specific power, duty, condition or decision. Check the applicable instrument and the project facts at each step.",
+  "reviewed": "2026-11-30",
+  "sources": {
+    "c121": {
+      "title": "Cap. 121 · New Territories application",
+      "titleZh": "第121章 · 《建築物條例（新界適用）條例》",
+      "url": "https://www.elegislation.gov.hk/hk/cap121"
+    },
+    "c123F": {
+      "title": "Cap. 123F · Building (Planning) Regulations",
+      "titleZh": "第123F章 · 《建築物（規劃）規例》",
+      "url": "https://www.elegislation.gov.hk/hk/cap123F"
+    },
+    "c123Q": {
+      "title": "Cap. 123Q · Building (Construction) Regulation",
+      "titleZh": "第123Q章 · 《建築物（建造）規例》",
+      "url": "https://www.elegislation.gov.hk/hk/cap123Q"
+    },
+    "s3": {
+      "title": "Cap. 123 s.3 · AP register",
+      "titleZh": "第123章第3條 · 認可人士名冊",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec3"
+    },
+    "s4": {
+      "title": "Cap. 123 s.4 · Appointments and duties",
+      "titleZh": "第123章第4條 · 委任及職責",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec4"
+    },
+    "s9": {
+      "title": "Cap. 123 s.9 · Registered contractors",
+      "titleZh": "第123章第9條 · 註冊承建商",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec9"
+    },
+    "s14": {
+      "title": "Cap. 123 s.14 · Approval and consent",
+      "titleZh": "第123章第14條 · 批准及同意",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec14"
+    },
+    "s16": {
+      "title": "Cap. 123 s.16 · Grounds for refusal",
+      "titleZh": "第123章第16條 · 拒絕的理由",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec16"
+    },
+    "s21": {
+      "title": "Cap. 123 s.21 · Occupation permits",
+      "titleZh": "第123章第21條 · 佔用許可證",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec21"
+    },
+    "s38": {
+      "title": "Cap. 123 s.38 · Regulations",
+      "titleZh": "第123章第38條 · 規例",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec38"
+    },
+    "s39": {
+      "title": "Cap. 123 s.39 · Application of new regulations",
+      "titleZh": "第123章第39條 · 新規例的適用範圍",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec39"
+    },
+    "s39A": {
+      "title": "Cap. 123 s.39A · Technical memorandum",
+      "titleZh": "第123章第39A條 · 技術備忘錄",
+      "url": "https://www.elegislation.gov.hk/hk/cap123#sec39A"
+    },
+    "app53": {
+      "title": "BD APP-53 · Accepted construction standards",
+      "titleZh": "屋宇署 APP-53 · 獲接納的建造標準",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP053.pdf"
+    },
+    "app151": {
+      "title": "BD APP-151 · GFA concessions",
+      "titleZh": "屋宇署 APP-151 · 總樓面面積寬免",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP151.pdf"
+    },
+    "app156": {
+      "title": "BD APP-156 · Residential energy requirements",
+      "titleZh": "屋宇署 APP-156 · 住宅樓宇能源效益規定",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP156.pdf"
+    },
+    "app67": {
+      "title": "BD APP-67 · Overall thermal transfer value",
+      "titleZh": "屋宇署 APP-67 · 總熱傳送值",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP067.pdf"
+    },
+    "app13": {
+      "title": "BD APP-13 · Completion and record plans",
+      "titleZh": "屋宇署 APP-13 · 竣工及記錄圖則",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/APP/APP013.pdf"
+    },
+    "j4": {
+      "title": "JPN 4 · Plot ratio and GFA",
+      "titleZh": "聯合作業備考 4 · 地積比率及總樓面面積",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN04.pdf"
+    },
+    "j5": {
+      "title": "JPN 5 · Building height",
+      "titleZh": "聯合作業備考 5 · 建築物高度",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN05.pdf"
+    },
+    "j6": {
+      "title": "JPN 6 · Building separation and setback",
+      "titleZh": "聯合作業備考 6 · 樓宇間距及後移",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN06.pdf"
+    },
+    "j7": {
+      "title": "JPN 7 · Site coverage",
+      "titleZh": "聯合作業備考 7 · 上蓋面積",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN07.pdf"
+    },
+    "j8": {
+      "title": "JPN 8 · MiC facilitation",
+      "titleZh": "聯合作業備考 8 · 組裝合成建築法便利措施",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN08.pdf"
+    },
+    "j9": {
+      "title": "JPN 9 · Bonus plot ratio pilot",
+      "titleZh": "聯合作業備考 9 · 額外地積比率先導計劃",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/joint/JPN09.pdf"
+    },
+    "bd": {
+      "title": "BD · Buildings Ordinance and subsidiary regulations",
+      "titleZh": "屋宇署 ·《建築物條例》及附屬規例",
+      "url": "https://www.bd.gov.hk/en/resources/legal-matters/index.html"
+    },
+    "arb": {
+      "title": "ARB · Use of the architect title, s.30",
+      "titleZh": "建築師註冊管理局 · 第30條名稱規管",
+      "url": "https://arb.org.hk/en/regulations/use_of_architect_title"
+    },
+    "ap": {
+      "title": "BD · Registration of building professionals",
+      "titleZh": "屋宇署 · 建築專業人士註冊",
+      "url": "https://www.bd.gov.hk/en/resources/registration-guides/index_building_professionals.html"
+    },
+    "works": {
+      "title": "BD · New building works",
+      "titleZh": "屋宇署 · 新建樓宇工程",
+      "url": "https://www.bd.gov.hk/en/building-works/new-building-works/index.html"
+    },
+    "exempt": {
+      "title": "LandsD · Certificates of exemption",
+      "titleZh": "地政總署 · 豁免證明書",
+      "url": "https://www.landsd.gov.hk/en/land-disposal-transaction/village-houses-NT.html"
+    },
+    "repeal": {
+      "title": "L.N. 8 of 2020, ss.1–2",
+      "titleZh": "2020年第8號法律公告第1至2條",
+      "url": "https://www.legco.gov.hk/yr19-20/english/subleg/negative/2020ln008-e.pdf"
+    },
+    "pnap": {
+      "title": "BD · Practice notes in force",
+      "titleZh": "屋宇署 · 現行作業備考",
+      "url": "https://www.bd.gov.hk/en/resources/codes-and-references/practice-notes-and-circular-letters/index_pnap.html"
+    },
+    "jpn": {
+      "title": "BD, LandsD and PlanD · Joint Practice Notes",
+      "titleZh": "屋宇署、地政總署及規劃署 · 聯合作業備考",
+      "url": "https://www.bd.gov.hk/en/resources/codes-and-references/practice-notes-and-circular-letters/index_joint.html"
+    },
+    "fire": {
+      "title": "BD Fire Safety Code · Part A, section 2",
+      "titleZh": "屋宇署消防安全守則 · A部第2節",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/fs_code2011.pdf"
+    },
+    "access": {
+      "title": "BD Barrier Free Access Manual · §2.1",
+      "titleZh": "屋宇署《暢道通行》設計手冊 · 第2.1節",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/BFA2008_e.pdf"
+    },
+    "tm": {
+      "title": "Technical Memorandum for Supervision Plans",
+      "titleZh": "《監工計劃書的技術備忘錄》",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/TMSS2009_e.pdf"
+    },
+    "site": {
+      "title": "Code of Practice for Site Supervision · §4.4",
+      "titleZh": "《地盤監督作業守則》· 第4.4段",
+      "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/SS2009_e.pdf"
+    },
+    "tpb": {
+      "title": "TPB · Master Schedule of Notes",
+      "titleZh": "城規會 · 法定圖則註釋總表",
+      "url": "https://www.tpb.gov.hk/en/resources/master_schedule_of_notes.html"
+    },
+    "hkpsg": {
+      "title": "PlanD · Hong Kong Planning Standards and Guidelines",
+      "titleZh": "規劃署 ·《香港規劃標準與準則》",
+      "url": "https://www.pland.gov.hk/pland_en/tech_doc/hkpsg/"
+    },
+    "fsi": {
+      "title": "FSD · Minimum installations and acceptance certification",
+      "titleZh": "消防處 · 最低限度消防裝置及驗收證明",
+      "url": "https://www.hkfsd.gov.hk/eng/source/safety/File2022.pdf"
+    },
+    "epd": {
+      "title": "EPD · Environmental legislation",
+      "titleZh": "環保署 · 環保法例",
+      "url": "https://www.epd.gov.hk/epd/english/laws_regulations/envir_legislation/laws_overview.html"
+    },
+    "cad": {
+      "title": "CAD · Airport Height Restriction Plans",
+      "titleZh": "民航處 · 機場高度限制圖",
+      "url": "https://www.cad.gov.hk/english/obstructions.html"
+    },
+    "energy": {
+      "title": "EMSD · Buildings Energy Efficiency Ordinance",
+      "titleZh": "機電署 ·《建築物能源效益條例》",
+      "url": "https://www.emsd.gov.hk/beeo/en/mibec_beeo.html"
+    },
+    "lifts": {
+      "title": "EMSD · Lift Works and Escalator Works Code, §4.13",
+      "titleZh": "機電署 · 升降機工程及自動梯工程實務守則第4.13節",
+      "url": "https://www.emsd.gov.hk/filemanager/en/content_805/Works%20Code_Eng_2021%20Edition.pdf"
+    },
+    "wsd": {
+      "title": "WSD · Guide to Application for Water Supply",
+      "titleZh": "水務署 · 申請供水指引",
+      "url": "https://www.wsd.gov.hk/filemanager/en/content_1805/Guide%20to%20Application%20for%20Water%20Supply%20-%202023.pdf"
+    },
+    "labour": {
+      "title": "Labour Department · Safety legislation, §2",
+      "titleZh": "勞工處 · 安全法例第2節",
+      "url": "https://www.labour.gov.hk/eng/public/os/D/Overview_of_Work_at_Height_Safety.pdf"
+    },
+    "c131": {
+      "title": "Cap. 131 · Town Planning Ordinance",
+      "titleZh": "第131章 · 《城市規劃條例》",
+      "url": "https://www.elegislation.gov.hk/hk/cap131"
+    },
+    "c53": {
+      "title": "Cap. 53 · Antiquities and Monuments Ordinance, ss.6, 11, 12–13",
+      "titleZh": "第53章 · 《古物及古蹟條例》第6、11、12至13條",
+      "url": "https://www.elegislation.gov.hk/hk/cap53"
+    },
+    "c502": {
+      "title": "Cap. 502 · Commercial premises",
+      "titleZh": "第502章 · 商業處所",
+      "url": "https://www.elegislation.gov.hk/hk/cap502"
+    },
+    "c572": {
+      "title": "Cap. 572 · Composite and domestic buildings",
+      "titleZh": "第572章 · 綜合用途及住用建築物",
+      "url": "https://www.elegislation.gov.hk/hk/cap572"
+    },
+    "c636": {
+      "title": "Cap. 636 · Industrial buildings",
+      "titleZh": "第636章 · 工業建築物",
+      "url": "https://www.elegislation.gov.hk/hk/cap636"
+    },
+    "c123": {
+      "title": "Cap. 123 · Buildings Ordinance",
+      "titleZh": "第123章 · 建築物條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap123"
+    },
+    "c123A": {
+      "title": "Cap. 123A · Building administration",
+      "titleZh": "第123A章 · 建築物管理",
+      "url": "https://www.elegislation.gov.hk/hk/cap123A"
+    },
+    "c123M": {
+      "title": "Cap. 123M · Building energy efficiency",
+      "titleZh": "第123M章 · 建築物能源效率",
+      "url": "https://www.elegislation.gov.hk/hk/cap123M"
+    },
+    "c123I": {
+      "title": "Cap. 123I · Sanitary fitments and drainage",
+      "titleZh": "第123I章 · 衞生設備及排水",
+      "url": "https://www.elegislation.gov.hk/hk/cap123I"
+    },
+    "c123H": {
+      "title": "Cap. 123H · Refuse storage and material recovery",
+      "titleZh": "第123H章 · 垃圾貯存及物料回收",
+      "url": "https://www.elegislation.gov.hk/hk/cap123H"
+    },
+    "c123N": {
+      "title": "Cap. 123N · Minor works",
+      "titleZh": "第123N章 · 小型工程",
+      "url": "https://www.elegislation.gov.hk/hk/cap123N"
+    },
+    "c123P": {
+      "title": "Cap. 123P · Building inspection and repair",
+      "titleZh": "第123P章 · 建築物檢驗及修葺",
+      "url": "https://www.elegislation.gov.hk/hk/cap123P"
+    },
+    "c408": {
+      "title": "Cap. 408 · Architects Registration Ordinance",
+      "titleZh": "第408章 · 建築師註冊條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap408"
+    },
+    "c409": {
+      "title": "Cap. 409 · Engineers Registration Ordinance",
+      "titleZh": "第409章 · 工程師註冊條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap409"
+    },
+    "c417": {
+      "title": "Cap. 417 · Surveyors Registration Ordinance",
+      "titleZh": "第417章 · 測量師註冊條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap417"
+    },
+    "c618": {
+      "title": "Cap. 618 · Lifts and Escalators Ordinance",
+      "titleZh": "第618章 · 升降機及自動梯條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap618"
+    },
+    "c102": {
+      "title": "Cap. 102 · Waterworks Ordinance",
+      "titleZh": "第102章 · 水務設施條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap102"
+    },
+    "c59": {
+      "title": "Cap. 59 · Factories and Industrial Undertakings Ordinance",
+      "titleZh": "第59章 · 工廠及工業經營條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap59"
+    },
+    "c509": {
+      "title": "Cap. 509 · Occupational Safety and Health Ordinance",
+      "titleZh": "第509章 · 職業安全及健康條例",
+      "url": "https://www.elegislation.gov.hk/hk/cap509"
+    },
+    "lease": {
+      "title": "LandsD · Lease compliance and enforcement",
+      "titleZh": "地政總署 · 契約執行",
+      "url": "https://www.landsd.gov.hk/en/dev-control-compliance/lease-compliance-enforcement.html"
+    }
+  },
   "diagrams": [
     {
       "id": "legal_force",
-      "title": "Legal force",
-      "description": "Strongest instrument first. A Code of Practice is a method the Building Authority has accepted. A practice note explains that application. BEAM Plus (Building Environmental Assessment Method Plus) is a voluntary assessment and sits outside this chain.",
-      "accessibility": "Ordinance authorizes a subsidiary regulation, which an accepted code of practice applies, which a practice note explains. A government lease and a site outline zoning plan can be stricter than the Buildings Ordinance. BEAM Plus is voluntary.",
+      "title": "Which instruments govern a proposal?",
+      "titleZh": "哪些文件規管建築方案？",
+      "description": "Check the statutory requirement first. A practice note can identify an accepted design method. Planning, lease and concession decisions each have their own basis.",
+      "descriptionZh": "先查明適用的法例規定。作業備考可列明獲接納的設計方法。規劃、地契及寬免決定各有依據。",
+      "accessibility": "Check the statutory requirement first. A practice note can identify an accepted design method. Planning, lease and concession decisions each have their own basis.",
+      "accessibilityZh": "先查明適用的法例規定。作業備考可列明獲接納的設計方法。規劃、地契及寬免決定各有依據。",
+      "lesson": "building-controls",
       "kind": "flowchart",
       "styles": [
-        {"name": "statute", "definition": "fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a"},
-        {"name": "code", "definition": "fill:#e0e7ff,stroke:#4338ca,color:#312e81"},
-        {"name": "practice", "definition": "fill:#fef3c7,stroke:#b45309,color:#78350f"},
-        {"name": "control", "definition": "fill:#ffedd5,stroke:#c2410c,color:#7c2d12"},
-        {"name": "voluntary", "definition": "fill:#ecfdf5,stroke:#047857,color:#064e3b"}
+        {
+          "name": "instrument",
+          "definition": "fill:#f1f6f5,stroke:#78928d,color:#163b37"
+        },
+        {
+          "name": "decision",
+          "definition": "fill:#ffedcb,stroke:#89571c,stroke-width:2.5px,color:#482d0e"
+        },
+        {
+          "name": "primary",
+          "definition": "fill:#174f4a,stroke:#123e3a,stroke-width:2px,color:#ffffff"
+        }
       ],
       "data": {
-        "direction": "TB",
+        "direction": "LR",
         "nodes": [
-          {"id": "ordinance", "label": "Ordinance", "class": "statute"},
-          {"id": "regulation", "label": "Subsidiary regulation", "class": "statute"},
-          {"id": "code", "label": "Code of Practice accepted by the Building Authority", "class": "code"},
-          {"id": "note", "label": "Practice note", "class": "practice"},
-          {"id": "lease", "label": "Government lease", "class": "control"},
-          {"id": "ozp", "label": "Site Outline Zoning Plan", "class": "control"},
-          {"id": "beam", "label": "BEAM Plus", "class": "voluntary"}
+          {
+            "id": "bo",
+            "label": "Buildings Ordinance, Cap. 123",
+            "labelZh": "《建築物條例》（第123章）",
+            "class": "primary",
+            "description": "This ordinance sets the framework for controlling building works in Hong Kong. Section 38 authorises regulations that set out detailed requirements.",
+            "descriptionZh": "這條條例訂立香港建築工程的管制框架。第38條授權訂立規例，列明詳細要求。",
+            "sources": [
+              "c123",
+              "s38"
+            ]
+          },
+          {
+            "id": "regs",
+            "label": "Subsidiary regulations",
+            "labelZh": "附屬規例",
+            "class": "instrument",
+            "description": "These are legally binding rules made under the Buildings Ordinance. Different regulations govern matters such as plan submissions, layout and construction.",
+            "descriptionZh": "這些規例根據《建築物條例》訂立，具有法律效力，分別規管呈交圖則、建築物布局及建造等事項。",
+            "sources": [
+              "s38",
+              "bd"
+            ]
+          },
+          {
+            "id": "app",
+            "label": "PNAP APP-53",
+            "labelZh": "作業備考 APP-53",
+            "class": "instrument",
+            "description": "This Buildings Department practice note identifies construction standards the Building Authority accepts for meeting requirements under Cap. 123Q.",
+            "descriptionZh": "這份屋宇署作業備考列出建築事務監督接納的建造標準，供業界用以符合第123Q章的要求。",
+            "sources": [
+              "app53"
+            ]
+          },
+          {
+            "id": "methods",
+            "label": "Accepted construction standards",
+            "labelZh": "獲接納的建造標準",
+            "class": "instrument",
+            "description": "These technical standards give designers a recognised way to demonstrate that a material, design or construction method meets the applicable requirement.",
+            "descriptionZh": "設計人員可採用這些獲接納的技術標準，說明物料、設計或施工方法如何符合適用要求。",
+            "sources": [
+              "app53"
+            ]
+          },
+          {
+            "id": "plan",
+            "label": "Site zoning plan and Notes",
+            "labelZh": "地盤適用的分區計劃大綱圖及《註釋》",
+            "class": "instrument",
+            "description": "The map identifies the site's planning zone. Its Notes set out permitted uses, uses requiring planning permission and any zone-specific restrictions.",
+            "descriptionZh": "圖則標示地盤所屬的規劃地帶。《註釋》列出經常准許及須申請規劃許可的用途，以及該地帶的發展限制。",
+            "sources": [
+              "tpb",
+              "c131"
+            ]
+          },
+          {
+            "id": "lease",
+            "label": "Government lease",
+            "labelZh": "政府地契",
+            "class": "instrument",
+            "description": "The lease is the Government's contract with the lot holder. Its terms may restrict uses or require the landlord's consent to a proposal.",
+            "descriptionZh": "地契是政府與承租人就該地段訂立的合約。契約條款可限制用途，或規定某項方案須先取得政府作為業主的同意。",
+            "sources": [
+              "lease"
+            ]
+          },
+          {
+            "id": "proposal",
+            "label": "Development proposal",
+            "labelZh": "發展方案",
+            "class": "decision",
+            "description": "This is the intended use, layout and scale of the project. The design team checks the scheme against the building regulations, the site's statutory plan and its lease.",
+            "descriptionZh": "這是項目擬採用的用途、布局及發展規模。設計團隊須按建築規例、適用的法定圖則及地契核對方案。",
+            "sources": [
+              "j4",
+              "works"
+            ]
+          },
+          {
+            "id": "beam",
+            "label": "BEAM Plus assessment",
+            "labelZh": "綠建環評",
+            "class": "instrument",
+            "description": "BEAM Plus assesses a building's environmental performance. For specified floor-area concessions, APP-151 explains which assessment requirements apply.",
+            "descriptionZh": "綠建環評評估建築物的環境表現。就指明的樓面面積寬免，APP-151 說明適用的評估要求。",
+            "sources": [
+              "app151"
+            ]
+          },
+          {
+            "id": "concession",
+            "label": "Specified GFA concessions",
+            "labelZh": "指明的總樓面面積寬免",
+            "class": "decision",
+            "description": "Certain features may be excluded from the gross floor area calculation if the applicable criteria are met. APP-151 identifies the features, conditions and limits.",
+            "descriptionZh": "符合適用準則的指明設施可獲豁免計入總樓面面積。APP-151 列出有關設施、條件及上限。",
+            "sources": [
+              "app151"
+            ]
+          }
         ],
         "edges": [
-          {"from": "ordinance", "to": "regulation", "label": "authorizes"},
-          {"from": "regulation", "to": "code", "label": "accepted method"},
-          {"from": "code", "to": "note", "label": "note explains the application"},
-          {"from": "lease", "to": "ordinance", "label": "can be stricter than the Buildings Ordinance", "arrow": "-.->"},
-          {"from": "ozp", "to": "ordinance", "label": "can be stricter than the Buildings Ordinance", "arrow": "-.->"},
-          {"from": "beam", "to": "ordinance", "label": "voluntary, outside the statutory core", "arrow": "-.->"}
+          {
+            "id": "bo-regs",
+            "from": "bo",
+            "to": "regs",
+            "label": "s.38 empowers the making of",
+            "labelZh": "第38條賦權訂立",
+            "sources": [
+              "s38"
+            ]
+          },
+          {
+            "id": "regs-proposal",
+            "from": "regs",
+            "to": "proposal",
+            "label": "set building requirements",
+            "labelZh": "訂明建築規定",
+            "sources": [
+              "bd"
+            ]
+          },
+          {
+            "id": "app-methods",
+            "from": "app",
+            "to": "methods",
+            "label": "identifies standards accepted under Cap. 123Q",
+            "labelZh": "列明第123Q章下獲接納的標準",
+            "sources": [
+              "app53"
+            ]
+          },
+          {
+            "id": "methods-proposal",
+            "from": "methods",
+            "to": "proposal",
+            "label": "provide a route to compliance",
+            "labelZh": "提供符合規定的方法",
+            "sources": [
+              "app53"
+            ]
+          },
+          {
+            "id": "plan-proposal",
+            "from": "plan",
+            "to": "proposal",
+            "label": "controls use and development parameters",
+            "labelZh": "規管用途及發展參數",
+            "sources": [
+              "j4",
+              "c131"
+            ],
+            "lesson": "planning-permission"
+          },
+          {
+            "id": "lease-proposal",
+            "from": "lease",
+            "to": "proposal",
+            "label": "imposes lot-specific conditions",
+            "labelZh": "按地段訂明條款",
+            "sources": [
+              "j4"
+            ],
+            "lesson": "temporary-lease-waiver"
+          },
+          {
+            "id": "beam-concession",
+            "from": "beam",
+            "to": "concession",
+            "label": "APP-151 sets assessment conditions where applicable",
+            "labelZh": "APP-151 訂明適用的評估條件",
+            "sources": [
+              "app151"
+            ]
+          },
+          {
+            "id": "concession-proposal",
+            "from": "concession",
+            "to": "proposal",
+            "label": "may affect accountable floor area",
+            "labelZh": "可影響須計算的樓面面積",
+            "sources": [
+              "app151"
+            ]
+          }
         ]
       }
     },
     {
       "id": "two_licences",
-      "title": "Two different licences",
-      "description": "Cap 408, the Architects Registration Ordinance, controls the title Registered Architect through the Architects Registration Board. It does not approve building plans. An Authorized Person is a separate registration with the Building Authority under Cap 123, the Buildings Ordinance.",
-      "accessibility": "Cap 408 leads to the Registered Architect title and does not approve plans. Separate Building Authority registration creates an Authorized Person, who submits and supervises under Cap 123.",
+      "title": "Who can submit and approve building plans?",
+      "titleZh": "誰可呈交及批准建築圖則？",
+      "description": "Architect registration and Authorized Person registration serve different purposes. The appointed Authorized Person coordinates the submission. The Building Authority decides whether to approve the plans.",
+      "descriptionZh": "建築師註冊與認可人士註冊各有用途。獲委任的認可人士統籌呈交圖則，由建築事務監督決定是否批准。",
+      "accessibility": "Architect registration and Authorized Person registration serve different purposes. The appointed Authorized Person coordinates the submission. The Building Authority decides whether to approve the plans.",
+      "accessibilityZh": "建築師註冊與認可人士註冊各有用途。獲委任的認可人士統籌呈交圖則，由建築事務監督決定是否批准。",
+      "lesson": "architect-title-register",
       "kind": "flowchart",
       "styles": [
-        {"name": "statute", "definition": "fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a"},
-        {"name": "person", "definition": "fill:#f3e8ff,stroke:#7e22ce,color:#581c87"},
-        {"name": "gate", "definition": "fill:#ffe4e6,stroke:#be123c,color:#881337"}
+        {
+          "name": "instrument",
+          "definition": "fill:#f1f6f5,stroke:#78928d,color:#163b37"
+        },
+        {
+          "name": "decision",
+          "definition": "fill:#ffedcb,stroke:#89571c,stroke-width:2.5px,color:#482d0e"
+        },
+        {
+          "name": "primary",
+          "definition": "fill:#174f4a,stroke:#123e3a,stroke-width:2px,color:#ffffff"
+        }
       ],
       "data": {
-        "direction": "LR",
+        "direction": "TB",
         "nodes": [
-          {"id": "cap408", "label": "Cap 408 Architects Registration Ordinance", "class": "statute"},
-          {"id": "ra", "label": "Registered Architect", "class": "person"},
-          {"id": "ba_reg", "label": "Building Authority registration", "class": "statute"},
-          {"id": "ap", "label": "Authorized Person", "class": "person"},
-          {"id": "cap123", "label": "Cap 123 Buildings Ordinance", "class": "statute"},
-          {"id": "plans", "label": "Building plan approval", "class": "gate"}
+          {
+            "id": "arb",
+            "label": "Architects Registration Board",
+            "labelZh": "建築師註冊管理局",
+            "class": "primary",
+            "description": "This statutory board maintains the register of architects in Hong Kong. The register identifies who holds registration under Cap. 408.",
+            "descriptionZh": "這個法定機構負責備存香港建築師名冊，可供查核誰已根據第408章註冊。",
+            "sources": [
+              "c408"
+            ]
+          },
+          {
+            "id": "ra",
+            "label": "Registered architect",
+            "labelZh": "註冊建築師",
+            "class": "instrument",
+            "description": "A registered architect is a person entered in the architects' register. To act as an authorized person, the architect must also gain admission to the separate register under Cap. 123.",
+            "descriptionZh": "註冊建築師是姓名已載入建築師名冊的人士。如要以認可人士身分執業，還須另行獲准列入第123章的認可人士名冊。",
+            "sources": [
+              "c408",
+              "s3"
+            ]
+          },
+          {
+            "id": "titles",
+            "label": "Architect / registered architect / R.A.",
+            "labelZh": "建築師／註冊建築師／R.A.",
+            "class": "instrument",
+            "description": "Section 30 of Cap. 408 governs use of these professional titles and initials. It also sets conditions for their use by overseas-qualified architects and firms.",
+            "descriptionZh": "第408章第30條規管這些專業名稱及簡稱的使用，並訂明持海外資格的建築師及商號使用有關名稱的條件。",
+            "sources": [
+              "arb"
+            ]
+          },
+          {
+            "id": "eng",
+            "label": "Registered professional engineer",
+            "labelZh": "註冊專業工程師",
+            "class": "instrument",
+            "description": "A structural or civil engineer registered under Cap. 409 may apply for the engineers' list of authorized persons. Admission also requires relevant practical experience.",
+            "descriptionZh": "根據第409章註冊的結構或土木工程師可申請列入認可人士名冊的工程師名單，並須具備相關實務經驗。",
+            "sources": [
+              "c409",
+              "ap"
+            ]
+          },
+          {
+            "id": "surv",
+            "label": "Registered professional surveyor",
+            "labelZh": "註冊專業測量師",
+            "class": "instrument",
+            "description": "A surveyor registered under Cap. 417 may apply for the surveyors' list of authorized persons, subject to the separate admission requirements.",
+            "descriptionZh": "根據第417章註冊的測量師可申請列入認可人士名冊的測量師名單，並須符合該名單的註冊條件。",
+            "sources": [
+              "c417",
+              "ap"
+            ]
+          },
+          {
+            "id": "ap",
+            "label": "Cap. 123 Authorized Persons’ Register",
+            "labelZh": "第123章認可人士名冊",
+            "class": "primary",
+            "description": "The Building Authority keeps this register in three lists, for architects, engineers and surveyors. Admission qualifies a person to take an appointment as an authorized person.",
+            "descriptionZh": "建築事務監督備存這份名冊，分為建築師、工程師及測量師三份名單。獲列入名冊的人士可接受委任為認可人士。",
+            "sources": [
+              "s3",
+              "ap"
+            ]
+          },
+          {
+            "id": "submit",
+            "label": "Plan submission",
+            "labelZh": "呈交圖則",
+            "class": "instrument",
+            "description": "The appointed authorized person coordinates the preparation of the required plans and submits them to the Building Authority for a decision.",
+            "descriptionZh": "獲委任的認可人士統籌擬備所需圖則，並呈交建築事務監督審批。",
+            "sources": [
+              "s4",
+              "works"
+            ]
+          },
+          {
+            "id": "ba",
+            "label": "Building Authority",
+            "labelZh": "建築事務監督",
+            "class": "primary",
+            "description": "The Director of Buildings acts as the Building Authority under Cap. 123. One of the Authority's functions is to decide applications for building plan approval.",
+            "descriptionZh": "屋宇署署長是第123章所指的建築事務監督。其職能包括審批建築圖則申請。",
+            "sources": [
+              "c123",
+              "s14"
+            ]
+          },
+          {
+            "id": "decision",
+            "label": "Plan approval decision",
+            "labelZh": "圖則審批決定",
+            "class": "decision",
+            "description": "The Building Authority decides whether to approve the submitted plans. Section 16 sets out grounds on which approval may be refused.",
+            "descriptionZh": "建築事務監督決定是否批准所呈交的圖則。第16條列明可拒絕批准的理由。",
+            "sources": [
+              "s14",
+              "s16"
+            ]
+          }
         ],
         "edges": [
-          {"from": "cap408", "to": "ra", "label": "controls the title"},
-          {"from": "ra", "to": "plans", "label": "title does not approve plans", "arrow": "-.->"},
-          {"from": "ra", "to": "ba_reg", "label": "separate registration"},
-          {"from": "ba_reg", "to": "ap", "label": "creates the statutory role"},
-          {"from": "ap", "to": "cap123", "label": "submits, supervises, occupation permit"},
-          {"from": "ap", "to": "plans", "label": "submits the plans"}
+          {
+            "id": "arb-ra",
+            "from": "arb",
+            "to": "ra",
+            "label": "maintains the register under Cap. 408",
+            "labelZh": "依第408章備存名冊",
+            "sources": [
+              "arb"
+            ]
+          },
+          {
+            "id": "ra-titles",
+            "from": "ra",
+            "to": "titles",
+            "label": "s.30 regulates use, subject to exceptions",
+            "labelZh": "第30條規管名稱的使用，另有例外規定",
+            "sources": [
+              "arb"
+            ]
+          },
+          {
+            "id": "ra-ap",
+            "from": "ra",
+            "to": "ap",
+            "label": "architect list, separate admission required",
+            "labelZh": "建築師名單，須另行申請註冊",
+            "sources": [
+              "ap",
+              "s3"
+            ]
+          },
+          {
+            "id": "eng-ap",
+            "from": "eng",
+            "to": "ap",
+            "label": "engineer list, subject to admission",
+            "labelZh": "工程師名單，須符合註冊條件",
+            "sources": [
+              "ap",
+              "s3"
+            ]
+          },
+          {
+            "id": "surv-ap",
+            "from": "surv",
+            "to": "ap",
+            "label": "surveyor list, subject to admission",
+            "labelZh": "測量師名單，須符合註冊條件",
+            "sources": [
+              "ap",
+              "s3"
+            ]
+          },
+          {
+            "id": "ap-submit",
+            "from": "ap",
+            "to": "submit",
+            "label": "appointed AP coordinates and submits",
+            "labelZh": "獲委任的認可人士統籌並呈交圖則",
+            "sources": [
+              "s4",
+              "works"
+            ]
+          },
+          {
+            "id": "submit-decision",
+            "from": "submit",
+            "to": "decision",
+            "label": "plans referred for determination",
+            "labelZh": "呈交圖則以供審批",
+            "sources": [
+              "works"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "ba-decision",
+            "from": "ba",
+            "to": "decision",
+            "label": "decides under ss.14 and 16",
+            "labelZh": "按第14及16條審批",
+            "sources": [
+              "s14",
+              "s16"
+            ],
+            "lesson": "approval-and-consent"
+          }
         ]
       }
     },
     {
       "id": "cap123_family",
-      "title": "Cap 123 and its subsidiary regulations",
-      "description": "Cap 121, the Buildings Ordinance (Application to the New Territories) Ordinance, decides how Cap 123 applies in the New Territories. Cap 123B, the Building (Construction) Regulations, is the earlier construction text. Use it when a project still cites that text. Cap 123Q, the Building (Construction) Regulation, is the later construction regulation.",
-      "accessibility": "Cap 123 is the parent ordinance. Cap 121 limits its application in the New Territories. The lettered regulations cover administration, planning, construction, energy, sanitation, refuse, minor works, inspection, and other specialist duties.",
+      "title": "Which building regulation applies?",
+      "titleZh": "應查閱哪項建築物規例？",
+      "description": "Select the regulation by the work proposed. Historic approvals require a date and consent check. Cap. 121 provides a separate exemption route for eligible works in the New Territories. Caps. 123D and 123E were repealed. Check Cap. 123Q Part 11 for associated building works and Cap. 618 for lift and escalator works. For Cap. 123B, check whether works were underway or consent to commence had been given on 1 February 2021, subject to s.39(2) and its s.20 proviso.",
+      "descriptionZh": "按擬議工程選取規例。查閱舊有批准時，須核對工程日期及施工同意。新界合資格工程可按第121章申請豁免。 第123D及123E章已廢除。相關建築工程須查閱第123Q章第11部，升降機及自動梯工程則須查閱第618章。 核對第123B章的適用性時，須查明工程在2021年2月1日是否已展開或已取得動工同意，並查閱第39(2)條及其關於第20條的但書。",
+      "accessibility": "Select the regulation by the work proposed. Historic approvals require a date and consent check. Cap. 121 provides a separate exemption route for eligible works in the New Territories. Caps. 123D and 123E were repealed. Check Cap. 123Q Part 11 for associated building works and Cap. 618 for lift and escalator works. For Cap. 123B, check whether works were underway or consent to commence had been given on 1 February 2021, subject to s.39(2) and its s.20 proviso.",
+      "accessibilityZh": "按擬議工程選取規例。查閱舊有批准時，須核對工程日期及施工同意。新界合資格工程可按第121章申請豁免。 第123D及123E章已廢除。相關建築工程須查閱第123Q章第11部，升降機及自動梯工程則須查閱第618章。 核對第123B章的適用性時，須查明工程在2021年2月1日是否已展開或已取得動工同意，並查閱第39(2)條及其關於第20條的但書。",
+      "lesson": "building-controls",
       "kind": "flowchart",
       "styles": [
-        {"name": "statute", "definition": "fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a"},
-        {"name": "older", "definition": "fill:#f1f5f9,stroke:#475569,color:#0f172a"}
+        {
+          "name": "instrument",
+          "definition": "fill:#f1f6f5,stroke:#78928d,color:#163b37"
+        },
+        {
+          "name": "historic",
+          "definition": "fill:#f3f3f3,stroke:#626262,color:#434343,stroke-dasharray:4 3"
+        },
+        {
+          "name": "primary",
+          "definition": "fill:#174f4a,stroke:#123e3a,stroke-width:2px,color:#ffffff"
+        }
       ],
       "data": {
-        "direction": "TB",
+        "direction": "LR",
         "nodes": [
-          {"id": "cap123", "label": "Cap 123 Buildings Ordinance", "class": "statute"},
-          {"id": "cap121", "label": "Cap 121 New Territories application", "class": "statute"},
-          {"id": "cap123a", "label": "Cap 123A Administration", "class": "statute"},
-          {"id": "cap123f", "label": "Cap 123F Planning", "class": "statute"},
-          {"id": "cap123q", "label": "Cap 123Q Construction", "class": "statute"},
-          {"id": "cap123b", "label": "Cap 123B earlier construction text", "class": "older"},
-          {"id": "cap123m", "label": "Cap 123M Energy efficiency", "class": "statute"},
-          {"id": "cap123i", "label": "Cap 123I Sanitary fitments, plumbing and drainage", "class": "statute"},
-          {"id": "cap123h", "label": "Cap 123H Refuse storage", "class": "statute"},
-          {"id": "cap123n", "label": "Cap 123N Minor works", "class": "statute"},
-          {"id": "cap123p", "label": "Cap 123P Inspection and repair", "class": "statute"},
-          {"id": "cap123other", "label": "Cap 123C, D, E, G, J, K, L and O", "class": "statute"}
+          {
+            "id": "bo",
+            "label": "Cap. 123 Buildings Ordinance",
+            "labelZh": "第123章《建築物條例》",
+            "class": "primary",
+            "description": "This is the parent ordinance for the building regulations shown here. The regulations give detailed rules for particular types and stages of building work.",
+            "descriptionZh": "這是圖中各項建築規例的主體條例。各規例就不同工程類別及階段訂明詳細要求。",
+            "sources": [
+              "c123",
+              "bd"
+            ]
+          },
+          {
+            "id": "nt",
+            "label": "Cap. 121 New Territories application",
+            "labelZh": "第121章《建築物條例（新界適用）條例》",
+            "class": "instrument",
+            "description": "Cap. 121 governs how the Buildings Ordinance applies in the New Territories. Qualifying village-house works may be covered by certificates of exemption for specified requirements.",
+            "descriptionZh": "第121章訂明《建築物條例》在新界的適用安排。符合條件的村屋工程可就指明要求獲發豁免證明書。",
+            "sources": [
+              "c121",
+              "exempt"
+            ]
+          },
+          {
+            "id": "a",
+            "label": "Cap. 123A Administration",
+            "labelZh": "第123A章 管理",
+            "class": "instrument",
+            "description": "These regulations prescribe administrative procedures for building works, including the plans, notices and forms to be submitted.",
+            "descriptionZh": "這些規例訂明建築工程的行政程序，包括須呈交的圖則、通知及表格。",
+            "sources": [
+              "c123A"
+            ]
+          },
+          {
+            "id": "f",
+            "label": "Cap. 123F Planning",
+            "labelZh": "第123F章 規劃",
+            "class": "instrument",
+            "description": "These regulations control the layout and development intensity of buildings, including plot ratio, site coverage, natural lighting and means of escape.",
+            "descriptionZh": "這些規例管制建築物的布局及發展密度，涵蓋地積比率、上蓋面積、天然照明及逃生途徑。",
+            "sources": [
+              "c123F"
+            ]
+          },
+          {
+            "id": "q",
+            "label": "Cap. 123Q Construction",
+            "labelZh": "第123Q章 建造",
+            "class": "instrument",
+            "description": "This regulation sets construction requirements for buildings, including structural safety and fire-resisting construction. APP-53 identifies accepted technical standards.",
+            "descriptionZh": "這項規例訂明建築物的建造要求，包括結構安全及耐火結構。APP-53 列出獲接納的技術標準。",
+            "sources": [
+              "c123Q",
+              "app53"
+            ]
+          },
+          {
+            "id": "old",
+            "label": "Cap. 123B repealed 1 Feb 2021",
+            "labelZh": "第123B章 於2021年2月1日廢除",
+            "class": "historic",
+            "description": "The former Building (Construction) Regulations were repealed on 1 February 2021. For an earlier project, section 39 helps determine which regulations apply.",
+            "descriptionZh": "舊《建築物（建造）規例》於2021年2月1日廢除。就較早期的項目，須參照第39條判斷適用的規例。",
+            "sources": [
+              "repeal",
+              "s39"
+            ]
+          },
+          {
+            "id": "m",
+            "label": "Cap. 123M Energy Efficiency",
+            "labelZh": "第123M章 能源效率",
+            "class": "instrument",
+            "description": "This regulation limits heat transfer through the building envelope for the classes of building it covers. Overall thermal transfer value measures that performance.",
+            "descriptionZh": "這項規例限制熱量經適用類別建築物的外殼傳入室內，並以總熱傳送值衡量表現。",
+            "sources": [
+              "c123M",
+              "app67"
+            ]
+          },
+          {
+            "id": "i",
+            "label": "Cap. 123I Sanitary fitments and drainage",
+            "labelZh": "第123I章 衞生設備及排水",
+            "class": "instrument",
+            "description": "These regulations set requirements for sanitary fitments, plumbing, drainage works and latrines, including the provision of sanitary facilities.",
+            "descriptionZh": "這些規例就衞生設備、給排水管道、排水工程及廁所訂明要求，包括須提供的衞生設施。",
+            "sources": [
+              "c123I"
+            ]
+          },
+          {
+            "id": "h",
+            "label": "Cap. 123H Refuse and material recovery",
+            "labelZh": "第123H章 垃圾及物料回收",
+            "class": "instrument",
+            "description": "These regulations govern the provision and design of refuse storage chambers, material recovery chambers and refuse chutes in buildings.",
+            "descriptionZh": "這些規例規管建築物內垃圾貯存室、物料回收室及垃圾槽的設置與設計。",
+            "sources": [
+              "c123H"
+            ]
+          },
+          {
+            "id": "n",
+            "label": "Cap. 123N Minor Works",
+            "labelZh": "第123N章 小型工程",
+            "class": "instrument",
+            "description": "This regulation classifies minor works and sets out the simplified procedures and documentation that apply to each class.",
+            "descriptionZh": "這項規例把小型工程劃分級別，並就各級工程訂明適用的簡化程序及文件要求。",
+            "sources": [
+              "c123N"
+            ]
+          },
+          {
+            "id": "p",
+            "label": "Cap. 123P Inspection and Repair",
+            "labelZh": "第123P章 檢驗及修葺",
+            "class": "instrument",
+            "description": "This regulation sets out procedures for prescribed inspections and repairs under the mandatory building and window inspection schemes.",
+            "descriptionZh": "這項規例訂明強制驗樓及強制驗窗計劃下訂明檢驗和修葺的程序。",
+            "sources": [
+              "c123P"
+            ]
+          },
+          {
+            "id": "other",
+            "label": "Caps. 123C, G, J, K, L and O",
+            "labelZh": "第123C、G、J、K、L及O章",
+            "class": "instrument",
+            "description": "These chapters cover demolition (C), private streets and access roads (G), ventilation systems (J), oil storage (K), appeals (L) and minor works fees (O).",
+            "descriptionZh": "這些章節分別規管拆卸工程（C）、私家街道及通路（G）、通風系統（J）、貯油裝置（K）、上訴（L）及小型工程費用（O）。",
+            "sources": [
+              "bd"
+            ]
+          }
         ],
         "edges": [
-          {"from": "cap121", "to": "cap123", "label": "Cap 123 applies in the New Territories only as Cap 121 provides", "arrow": "-.->"},
-          {"from": "cap123", "to": "cap123a", "label": "plan packages and forms"},
-          {"from": "cap123", "to": "cap123f", "label": "site coverage, plot ratio, streets, light, projections, escape"},
-          {"from": "cap123", "to": "cap123q", "label": "materials and construction"},
-          {"from": "cap123b", "to": "cap123q", "label": "use the earlier text only when the project cites it", "arrow": "-.->"},
-          {"from": "cap123", "to": "cap123m", "label": "overall thermal transfer value"},
-          {"from": "cap123", "to": "cap123i", "label": "sanitary and drainage"},
-          {"from": "cap123", "to": "cap123h", "label": "refuse"},
-          {"from": "cap123", "to": "cap123n", "label": "minor works instead of full approval"},
-          {"from": "cap123", "to": "cap123p", "label": "mandatory inspection of existing buildings"},
-          {"from": "cap123", "to": "cap123other", "label": "demolition, escalators, lifts, streets, ventilation, oil, appeals, fees"}
+          {
+            "id": "nt-bo",
+            "from": "nt",
+            "to": "bo",
+            "label": "applies BO in the NT subject to exemptions",
+            "labelZh": "在新界實施條例，並訂明豁免",
+            "sources": [
+              "c121",
+              "exempt"
+            ],
+            "lesson": "village-house-exemptions"
+          },
+          {
+            "id": "bo-a",
+            "from": "bo",
+            "to": "a",
+            "label": "submissions, forms and procedure",
+            "labelZh": "呈交文件、表格及程序",
+            "sources": [
+              "bd"
+            ]
+          },
+          {
+            "id": "bo-f",
+            "from": "bo",
+            "to": "f",
+            "label": "plot ratio, coverage, light and escape",
+            "labelZh": "地積比率、上蓋面積、採光及逃生途徑",
+            "sources": [
+              "c123F"
+            ]
+          },
+          {
+            "id": "bo-q",
+            "from": "bo",
+            "to": "q",
+            "label": "construction performance requirements",
+            "labelZh": "建造方面的表現規定",
+            "sources": [
+              "c123Q"
+            ]
+          },
+          {
+            "id": "old-q",
+            "from": "old",
+            "to": "q",
+            "label": "replaced on commencement, check BO s.39",
+            "labelZh": "新規例生效時取代舊例，須核對條例第39條",
+            "sources": [
+              "repeal",
+              "s39"
+            ]
+          },
+          {
+            "id": "bo-m",
+            "from": "bo",
+            "to": "m",
+            "label": "overall thermal transfer value",
+            "labelZh": "總熱傳送值",
+            "sources": [
+              "app67"
+            ]
+          },
+          {
+            "id": "bo-i",
+            "from": "bo",
+            "to": "i",
+            "label": "sanitary fitments, plumbing and drainage",
+            "labelZh": "衞生設備、水管及排水",
+            "sources": [
+              "bd"
+            ]
+          },
+          {
+            "id": "bo-h",
+            "from": "bo",
+            "to": "h",
+            "label": "refuse storage, recovery chambers and chutes",
+            "labelZh": "垃圾貯存、物料回收房及垃圾槽",
+            "sources": [
+              "bd"
+            ]
+          },
+          {
+            "id": "bo-n",
+            "from": "bo",
+            "to": "n",
+            "label": "simplified requirements for qualifying works",
+            "labelZh": "合資格工程的簡化規定",
+            "sources": [
+              "bd"
+            ],
+            "lesson": "minor-works-route"
+          },
+          {
+            "id": "bo-p",
+            "from": "bo",
+            "to": "p",
+            "label": "mandatory building and window inspection and repair",
+            "labelZh": "強制驗樓、驗窗及修葺",
+            "sources": [
+              "bd"
+            ],
+            "lesson": "mandatory-building-inspection"
+          },
+          {
+            "id": "bo-other",
+            "from": "bo",
+            "to": "other",
+            "label": "demolition, private streets, ventilation, oil, appeals, minor works fees",
+            "labelZh": "拆卸、私家街道、通風、貯油、上訴及小型工程費用",
+            "sources": [
+              "bd"
+            ]
+          }
         ]
       }
     },
     {
       "id": "how_applied",
-      "title": "How the Building Authority applies Cap 123",
-      "description": "Practice Notes for Authorized Persons and Joint Practice Notes state how the Building Authority applies the ordinance. Joint Practice Notes 4, 5, 6 and 7 change gross floor area, height, setback and site coverage. Joint Practice Note 8 is the statutory gross floor area effect of modular integrated construction.",
-      "accessibility": "Administration notes govern submission. Planning notes and joint practice notes govern area and form. The fire, access, supervision and energy codes are the accepted methods under the matching regulation.",
+      "title": "Which note or code explains the requirement?",
+      "titleZh": "哪份作業備考或守則說明有關規定？",
+      "description": "Choose the instrument for the decision at hand. The joint notes coordinate building, planning and lease procedures. For MiC, check the relevant statutory plan and the wording of the lease before counting an exemption.",
+      "descriptionZh": "按待決事項選取文件。聯合作業備考協調建築、規劃及地契程序。採用組裝合成建築法時，先核對適用法定圖則及地契條款，再計算寬免。",
+      "accessibility": "Choose the instrument for the decision at hand. The joint notes coordinate building, planning and lease procedures. For MiC, check the relevant statutory plan and the wording of the lease before counting an exemption.",
+      "accessibilityZh": "按待決事項選取文件。聯合作業備考協調建築、規劃及地契程序。採用組裝合成建築法時，先核對適用法定圖則及地契條款，再計算寬免。",
+      "lesson": "building-controls",
       "kind": "flowchart",
       "styles": [
-        {"name": "statute", "definition": "fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a"},
-        {"name": "code", "definition": "fill:#e0e7ff,stroke:#4338ca,color:#312e81"},
-        {"name": "practice", "definition": "fill:#fef3c7,stroke:#b45309,color:#78350f"}
+        {
+          "name": "instrument",
+          "definition": "fill:#f1f6f5,stroke:#78928d,color:#163b37"
+        },
+        {
+          "name": "primary",
+          "definition": "fill:#174f4a,stroke:#123e3a,stroke-width:2px,color:#ffffff"
+        }
       ],
       "data": {
         "direction": "LR",
         "nodes": [
-          {"id": "cap123", "label": "Cap 123 Buildings Ordinance", "class": "statute"},
-          {"id": "cap123f", "label": "Cap 123F Planning", "class": "statute"},
-          {"id": "cap123m", "label": "Cap 123M Energy efficiency", "class": "statute"},
-          {"id": "adm", "label": "PNAP ADM-2, ADM-5, ADM-14, ADM-19", "class": "practice"},
-          {"id": "gfa", "label": "APP-2, APP-19, APP-42, APP-104, APP-132", "class": "practice"},
-          {"id": "jpn", "label": "Joint Practice Notes 1 to 8", "class": "practice"},
-          {"id": "jpn_params", "label": "JPN 4, 5, 6 and 7", "class": "practice"},
-          {"id": "jpn8", "label": "JPN 8 modular integrated construction", "class": "practice"},
-          {"id": "fire", "label": "Fire Safety in Buildings Code 2011", "class": "code"},
-          {"id": "bfa", "label": "Barrier Free Access design manual", "class": "code"},
-          {"id": "site", "label": "Site Supervision Code and supervision-plan memorandum", "class": "code"},
-          {"id": "energy", "label": "OTTV code, APP-67 and APP-156", "class": "code"}
+          {
+            "id": "bo",
+            "label": "Cap. 123 Building control",
+            "labelZh": "第123章 建築管制",
+            "class": "primary",
+            "description": "The Buildings Ordinance sets the approval and consent procedures for building works. Departmental practice notes explain how to prepare applications under that framework.",
+            "descriptionZh": "《建築物條例》訂明審批建築工程圖則及發出動工同意的程序。屋宇署的作業備考說明如何按這套制度擬備申請。",
+            "sources": [
+              "c123",
+              "works"
+            ]
+          },
+          {
+            "id": "adm",
+            "label": "ADM-2, 5, 14 and 19",
+            "labelZh": "作業備考 ADM-2、5、14及19",
+            "class": "instrument",
+            "description": "These administrative practice notes guide professionals through plan submission, processing and amendments. The note for the particular stage identifies the procedure to follow.",
+            "descriptionZh": "這組行政類作業備考說明呈交、處理及修改圖則的安排。專業人士可按工程所處階段，查閱相應備考的程序。",
+            "sources": [
+              "pnap"
+            ]
+          },
+          {
+            "id": "f",
+            "label": "Cap. 123F Planning",
+            "labelZh": "第123F章 規劃",
+            "class": "primary",
+            "description": "These regulations provide the legal requirements behind design checks such as gross floor area, site coverage, means of escape and accessible facilities.",
+            "descriptionZh": "這些規例訂明核算總樓面面積、上蓋面積，以及檢查逃生途徑和無障礙設施等設計事項的法定要求。",
+            "sources": [
+              "c123F"
+            ]
+          },
+          {
+            "id": "areas",
+            "label": "APP-2, 19, 42, 104 and 132",
+            "labelZh": "作業備考 APP-2、19、42、104及132",
+            "class": "instrument",
+            "description": "These notes explain how to account for features such as projections, amenities and recreational facilities when checking floor area and site coverage.",
+            "descriptionZh": "這組備考說明核算樓面面積及上蓋面積時，如何處理突出構築物、康樂設施及其他配套設施。",
+            "sources": [
+              "pnap",
+              "c123F"
+            ]
+          },
+          {
+            "id": "joint",
+            "label": "BD, LandsD and PlanD joint notes",
+            "labelZh": "屋宇署、地政總署及規劃署聯合作業備考",
+            "class": "primary",
+            "description": "The Buildings, Lands and Planning Departments issue these notes together to explain how their respective controls apply to the same development feature.",
+            "descriptionZh": "屋宇署、地政總署及規劃署聯合發出這些備考，說明三個部門如何就同一發展項目或設施執行各自的管制。",
+            "sources": [
+              "jpn"
+            ]
+          },
+          {
+            "id": "green",
+            "label": "JPN 1–3 Green features and greenery",
+            "labelZh": "聯合作業備考1至3 環保設施及綠化",
+            "class": "instrument",
+            "description": "JPNs 1 and 2 explain incentives for qualifying green features. JPN 3 addresses landscaping and how to measure greenery on a site.",
+            "descriptionZh": "聯合作業備考第1及2號說明合資格環保設施可獲的鼓勵措施。第3號說明園景設計及地盤綠化面積的計算方式。",
+            "sources": [
+              "jpn"
+            ]
+          },
+          {
+            "id": "params",
+            "label": "JPN 4–7 Development parameters",
+            "labelZh": "聯合作業備考4至7 發展參數",
+            "class": "instrument",
+            "description": "Read JPN 4 for plot ratio and floor area, JPN 5 for building height, JPN 6 for separation and setback, and JPN 7 for site coverage.",
+            "descriptionZh": "地積比率及樓面面積見第4號，高度限制見第5號，樓宇間距及後移見第6號，上蓋面積見第7號。",
+            "sources": [
+              "j4",
+              "j5",
+              "j6",
+              "j7"
+            ]
+          },
+          {
+            "id": "mic",
+            "label": "JPN 8 Modular integrated construction",
+            "labelZh": "聯合作業備考8 組裝合成建築法",
+            "class": "instrument",
+            "description": "JPN 8 explains the conditions for floor-area and site-coverage concessions for buildings using modular integrated construction, where modules are produced off site.",
+            "descriptionZh": "組裝合成建築法採用在工地以外預製的組件。聯合作業備考第8號說明這類建築物申請樓面面積及上蓋面積寬免的條件。",
+            "sources": [
+              "j8"
+            ]
+          },
+          {
+            "id": "bonus",
+            "label": "JPN 9 Bonus Plot Ratio Pilot Scheme",
+            "labelZh": "聯合作業備考9 額外地積比率先導計劃",
+            "class": "instrument",
+            "description": "JPN 9 sets out a pilot scheme under which eligible sites may receive additional plot ratio. The note explains eligibility and how to apply.",
+            "descriptionZh": "聯合作業備考第9號訂明額外地積比率先導計劃的適用地盤、資格及申請安排。",
+            "sources": [
+              "j9"
+            ]
+          },
+          {
+            "id": "fire",
+            "label": "Fire Safety in Buildings Code",
+            "labelZh": "《建築物消防安全守則》",
+            "class": "instrument",
+            "description": "The code sets out design guidance for escape routes, fire-resisting construction and access for firefighting and rescue. These checks concern different parts of the building.",
+            "descriptionZh": "守則說明逃生途徑、耐火結構，以及消防和救援進出通道的設計要求。這些要求分別涉及建築物的不同部分。",
+            "sources": [
+              "fire"
+            ]
+          },
+          {
+            "id": "q",
+            "label": "Cap. 123Q Construction",
+            "labelZh": "第123Q章 建造",
+            "class": "primary",
+            "description": "This regulation includes requirements for fire-resisting construction. The Fire Safety Code gives designers guidance for meeting those requirements.",
+            "descriptionZh": "這項規例包括耐火結構的法定要求。《建築物消防安全守則》說明設計上如何符合有關要求。",
+            "sources": [
+              "c123Q",
+              "fire"
+            ]
+          },
+          {
+            "id": "access",
+            "label": "Design Manual: Barrier Free Access",
+            "labelZh": "《設計手冊：暢道通行》",
+            "class": "instrument",
+            "description": "The manual explains how to design accessible routes and facilities. It identifies the obligatory design requirements and gives additional best-practice guidance.",
+            "descriptionZh": "手冊說明無障礙通道及設施的設計方法，列明必須遵守的設計要求，並提供良好作業建議。",
+            "sources": [
+              "access",
+              "c123F"
+            ]
+          },
+          {
+            "id": "tm",
+            "label": "Technical Memorandum for Supervision Plans",
+            "labelZh": "《監工計劃書的技術備忘錄》",
+            "class": "instrument",
+            "description": "Issued under section 39A, the memorandum sets out how to determine the supervision required for building works and prepare the supervision plan.",
+            "descriptionZh": "這份技術備忘錄根據第39A條發出，說明如何釐定建築工程所需的監督安排及擬備監工計劃書。",
+            "sources": [
+              "s39A",
+              "tm"
+            ]
+          },
+          {
+            "id": "site",
+            "label": "Code of Practice for Site Supervision",
+            "labelZh": "《地盤監督作業守則》",
+            "class": "instrument",
+            "description": "This code explains how to put the supervision plan into practice on site, including who supervises the work, how often they attend and what records they keep.",
+            "descriptionZh": "這份守則說明如何在地盤落實監工計劃，包括監督人員的分工、到場次數及須備存的紀錄。",
+            "sources": [
+              "site",
+              "tm"
+            ]
+          },
+          {
+            "id": "m",
+            "label": "Cap. 123M Energy Efficiency",
+            "labelZh": "第123M章 能源效率",
+            "class": "primary",
+            "description": "This regulation underpins the overall thermal transfer value check for applicable buildings. The check concerns heat entering through the building envelope.",
+            "descriptionZh": "這項規例是適用建築物核算總熱傳送值的法規依據，涉及熱量經建築物外殼傳入室內的情況。",
+            "sources": [
+              "c123M",
+              "app67"
+            ]
+          },
+          {
+            "id": "ottv",
+            "label": "OTTV Code and APP-67",
+            "labelZh": "總熱傳送值守則及 APP-67",
+            "class": "instrument",
+            "description": "Overall thermal transfer value (OTTV) measures heat gain through a building envelope. The code and APP-67 guide the calculation and submission for applicable buildings.",
+            "descriptionZh": "總熱傳送值（OTTV）反映經建築物外殼傳入的熱量。守則及 APP-67 說明適用建築物的計算及呈交要求。",
+            "sources": [
+              "app67"
+            ]
+          },
+          {
+            "id": "con",
+            "label": "APP-151 GFA concessions",
+            "labelZh": "APP-151 總樓面面積寬免",
+            "class": "primary",
+            "description": "This note explains which floor-area concessions are subject to sustainable design, assessment and energy-efficiency conditions. The relevant conditions depend on the proposal.",
+            "descriptionZh": "這份備考說明哪些樓面面積寬免須符合可持續設計、評估及能源效益條件。適用條件視乎發展方案而定。",
+            "sources": [
+              "app151"
+            ]
+          },
+          {
+            "id": "res",
+            "label": "APP-156 Residential energy requirements",
+            "labelZh": "APP-156 住宅樓宇能源效益規定",
+            "class": "instrument",
+            "description": "APP-156 explains energy measures for applicable residential projects, including heat gain through the envelope and natural ventilation through windows.",
+            "descriptionZh": "APP-156 說明適用住宅項目的節能要求，包括控制經建築物外殼傳入的熱量，以及利用窗戶促進自然通風。",
+            "sources": [
+              "app156",
+              "app151"
+            ]
+          }
         ],
         "edges": [
-          {"from": "cap123", "to": "adm", "label": "submission and approval process"},
-          {"from": "cap123", "to": "site", "label": "supervision duty"},
-          {"from": "cap123f", "to": "gfa", "label": "gross floor area and site coverage"},
-          {"from": "cap123f", "to": "jpn", "label": "design incentives and controls"},
-          {"from": "jpn", "to": "jpn_params", "label": "area, height, setback, coverage"},
-          {"from": "jpn", "to": "jpn8", "label": "statutory area effect of modular construction"},
-          {"from": "cap123f", "to": "fire", "label": "accepted method for escape and fire safety"},
-          {"from": "cap123f", "to": "bfa", "label": "accepted method for access"},
-          {"from": "cap123m", "to": "energy", "label": "thermal transfer and residential energy"}
+          {
+            "id": "bo-adm",
+            "from": "bo",
+            "to": "adm",
+            "label": "submission, processing and amendments",
+            "labelZh": "呈交、審批及修訂圖則",
+            "sources": [
+              "pnap"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "f-areas",
+            "from": "f",
+            "to": "areas",
+            "label": "GFA, projections, amenities, recreation and coverage",
+            "labelZh": "樓面面積、伸出物、康樂設施及上蓋面積",
+            "sources": [
+              "pnap",
+              "c123F"
+            ],
+            "lesson": "composite-plot-ratio"
+          },
+          {
+            "id": "joint-green",
+            "from": "joint",
+            "to": "green",
+            "label": "green building incentives and greenery",
+            "labelZh": "環保建築寬免及綠化",
+            "sources": [
+              "jpn"
+            ]
+          },
+          {
+            "id": "joint-params",
+            "from": "joint",
+            "to": "params",
+            "label": "4 plot ratio/GFA, 5 height, 6 separation/setback, 7 coverage",
+            "labelZh": "4 地積比率及樓面面積、5 高度、6 間距及後移、7 上蓋面積",
+            "sources": [
+              "j4",
+              "j5",
+              "j6",
+              "j7"
+            ]
+          },
+          {
+            "id": "joint-mic",
+            "from": "joint",
+            "to": "mic",
+            "label": "conditional GFA and site coverage treatment",
+            "labelZh": "按條件處理樓面及上蓋面積",
+            "sources": [
+              "j8"
+            ]
+          },
+          {
+            "id": "joint-bonus",
+            "from": "joint",
+            "to": "bonus",
+            "label": "pilot scheme for eligible sites",
+            "labelZh": "適用於合資格用地的先導計劃",
+            "sources": [
+              "j9"
+            ]
+          },
+          {
+            "id": "f-fire",
+            "from": "f",
+            "to": "fire",
+            "label": "means of escape and access for firefighting",
+            "labelZh": "逃生途徑及消防和救援進出途徑",
+            "sources": [
+              "fire"
+            ],
+            "lesson": "means-of-escape"
+          },
+          {
+            "id": "q-fire",
+            "from": "q",
+            "to": "fire",
+            "label": "s.35 fire-resisting construction",
+            "labelZh": "第35條 耐火結構",
+            "sources": [
+              "fire",
+              "c123Q"
+            ],
+            "lesson": "means-of-escape"
+          },
+          {
+            "id": "f-access",
+            "from": "f",
+            "to": "access",
+            "label": "reg.72 and Third Schedule, mandatory and best-practice sections",
+            "labelZh": "第72條及附表3，手冊分強制規定及最佳作業方式",
+            "sources": [
+              "access",
+              "c123F"
+            ]
+          },
+          {
+            "id": "bo-tm",
+            "from": "bo",
+            "to": "tm",
+            "label": "s.39A empowers the Secretary to issue",
+            "labelZh": "第39A條賦權局長發出",
+            "sources": [
+              "s39A",
+              "tm"
+            ],
+            "lesson": "site-supervision-records"
+          },
+          {
+            "id": "tm-site",
+            "from": "tm",
+            "to": "site",
+            "label": "code gives practical supervision arrangements",
+            "labelZh": "守則說明實際監督安排",
+            "sources": [
+              "site",
+              "tm"
+            ],
+            "lesson": "site-supervision-records"
+          },
+          {
+            "id": "m-ottv",
+            "from": "m",
+            "to": "ottv",
+            "label": "thermal transfer through the building envelope",
+            "labelZh": "透過建築物外殼的熱傳送",
+            "sources": [
+              "app67"
+            ],
+            "lesson": "envelope-heat-gain"
+          },
+          {
+            "id": "con-res",
+            "from": "con",
+            "to": "res",
+            "label": "applicable residential concession condition",
+            "labelZh": "適用於住宅樓宇的寬免條件",
+            "sources": [
+              "app151",
+              "app156"
+            ],
+            "lesson": "envelope-heat-gain"
+          }
         ]
       }
     },
     {
       "id": "site_envelope",
-      "title": "What actually limits the site",
-      "description": "A master schedule of Notes is a standard form. It is not the site Outline Zoning Plan. The Hong Kong Planning Standards and Guidelines are guidance. On a real site, the site plan, its Notes, and the government lease control the envelope and can be tighter than Cap 123.",
-      "accessibility": "Cap 123, the site outline zoning plan, and the government lease all feed the site envelope. The master schedule and the planning standards do not replace the site plan.",
+      "title": "What controls this site’s development envelope?",
+      "titleZh": "哪些規定限制這幅用地的發展規模？",
+      "description": "Read the actual site plan and its Notes, the lease and the building regulations together. JPN 4 sets out coordinated plot ratio checking and circumstances in which the Building Authority may consider an application under s.42.",
+      "descriptionZh": "一併查閱用地適用的圖則及《註釋》、地契和建築物規例。聯合作業備考4說明地積比率的協調審核安排，以及建築事務監督可考慮第42條申請的情況。",
+      "accessibility": "Read the actual site plan and its Notes, the lease and the building regulations together. JPN 4 sets out coordinated plot ratio checking and circumstances in which the Building Authority may consider an application under s.42.",
+      "accessibilityZh": "一併查閱用地適用的圖則及《註釋》、地契和建築物規例。聯合作業備考4說明地積比率的協調審核安排，以及建築事務監督可考慮第42條申請的情況。",
+      "lesson": "planning-permission",
       "kind": "flowchart",
       "styles": [
-        {"name": "statute", "definition": "fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a"},
-        {"name": "practice", "definition": "fill:#fef3c7,stroke:#b45309,color:#78350f"},
-        {"name": "control", "definition": "fill:#ffedd5,stroke:#c2410c,color:#7c2d12"},
-        {"name": "guidance", "definition": "fill:#ecfdf5,stroke:#047857,color:#064e3b"}
+        {
+          "name": "instrument",
+          "definition": "fill:#f1f6f5,stroke:#78928d,color:#163b37"
+        },
+        {
+          "name": "decision",
+          "definition": "fill:#ffedcb,stroke:#89571c,stroke-width:2.5px,color:#482d0e"
+        },
+        {
+          "name": "primary",
+          "definition": "fill:#174f4a,stroke:#123e3a,stroke-width:2px,color:#ffffff"
+        }
       ],
       "data": {
-        "direction": "LR",
+        "direction": "TB",
         "nodes": [
-          {"id": "cap131", "label": "Cap 131 Town Planning Ordinance", "class": "statute"},
-          {"id": "master", "label": "OZP master schedule of Notes", "class": "practice"},
-          {"id": "hkpsg", "label": "Hong Kong Planning Standards and Guidelines", "class": "guidance"},
-          {"id": "site_ozp", "label": "Site Outline Zoning Plan and its Notes", "class": "control"},
-          {"id": "lease", "label": "Government lease", "class": "control"},
-          {"id": "cap123", "label": "Cap 123 bulk and height rules", "class": "statute"},
-          {"id": "envelope", "label": "Development envelope on the site", "class": "control"}
+          {
+            "id": "tpo",
+            "label": "Cap. 131 Town Planning Ordinance",
+            "labelZh": "第131章《城市規劃條例》",
+            "class": "instrument",
+            "description": "This ordinance provides the legal basis for statutory land-use plans and applications for planning permission.",
+            "descriptionZh": "這條條例為法定土地用途圖則及規劃許可申請提供法律依據。",
+            "sources": [
+              "c131"
+            ]
+          },
+          {
+            "id": "master",
+            "label": "Master Schedule of Notes",
+            "labelZh": "法定圖則註釋總表",
+            "class": "instrument",
+            "description": "The Town Planning Board publishes model wording for plan Notes. The wording is adapted for each area when the statutory plan is prepared or revised.",
+            "descriptionZh": "城規會公布法定圖則《註釋》的參考範本。擬備或修訂個別地區的法定圖則時，會按當地情況調整內容。",
+            "sources": [
+              "tpb"
+            ]
+          },
+          {
+            "id": "ozp",
+            "label": "Applicable statutory plan and Notes",
+            "labelZh": "適用法定圖則及《註釋》",
+            "class": "primary",
+            "description": "For the site in question, read the zoning map with its Notes. Together they identify the uses allowed, the permission route and any development limits.",
+            "descriptionZh": "查核個別用地時，須把分區圖與其《註釋》一併閱讀，以確定准許用途、申請許可的途徑及發展限制。",
+            "sources": [
+              "tpb",
+              "c131"
+            ]
+          },
+          {
+            "id": "lease",
+            "label": "Government lease for the lot",
+            "labelZh": "地段的政府地契",
+            "class": "primary",
+            "description": "The lot's lease sets contractual conditions, which may include permitted use, development limits and matters requiring the Government's consent as landlord.",
+            "descriptionZh": "地段的地契列明契約條件，可包括准許用途、發展限制，以及須取得政府作為業主同意的事項。",
+            "sources": [
+              "lease",
+              "j4"
+            ]
+          },
+          {
+            "id": "reg",
+            "label": "Cap. 123F Planning",
+            "labelZh": "第123F章 規劃",
+            "class": "primary",
+            "description": "The regulations set building-control limits such as plot ratio and site coverage. Apply the provisions relevant to the site and building type.",
+            "descriptionZh": "這些規例訂明地積比率及上蓋面積等建築管制限制。須按地盤及建築物類別採用適用條文。",
+            "sources": [
+              "c123F",
+              "j4"
+            ]
+          },
+          {
+            "id": "site",
+            "label": "Site development envelope",
+            "labelZh": "用地的發展規模",
+            "class": "decision",
+            "description": "Here, the envelope means the use and scale that the site can accommodate after checking the applicable plan, lease and building regulations together.",
+            "descriptionZh": "這裏指綜合查核適用的法定圖則、地契及建築規例後，用地可容納的用途及發展規模。",
+            "sources": [
+              "j4",
+              "c123F",
+              "tpb"
+            ]
+          },
+          {
+            "id": "ba",
+            "label": "Building Authority plan decision",
+            "labelZh": "建築事務監督的圖則審批決定",
+            "class": "decision",
+            "description": "When deciding a plan application, the Building Authority may refuse approval on the planning ground specified in section 16(1)(d) of the Buildings Ordinance.",
+            "descriptionZh": "審批圖則時，建築事務監督可根據《建築物條例》第16(1)(d)條所訂的規劃理由拒絕批准。",
+            "sources": [
+              "s16",
+              "c131"
+            ]
+          },
+          {
+            "id": "guide",
+            "label": "Hong Kong Planning Standards and Guidelines",
+            "labelZh": "《香港規劃標準與準則》",
+            "class": "instrument",
+            "description": "This Planning Department manual guides the provision and location of land uses, facilities and infrastructure when plans are prepared or assessed.",
+            "descriptionZh": "規劃署編製的這套手冊，就擬訂或評估規劃方案時的土地用途、設施及基礎建設布局提供指引。",
+            "sources": [
+              "hkpsg"
+            ]
+          },
+          {
+            "id": "appraise",
+            "label": "Planning appraisal",
+            "labelZh": "規劃評估",
+            "class": "instrument",
+            "description": "This is the assessment of a proposal in its planning context. It considers the site's zoning and local needs, with the planning standards and guidelines as a reference.",
+            "descriptionZh": "這是從規劃角度評估發展方案的工作，會考慮用地的分區規劃及地區需要，並參考《香港規劃標準與準則》。",
+            "sources": [
+              "hkpsg",
+              "tpb"
+            ]
+          }
         ],
         "edges": [
-          {"from": "cap131", "to": "site_ozp", "label": "the plan that applies to the lot"},
-          {"from": "master", "to": "site_ozp", "label": "standard wording, not the site plan", "arrow": "-.->"},
-          {"from": "hkpsg", "to": "site_ozp", "label": "guidance, not the statutory plan", "arrow": "-.->"},
-          {"from": "site_ozp", "to": "envelope", "label": "can be stricter than Cap 123"},
-          {"from": "lease", "to": "envelope", "label": "can be stricter than Cap 123"},
-          {"from": "cap123", "to": "envelope", "label": "building control"}
+          {
+            "id": "tpo-ozp",
+            "from": "tpo",
+            "to": "ozp",
+            "label": "provides for statutory plans",
+            "labelZh": "訂明法定圖則制度",
+            "sources": [
+              "c131"
+            ]
+          },
+          {
+            "id": "master-ozp",
+            "from": "master",
+            "to": "ozp",
+            "label": "model wording adapted to each area",
+            "labelZh": "按個別地區情況調整範本",
+            "sources": [
+              "tpb"
+            ]
+          },
+          {
+            "id": "guide-appraise",
+            "from": "guide",
+            "to": "appraise",
+            "label": "guides land use and facility planning",
+            "labelZh": "就土地用途及設施規劃提供指引",
+            "sources": [
+              "hkpsg"
+            ]
+          },
+          {
+            "id": "ozp-site",
+            "from": "ozp",
+            "to": "site",
+            "label": "sets permitted uses, parameters and permission routes",
+            "labelZh": "訂明准許用途、發展參數及許可途徑",
+            "sources": [
+              "tpb",
+              "j4"
+            ]
+          },
+          {
+            "id": "lease-site",
+            "from": "lease",
+            "to": "site",
+            "label": "conditions bind the grantee",
+            "labelZh": "地契條款約束承批人",
+            "sources": [
+              "j4"
+            ],
+            "lesson": "temporary-lease-waiver"
+          },
+          {
+            "id": "reg-site",
+            "from": "reg",
+            "to": "site",
+            "label": "limits plot ratio and site coverage",
+            "labelZh": "限制地積比率及上蓋面積",
+            "sources": [
+              "c123F",
+              "j4"
+            ]
+          },
+          {
+            "id": "ozp-ba",
+            "from": "ozp",
+            "to": "ba",
+            "label": "contravention can justify refusal under s.16(1)(d)",
+            "labelZh": "違反圖則可構成第16(1)(d)條的拒批理由",
+            "sources": [
+              "s16",
+              "c131"
+            ],
+            "lesson": "approval-and-consent"
+          }
         ]
       }
     },
     {
       "id": "beside_cap123",
-      "title": "Regimes that sit beside Cap 123",
-      "description": "These ordinances can still constrain a scheme after the Buildings Ordinance is satisfied. Lease control is in the previous diagram. Cap 610, the Buildings Energy Efficiency Ordinance, is the building-services energy code. It is not Cap 123M, which is the overall thermal transfer value regime. Cap 618, the Lifts and Escalators Ordinance, is administered with the Electrical and Mechanical Services Department, alongside Cap 123D and Cap 123E.",
-      "accessibility": "A scheme that meets Cap 123 still faces planning, fire services, pollution, airport height, existing-building fire safety, energy, lifts, water, labour safety, and antiquities controls.",
+      "title": "Which other regimes apply to the works?",
+      "titleZh": "工程還涉及哪些規管制度？",
+      "description": "Check the site, use, building type and proposed works during design. Each regime has its own trigger, authority and decision.",
+      "descriptionZh": "設計期間須核對地點、用途、樓宇類型及擬議工程，以判斷各項法例的適用條件、主管當局及所需決定。",
+      "accessibility": "Check the site, use, building type and proposed works during design. Each regime has its own trigger, authority and decision.",
+      "accessibilityZh": "設計期間須核對地點、用途、樓宇類型及擬議工程，以判斷各項法例的適用條件、主管當局及所需決定。",
+      "lesson": "building-controls",
       "kind": "flowchart",
       "styles": [
-        {"name": "statute", "definition": "fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a"},
-        {"name": "hub", "definition": "fill:#ffe4e6,stroke:#be123c,color:#881337"}
+        {
+          "name": "instrument",
+          "definition": "fill:#f1f6f5,stroke:#78928d,color:#163b37"
+        },
+        {
+          "name": "decision",
+          "definition": "fill:#ffedcb,stroke:#89571c,stroke-width:2.5px,color:#482d0e"
+        }
       ],
       "data": {
-        "direction": "TB",
+        "direction": "LR",
         "nodes": [
-          {"id": "scheme", "label": "Scheme that meets Cap 123", "class": "hub"},
-          {"id": "pland", "label": "Cap 131 Town Planning Ordinance", "class": "statute"},
-          {"id": "fsd", "label": "Cap 95 and the fire service installation code", "class": "statute"},
-          {"id": "epd", "label": "Cap 311, Cap 358, Cap 400 and Cap 499", "class": "statute"},
-          {"id": "cad", "label": "Cap 301 airport height", "class": "statute"},
-          {"id": "exist", "label": "Cap 502, Cap 572 and Cap 636", "class": "statute"},
-          {"id": "energy", "label": "Cap 610 building energy code", "class": "statute"},
-          {"id": "lifts", "label": "Cap 618 lifts and escalators", "class": "statute"},
-          {"id": "water", "label": "Cap 102 waterworks", "class": "statute"},
-          {"id": "labour", "label": "Cap 59 and Cap 509", "class": "statute"},
-          {"id": "amo", "label": "Cap 53 antiquities", "class": "statute"}
+          {
+            "id": "works",
+            "label": "Proposed works",
+            "labelZh": "擬議工程",
+            "class": "decision",
+            "description": "Start with what will be built, where it will be built and how it will be used. Those facts determine which additional controls the design team needs to check.",
+            "descriptionZh": "先釐清擬建甚麼、工程地點及日後用途。設計團隊據此判斷還須查核哪些管制要求。",
+            "sources": [
+              "works",
+              "j4"
+            ]
+          },
+          {
+            "id": "planning",
+            "label": "Cap. 131 Planning",
+            "labelZh": "第131章 規劃",
+            "class": "instrument",
+            "description": "Check the use against the statutory plan for the area. The plan's Notes identify uses that are always permitted and uses requiring Town Planning Board permission.",
+            "descriptionZh": "須按地區的法定圖則核對擬議用途。《註釋》列明經常准許的用途，以及須取得城規會許可的用途。",
+            "sources": [
+              "c131",
+              "tpb"
+            ]
+          },
+          {
+            "id": "fsi",
+            "label": "Cap. 95 Fire service installations",
+            "labelZh": "第95章 消防裝置",
+            "class": "instrument",
+            "description": "Fire service installations are systems such as alarms and firefighting equipment. The Fire Services Department's code identifies the installations required for different premises.",
+            "descriptionZh": "消防裝置包括火警警報系統及滅火設備。消防處的守則列明不同類別處所所需的裝置。",
+            "sources": [
+              "fsi"
+            ]
+          },
+          {
+            "id": "env",
+            "label": "Caps. 311, 358, 400 and 499",
+            "labelZh": "第311、358、400及499章",
+            "class": "instrument",
+            "description": "These ordinances cover air pollution (311), water pollution (358), noise (400) and environmental impact assessment for designated projects (499). The applicable controls depend on the works.",
+            "descriptionZh": "這些條例分別管制空氣污染（311）、水污染（358）、噪音（400），以及指定工程項目的環境影響評估（499）。適用要求視乎工程性質而定。",
+            "sources": [
+              "epd"
+            ]
+          },
+          {
+            "id": "height",
+            "label": "Cap. 301 Airport height restrictions",
+            "labelZh": "第301章 機場高度限制",
+            "class": "instrument",
+            "description": "Airport height restriction plans show the limits applicable at a particular location. Check the mapped restriction when setting the height of a proposed structure.",
+            "descriptionZh": "機場高度限制圖標示個別地點適用的高度限制。釐定擬建構築物的高度時，須核對圖上所示的限制。",
+            "sources": [
+              "cad"
+            ]
+          },
+          {
+            "id": "existing",
+            "label": "Caps. 502, 572 and 636 Fire safety",
+            "labelZh": "第502、572及636章 消防安全",
+            "class": "instrument",
+            "description": "These ordinances provide for fire-safety improvements to specified existing commercial premises, composite or domestic buildings, and industrial buildings respectively.",
+            "descriptionZh": "這些條例分別就指明的現有商業處所、綜合用途或住用建築物，以及工業建築物，訂明改善消防安全的要求。",
+            "sources": [
+              "c502",
+              "c572",
+              "c636"
+            ]
+          },
+          {
+            "id": "energy",
+            "label": "Cap. 610 Buildings Energy Efficiency",
+            "labelZh": "第610章 建築物能源效益",
+            "class": "instrument",
+            "description": "Cap. 610 governs energy efficiency of building services installations and requires energy audits for specified buildings. Applicability depends on the building and the works.",
+            "descriptionZh": "第610章規管屋宇裝備裝置的能源效益，並規定指明建築物須進行能源審核。適用要求視乎樓宇及工程類別而定。",
+            "sources": [
+              "energy"
+            ]
+          },
+          {
+            "id": "lift",
+            "label": "Cap. 618 Lifts and escalators",
+            "labelZh": "第618章 升降機及自動梯",
+            "class": "instrument",
+            "description": "Cap. 618 governs the safety of lifts and escalators, including installation, maintenance and examination of the equipment.",
+            "descriptionZh": "第618章規管升降機及自動梯的安全，包括設備的安裝、保養及檢驗。",
+            "sources": [
+              "c618",
+              "lifts"
+            ]
+          },
+          {
+            "id": "fabric",
+            "label": "Cap. 123Q Part 11, Division 2",
+            "labelZh": "第123Q章第11部第2分部",
+            "class": "instrument",
+            "description": "This division deals with building works associated with lifts and escalators. Designers must check the surrounding building construction as well as the equipment itself.",
+            "descriptionZh": "這個分部涉及與升降機及自動梯相關的建築工程。設計人員除核對設備外，亦須查核相關的建築構造。",
+            "sources": [
+              "c123Q",
+              "lifts"
+            ]
+          },
+          {
+            "id": "water",
+            "label": "Cap. 102 Waterworks",
+            "labelZh": "第102章 水務設施",
+            "class": "instrument",
+            "description": "The Waterworks Ordinance and its regulations govern water supply and plumbing. The Water Supplies Department's guide explains how to apply for a supply and submit plumbing proposals.",
+            "descriptionZh": "《水務設施條例》及其規例規管供水和水管裝置。水務署的指引說明如何申請供水及呈交水管裝置方案。",
+            "sources": [
+              "c102",
+              "wsd"
+            ]
+          },
+          {
+            "id": "lab",
+            "label": "Caps. 59 and 509 Occupational safety",
+            "labelZh": "第59及509章 職業安全",
+            "class": "instrument",
+            "description": "These ordinances set safety and health duties for industrial undertakings and workplaces. Construction activities must be checked against the duties that apply to the work and workplace.",
+            "descriptionZh": "這兩條條例分別就工業經營及工作地點訂明職業安全與健康責任。須按施工活動及工作地點核對適用責任。",
+            "sources": [
+              "c59",
+              "c509",
+              "labour"
+            ]
+          },
+          {
+            "id": "ant",
+            "label": "Cap. 53 Antiquities and monuments",
+            "labelZh": "第53章 古物及古蹟",
+            "class": "instrument",
+            "description": "This ordinance protects monuments and proposed monuments, regulates archaeological excavation and requires reporting of discoveries of antiquities.",
+            "descriptionZh": "這條條例保護古蹟及暫定古蹟，規管考古發掘，並訂明發現古物時的呈報責任。",
+            "sources": [
+              "c53"
+            ]
+          }
         ],
         "edges": [
-          {"from": "scheme", "to": "pland", "label": "zoning can still block the use"},
-          {"from": "scheme", "to": "fsd", "label": "installation acceptance is separate from the occupation permit"},
-          {"from": "scheme", "to": "epd", "label": "pollution control and designated-project assessment"},
-          {"from": "scheme", "to": "cad", "label": "height limit near the airport"},
-          {"from": "scheme", "to": "exist", "label": "fire safety of existing buildings"},
-          {"from": "scheme", "to": "energy", "label": "services energy code, separate from Cap 123M"},
-          {"from": "scheme", "to": "lifts", "label": "alongside Cap 123D and Cap 123E"},
-          {"from": "scheme", "to": "water", "label": "supply connection and plumbing"},
-          {"from": "scheme", "to": "labour", "label": "site safety duty, not plan approval"},
-          {"from": "scheme", "to": "amo", "label": "when the site is a monument"}
+          {
+            "id": "works-planning",
+            "from": "works",
+            "to": "planning",
+            "label": "check permitted use and planning permission",
+            "labelZh": "核對准許用途及是否須申請規劃許可",
+            "sources": [
+              "tpb",
+              "c131"
+            ],
+            "lesson": "planning-permission"
+          },
+          {
+            "id": "works-fsi",
+            "from": "works",
+            "to": "fsi",
+            "label": "installation requirements and acceptance",
+            "labelZh": "消防裝置規定及驗收",
+            "sources": [
+              "fsi"
+            ],
+            "lesson": "fire-installation-acceptance"
+          },
+          {
+            "id": "works-env",
+            "from": "works",
+            "to": "env",
+            "label": "air, water, noise and designated-project assessment",
+            "labelZh": "空氣、水質、噪音及指定工程項目的環評",
+            "sources": [
+              "epd"
+            ]
+          },
+          {
+            "id": "works-height",
+            "from": "works",
+            "to": "height",
+            "label": "check the mapped height restriction at the site",
+            "labelZh": "按高度限制圖核對地盤限制",
+            "sources": [
+              "cad"
+            ]
+          },
+          {
+            "id": "works-existing",
+            "from": "works",
+            "to": "existing",
+            "label": "specified commercial, composite/domestic and industrial premises",
+            "labelZh": "指明商業、綜合用途／住用及工業樓宇或處所",
+            "sources": [
+              "c502",
+              "c572",
+              "c636"
+            ],
+            "lesson": "existing-building-fire-directions"
+          },
+          {
+            "id": "works-energy",
+            "from": "works",
+            "to": "energy",
+            "label": "services energy code and energy audit code where applicable",
+            "labelZh": "按適用範圍查閱屋宇裝備能源效益及能源審核守則",
+            "sources": [
+              "energy"
+            ]
+          },
+          {
+            "id": "works-lift",
+            "from": "works",
+            "to": "lift",
+            "label": "equipment, installation and maintenance",
+            "labelZh": "設備、安裝及保養",
+            "sources": [
+              "lifts"
+            ],
+            "lesson": "lift-pit-and-escalator-openings"
+          },
+          {
+            "id": "lift-fabric",
+            "from": "lift",
+            "to": "fabric",
+            "label": "associated building works also require a building check",
+            "labelZh": "相關建築工程亦須符合建築規定",
+            "sources": [
+              "c123Q",
+              "lifts"
+            ],
+            "lesson": "lift-pit-and-escalator-openings"
+          },
+          {
+            "id": "works-water",
+            "from": "works",
+            "to": "water",
+            "label": "supply connection and plumbing approval",
+            "labelZh": "供水接駁及水管工程批准",
+            "sources": [
+              "wsd"
+            ]
+          },
+          {
+            "id": "works-lab",
+            "from": "works",
+            "to": "lab",
+            "label": "construction site and workplace safety duties",
+            "labelZh": "建築地盤及工作地點的安全責任",
+            "sources": [
+              "labour"
+            ]
+          },
+          {
+            "id": "works-ant",
+            "from": "works",
+            "to": "ant",
+            "label": "monuments, proposed monuments, discoveries and archaeological searches",
+            "labelZh": "古蹟、暫定古蹟、古物發現及考古探查",
+            "sources": [
+              "c53"
+            ],
+            "lesson": "monument-permit-boundary"
+          }
         ]
       }
     },
     {
       "id": "approval_path",
-      "title": "Path from appointment to occupation permit",
-      "description": "The statutory job under Cap 123. The Authorized Person, Registered Structural Engineer, Registered Geotechnical Engineer and registered contractor are appointed first. Section 14 is approval and consent. Section 16 is refusal. Section 21 is the occupation permit. Fire Services Department acceptance of fire service installations is a parallel gate. It is not itself the occupation permit.",
-      "accessibility": "Appointment leads to plan submission, then section 14 consent or section 16 refusal. Consent leads through supervision and completion to the section 21 occupation permit. Fire services acceptance runs beside completion.",
+      "title": "How do approved plans lead to an occupation permit?",
+      "titleZh": "由圖則獲批至取得佔用許可證，要經過哪些程序？",
+      "description": "Ordinary new-building route. Appoint an AP, an RSE where necessary and an RGE for geotechnical elements. The appointed contractor carries out the works. The Building Authority decides approval, consent and occupation separately. Where s.16(1)(b)(ii) applies, s.21(6)(d) allows refusal if the Director of Fire Services’ certificate is missing.",
+      "descriptionZh": "一般新建樓宇程序：委任認可人士，並按需要委任註冊結構工程師；涉及岩土工程時須委任註冊岩土工程師。由獲委任的承建商施工，建築事務監督分別決定是否批准圖則、同意動工及發出佔用許可證。 凡第16(1)(b)(ii)條適用，如欠缺消防處處長的證明書，第21(6)(d)條容許監督拒發許可證。",
+      "accessibility": "Ordinary new-building route. Appoint an AP, an RSE where necessary and an RGE for geotechnical elements. The appointed contractor carries out the works. The Building Authority decides approval, consent and occupation separately. Where s.16(1)(b)(ii) applies, s.21(6)(d) allows refusal if the Director of Fire Services’ certificate is missing.",
+      "accessibilityZh": "一般新建樓宇程序：委任認可人士，並按需要委任註冊結構工程師；涉及岩土工程時須委任註冊岩土工程師。由獲委任的承建商施工，建築事務監督分別決定是否批准圖則、同意動工及發出佔用許可證。 凡第16(1)(b)(ii)條適用，如欠缺消防處處長的證明書，第21(6)(d)條容許監督拒發許可證。",
+      "lesson": "occupation-permits",
       "kind": "flowchart",
       "styles": [
-        {"name": "step", "definition": "fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a"},
-        {"name": "stop", "definition": "fill:#ffe4e6,stroke:#be123c,color:#881337"},
-        {"name": "parallel", "definition": "fill:#ffedd5,stroke:#c2410c,color:#7c2d12"}
+        {
+          "name": "instrument",
+          "definition": "fill:#f1f6f5,stroke:#78928d,color:#163b37"
+        },
+        {
+          "name": "decision",
+          "definition": "fill:#ffedcb,stroke:#89571c,stroke-width:2.5px,color:#482d0e"
+        },
+        {
+          "name": "primary",
+          "definition": "fill:#174f4a,stroke:#123e3a,stroke-width:2px,color:#ffffff"
+        }
       ],
       "data": {
-        "direction": "LR",
+        "direction": "TB",
         "nodes": [
-          {"id": "appoint", "label": "Appoint AP, RSE, RGE and registered contractor", "class": "step"},
-          {"id": "submit", "label": "Plan submission under Cap 123A", "class": "step"},
-          {"id": "s14", "label": "Section 14 approval and consent", "class": "step"},
-          {"id": "s16", "label": "Section 16 refusal", "class": "stop"},
-          {"id": "works", "label": "Supervision plan and site supervision code", "class": "step"},
-          {"id": "complete", "label": "Completion and record plans under APP-13", "class": "step"},
-          {"id": "op", "label": "Section 21 occupation permit", "class": "step"},
-          {"id": "fsd", "label": "FSD inspection of fire service installations", "class": "parallel"}
+          {
+            "id": "ap",
+            "label": "Appointed building professionals",
+            "labelZh": "獲委任的建築專業人士",
+            "class": "primary",
+            "description": "The owner appoints an authorized person to coordinate the works and, where required, a registered structural engineer or registered geotechnical engineer for the relevant specialist work.",
+            "descriptionZh": "業主委任認可人士統籌工程，並按需要委任註冊結構工程師或註冊岩土工程師負責相關專業工作。",
+            "sources": [
+              "s4",
+              "works"
+            ]
+          },
+          {
+            "id": "sub",
+            "label": "Submit plans under Cap. 123A",
+            "labelZh": "按第123A章呈交圖則",
+            "class": "instrument",
+            "description": "The project team prepares the plans and supporting documents prescribed for the works. The authorized person coordinates their submission for approval.",
+            "descriptionZh": "項目團隊按工程類別擬備訂明圖則及相關文件，由認可人士統籌呈交，供建築事務監督審批。",
+            "sources": [
+              "c123A",
+              "works"
+            ]
+          },
+          {
+            "id": "approval",
+            "label": "BA decision on plans, s.14(1)(a)",
+            "labelZh": "監督審批圖則，第14(1)(a)條",
+            "class": "decision",
+            "description": "This is the decision on written approval of the plans. For works subject to section 14, commencing the works also requires written consent.",
+            "descriptionZh": "這是關於是否書面批准圖則的決定。受第14條規管的工程另須取得書面動工同意，才可展開。",
+            "sources": [
+              "s14",
+              "s16"
+            ]
+          },
+          {
+            "id": "plan",
+            "label": "Supervision plan where required",
+            "labelZh": "按規定呈交監工計劃書",
+            "class": "instrument",
+            "description": "The plan records how the project will be supervised, including the supervision team and its duties. Where required, it is lodged before or with the first consent application.",
+            "descriptionZh": "監工計劃書列明工程的監督安排，包括監督團隊及其職責。如須呈交，應在首次申請動工同意之前或同時提交。",
+            "sources": [
+              "tm",
+              "site"
+            ]
+          },
+          {
+            "id": "rc",
+            "label": "Registered contractor appointed",
+            "labelZh": "委任註冊承建商",
+            "class": "instrument",
+            "description": "The owner appoints a contractor registered for the relevant category of work to carry out the approved works.",
+            "descriptionZh": "業主委任已就有關工程類別註冊的承建商，負責進行已批准的工程。",
+            "sources": [
+              "s9",
+              "works"
+            ]
+          },
+          {
+            "id": "consent",
+            "label": "BA decision on written consent, s.14(1)(b)",
+            "labelZh": "監督審批書面動工同意，第14(1)(b)條",
+            "class": "decision",
+            "description": "Written consent allows the specified works to start. The Building Authority considers the application for consent after the relevant plans have been approved.",
+            "descriptionZh": "書面動工同意容許展開指明工程。建築事務監督會在有關圖則獲批後審理動工同意申請。",
+            "sources": [
+              "s14",
+              "works"
+            ]
+          },
+          {
+            "id": "refuse",
+            "label": "Statutory grounds for refusal, s.16",
+            "labelZh": "法定拒絕理由，第16條",
+            "class": "instrument",
+            "description": "Section 16 lists grounds for refusal. Subsection (1) concerns approval of plans, while subsection (3) concerns consent to commence works.",
+            "descriptionZh": "第16條列明拒絕申請的理由。第(1)款涉及圖則審批，第(3)款涉及動工同意。",
+            "sources": [
+              "s16"
+            ]
+          },
+          {
+            "id": "work",
+            "label": "Carry out and supervise works",
+            "labelZh": "施工及監督",
+            "class": "instrument",
+            "description": "The contractor carries out the authorised works. The appointed professionals and contractor perform their respective supervision duties during construction.",
+            "descriptionZh": "承建商進行已獲同意的工程。施工期間，獲委任的專業人士及承建商各自履行監督職責。",
+            "sources": [
+              "s4",
+              "s9",
+              "site"
+            ]
+          },
+          {
+            "id": "complete",
+            "label": "Completion certificates and applicable record plans",
+            "labelZh": "竣工證明書及適用的記錄圖則",
+            "class": "instrument",
+            "description": "At completion, the responsible parties certify the works using the applicable forms and submit record plans where required. These documents support the occupation permit application.",
+            "descriptionZh": "竣工時，負責各方以適用表格核證工程，並按規定呈交記錄圖則，作為申請佔用許可證的文件。",
+            "sources": [
+              "app13"
+            ]
+          },
+          {
+            "id": "fs",
+            "label": "FSD inspection and certificate, where required",
+            "labelZh": "按規定安排消防處驗收及取證",
+            "class": "instrument",
+            "description": "Where fire service installations are required, the Fire Services Department inspects them for acceptance. The relevant certificate forms part of the evidence for occupation.",
+            "descriptionZh": "如須設置消防裝置，消防處會進行驗收。有關證明書是申請佔用許可證的依據之一。",
+            "sources": [
+              "fsi",
+              "s21"
+            ]
+          },
+          {
+            "id": "op",
+            "label": "BA occupation permit decision, s.21",
+            "labelZh": "監督審批佔用許可證，第21條",
+            "class": "decision",
+            "description": "The Building Authority decides whether to issue an occupation permit. Section 21 governs occupation of new buildings and sets out grounds for refusing a permit.",
+            "descriptionZh": "建築事務監督決定是否發出佔用許可證。第21條規管新建樓宇的佔用，並列明可拒絕發證的理由。",
+            "sources": [
+              "s21",
+              "works"
+            ]
+          }
         ],
         "edges": [
-          {"from": "appoint", "to": "submit", "label": "statutory team in place"},
-          {"from": "submit", "to": "s14", "label": "Building Authority may approve"},
-          {"from": "submit", "to": "s16", "label": "Building Authority may refuse", "arrow": "-.->"},
-          {"from": "s14", "to": "works", "label": "consent to commence"},
-          {"from": "works", "to": "complete", "label": "works finished"},
-          {"from": "complete", "to": "op", "label": "occupation permit application"},
-          {"from": "complete", "to": "fsd", "label": "parallel acceptance, not the permit itself", "arrow": "-.->"}
+          {
+            "id": "ap-sub",
+            "from": "ap",
+            "to": "sub",
+            "label": "AP coordinates prescribed plans",
+            "labelZh": "認可人士統籌呈交訂明圖則",
+            "sources": [
+              "s4",
+              "works"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "sub-approval",
+            "from": "sub",
+            "to": "approval",
+            "label": "BA considers submitted plans",
+            "labelZh": "監督審批所呈交的圖則",
+            "sources": [
+              "s14",
+              "works"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "approval-consent",
+            "from": "approval",
+            "to": "consent",
+            "label": "after approval, apply for consent",
+            "labelZh": "圖則獲批後另行申請動工同意",
+            "sources": [
+              "s14",
+              "works"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "approval-refuse",
+            "from": "approval",
+            "to": "refuse",
+            "label": "approval may be refused under s.16(1)",
+            "labelZh": "可按第16(1)條拒絕批准圖則",
+            "sources": [
+              "s16"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "plan-consent",
+            "from": "plan",
+            "to": "consent",
+            "label": "lodge before or with first consent application",
+            "labelZh": "首次申請同意動工前或同時呈交",
+            "sources": [
+              "site",
+              "tm"
+            ],
+            "lesson": "site-supervision-records"
+          },
+          {
+            "id": "rc-consent",
+            "from": "rc",
+            "to": "consent",
+            "label": "identify contractor for the works",
+            "labelZh": "指明負責施工的承建商",
+            "sources": [
+              "s9",
+              "works"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "consent-refuse",
+            "from": "consent",
+            "to": "refuse",
+            "label": "consent may be refused under s.16(3)",
+            "labelZh": "可按第16(3)條拒絕同意動工",
+            "sources": [
+              "s16"
+            ],
+            "lesson": "approval-and-consent"
+          },
+          {
+            "id": "consent-work",
+            "from": "consent",
+            "to": "work",
+            "label": "commence the consented works",
+            "labelZh": "展開獲同意的工程",
+            "sources": [
+              "s14",
+              "works"
+            ],
+            "lesson": "site-supervision-records"
+          },
+          {
+            "id": "work-complete",
+            "from": "work",
+            "to": "complete",
+            "label": "certify completion under the prescribed procedure",
+            "labelZh": "按訂明程序證明工程竣工",
+            "sources": [
+              "app13",
+              "works"
+            ]
+          },
+          {
+            "id": "work-fs",
+            "from": "work",
+            "to": "fs",
+            "label": "arrange acceptance of installed fire services",
+            "labelZh": "安排已裝設的消防裝置驗收",
+            "sources": [
+              "fsi"
+            ],
+            "lesson": "fire-installation-acceptance"
+          },
+          {
+            "id": "complete-op",
+            "from": "complete",
+            "to": "op",
+            "label": "submit with the permit application as applicable",
+            "labelZh": "按適用情況隨許可證申請呈交",
+            "sources": [
+              "app13",
+              "s21"
+            ]
+          },
+          {
+            "id": "fs-op",
+            "from": "fs",
+            "to": "op",
+            "label": "missing certificate can justify refusal under s.21(6)(d)",
+            "labelZh": "欠缺證明書可構成第21(6)(d)條的拒發理由",
+            "sources": [
+              "s21",
+              "fsi"
+            ],
+            "lesson": "fire-installation-acceptance"
+          }
         ]
       }
     }

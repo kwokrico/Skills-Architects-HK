@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-labelledby="title">
+<title id="title">The same library bay in plan and section · 同一個圖書館跨間的平面與剖面</title>
+<style>text{font:600 17px Arial,sans-serif;fill:#183e38;text-anchor:middle}.site{fill:#fffbef;stroke:#56665a;stroke-width:2}.floor{fill:#d5e8df;stroke:#315d53;stroke-width:2}.dim,.dash{fill:none;stroke:#325b53;stroke-width:2}.dash{stroke:#a35728;stroke-dasharray:6 4}</style>
+<rect x="22" y="50" width="150" height="125" class="floor"/>
+<text x="97" y="40">12 m</text>
+<text x="210" y="120">10 m</text>
+<text x="96" y="117">A</text>
+<path d="M285 202H567 M310 202V57H553V202" class="dim"/>
+<path d="M311 132H551" class="dash"/>
+<text x="430" y="123">B · +4.0 m</text>
+<path d="M535 201V107m-5 7 5 -7 5 7m-10 80 5 7 5 -7" class="dim"/>
+<text x="409" y="175">C · 5.4 m</text>
+<text x="435" y="229">+0.0 m</text>
+</svg>
