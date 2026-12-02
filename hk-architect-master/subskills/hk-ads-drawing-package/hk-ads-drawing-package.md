@@ -23,7 +23,7 @@ Select scales for the extent, information density and intended sheet size. For l
 
 ## Brief a drawing-led presentation
 
-Deliver the sheet-by-sheet brief in the response. Identify the audience and decision first. On **each page** give its order, purpose or decision sought, view, source sheet and revision (or proposed source), crop or extent, annotations, and scale guidance for the intended output. Identify unresolved options and inputs. On resized extracts give a scale bar and confirm final-size legibility and scale after assembly. Report a visual or print check only if the output was inspected.
+Deliver the sheet-by-sheet brief in the response. Identify the audience and decision first. On **each page** give its order, purpose and decision sought, view, source sheet and revision (or proposed source), crop or extent, annotations, and scale guidance for the intended output. Identify unresolved options and inputs. On resized extracts give a scale bar and confirm final-size legibility and scale after assembly. Report a visual or print check only if the output was inspected.
 
 **Fictional client decision about a lobby door.** Page 1 uses the GA to locate the entrance in relation to the corridor. Retain the grid, room labels and enlargement key. Ask the client to confirm which entrance serves the intended route. Page 2 enlarges the door and adjacent circulation space, annotates swing and clearance, and asks which operational arrangement to develop, subject to technical review. Populate both pages with the supplied source revisions. Flag any conflicting schedule row and the reviewer who must resolve it.
 
