@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Invoice</title>
+    <style>
+      @page {
+        size: 595.32pt 841.92pt;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        margin: 0;
+        color: #111;
+        background: white;
+      }
+
+      body {
+        font: 10pt/1.21 Arial,"Microsoft JhengHei","Microsoft YaHei",sans-serif;
+      }
+
+      main {
+        width: 100%;
+        padding: 0 32pt 0 56.9pt;
+      }
+
+      header {
+        position: relative;
+        height: 145pt;
+        padding-top: 36pt;
+        font-size: 7pt;
+        line-height: 9pt;
+      }
+
+      header .contact {
+        display: grid;
+        grid-template-columns: 83pt 175pt;
+      }
+
+      header strong {
+        display: block;
+      }
+
+      .brand {
+        position: absolute;
+        right: 0;
+        top: 31pt;
+        width: 104pt;
+        height: 105pt;
+        display: grid;
+        place-items: center;
+        font: 24pt Arial;
+      }
+
+      .brand i {
+        position: absolute;
+        font: 10pt Arial;
+        color: #555;
+      }
+
+      .brand i:nth-child(1) {
+        left: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(2) {
+        right: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(3) {
+        left: 0;
+        bottom: 0;
+      }
+
+      .brand i:nth-child(4) {
+        right: 0;
+        bottom: 0;
+      }
+
+      h1 {
+        font-size: 15pt;
+        line-height: 19pt;
+        margin: 0;
+      }
+
+      b, th {
+        font-weight: bold;
+      }
+
+      [data-field] {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        min-width: .6em;
+        display: inline-block;
+        min-height: 1em;
+        vertical-align: top;
+      }
+
+      [data-field]:focus {
+        outline: 1px solid #5786a6;
+      }
+
+      .fields>div {
+        display: grid;
+        grid-template-columns: var(--label) 1fr;
+        min-height: 12pt;
+      }
+
+      .fields [data-field] {
+        min-width: 9em;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+        font-size: 9pt;
+      }
+
+      th, td {
+        border: .6pt solid #222;
+        padding: 1pt 3pt;
+        overflow-wrap: anywhere;
+      }
+
+      td [data-field] {
+        width: 100%;
+      }
+
+      thead {
+        display: table-header-group;
+      }
+
+      tr {
+        break-inside: avoid;
+      }
+
+      .body {
+        margin-top: 12pt;
+        min-height: 244pt;
+      }
+
+      .body>[data-field] {
+        display: block;
+        min-height: 20pt;
+      }
+
+      .pay {
+        font-size: 9.5pt;
+        line-height: 12pt;
+      }
+
+      .foot {
+        font-size: 7pt;
+        line-height: 9pt;
+      }
+
+      header, .pay, .foot {
+        break-inside: avoid;
+      }
+
+      @media screen {
+        main {
+          max-width: 595.32pt;
+          margin: auto;
+        }
+
+        [data-field]:empty {
+          background: #f5f7f8;
+        }
+      }
+
+      @media print {
+        [data-field]:focus {
+          outline: 0;
+        }
+      }
+
+      .pay .fields>div {
+        min-height: 12pt;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="contact">
+          <div><strong>OFFICE</strong><span contenteditable="plaintext-only" data-field="office-address-1" aria-label="office address 1">Address 1</span><br><span contenteditable="plaintext-only" data-field="office-address-2" aria-label="office address 2">Address 2</span><br><span contenteditable="plaintext-only" data-field="office-address-3" aria-label="office address 3">Address 3</span></div>
+          <div>T <span contenteditable="plaintext-only" data-field="office-telephone" aria-label="office telephone"></span><br>F <span contenteditable="plaintext-only" data-field="office-fax" aria-label="office fax"></span><br>Email <span contenteditable="plaintext-only" data-field="office-email" aria-label="office email"></span><br>Web <span contenteditable="plaintext-only" data-field="office-website" aria-label="office website"></span></div>
+        </div>
+        <div class="brand" aria-label="OFFICE"><i>+</i><i>+</i><i>+</i><i>+</i>OFFICE</div>
+      </header>
+      <h1>Invoice</h1>
+      <div class="" style="height:6pt"></div>
+      <div class="fields" style="--label:73pt">
+        <div>
+          <b>To</b>
+          <div><span contenteditable="plaintext-only" data-field="company" aria-label="company">Company Name</span></div>
+        </div>
+        <div>
+          <b></b>
+          <div><span contenteditable="plaintext-only" data-field="address-1" aria-label="address 1">Address 1</span></div>
+        </div>
+        <div>
+          <b></b>
+          <div><span contenteditable="plaintext-only" data-field="address-2" aria-label="address 2">Address 2</span></div>
+        </div>
+        <div>
+          <b></b>
+          <div><span contenteditable="plaintext-only" data-field="address-3" aria-label="address 3">Address 3</span></div>
+        </div>
+        <div>
+          <b></b>
+          <div><span contenteditable="plaintext-only" data-field="attention" aria-label="attention">Attn: Recipient</span></div>
+        </div>
+        <div>
+          <b>Project</b>
+          <div><span contenteditable="plaintext-only" data-field="project-name" aria-label="project name">Project Name</span></div>
+        </div>
+        <div>
+          <b>Date</b>
+          <div><span contenteditable="plaintext-only" data-field="date" aria-label="date"></span></div>
+        </div>
+        <div>
+          <b>Job No.</b>
+          <div><span contenteditable="plaintext-only" data-field="job-number" aria-label="job number"></span></div>
+        </div>
+        <div>
+          <b>Invoice No.</b>
+          <div><span contenteditable="plaintext-only" data-field="invoice-number" aria-label="invoice number"></span></div>
+        </div>
+        <div>
+          <b>Inv. Ref. No.</b>
+          <div><span contenteditable="plaintext-only" data-field="invoice-reference" aria-label="invoice reference"></span></div>
+        </div>
+      </div>
+      <div class="body" style="min-height:246pt"><span contenteditable="plaintext-only" data-field="body" aria-label="body">Bodycopy</span><span contenteditable="plaintext-only" data-field="invoice-amount" aria-label="Invoice amount"></span></div>
+      <div class="pay" style="">
+        <b>Please issue cheque payable to :</b> OFFICE<br><b>Or deposit your payment to the following account :</b>
+        <div class="" style="height:10pt"></div>
+        <div class="fields" style="--label:141pt">
+          <div>
+            <b>Name of Account</b>
+            <div>OFFICE</div>
+          </div>
+          <div>
+            <b>Name &amp; Address of Bank</b>
+            <div><span contenteditable="plaintext-only" data-field="bank-name" aria-label="bank name"></span></div>
+          </div>
+          <div>
+            <b></b>
+            <div><span contenteditable="plaintext-only" data-field="bank-office" aria-label="bank office"></span></div>
+          </div>
+          <div>
+            <b></b>
+            <div><span contenteditable="plaintext-only" data-field="bank-address" aria-label="bank address"></span></div>
+          </div>
+          <div>
+            <b>Bank Account Number</b>
+            <div><span contenteditable="plaintext-only" data-field="bank-account" aria-label="bank account"></span> (HK$ Current Account)</div>
+          </div>
+          <div>
+            <b>SWIFT Code</b>
+            <div><span contenteditable="plaintext-only" data-field="swift-code" aria-label="swift code"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="" style="height:123pt"></div>
+      <div class="foot" style="">Original : White　 File Copy : Pink　 Receipt : Yellow</div>
+    </main>
+  </body>
+</html>

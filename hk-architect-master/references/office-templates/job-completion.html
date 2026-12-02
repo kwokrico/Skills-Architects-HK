@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Job Completion Form</title>
+    <style>
+      @page {
+        size: 595.32pt 842.04pt;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        margin: 0;
+        color: #111;
+        background: white;
+      }
+
+      body {
+        font: 10pt/1.21 Arial,"Microsoft JhengHei","Microsoft YaHei",sans-serif;
+      }
+
+      main {
+        width: 100%;
+        padding: 0 32pt 0 56.9pt;
+      }
+
+      header {
+        position: relative;
+        height: 145pt;
+        padding-top: 36pt;
+        font-size: 7pt;
+        line-height: 9pt;
+      }
+
+      header .contact {
+        display: grid;
+        grid-template-columns: 83pt 175pt;
+      }
+
+      header strong {
+        display: block;
+      }
+
+      .brand {
+        position: absolute;
+        right: 0;
+        top: 31pt;
+        width: 104pt;
+        height: 105pt;
+        display: grid;
+        place-items: center;
+        font: 24pt Arial;
+      }
+
+      .brand i {
+        position: absolute;
+        font: 10pt Arial;
+        color: #555;
+      }
+
+      .brand i:nth-child(1) {
+        left: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(2) {
+        right: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(3) {
+        left: 0;
+        bottom: 0;
+      }
+
+      .brand i:nth-child(4) {
+        right: 0;
+        bottom: 0;
+      }
+
+      h1 {
+        font-size: 15pt;
+        line-height: 19pt;
+        margin: 0;
+      }
+
+      h1 small {
+        float: right;
+        font-size: 10pt;
+        margin-right: 24pt;
+      }
+
+      b {
+        font-weight: bold;
+      }
+
+      [data-field] {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        min-width: .6em;
+        display: inline-block;
+        min-height: 1em;
+        vertical-align: top;
+      }
+
+      [data-field]:focus {
+        outline: 1px solid #5786a6;
+      }
+
+      .pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15pt;
+      }
+
+      .line {
+        display: flex;
+        align-items: baseline;
+      }
+
+      .line b {
+        font-weight: normal;
+        margin-right: 3pt;
+      }
+
+      .line [data-field] {
+        flex: 1;
+        border-bottom: .5pt solid;
+        min-height: 10pt;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+        font-size: 9pt;
+      }
+
+      td {
+        border: .6pt solid #222;
+        padding: 1pt 3pt;
+        overflow-wrap: anywhere;
+      }
+
+      td [data-field] {
+        width: 100%;
+      }
+
+      tr {
+        break-inside: avoid;
+      }
+
+      .check {
+        width: 8pt;
+        height: 8pt;
+        margin: 0 0 0 6pt;
+        vertical-align: middle;
+      }
+
+      header {
+        break-inside: avoid;
+      }
+
+      @media screen {
+        main {
+          max-width: 595.32pt;
+          margin: auto;
+        }
+
+        [data-field]:empty {
+          background: #f5f7f8;
+        }
+      }
+
+      @media print {
+        [data-field]:focus {
+          outline: 0;
+        }
+      }
+
+      main {
+        font-size: 9pt;
+      }
+
+      .jobrow {
+        display: grid;
+        grid-template-columns: 144pt 8pt 1fr;
+      }
+
+      table td {
+        height: 22pt;
+        padding-left: 6pt;
+      }
+
+      table tr:last-child td {
+        height: 73pt;
+        vertical-align: top;
+        padding-top: 5pt;
+      }
+
+      .task {
+        display: flex;
+        align-items: center;
+        width: 198pt;
+        justify-content: space-between;
+        font-size: 7.5pt;
+      }
+
+      .task [data-field] {
+        flex: 1;
+        margin-left: 2pt;
+      }
+
+      .pair>div:has(b+.line), .pair>div:has(.line) {
+        max-width: 160pt;
+      }
+
+      .task {
+        display: grid;
+        grid-template-columns: 183pt 10pt;
+        align-items: center;
+      }
+
+      .task .check {
+        margin: 0;
+        width: 8pt;
+        height: 8pt;
+        min-height: 0;
+        min-width: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="contact">
+          <div><strong>OFFICE</strong><span contenteditable="plaintext-only" data-field="office-address-1" aria-label="office address 1">Address 1</span><br><span contenteditable="plaintext-only" data-field="office-address-2" aria-label="office address 2">Address 2</span><br><span contenteditable="plaintext-only" data-field="office-address-3" aria-label="office address 3">Address 3</span></div>
+          <div>T <span contenteditable="plaintext-only" data-field="office-telephone" aria-label="office telephone"></span><br>F <span contenteditable="plaintext-only" data-field="office-fax" aria-label="office fax"></span><br>Email <span contenteditable="plaintext-only" data-field="office-email" aria-label="office email"></span><br>Web <span contenteditable="plaintext-only" data-field="office-website" aria-label="office website"></span></div>
+        </div>
+        <div class="brand" aria-label="OFFICE"><i>+</i><i>+</i><i>+</i><i>+</i>OFFICE</div>
+      </header>
+      <h1>Job Completion Form<small>(FINF008)</small></h1>
+      <div class="" style="height:23pt"></div>
+      <div class="line"><b>Project Name</b><span contenteditable="plaintext-only" data-field="project-name" aria-label="project name"></span></div>
+      <div class="" style="height:10pt"></div>
+      <div class="pair">
+        <div class="line"><b>Project Location</b><span contenteditable="plaintext-only" data-field="project-location" aria-label="project location"></span></div>
+        <div class="line"><b>Job Number</b><span contenteditable="plaintext-only" data-field="job-number" aria-label="job number"></span></div>
+      </div>
+      <div class="" style="height:10pt"></div>
+      <table aria-label="Project closure">
+        <tbody>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Total Fee Received</b><b>:</b><span contenteditable="plaintext-only" data-field="total-fee-received" aria-label="total fee received"></span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Date of Completion</b><b>:</b><span contenteditable="plaintext-only" data-field="date-of-completion" aria-label="date of completion"></span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Fee Outstanding</b><b>:</b><span contenteditable="plaintext-only" data-field="fee-outstanding" aria-label="fee outstanding"></span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Account Finalised on</b><b>:</b><span contenteditable="plaintext-only" data-field="account-finalised-on" aria-label="account finalised on"></span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Fee File Closed on</b><b>:</b><span contenteditable="plaintext-only" data-field="fee-file-closed-on" aria-label="fee file closed on"></span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Project Director</b><b>:</b><span contenteditable="plaintext-only" data-field="project-director" aria-label="project director"></span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Project Architect</b><b>:</b><span contenteditable="plaintext-only" data-field="project-architect" aria-label="project architect"></span></div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="jobrow"><b>Remarks</b><b>:</b><span contenteditable="plaintext-only" data-field="remarks" aria-label="remarks"></span></div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="" style="height:56pt"></div>
+      <div class="pair">
+        <div>
+          <b>Confirmed by Project Director</b>
+          <div class="" style="height:51pt"></div>
+          <div class="line"><b></b><span contenteditable="plaintext-only" data-field="director-signature" aria-label="director signature"></span></div>
+          <div class="line"><b>Date:</b><span contenteditable="plaintext-only" data-field="director-date" aria-label="director date"></span></div>
+        </div>
+        <div>
+          <b>Confirmed by Project Architect</b>
+          <div class="" style="height:51pt"></div>
+          <div class="line"><b></b><span contenteditable="plaintext-only" data-field="architect-signature" aria-label="architect signature"></span></div>
+          <div class="line"><b>Date:</b><span contenteditable="plaintext-only" data-field="architect-date" aria-label="architect date"></span></div>
+        </div>
+      </div>
+      <div class="" style="height:75pt"></div>
+      <label class="task"><span>Check outstanding reimbursable to be billed</span><input class="check" type="checkbox" data-field="confirmation-1" aria-label="Confirm action 1"></label>
+      <label class="task"><span>Update <span contenteditable="plaintext-only" data-field="system-name" aria-label="system name">accounting system</span></span><input class="check" type="checkbox" data-field="confirmation-2" aria-label="Confirm action 2"></label>
+      <label class="task"><span>Reprint Fee Summary</span><input class="check" type="checkbox" data-field="confirmation-3" aria-label="Confirm action 3"></label>
+    </main>
+  </body>
+</html>

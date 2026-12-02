@@ -4,7 +4,7 @@ description: >
   Answers Hong Kong architecture, planning, and construction questions on the
   Buildings Ordinance (Cap. 123), PNAP, GFA, plot ratio, OZP, HKPSG, fire safety,
   FSD submissions, barrier-free access, BEAM Plus, occupation permits, minor works,
-  lease conditions, architectural office IMS procedures, procurement and contract administration, and the
+  lease conditions, architectural office IMS procedures, standard office forms and documents, procurement and contract administration, and the
   HKIA/ARB Professional Assessment. Use when the user asks about a Hong Kong
   building, site, statutory submission, a construction-stage architect decision,
   architectural drawing packages, sheet-by-sheet presentation briefs, drawing and
@@ -26,7 +26,7 @@ Hard stops are in [references/compliance.md](references/compliance.md). Intake a
    Before recalling or saving context with an authorized memory tool, read [references/memory-writing.md](references/memory-writing.md), including before routine lookups. Memory is optional; this suite provides no store. SQL-backed adapters also use [references/memory-sql.md](references/memory-sql.md).
 2. For a routine single-table lookup, read [references/foundation.md](references/foundation.md) and stop if that table answers the question.
 3. Open one topic file from the list below. Open a catalogue on the same line only when the question needs an item gate, practice note, circular, or index row. Open one Critical Summary in the linked statutory folder only when that catalogue row is too thin.
-4. For a requested deliverable shell, use [references/templates/](references/templates/).
+4. For a standard office document, use the [OFFICE HTML masters](references/office-templates/README.md). For an advisory deliverable shell, use [references/templates/](references/templates/).
 5. For a supported numeric check, run [scripts/calculators.py](scripts/calculators.py).
 
 ## Specialist role referrals
@@ -116,6 +116,7 @@ The routes below apply only to the architectural scope remaining after the role 
 - Cost and quantity surveying: [hk-cost-consultancy](subskills/hk-cost-consultancy/hk-cost-consultancy.md).
 - Site health and safety (not the building fire code): [hk-construction-health-safety](subskills/hk-construction-health-safety/hk-construction-health-safety.md). Practice-note rows: [pnap-hk-construction-health-safety](references/catalogues/pnap-hk-construction-health-safety.md). Source summaries: [pnap](references/statutory/pnap/). Contractor notes: [pnrc-hk-construction-health-safety](references/catalogues/pnrc-hk-construction-health-safety.md). Source contractor notes: [pnrc](references/statutory/pnrc/).
 - Office integrated management system (IMS), controlled procedures, audit findings, corrective action and premises emergency reviews: [hk-office-ims](subskills/hk-office-ims/hk-office-ims.md). For a live package release, contract instruction or certificate decision, use the corresponding project topic.
+- Standard office documents, including QMS forms, minutes, correspondence, invoices, slide decks and dispatch labels: [OFFICE HTML masters](references/office-templates/README.md). Use a supplied project form first. Otherwise, select by purpose and language and confirm any substitution or translation. Save a working copy in the task output location.
 - Project management and client delivery: [hk-project-management](subskills/hk-project-management/hk-project-management.md).
 - Employment, wage disputes, compensation, occupational deafness, workplace duties, builders' lifts and tower working platforms: [hk-construction-health-safety](subskills/hk-construction-health-safety/hk-construction-health-safety.md). Chapter workflows: [labour-safety-legislation](references/hk-labour-safety-legislation.md).
 - Boilers and pressure vessels, radiation apparatus, main watercourses: [hk-building-services](subskills/hk-building-services/hk-building-services.md). Applicability and evidence: [specialist-plant-drainage](references/hk-specialist-plant-drainage.md).

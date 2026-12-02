@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Complimentary Slip</title>
+<style>
+@page { size: 595.32pt 841.92pt; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font: 12pt/1 Arial, "Microsoft YaHei", sans-serif; color: #111; }
+main { position: relative; width: 595.32pt; height: 841.92pt; overflow: hidden; }
+.placed, .cross, svg { position: absolute; }
+.cross::before, .cross::after { content:""; position:absolute; background:currentColor; }
+.cross::before { width:100%; height:.7pt; top:50%; }
+.cross::after { width:.7pt; height:100%; left:50%; }
+[contenteditable] { overflow-wrap:anywhere; white-space:pre-wrap; }
+[contenteditable]:empty::before { content:"\200b"; }
+[data-fit] { line-height:1.05; }
+@media print { * { print-color-adjust:exact; -webkit-print-color-adjust:exact; } }
+
+@media screen {
+  .placed:has(> [contenteditable]) { cursor:text; }
+  .placed:has(> [contenteditable]:empty) > [contenteditable] {
+    display:inline-block;
+    min-width:min(3em, 65%);
+    min-height:1em;
+    vertical-align:top;
+  }
+  .placed[data-overset] { outline:2px solid #af3525; }
+  .fit-controls { padding:8px; font:14px/1.4 Arial,sans-serif; }
+  .fit-controls button { margin-right:8px; }
+}
+@media print { .fit-controls { display:none; } }
+</style>
+</head>
+<body>
+<main>
+<div class="placed" style="left:45.36pt; top:46pt; width:111.86pt; height:10pt; font-size:8pt;" >OFFICE</div>
+<div class="placed" style="left:45.36pt; top:56pt; width:112.86pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="sender-address-1">Address 1</span></div>
+<div class="placed" style="left:45.36pt; top:66pt; width:112.86pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="sender-address-2">Address 2</span></div>
+<div class="placed" style="left:45.36pt; top:76pt; width:112.86pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="sender-address-3">District</span></div>
+<div class="placed" style="left:45.36pt; top:86pt; width:112.86pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="sender-address-4">Region</span></div>
+<div class="placed" style="left:160.22pt; top:46pt; width:130pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="telephone">T</span></div>
+<div class="placed" style="left:160.22pt; top:55.7pt; width:130pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="fax">F</span></div>
+<div class="placed" style="left:160.22pt; top:65.4pt; width:130pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="email">Email</span></div>
+<div class="placed" style="left:160.22pt; top:75.1pt; width:130pt; height:10pt; font-size:7pt; " ><span contenteditable="plaintext-only" data-field="website">Web</span></div>
+<i class="cross" aria-hidden="true" style="left:473.396pt; top:36.746pt; width:8.008pt; height:8.008pt; color:currentColor"></i>
+<i class="cross" aria-hidden="true" style="left:473.396pt; top:113.746pt; width:8.008pt; height:8.008pt; color:currentColor"></i>
+<i class="cross" aria-hidden="true" style="left:550.396pt; top:36.746pt; width:8.008pt; height:8.008pt; color:currentColor"></i>
+<i class="cross" aria-hidden="true" style="left:550.396pt; top:113.746pt; width:8.008pt; height:8.008pt; color:currentColor"></i>
+<div class="placed" style="left:477.4pt; top:40.75pt; width:77pt; height:77pt; display:grid; place-items:center; font-size:26.95pt; letter-spacing:-.06em;" >OFFICE</div>
+<div class="placed" style="left:4.5pt; top:280.8pt; width:584.25pt; height:0pt; border-top:.6pt dashed;" ></div>
+<div class="placed" style="left:45.36pt; top:136pt; width:500pt; height:119pt; font-size:12pt; " ><span contenteditable="plaintext-only" data-field="message"></span></div>
+</main>
+<aside class="fit-controls" aria-label="Stock preparation">
+  <button id="check-fit" type="button">Check text fit</button>
+  <output id="fit-result" aria-live="polite"></output>
+</aside>
+
+<script>
+const stockFields = [...document.querySelectorAll(".placed > [contenteditable][data-field]")];
+const fitOutput = document.querySelector("#fit-result");
+
+function isTooLarge(box) {
+  return box.scrollHeight > box.clientHeight + 1 || box.scrollWidth > box.clientWidth + 1;
+}
+
+function checkStockFit() {
+  const issues = [];
+  for (const field of stockFields) {
+    const box = field.parentElement;
+    if (box.hasAttribute("data-fit")) {
+      field.style.removeProperty("font-size");
+      box.style.removeProperty("line-height");
+      let size = Number.parseFloat(getComputedStyle(box).fontSize);
+      while (size > 9 && isTooLarge(box)) {
+        size = Math.max(9, size - 0.5);
+        field.style.fontSize = size + "px";
+        box.style.lineHeight = (size * 1.05) + "px";
+      }
+    }
+    const over = isTooLarge(box);
+    box.toggleAttribute("data-overset", over);
+    if (over) {
+      issues.push(field.dataset.field + " (x " + box.style.left + ", y " + box.style.top + ")");
+    }
+  }
+  fitOutput.textContent = issues.length ? "Text exceeds its space: " + issues.join("; ") : "All fields fit.";
+}
+
+document.querySelector("#check-fit").addEventListener("click", checkStockFit);
+document.addEventListener("input", checkStockFit);
+document.addEventListener("click", event => {
+  if (event.target.matches(".placed")) {
+    event.target.querySelector(":scope > [contenteditable]")?.focus();
+  }
+});
+document.fonts.ready.then(checkStockFit);
+window.addEventListener("beforeprint", checkStockFit);
+</script>
+</body>
+</html>

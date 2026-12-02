@@ -1,0 +1,1237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Monthly Time Sheet</title>
+    <style>
+      @page {
+        size: 841.92pt 595.32pt;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        margin: 0;
+        color: #111;
+        background: white;
+      }
+
+      body {
+        font: 10pt/1.21 Arial,"Microsoft JhengHei","Microsoft YaHei",sans-serif;
+      }
+
+      main {
+        width: 100%;
+        padding: 0 32pt 0 56.9pt;
+      }
+
+      .brand {
+        position: absolute;
+        right: 0;
+        top: 31pt;
+        width: 104pt;
+        height: 105pt;
+        display: grid;
+        place-items: center;
+        font: 24pt Arial;
+      }
+
+      .brand i {
+        position: absolute;
+        font: 10pt Arial;
+        color: #555;
+      }
+
+      .brand i:nth-child(1) {
+        left: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(2) {
+        right: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(3) {
+        left: 0;
+        bottom: 0;
+      }
+
+      .brand i:nth-child(4) {
+        right: 0;
+        bottom: 0;
+      }
+
+      h1 {
+        font-size: 15pt;
+        line-height: 19pt;
+        margin: 0;
+      }
+
+      b, th {
+        font-weight: bold;
+      }
+
+      [data-field] {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        min-width: .6em;
+        display: inline-block;
+        min-height: 1em;
+        vertical-align: top;
+      }
+
+      [data-field]:focus {
+        outline: 1px solid #5786a6;
+      }
+
+      .pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15pt;
+      }
+
+      .line {
+        display: flex;
+        align-items: baseline;
+      }
+
+      .line b {
+        font-weight: normal;
+        margin-right: 3pt;
+      }
+
+      .line [data-field] {
+        flex: 1;
+        border-bottom: .5pt solid;
+        min-height: 10pt;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+        font-size: 9pt;
+      }
+
+      th, td {
+        border: .6pt solid #222;
+        padding: 1pt 3pt;
+        overflow-wrap: anywhere;
+      }
+
+      td [data-field] {
+        width: 100%;
+      }
+
+      thead {
+        display: table-header-group;
+      }
+
+      tr {
+        break-inside: avoid;
+      }
+
+      @media screen {
+        main {
+          max-width: 595.32pt;
+          margin: auto;
+        }
+
+        [data-field]:empty {
+          background: #f5f7f8;
+        }
+      }
+
+      @media print {
+        [data-field]:focus {
+          outline: 0;
+        }
+      }
+
+      main {
+        position: relative;
+        padding: 26pt 29pt 0;
+        width: 841.92pt;
+        max-width: 841.92pt;
+      }
+
+      main>.brand {
+        right: 28pt;
+        top: 24pt;
+      }
+
+      .pair {
+        grid-template-columns: 295pt 250pt;
+        gap: 75pt;
+      }
+
+      .line {
+        display: inline-flex;
+        width: 100%;
+      }
+
+      .pair> .line:first-child {
+        max-width: 295pt;
+      }
+
+      .time {
+        margin-top: 6pt;
+        font-size: 7pt;
+      }
+
+      .time td, .time th {
+        padding: 0 .8pt;
+        text-align: center;
+        font-weight: normal;
+      }
+
+      .time th {
+        height: 32pt;
+        font-weight: bold;
+      }
+
+      .time td {
+        height: 14.45pt;
+      }
+
+      .time td[rowspan="7"] {
+        text-align: left;
+        font-size: 6.5pt;
+      }
+
+      .time .noborder {
+        border: 0;
+      }
+
+      .time td [data-field] {
+        line-height: 1;
+      }
+
+      .time tr:nth-last-child(-n+7) td:first-child {
+        text-align: left;
+      }
+
+      .time .crossed {
+        background: linear-gradient(to bottom right,transparent 49.4%,#333 50%,transparent 50.6%);
+      }
+
+      .time {
+        print-color-adjust: exact;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Monthly Time Sheet</h1>
+      <div class="brand" aria-label="OFFICE"><i>+</i><i>+</i><i>+</i><i>+</i>OFFICE</div>
+      <div class="" style="height:13pt"></div>
+      <div class="" style="width:610pt">
+        <div class="line"><b>Employee No</b><span contenteditable="plaintext-only" data-field="employee-number" aria-label="employee number"></span></div>
+        <div class="" style="height:6pt"></div>
+        <div class="pair">
+          <div class="line"><b>Employee Name</b><span contenteditable="plaintext-only" data-field="employee-name" aria-label="employee name"></span></div>
+          <div class="line"><b>Employee Signature</b><span contenteditable="plaintext-only" data-field="employee-signature" aria-label="employee signature"></span></div>
+        </div>
+        <div class="" style="height:13pt"></div>
+        <div class="pair">
+          <div class="line">Period　<span contenteditable="plaintext-only" data-field="period-start" aria-label="period start"></span>　to　<span contenteditable="plaintext-only" data-field="period-end" aria-label="period end"></span></div>
+          <div class="line"><b>Director Signature</b><span contenteditable="plaintext-only" data-field="director-signature" aria-label="director signature"></span></div>
+        </div>
+        <div class="" style="margin:1pt 0 0 76pt;font-size:7pt">Day / Month / Year　　　　　　　　 Day / Month / Year</div>
+      </div>
+      <table class="time" aria-label="Monthly time entries">
+        <colgroup>
+          <col style="width:71.13pt">
+          <col style="width:118.2pt">
+          <col style="width:34.74pt">
+          <col style="width:34.59pt">
+          <col style="width:15.71pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.74pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.75pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.72pt">
+          <col style="width:15.92pt">
+          <col style="width:36.9pt">
+        </colgroup>
+        <thead>
+          <tr>
+            <th colspan="1" rowspan="1">Project No.</th>
+            <th colspan="1" rowspan="1">Project Name</th>
+            <th colspan="1" rowspan="1">Work Stage Code</th>
+            <th colspan="1" rowspan="1"></th>
+            <th colspan="1" rowspan="1">1</th>
+            <th colspan="1" rowspan="1">2</th>
+            <th colspan="1" rowspan="1">3</th>
+            <th colspan="1" rowspan="1">4</th>
+            <th colspan="1" rowspan="1">5</th>
+            <th colspan="1" rowspan="1">6</th>
+            <th colspan="1" rowspan="1">7</th>
+            <th colspan="1" rowspan="1">8</th>
+            <th colspan="1" rowspan="1">9</th>
+            <th colspan="1" rowspan="1">10</th>
+            <th colspan="1" rowspan="1">11</th>
+            <th colspan="1" rowspan="1">12</th>
+            <th colspan="1" rowspan="1">13</th>
+            <th colspan="1" rowspan="1">14</th>
+            <th colspan="1" rowspan="1">15</th>
+            <th colspan="1" rowspan="1">16</th>
+            <th colspan="1" rowspan="1">17</th>
+            <th colspan="1" rowspan="1">18</th>
+            <th colspan="1" rowspan="1">19</th>
+            <th colspan="1" rowspan="1">20</th>
+            <th colspan="1" rowspan="1">21</th>
+            <th colspan="1" rowspan="1">22</th>
+            <th colspan="1" rowspan="1">23</th>
+            <th colspan="1" rowspan="1">24</th>
+            <th colspan="1" rowspan="1">25</th>
+            <th colspan="1" rowspan="1">26</th>
+            <th colspan="1" rowspan="1">27</th>
+            <th colspan="1" rowspan="1">28</th>
+            <th colspan="1" rowspan="1">29</th>
+            <th colspan="1" rowspan="1">30</th>
+            <th colspan="1" rowspan="1">31</th>
+            <th colspan="1" rowspan="1">TOTAL</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-1-project-number" aria-label="row 1 project number"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-1-project-name" aria-label="row 1 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-1-work-stage" aria-label="row 1 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-1" aria-label="row 1 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-2" aria-label="row 1 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-3" aria-label="row 1 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-4" aria-label="row 1 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-5" aria-label="row 1 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-6" aria-label="row 1 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-7" aria-label="row 1 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-8" aria-label="row 1 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-9" aria-label="row 1 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-10" aria-label="row 1 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-11" aria-label="row 1 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-12" aria-label="row 1 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-13" aria-label="row 1 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-14" aria-label="row 1 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-15" aria-label="row 1 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-16" aria-label="row 1 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-17" aria-label="row 1 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-18" aria-label="row 1 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-19" aria-label="row 1 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-20" aria-label="row 1 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-21" aria-label="row 1 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-22" aria-label="row 1 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-23" aria-label="row 1 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-24" aria-label="row 1 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-25" aria-label="row 1 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-26" aria-label="row 1 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-27" aria-label="row 1 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-28" aria-label="row 1 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-29" aria-label="row 1 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-30" aria-label="row 1 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-day-31" aria-label="row 1 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-1-total" aria-label="row 1 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-1" aria-label="row 2 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-2" aria-label="row 2 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-3" aria-label="row 2 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-4" aria-label="row 2 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-5" aria-label="row 2 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-6" aria-label="row 2 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-7" aria-label="row 2 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-8" aria-label="row 2 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-9" aria-label="row 2 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-10" aria-label="row 2 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-11" aria-label="row 2 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-12" aria-label="row 2 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-13" aria-label="row 2 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-14" aria-label="row 2 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-15" aria-label="row 2 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-16" aria-label="row 2 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-17" aria-label="row 2 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-18" aria-label="row 2 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-19" aria-label="row 2 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-20" aria-label="row 2 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-21" aria-label="row 2 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-22" aria-label="row 2 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-23" aria-label="row 2 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-24" aria-label="row 2 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-25" aria-label="row 2 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-26" aria-label="row 2 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-27" aria-label="row 2 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-28" aria-label="row 2 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-29" aria-label="row 2 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-30" aria-label="row 2 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-day-31" aria-label="row 2 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-2-total" aria-label="row 2 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-3-project-number" aria-label="row 3 project number"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-project-name" aria-label="row 3 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-3-work-stage" aria-label="row 3 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-1" aria-label="row 3 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-2" aria-label="row 3 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-3" aria-label="row 3 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-4" aria-label="row 3 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-5" aria-label="row 3 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-6" aria-label="row 3 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-7" aria-label="row 3 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-8" aria-label="row 3 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-9" aria-label="row 3 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-10" aria-label="row 3 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-11" aria-label="row 3 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-12" aria-label="row 3 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-13" aria-label="row 3 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-14" aria-label="row 3 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-15" aria-label="row 3 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-16" aria-label="row 3 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-17" aria-label="row 3 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-18" aria-label="row 3 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-19" aria-label="row 3 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-20" aria-label="row 3 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-21" aria-label="row 3 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-22" aria-label="row 3 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-23" aria-label="row 3 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-24" aria-label="row 3 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-25" aria-label="row 3 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-26" aria-label="row 3 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-27" aria-label="row 3 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-28" aria-label="row 3 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-29" aria-label="row 3 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-30" aria-label="row 3 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-day-31" aria-label="row 3 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-3-total" aria-label="row 3 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-4-project-name" aria-label="row 4 project name"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-1" aria-label="row 4 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-2" aria-label="row 4 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-3" aria-label="row 4 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-4" aria-label="row 4 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-5" aria-label="row 4 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-6" aria-label="row 4 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-7" aria-label="row 4 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-8" aria-label="row 4 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-9" aria-label="row 4 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-10" aria-label="row 4 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-11" aria-label="row 4 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-12" aria-label="row 4 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-13" aria-label="row 4 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-14" aria-label="row 4 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-15" aria-label="row 4 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-16" aria-label="row 4 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-17" aria-label="row 4 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-18" aria-label="row 4 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-19" aria-label="row 4 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-20" aria-label="row 4 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-21" aria-label="row 4 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-22" aria-label="row 4 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-23" aria-label="row 4 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-24" aria-label="row 4 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-25" aria-label="row 4 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-26" aria-label="row 4 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-27" aria-label="row 4 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-28" aria-label="row 4 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-29" aria-label="row 4 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-30" aria-label="row 4 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-day-31" aria-label="row 4 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-4-total" aria-label="row 4 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-5-project-number" aria-label="row 5 project number"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-5-project-name" aria-label="row 5 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-5-work-stage" aria-label="row 5 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-1" aria-label="row 5 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-2" aria-label="row 5 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-3" aria-label="row 5 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-4" aria-label="row 5 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-5" aria-label="row 5 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-6" aria-label="row 5 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-7" aria-label="row 5 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-8" aria-label="row 5 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-9" aria-label="row 5 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-10" aria-label="row 5 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-11" aria-label="row 5 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-12" aria-label="row 5 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-13" aria-label="row 5 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-14" aria-label="row 5 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-15" aria-label="row 5 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-16" aria-label="row 5 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-17" aria-label="row 5 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-18" aria-label="row 5 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-19" aria-label="row 5 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-20" aria-label="row 5 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-21" aria-label="row 5 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-22" aria-label="row 5 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-23" aria-label="row 5 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-24" aria-label="row 5 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-25" aria-label="row 5 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-26" aria-label="row 5 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-27" aria-label="row 5 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-28" aria-label="row 5 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-29" aria-label="row 5 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-30" aria-label="row 5 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-day-31" aria-label="row 5 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-5-total" aria-label="row 5 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-1" aria-label="row 6 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-2" aria-label="row 6 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-3" aria-label="row 6 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-4" aria-label="row 6 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-5" aria-label="row 6 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-6" aria-label="row 6 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-7" aria-label="row 6 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-8" aria-label="row 6 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-9" aria-label="row 6 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-10" aria-label="row 6 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-11" aria-label="row 6 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-12" aria-label="row 6 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-13" aria-label="row 6 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-14" aria-label="row 6 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-15" aria-label="row 6 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-16" aria-label="row 6 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-17" aria-label="row 6 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-18" aria-label="row 6 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-19" aria-label="row 6 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-20" aria-label="row 6 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-21" aria-label="row 6 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-22" aria-label="row 6 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-23" aria-label="row 6 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-24" aria-label="row 6 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-25" aria-label="row 6 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-26" aria-label="row 6 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-27" aria-label="row 6 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-28" aria-label="row 6 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-29" aria-label="row 6 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-30" aria-label="row 6 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-day-31" aria-label="row 6 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-6-total" aria-label="row 6 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-7-project-number" aria-label="row 7 project number"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-7-project-name" aria-label="row 7 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-7-work-stage" aria-label="row 7 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-1" aria-label="row 7 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-2" aria-label="row 7 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-3" aria-label="row 7 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-4" aria-label="row 7 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-5" aria-label="row 7 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-6" aria-label="row 7 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-7" aria-label="row 7 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-8" aria-label="row 7 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-9" aria-label="row 7 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-10" aria-label="row 7 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-11" aria-label="row 7 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-12" aria-label="row 7 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-13" aria-label="row 7 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-14" aria-label="row 7 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-15" aria-label="row 7 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-16" aria-label="row 7 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-17" aria-label="row 7 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-18" aria-label="row 7 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-19" aria-label="row 7 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-20" aria-label="row 7 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-21" aria-label="row 7 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-22" aria-label="row 7 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-23" aria-label="row 7 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-24" aria-label="row 7 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-25" aria-label="row 7 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-26" aria-label="row 7 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-27" aria-label="row 7 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-28" aria-label="row 7 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-29" aria-label="row 7 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-30" aria-label="row 7 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-day-31" aria-label="row 7 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-7-total" aria-label="row 7 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-1" aria-label="row 8 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-2" aria-label="row 8 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-3" aria-label="row 8 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-4" aria-label="row 8 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-5" aria-label="row 8 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-6" aria-label="row 8 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-7" aria-label="row 8 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-8" aria-label="row 8 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-9" aria-label="row 8 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-10" aria-label="row 8 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-11" aria-label="row 8 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-12" aria-label="row 8 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-13" aria-label="row 8 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-14" aria-label="row 8 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-15" aria-label="row 8 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-16" aria-label="row 8 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-17" aria-label="row 8 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-18" aria-label="row 8 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-19" aria-label="row 8 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-20" aria-label="row 8 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-21" aria-label="row 8 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-22" aria-label="row 8 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-23" aria-label="row 8 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-24" aria-label="row 8 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-25" aria-label="row 8 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-26" aria-label="row 8 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-27" aria-label="row 8 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-28" aria-label="row 8 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-29" aria-label="row 8 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-30" aria-label="row 8 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-day-31" aria-label="row 8 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-8-total" aria-label="row 8 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-9-project-number" aria-label="row 9 project number"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-9-project-name" aria-label="row 9 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-9-work-stage" aria-label="row 9 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-1" aria-label="row 9 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-2" aria-label="row 9 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-3" aria-label="row 9 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-4" aria-label="row 9 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-5" aria-label="row 9 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-6" aria-label="row 9 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-7" aria-label="row 9 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-8" aria-label="row 9 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-9" aria-label="row 9 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-10" aria-label="row 9 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-11" aria-label="row 9 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-12" aria-label="row 9 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-13" aria-label="row 9 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-14" aria-label="row 9 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-15" aria-label="row 9 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-16" aria-label="row 9 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-17" aria-label="row 9 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-18" aria-label="row 9 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-19" aria-label="row 9 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-20" aria-label="row 9 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-21" aria-label="row 9 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-22" aria-label="row 9 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-23" aria-label="row 9 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-24" aria-label="row 9 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-25" aria-label="row 9 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-26" aria-label="row 9 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-27" aria-label="row 9 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-28" aria-label="row 9 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-29" aria-label="row 9 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-30" aria-label="row 9 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-day-31" aria-label="row 9 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-9-total" aria-label="row 9 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-1" aria-label="row 10 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-2" aria-label="row 10 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-3" aria-label="row 10 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-4" aria-label="row 10 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-5" aria-label="row 10 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-6" aria-label="row 10 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-7" aria-label="row 10 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-8" aria-label="row 10 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-9" aria-label="row 10 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-10" aria-label="row 10 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-11" aria-label="row 10 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-12" aria-label="row 10 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-13" aria-label="row 10 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-14" aria-label="row 10 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-15" aria-label="row 10 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-16" aria-label="row 10 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-17" aria-label="row 10 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-18" aria-label="row 10 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-19" aria-label="row 10 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-20" aria-label="row 10 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-21" aria-label="row 10 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-22" aria-label="row 10 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-23" aria-label="row 10 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-24" aria-label="row 10 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-25" aria-label="row 10 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-26" aria-label="row 10 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-27" aria-label="row 10 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-28" aria-label="row 10 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-29" aria-label="row 10 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-30" aria-label="row 10 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-day-31" aria-label="row 10 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-10-total" aria-label="row 10 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-11-project-number" aria-label="row 11 project number"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-11-project-name" aria-label="row 11 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-11-work-stage" aria-label="row 11 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-1" aria-label="row 11 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-2" aria-label="row 11 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-3" aria-label="row 11 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-4" aria-label="row 11 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-5" aria-label="row 11 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-6" aria-label="row 11 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-7" aria-label="row 11 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-8" aria-label="row 11 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-9" aria-label="row 11 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-10" aria-label="row 11 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-11" aria-label="row 11 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-12" aria-label="row 11 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-13" aria-label="row 11 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-14" aria-label="row 11 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-15" aria-label="row 11 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-16" aria-label="row 11 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-17" aria-label="row 11 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-18" aria-label="row 11 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-19" aria-label="row 11 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-20" aria-label="row 11 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-21" aria-label="row 11 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-22" aria-label="row 11 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-23" aria-label="row 11 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-24" aria-label="row 11 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-25" aria-label="row 11 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-26" aria-label="row 11 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-27" aria-label="row 11 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-28" aria-label="row 11 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-29" aria-label="row 11 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-30" aria-label="row 11 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-day-31" aria-label="row 11 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-11-total" aria-label="row 11 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-1" aria-label="row 12 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-2" aria-label="row 12 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-3" aria-label="row 12 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-4" aria-label="row 12 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-5" aria-label="row 12 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-6" aria-label="row 12 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-7" aria-label="row 12 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-8" aria-label="row 12 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-9" aria-label="row 12 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-10" aria-label="row 12 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-11" aria-label="row 12 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-12" aria-label="row 12 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-13" aria-label="row 12 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-14" aria-label="row 12 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-15" aria-label="row 12 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-16" aria-label="row 12 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-17" aria-label="row 12 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-18" aria-label="row 12 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-19" aria-label="row 12 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-20" aria-label="row 12 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-21" aria-label="row 12 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-22" aria-label="row 12 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-23" aria-label="row 12 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-24" aria-label="row 12 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-25" aria-label="row 12 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-26" aria-label="row 12 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-27" aria-label="row 12 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-28" aria-label="row 12 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-29" aria-label="row 12 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-30" aria-label="row 12 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-day-31" aria-label="row 12 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-12-total" aria-label="row 12 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-13-project-number" aria-label="row 13 project number"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-13-project-name" aria-label="row 13 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-13-work-stage" aria-label="row 13 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-1" aria-label="row 13 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-2" aria-label="row 13 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-3" aria-label="row 13 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-4" aria-label="row 13 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-5" aria-label="row 13 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-6" aria-label="row 13 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-7" aria-label="row 13 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-8" aria-label="row 13 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-9" aria-label="row 13 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-10" aria-label="row 13 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-11" aria-label="row 13 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-12" aria-label="row 13 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-13" aria-label="row 13 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-14" aria-label="row 13 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-15" aria-label="row 13 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-16" aria-label="row 13 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-17" aria-label="row 13 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-18" aria-label="row 13 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-19" aria-label="row 13 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-20" aria-label="row 13 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-21" aria-label="row 13 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-22" aria-label="row 13 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-23" aria-label="row 13 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-24" aria-label="row 13 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-25" aria-label="row 13 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-26" aria-label="row 13 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-27" aria-label="row 13 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-28" aria-label="row 13 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-29" aria-label="row 13 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-30" aria-label="row 13 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-day-31" aria-label="row 13 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-13-total" aria-label="row 13 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-1" aria-label="row 14 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-2" aria-label="row 14 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-3" aria-label="row 14 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-4" aria-label="row 14 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-5" aria-label="row 14 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-6" aria-label="row 14 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-7" aria-label="row 14 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-8" aria-label="row 14 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-9" aria-label="row 14 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-10" aria-label="row 14 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-11" aria-label="row 14 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-12" aria-label="row 14 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-13" aria-label="row 14 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-14" aria-label="row 14 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-15" aria-label="row 14 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-16" aria-label="row 14 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-17" aria-label="row 14 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-18" aria-label="row 14 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-19" aria-label="row 14 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-20" aria-label="row 14 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-21" aria-label="row 14 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-22" aria-label="row 14 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-23" aria-label="row 14 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-24" aria-label="row 14 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-25" aria-label="row 14 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-26" aria-label="row 14 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-27" aria-label="row 14 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-28" aria-label="row 14 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-29" aria-label="row 14 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-30" aria-label="row 14 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-day-31" aria-label="row 14 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-14-total" aria-label="row 14 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-15-project-number" aria-label="row 15 project number"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-15-project-name" aria-label="row 15 project name"></span></td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-15-work-stage" aria-label="row 15 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-1" aria-label="row 15 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-2" aria-label="row 15 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-3" aria-label="row 15 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-4" aria-label="row 15 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-5" aria-label="row 15 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-6" aria-label="row 15 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-7" aria-label="row 15 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-8" aria-label="row 15 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-9" aria-label="row 15 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-10" aria-label="row 15 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-11" aria-label="row 15 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-12" aria-label="row 15 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-13" aria-label="row 15 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-14" aria-label="row 15 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-15" aria-label="row 15 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-16" aria-label="row 15 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-17" aria-label="row 15 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-18" aria-label="row 15 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-19" aria-label="row 15 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-20" aria-label="row 15 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-21" aria-label="row 15 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-22" aria-label="row 15 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-23" aria-label="row 15 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-24" aria-label="row 15 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-25" aria-label="row 15 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-26" aria-label="row 15 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-27" aria-label="row 15 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-28" aria-label="row 15 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-29" aria-label="row 15 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-30" aria-label="row 15 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-day-31" aria-label="row 15 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-15-total" aria-label="row 15 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-1" aria-label="row 16 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-2" aria-label="row 16 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-3" aria-label="row 16 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-4" aria-label="row 16 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-5" aria-label="row 16 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-6" aria-label="row 16 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-7" aria-label="row 16 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-8" aria-label="row 16 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-9" aria-label="row 16 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-10" aria-label="row 16 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-11" aria-label="row 16 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-12" aria-label="row 16 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-13" aria-label="row 16 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-14" aria-label="row 16 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-15" aria-label="row 16 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-16" aria-label="row 16 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-17" aria-label="row 16 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-18" aria-label="row 16 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-19" aria-label="row 16 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-20" aria-label="row 16 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-21" aria-label="row 16 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-22" aria-label="row 16 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-23" aria-label="row 16 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-24" aria-label="row 16 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-25" aria-label="row 16 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-26" aria-label="row 16 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-27" aria-label="row 16 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-28" aria-label="row 16 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-29" aria-label="row 16 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-30" aria-label="row 16 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-day-31" aria-label="row 16 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-16-total" aria-label="row 16 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="2" class="crossed"></td>
+            <td colspan="1" rowspan="2">IMS / TRAINNING</td>
+            <td colspan="1" rowspan="2"><span contenteditable="plaintext-only" data-field="row-17-work-stage" aria-label="row 17 work stage"></span></td>
+            <td colspan="1" rowspan="1"></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-1" aria-label="row 17 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-2" aria-label="row 17 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-3" aria-label="row 17 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-4" aria-label="row 17 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-5" aria-label="row 17 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-6" aria-label="row 17 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-7" aria-label="row 17 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-8" aria-label="row 17 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-9" aria-label="row 17 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-10" aria-label="row 17 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-11" aria-label="row 17 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-12" aria-label="row 17 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-13" aria-label="row 17 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-14" aria-label="row 17 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-15" aria-label="row 17 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-16" aria-label="row 17 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-17" aria-label="row 17 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-18" aria-label="row 17 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-19" aria-label="row 17 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-20" aria-label="row 17 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-21" aria-label="row 17 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-22" aria-label="row 17 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-23" aria-label="row 17 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-24" aria-label="row 17 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-25" aria-label="row 17 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-26" aria-label="row 17 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-27" aria-label="row 17 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-28" aria-label="row 17 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-29" aria-label="row 17 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-30" aria-label="row 17 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-day-31" aria-label="row 17 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-17-total" aria-label="row 17 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0">O.T.</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-1" aria-label="row 18 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-2" aria-label="row 18 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-3" aria-label="row 18 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-4" aria-label="row 18 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-5" aria-label="row 18 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-6" aria-label="row 18 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-7" aria-label="row 18 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-8" aria-label="row 18 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-9" aria-label="row 18 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-10" aria-label="row 18 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-11" aria-label="row 18 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-12" aria-label="row 18 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-13" aria-label="row 18 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-14" aria-label="row 18 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-15" aria-label="row 18 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-16" aria-label="row 18 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-17" aria-label="row 18 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-18" aria-label="row 18 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-19" aria-label="row 18 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-20" aria-label="row 18 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-21" aria-label="row 18 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-22" aria-label="row 18 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-23" aria-label="row 18 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-24" aria-label="row 18 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-25" aria-label="row 18 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-26" aria-label="row 18 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-27" aria-label="row 18 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-28" aria-label="row 18 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-29" aria-label="row 18 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-30" aria-label="row 18 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-day-31" aria-label="row 18 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-18-total" aria-label="row 18 total"></span></td>
+          </tr>
+          <tr>
+            <td rowspan="7" class="noborder"></td>
+            <td colspan="1" rowspan="7"><b>Work Stage Code</b><br>A = Feasibility<br>B = Sketch Plans<br>C = Design Development<br>D = Submission<br>E = Working Drawings<br>F = Project Administration<br>G = Project Management<br>H = Additional<br>I = Variations<br>J = Time Charge<br>K = Others</td>
+            <td colspan="2" rowspan="1">Regular</td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-1" aria-label="row 19 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-2" aria-label="row 19 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-3" aria-label="row 19 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-4" aria-label="row 19 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-5" aria-label="row 19 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-6" aria-label="row 19 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-7" aria-label="row 19 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-8" aria-label="row 19 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-9" aria-label="row 19 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-10" aria-label="row 19 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-11" aria-label="row 19 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-12" aria-label="row 19 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-13" aria-label="row 19 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-14" aria-label="row 19 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-15" aria-label="row 19 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-16" aria-label="row 19 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-17" aria-label="row 19 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-18" aria-label="row 19 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-19" aria-label="row 19 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-20" aria-label="row 19 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-21" aria-label="row 19 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-22" aria-label="row 19 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-23" aria-label="row 19 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-24" aria-label="row 19 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-25" aria-label="row 19 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-26" aria-label="row 19 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-27" aria-label="row 19 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-28" aria-label="row 19 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-29" aria-label="row 19 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-30" aria-label="row 19 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-day-31" aria-label="row 19 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-19-total" aria-label="row 19 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2" rowspan="1" style="background:#e0e0e0">Overtime</td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-1" aria-label="row 20 day 1"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-2" aria-label="row 20 day 2"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-3" aria-label="row 20 day 3"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-4" aria-label="row 20 day 4"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-5" aria-label="row 20 day 5"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-6" aria-label="row 20 day 6"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-7" aria-label="row 20 day 7"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-8" aria-label="row 20 day 8"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-9" aria-label="row 20 day 9"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-10" aria-label="row 20 day 10"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-11" aria-label="row 20 day 11"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-12" aria-label="row 20 day 12"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-13" aria-label="row 20 day 13"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-14" aria-label="row 20 day 14"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-15" aria-label="row 20 day 15"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-16" aria-label="row 20 day 16"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-17" aria-label="row 20 day 17"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-18" aria-label="row 20 day 18"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-19" aria-label="row 20 day 19"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-20" aria-label="row 20 day 20"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-21" aria-label="row 20 day 21"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-22" aria-label="row 20 day 22"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-23" aria-label="row 20 day 23"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-24" aria-label="row 20 day 24"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-25" aria-label="row 20 day 25"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-26" aria-label="row 20 day 26"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-27" aria-label="row 20 day 27"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-28" aria-label="row 20 day 28"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-29" aria-label="row 20 day 29"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-30" aria-label="row 20 day 30"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-day-31" aria-label="row 20 day 31"></span></td>
+            <td colspan="1" rowspan="1" style="background:#e0e0e0"><span contenteditable="plaintext-only" data-field="row-20-total" aria-label="row 20 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2" rowspan="1">O.T. Approval *</td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-1" aria-label="row 21 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-2" aria-label="row 21 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-3" aria-label="row 21 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-4" aria-label="row 21 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-5" aria-label="row 21 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-6" aria-label="row 21 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-7" aria-label="row 21 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-8" aria-label="row 21 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-9" aria-label="row 21 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-10" aria-label="row 21 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-11" aria-label="row 21 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-12" aria-label="row 21 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-13" aria-label="row 21 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-14" aria-label="row 21 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-15" aria-label="row 21 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-16" aria-label="row 21 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-17" aria-label="row 21 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-18" aria-label="row 21 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-19" aria-label="row 21 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-20" aria-label="row 21 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-21" aria-label="row 21 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-22" aria-label="row 21 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-23" aria-label="row 21 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-24" aria-label="row 21 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-25" aria-label="row 21 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-26" aria-label="row 21 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-27" aria-label="row 21 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-28" aria-label="row 21 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-29" aria-label="row 21 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-30" aria-label="row 21 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-day-31" aria-label="row 21 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-21-total" aria-label="row 21 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2" rowspan="1">Annual Leave</td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-1" aria-label="row 22 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-2" aria-label="row 22 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-3" aria-label="row 22 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-4" aria-label="row 22 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-5" aria-label="row 22 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-6" aria-label="row 22 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-7" aria-label="row 22 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-8" aria-label="row 22 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-9" aria-label="row 22 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-10" aria-label="row 22 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-11" aria-label="row 22 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-12" aria-label="row 22 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-13" aria-label="row 22 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-14" aria-label="row 22 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-15" aria-label="row 22 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-16" aria-label="row 22 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-17" aria-label="row 22 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-18" aria-label="row 22 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-19" aria-label="row 22 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-20" aria-label="row 22 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-21" aria-label="row 22 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-22" aria-label="row 22 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-23" aria-label="row 22 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-24" aria-label="row 22 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-25" aria-label="row 22 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-26" aria-label="row 22 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-27" aria-label="row 22 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-28" aria-label="row 22 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-29" aria-label="row 22 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-30" aria-label="row 22 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-day-31" aria-label="row 22 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-22-total" aria-label="row 22 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2" rowspan="1">Unpaid Leave</td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-1" aria-label="row 23 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-2" aria-label="row 23 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-3" aria-label="row 23 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-4" aria-label="row 23 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-5" aria-label="row 23 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-6" aria-label="row 23 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-7" aria-label="row 23 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-8" aria-label="row 23 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-9" aria-label="row 23 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-10" aria-label="row 23 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-11" aria-label="row 23 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-12" aria-label="row 23 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-13" aria-label="row 23 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-14" aria-label="row 23 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-15" aria-label="row 23 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-16" aria-label="row 23 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-17" aria-label="row 23 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-18" aria-label="row 23 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-19" aria-label="row 23 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-20" aria-label="row 23 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-21" aria-label="row 23 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-22" aria-label="row 23 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-23" aria-label="row 23 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-24" aria-label="row 23 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-25" aria-label="row 23 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-26" aria-label="row 23 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-27" aria-label="row 23 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-28" aria-label="row 23 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-29" aria-label="row 23 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-30" aria-label="row 23 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-day-31" aria-label="row 23 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-23-total" aria-label="row 23 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2" rowspan="1">Sick Leave</td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-1" aria-label="row 24 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-2" aria-label="row 24 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-3" aria-label="row 24 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-4" aria-label="row 24 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-5" aria-label="row 24 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-6" aria-label="row 24 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-7" aria-label="row 24 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-8" aria-label="row 24 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-9" aria-label="row 24 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-10" aria-label="row 24 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-11" aria-label="row 24 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-12" aria-label="row 24 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-13" aria-label="row 24 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-14" aria-label="row 24 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-15" aria-label="row 24 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-16" aria-label="row 24 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-17" aria-label="row 24 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-18" aria-label="row 24 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-19" aria-label="row 24 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-20" aria-label="row 24 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-21" aria-label="row 24 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-22" aria-label="row 24 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-23" aria-label="row 24 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-24" aria-label="row 24 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-25" aria-label="row 24 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-26" aria-label="row 24 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-27" aria-label="row 24 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-28" aria-label="row 24 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-29" aria-label="row 24 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-30" aria-label="row 24 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-day-31" aria-label="row 24 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-24-total" aria-label="row 24 total"></span></td>
+          </tr>
+          <tr>
+            <td colspan="2" rowspan="1">TOTAL</td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-1" aria-label="row 25 day 1"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-2" aria-label="row 25 day 2"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-3" aria-label="row 25 day 3"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-4" aria-label="row 25 day 4"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-5" aria-label="row 25 day 5"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-6" aria-label="row 25 day 6"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-7" aria-label="row 25 day 7"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-8" aria-label="row 25 day 8"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-9" aria-label="row 25 day 9"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-10" aria-label="row 25 day 10"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-11" aria-label="row 25 day 11"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-12" aria-label="row 25 day 12"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-13" aria-label="row 25 day 13"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-14" aria-label="row 25 day 14"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-15" aria-label="row 25 day 15"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-16" aria-label="row 25 day 16"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-17" aria-label="row 25 day 17"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-18" aria-label="row 25 day 18"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-19" aria-label="row 25 day 19"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-20" aria-label="row 25 day 20"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-21" aria-label="row 25 day 21"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-22" aria-label="row 25 day 22"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-23" aria-label="row 25 day 23"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-24" aria-label="row 25 day 24"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-25" aria-label="row 25 day 25"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-26" aria-label="row 25 day 26"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-27" aria-label="row 25 day 27"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-28" aria-label="row 25 day 28"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-29" aria-label="row 25 day 29"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-30" aria-label="row 25 day 30"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-day-31" aria-label="row 25 day 31"></span></td>
+            <td colspan="1" rowspan="1"><span contenteditable="plaintext-only" data-field="row-25-total" aria-label="row 25 total"></span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="" style="margin-left:190pt;font-size:7pt">* Put "N/A" if it is unpaid overtime.</div>
+      <div class="" style="text-align:right;font-size:6pt">Published <span contenteditable="plaintext-only" data-field="publication-date" aria-label="publication date"></span>　Timesheet.xls</div>
+    </main>
+  </body>
+</html>

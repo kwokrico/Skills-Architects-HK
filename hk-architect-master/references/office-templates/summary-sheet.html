@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Summary Sheet</title>
+<style>
+@page { size: 595.32pt 841.92pt; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font: 12pt/1 Arial, "Microsoft YaHei", sans-serif; color: #111; }
+main { position: relative; width: 595.32pt; height: 841.92pt; overflow: hidden; }
+.placed, .cross, svg { position: absolute; }
+.cross::before, .cross::after { content:""; position:absolute; background:currentColor; }
+.cross::before { width:100%; height:.7pt; top:50%; }
+.cross::after { width:.7pt; height:100%; left:50%; }
+[contenteditable] { overflow-wrap:anywhere; white-space:pre-wrap; }
+[contenteditable]:empty::before { content:"\200b"; }
+[data-fit] { line-height:1.05; }
+@media print { * { print-color-adjust:exact; -webkit-print-color-adjust:exact; } }
+
+main { height:auto; min-height:841pt; overflow:visible; }
+.summary { padding:190.5pt 50pt 50pt 56.64pt; }
+.summary h1 { font-size:16pt; margin:0 0 89pt; line-height:20pt; }
+.body-copy { font-size:10pt; line-height:1.25; }
+</style>
+</head>
+<body>
+<main>
+<i class="cross" aria-hidden="true" style="left:45.05pt; top:28.1pt; width:11.2pt; height:11.2pt; color:#999"></i>
+<i class="cross" aria-hidden="true" style="left:45.05pt; top:283.5pt; width:11.2pt; height:11.2pt; color:#999"></i>
+<i class="cross" aria-hidden="true" style="left:45.05pt; top:793.52pt; width:11.2pt; height:11.2pt; color:#999"></i>
+<i class="cross" aria-hidden="true" style="left:555.7pt; top:793.52pt; width:11.2pt; height:11.2pt; color:#999"></i>
+<i class="cross" aria-hidden="true" style="left:454.196pt; top:28.696pt; width:10.608pt; height:10.608pt; color:currentColor"></i>
+<i class="cross" aria-hidden="true" style="left:454.196pt; top:130.696pt; width:10.608pt; height:10.608pt; color:currentColor"></i>
+<i class="cross" aria-hidden="true" style="left:556.196pt; top:28.696pt; width:10.608pt; height:10.608pt; color:currentColor"></i>
+<i class="cross" aria-hidden="true" style="left:556.196pt; top:130.696pt; width:10.608pt; height:10.608pt; color:currentColor"></i>
+<div class="placed" style="left:459.5pt; top:34pt; width:102pt; height:102pt; display:grid; place-items:center; font-size:35.7pt; letter-spacing:-.06em;" >OFFICE</div>
+<article class="summary">
+<h1><span contenteditable="plaintext-only" data-field="heading">Heading</span></h1>
+<div class="body-copy"><span contenteditable="plaintext-only" data-field="body">Bodycopy</span></div>
+</article>
+</main>
+</body>
+</html>

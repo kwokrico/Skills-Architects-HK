@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Envelope En</title>
+<style>
+@page { size: 623.64pt 311.88pt; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font: 12pt/1 Arial, "Microsoft YaHei", sans-serif; color: #111; }
+main { position: relative; width: 623.64pt; height: 311.88pt; overflow: hidden; }
+.placed, .cross, svg { position: absolute; }
+.cross::before, .cross::after { content:""; position:absolute; background:currentColor; }
+.cross::before { width:100%; height:.7pt; top:50%; }
+.cross::after { width:.7pt; height:100%; left:50%; }
+[contenteditable] { overflow-wrap:anywhere; white-space:pre-wrap; }
+[contenteditable]:empty::before { content:"\200b"; }
+[data-fit] { line-height:1.05; }
+@media print { * { print-color-adjust:exact; -webkit-print-color-adjust:exact; } }
+
+@media screen {
+  .placed:has(> [contenteditable]) { cursor:text; }
+  .placed:has(> [contenteditable]:empty) > [contenteditable] {
+    display:inline-block;
+    min-width:min(3em, 65%);
+    min-height:1em;
+    vertical-align:top;
+  }
+  .placed[data-overset] { outline:2px solid #af3525; }
+  .fit-controls { padding:8px; font:14px/1.4 Arial,sans-serif; }
+  .fit-controls button { margin-right:8px; }
+}
+@media print { .fit-controls { display:none; } }
+</style>
+</head>
+<body>
+<main>
+<div class="placed" style="left:190.1pt; top:139.5pt; width:400pt; height:16.1pt; font-size:14pt; font-weight:bold;" data-fit><span contenteditable="plaintext-only" data-field="company">Company</span></div>
+<div class="placed" style="left:190.1pt; top:155.6pt; width:400pt; height:16pt; font-size:14pt;" data-fit><span contenteditable="plaintext-only" data-field="address-1">Address 1</span></div>
+<div class="placed" style="left:190.1pt; top:171.6pt; width:400pt; height:16pt; font-size:14pt;" data-fit><span contenteditable="plaintext-only" data-field="address-2">Address 2</span></div>
+<div class="placed" style="left:190.1pt; top:187.6pt; width:400pt; height:16pt; font-size:14pt;" data-fit><span contenteditable="plaintext-only" data-field="address-3">Address 3</span></div>
+<div class="placed" style="left:190.1pt; top:203.6pt; width:400pt; height:28.4pt; font-size:14pt;" data-fit><span contenteditable="plaintext-only" data-field="address-4">Address 4</span></div>
+<div class="placed" style="left:190.1pt; top:232pt; width:400pt; height:17pt; font-size:14pt;" data-fit>Attn : <span contenteditable="plaintext-only" data-field="recipient">Recipient</span></div>
+</main>
+<aside class="fit-controls" aria-label="Stock preparation">
+  <button id="check-fit" type="button">Check text fit</button>
+  <output id="fit-result" aria-live="polite"></output>
+</aside>
+
+<script>
+const stockFields = [...document.querySelectorAll(".placed > [contenteditable][data-field]")];
+const fitOutput = document.querySelector("#fit-result");
+
+function isTooLarge(box) {
+  return box.scrollHeight > box.clientHeight + 1 || box.scrollWidth > box.clientWidth + 1;
+}
+
+function checkStockFit() {
+  const issues = [];
+  for (const field of stockFields) {
+    const box = field.parentElement;
+    if (box.hasAttribute("data-fit")) {
+      field.style.removeProperty("font-size");
+      box.style.removeProperty("line-height");
+      let size = Number.parseFloat(getComputedStyle(box).fontSize);
+      while (size > 9 && isTooLarge(box)) {
+        size = Math.max(9, size - 0.5);
+        field.style.fontSize = size + "px";
+        box.style.lineHeight = (size * 1.05) + "px";
+      }
+    }
+    const over = isTooLarge(box);
+    box.toggleAttribute("data-overset", over);
+    if (over) {
+      issues.push(field.dataset.field + " (x " + box.style.left + ", y " + box.style.top + ")");
+    }
+  }
+  fitOutput.textContent = issues.length ? "Text exceeds its space: " + issues.join("; ") : "All fields fit.";
+}
+
+document.querySelector("#check-fit").addEventListener("click", checkStockFit);
+document.addEventListener("input", checkStockFit);
+document.addEventListener("click", event => {
+  if (event.target.matches(".placed")) {
+    event.target.querySelector(":scope > [contenteditable]")?.focus();
+  }
+});
+document.fonts.ready.then(checkStockFit);
+window.addEventListener("beforeprint", checkStockFit);
+</script>
+</body>
+</html>

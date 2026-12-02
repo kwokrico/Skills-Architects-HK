@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Local Transport</title>
+    <style>
+      @page {
+        size: 595.32pt 842.04pt;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        margin: 0;
+        color: #111;
+        background: white;
+      }
+
+      body {
+        font: 10pt/1.21 Arial,"Microsoft JhengHei","Microsoft YaHei",sans-serif;
+      }
+
+      main {
+        width: 100%;
+        padding: 0 32pt 0 56.9pt;
+      }
+
+      header {
+        position: relative;
+        height: 145pt;
+        padding-top: 36pt;
+        font-size: 7pt;
+        line-height: 9pt;
+      }
+
+      header .contact {
+        display: grid;
+        grid-template-columns: 83pt 175pt;
+      }
+
+      header strong {
+        display: block;
+      }
+
+      .brand {
+        position: absolute;
+        right: 0;
+        top: 31pt;
+        width: 104pt;
+        height: 105pt;
+        display: grid;
+        place-items: center;
+        font: 24pt Arial;
+      }
+
+      .brand i {
+        position: absolute;
+        font: 10pt Arial;
+        color: #555;
+      }
+
+      .brand i:nth-child(1) {
+        left: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(2) {
+        right: 0;
+        top: 0;
+      }
+
+      .brand i:nth-child(3) {
+        left: 0;
+        bottom: 0;
+      }
+
+      .brand i:nth-child(4) {
+        right: 0;
+        bottom: 0;
+      }
+
+      h1 {
+        font-size: 15pt;
+        line-height: 19pt;
+        margin: 0;
+      }
+
+      b, th {
+        font-weight: bold;
+      }
+
+      [data-field] {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        min-width: .6em;
+        display: inline-block;
+        min-height: 1em;
+        vertical-align: top;
+      }
+
+      [data-field]:focus {
+        outline: 1px solid #5786a6;
+      }
+
+      .pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15pt;
+      }
+
+      .line {
+        display: flex;
+        align-items: baseline;
+      }
+
+      .line b {
+        font-weight: normal;
+        margin-right: 3pt;
+      }
+
+      .line [data-field] {
+        flex: 1;
+        border-bottom: .5pt solid;
+        min-height: 10pt;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+        font-size: 9pt;
+      }
+
+      th, td {
+        border: .6pt solid #222;
+        padding: 1pt 3pt;
+        overflow-wrap: anywhere;
+      }
+
+      td [data-field] {
+        width: 100%;
+      }
+
+      thead {
+        display: table-header-group;
+      }
+
+      tr {
+        break-inside: avoid;
+      }
+
+      header {
+        break-inside: avoid;
+      }
+
+      @media screen {
+        main {
+          max-width: 595.32pt;
+          margin: auto;
+        }
+
+        [data-field]:empty {
+          background: #f5f7f8;
+        }
+      }
+
+      @media print {
+        [data-field]:focus {
+          outline: 0;
+        }
+      }
+
+      table {
+        font-size: 8.5pt;
+      }
+
+      .pair {
+        gap: 15pt;
+      }
+
+      .line {
+        font-size: 9pt;
+      }
+
+      table[aria-label="journey"] tbody tr:last-child td:first-child {
+        text-align: right;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="contact">
+          <div><strong>OFFICE</strong><span contenteditable="plaintext-only" data-field="office-address-1" aria-label="office address 1">Address 1</span><br><span contenteditable="plaintext-only" data-field="office-address-2" aria-label="office address 2">Address 2</span><br><span contenteditable="plaintext-only" data-field="office-address-3" aria-label="office address 3">Address 3</span></div>
+          <div>T <span contenteditable="plaintext-only" data-field="office-telephone" aria-label="office telephone"></span><br>F <span contenteditable="plaintext-only" data-field="office-fax" aria-label="office fax"></span><br>Email <span contenteditable="plaintext-only" data-field="office-email" aria-label="office email"></span><br>Web <span contenteditable="plaintext-only" data-field="office-website" aria-label="office website"></span></div>
+        </div>
+        <div class="brand" aria-label="OFFICE"><i>+</i><i>+</i><i>+</i><i>+</i>OFFICE</div>
+      </header>
+      <h1>Local Transport</h1>
+      <div class="" style="height:23pt"></div>
+      <div class="pair">
+        <div class="line"><b>Applicant’s Full Name</b><span contenteditable="plaintext-only" data-field="applicant-name" aria-label="applicant name"></span></div>
+        <div class="line"><b>Date of Application</b><span contenteditable="plaintext-only" data-field="application-date" aria-label="application date"></span></div>
+      </div>
+      <div class="" style="height:19pt"></div>
+      <div class="pair">
+        <div class="line"><b>Signature of Applicant</b><span contenteditable="plaintext-only" data-field="applicant-signature" aria-label="applicant signature"></span></div>
+        <div class="line"><b>Approved By</b><span contenteditable="plaintext-only" data-field="approval-signature" aria-label="approval signature"></span></div>
+      </div>
+      <div class="" style="text-align:right;font-size:8pt">(Project / Team Director)</div>
+      <div class="" style="height:12pt"></div>
+      <div class="line">Period　<span contenteditable="plaintext-only" data-field="period-start" aria-label="period start"></span>　to　<span contenteditable="plaintext-only" data-field="period-end" aria-label="period end"></span></div>
+      <div class="" style="height:29pt"></div>
+      <table aria-label="journey">
+        <colgroup>
+          <col style="width:39.26pt">
+          <col style="width:36.36pt">
+          <col style="width:58.23pt">
+          <col style="width:58.32pt">
+          <col style="width:58.22pt">
+          <col style="width:58.32pt">
+          <col style="width:72.15pt">
+          <col style="width:118.82pt">
+        </colgroup>
+        <thead>
+          <tr>
+            <th colspan="1" style="height:32.04pt">Project No.</th>
+            <th colspan="1" style="height:32.04pt">Date</th>
+            <th colspan="1" style="height:32.04pt">From (District)</th>
+            <th colspan="1" style="height:32.04pt">To (District)</th>
+            <th colspan="1" style="height:32.04pt">Mode of Transport</th>
+            <th colspan="1" style="height:32.04pt">Amount HK$</th>
+            <th colspan="1" style="height:32.04pt">Reason</th>
+            <th colspan="1" style="height:32.04pt">Reim./ Non-reim.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-project-number" aria-label="journey 1 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-date" aria-label="journey 1 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-from" aria-label="journey 1 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-to" aria-label="journey 1 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-mode" aria-label="journey 1 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-amount-hkd" aria-label="journey 1 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-reason" aria-label="journey 1 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-1-reimbursement" aria-label="journey 1 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-project-number" aria-label="journey 2 project number"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-date" aria-label="journey 2 date"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-from" aria-label="journey 2 from"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-to" aria-label="journey 2 to"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-mode" aria-label="journey 2 mode"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-amount-hkd" aria-label="journey 2 amount hkd"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-reason" aria-label="journey 2 reason"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-2-reimbursement" aria-label="journey 2 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-project-number" aria-label="journey 3 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-date" aria-label="journey 3 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-from" aria-label="journey 3 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-to" aria-label="journey 3 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-mode" aria-label="journey 3 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-amount-hkd" aria-label="journey 3 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-reason" aria-label="journey 3 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-3-reimbursement" aria-label="journey 3 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-project-number" aria-label="journey 4 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-date" aria-label="journey 4 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-from" aria-label="journey 4 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-to" aria-label="journey 4 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-mode" aria-label="journey 4 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-amount-hkd" aria-label="journey 4 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-reason" aria-label="journey 4 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-4-reimbursement" aria-label="journey 4 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-project-number" aria-label="journey 5 project number"></span></td>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-date" aria-label="journey 5 date"></span></td>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-from" aria-label="journey 5 from"></span></td>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-to" aria-label="journey 5 to"></span></td>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-mode" aria-label="journey 5 mode"></span></td>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-amount-hkd" aria-label="journey 5 amount hkd"></span></td>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-reason" aria-label="journey 5 reason"></span></td>
+            <td colspan="1" style="height:21.62pt"><span contenteditable="plaintext-only" data-field="journey-5-reimbursement" aria-label="journey 5 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-project-number" aria-label="journey 6 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-date" aria-label="journey 6 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-from" aria-label="journey 6 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-to" aria-label="journey 6 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-mode" aria-label="journey 6 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-amount-hkd" aria-label="journey 6 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-reason" aria-label="journey 6 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-6-reimbursement" aria-label="journey 6 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-project-number" aria-label="journey 7 project number"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-date" aria-label="journey 7 date"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-from" aria-label="journey 7 from"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-to" aria-label="journey 7 to"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-mode" aria-label="journey 7 mode"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-amount-hkd" aria-label="journey 7 amount hkd"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-reason" aria-label="journey 7 reason"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-7-reimbursement" aria-label="journey 7 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-project-number" aria-label="journey 8 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-date" aria-label="journey 8 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-from" aria-label="journey 8 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-to" aria-label="journey 8 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-mode" aria-label="journey 8 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-amount-hkd" aria-label="journey 8 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-reason" aria-label="journey 8 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-8-reimbursement" aria-label="journey 8 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-project-number" aria-label="journey 9 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-date" aria-label="journey 9 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-from" aria-label="journey 9 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-to" aria-label="journey 9 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-mode" aria-label="journey 9 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-amount-hkd" aria-label="journey 9 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-reason" aria-label="journey 9 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-9-reimbursement" aria-label="journey 9 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-project-number" aria-label="journey 10 project number"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-date" aria-label="journey 10 date"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-from" aria-label="journey 10 from"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-to" aria-label="journey 10 to"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-mode" aria-label="journey 10 mode"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-amount-hkd" aria-label="journey 10 amount hkd"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-reason" aria-label="journey 10 reason"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-10-reimbursement" aria-label="journey 10 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-project-number" aria-label="journey 11 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-date" aria-label="journey 11 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-from" aria-label="journey 11 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-to" aria-label="journey 11 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-mode" aria-label="journey 11 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-amount-hkd" aria-label="journey 11 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-reason" aria-label="journey 11 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-11-reimbursement" aria-label="journey 11 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-project-number" aria-label="journey 12 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-date" aria-label="journey 12 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-from" aria-label="journey 12 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-to" aria-label="journey 12 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-mode" aria-label="journey 12 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-amount-hkd" aria-label="journey 12 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-reason" aria-label="journey 12 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-12-reimbursement" aria-label="journey 12 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-project-number" aria-label="journey 13 project number"></span></td>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-date" aria-label="journey 13 date"></span></td>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-from" aria-label="journey 13 from"></span></td>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-to" aria-label="journey 13 to"></span></td>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-mode" aria-label="journey 13 mode"></span></td>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-amount-hkd" aria-label="journey 13 amount hkd"></span></td>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-reason" aria-label="journey 13 reason"></span></td>
+            <td colspan="1" style="height:21.75pt"><span contenteditable="plaintext-only" data-field="journey-13-reimbursement" aria-label="journey 13 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-project-number" aria-label="journey 14 project number"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-date" aria-label="journey 14 date"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-from" aria-label="journey 14 from"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-to" aria-label="journey 14 to"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-mode" aria-label="journey 14 mode"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-amount-hkd" aria-label="journey 14 amount hkd"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-reason" aria-label="journey 14 reason"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-14-reimbursement" aria-label="journey 14 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-project-number" aria-label="journey 15 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-date" aria-label="journey 15 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-from" aria-label="journey 15 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-to" aria-label="journey 15 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-mode" aria-label="journey 15 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-amount-hkd" aria-label="journey 15 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-reason" aria-label="journey 15 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-15-reimbursement" aria-label="journey 15 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-project-number" aria-label="journey 16 project number"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-date" aria-label="journey 16 date"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-from" aria-label="journey 16 from"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-to" aria-label="journey 16 to"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-mode" aria-label="journey 16 mode"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-amount-hkd" aria-label="journey 16 amount hkd"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-reason" aria-label="journey 16 reason"></span></td>
+            <td colspan="1" style="height:21.6pt"><span contenteditable="plaintext-only" data-field="journey-16-reimbursement" aria-label="journey 16 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-project-number" aria-label="journey 17 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-date" aria-label="journey 17 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-from" aria-label="journey 17 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-to" aria-label="journey 17 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-mode" aria-label="journey 17 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-amount-hkd" aria-label="journey 17 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-reason" aria-label="journey 17 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-17-reimbursement" aria-label="journey 17 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-project-number" aria-label="journey 18 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-date" aria-label="journey 18 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-from" aria-label="journey 18 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-to" aria-label="journey 18 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-mode" aria-label="journey 18 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-amount-hkd" aria-label="journey 18 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-reason" aria-label="journey 18 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-18-reimbursement" aria-label="journey 18 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-project-number" aria-label="journey 19 project number"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-date" aria-label="journey 19 date"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-from" aria-label="journey 19 from"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-to" aria-label="journey 19 to"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-mode" aria-label="journey 19 mode"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-amount-hkd" aria-label="journey 19 amount hkd"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-reason" aria-label="journey 19 reason"></span></td>
+            <td colspan="1" style="height:21.72pt"><span contenteditable="plaintext-only" data-field="journey-19-reimbursement" aria-label="journey 19 reimbursement"></span></td>
+          </tr>
+          <tr>
+            <td colspan="5" style="height:20.16pt">Total</td>
+            <td colspan="3" style="height:20.16pt"><span contenteditable="plaintext-only" data-field="journey-20-amount-hkd" aria-label="journey 20 amount hkd"></span></td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </body>
+</html>

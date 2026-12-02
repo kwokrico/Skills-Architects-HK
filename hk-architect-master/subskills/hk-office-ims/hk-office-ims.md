@@ -19,6 +19,8 @@ Start with the decision the practice needs to make. Identify the office or proje
 
 Use one authoritative register. Correct a mistaken issue by recording the replacement and notifying affected recipients. Keep the earlier transmittal retrievable so an auditor can establish what was used. The historical source and form fields are mapped under [document control](../../references/hk-office-ims-sources.md#document-control) and [project control](../../references/hk-office-ims-sources.md#project-control).
 
+For a routine controlled form or record, follow the current project procedure and use the supplied project form when available. Otherwise, choose a master by purpose and language in the [OFFICE template library](../../references/office-templates/README.md). Save the filled copy in the task output location and link the issued revision to the authoritative register.
+
 ## Audit a finding through to closure
 
 1. **Plan the sample.** Choose a process and project stage where the control can be observed. Record the criterion and version, scope, date, responsible team and auditor. Establish the independence required by the practice. In a small office, arrange a competent reviewer outside the activity if necessary.

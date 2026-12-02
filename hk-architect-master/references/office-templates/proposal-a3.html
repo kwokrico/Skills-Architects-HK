@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OFFICE A3 Proposal</title>
+<style>
+@page { size:1190.55pt 841.89pt; margin:0; }
+.page { width:1190.55pt; height:841.89pt; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: Arial, "Microsoft JhengHei", sans-serif; }
+.page { position: relative; overflow: hidden; break-after: page; }
+.page:last-of-type { break-after: auto; }
+.field, .picture, .brand, .cross { position: absolute; }
+.field { white-space: pre-wrap; overflow-wrap: anywhere; }
+.cross { pointer-events: none; z-index: 3; width: 10pt; height: 10pt; transform: translate(-50%,-50%); }
+.cross::before, .cross::after { content:""; position:absolute; background: currentColor; }
+.cross::before { left:0; top:48%; width:100%; height:.65pt; }
+.cross::after { left:48%; top:0; height:100%; width:.65pt; }
+.brand { display:grid; place-items:center; letter-spacing:-.07em; pointer-events:none; z-index:3; }
+@media screen {
+  body { background:#777; }
+  .page { margin:12px auto; }
+  .field:empty::before, .picture:empty::before { content:attr(data-hint); opacity:.65; }
+  .field, .picture { outline:1px dashed #888; }
+  [data-overflow="true"] { outline:3px solid #fb785c; }
+  nav { position:sticky; top:0; z-index:5; background:#fff; color:#111; padding:8px; font:14px Arial; }
+}
+@media print {
+  nav { display:none; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+
+.picture { border:0; padding:0; margin:0; background:transparent; color:inherit; font-family:inherit; font-size:12pt; cursor:pointer; }
+.picture img { display:block; width:100%; height:100%; object-fit:cover; }
+
+.page { background:white; }
+.page:first-of-type { background:#38434b; color:white; }
+.brand { font-size:39pt; }
+.project-title, .date { white-space:pre; transform-origin:0 0; transform:rotate(-90deg); }
+.project-title { font-size:66pt; font-weight:bold; line-height:1.06; }
+.date { font-size:64pt; line-height:1.1; }
+
+.page:has(.picture img) :is(.brand, .field) { text-shadow:-.7pt -.7pt .5pt #171717, .7pt .7pt .5pt #171717, -.7pt .7pt .5pt #171717, .7pt -.7pt .5pt #171717; }
+.page:has(.picture img) .cross { filter:drop-shadow(0 0 .8pt black) drop-shadow(0 0 .5pt black); }
+</style>
+</head>
+<body>
+<nav><button type="button" id="save">Save filled copy</button> <output aria-live="polite"></output><input type="file" id="picture-file" accept="image/*" hidden></nav>
+<section class="page" data-page="1" aria-label="Proposal cover">
+  <button type="button" class="picture" data-field="cover-picture" aria-label="Proposal cover picture" data-hint="Proposal cover picture" style="left: 0.00pt; top: 0.00pt; width: 1190.55pt; height: 841.89pt"></button>
+  <div class="field project-title" data-field="project-title" data-hint="Project name, first line" aria-label="Project name, first line" contenteditable="plaintext-only" style="left: 67.00pt; top: 799.00pt; width: 625.00pt; height: 72.00pt">[Project name]</div>
+  <div class="field project-title" data-field="project-title-line-2" data-hint="Project name, second line" aria-label="Project name, second line" contenteditable="plaintext-only" style="left: 139.00pt; top: 799.00pt; width: 625.00pt; height: 72.00pt"></div>
+  <div class="field date" data-field="proposal-date" data-hint="Date" aria-label="Date" contenteditable="plaintext-only" style="left: 211.00pt; top: 799.00pt; width: 625.00pt; height: 77.00pt">[Date]</div>
+  <div class="brand" style="left: 1020.00pt; top: 70.00pt; width: 128.00pt; height: 74.00pt">OFFICE</div>
+  <i aria-hidden="true" class="cross" style="left:1020pt; top:42pt"></i>
+  <i aria-hidden="true" class="cross" style="left:1020pt; top:170pt"></i>
+  <i aria-hidden="true" class="cross" style="left:1148pt; top:42pt"></i>
+  <i aria-hidden="true" class="cross" style="left:1148pt; top:170pt"></i>
+  <i aria-hidden="true" class="cross" style="left:63pt; top:807pt"></i>
+</section>
+<section class="page" data-page="2" aria-label="Blank inside cover">
+</section>
+<script>
+function checkFit() {
+  const overset = [];
+  for (const field of document.querySelectorAll('.field')) {
+    if (!field.textContent.trim()) { field.dataset.overflow = 'false'; continue; }
+    const clone = field.cloneNode(true);
+    clone.removeAttribute('data-hint');
+    clone.style.visibility = 'hidden';
+    field.after(clone);
+    const overflow = clone.scrollHeight > clone.clientHeight + 1 || clone.scrollWidth > clone.clientWidth + 1;
+    clone.remove();
+    field.dataset.overflow = String(overflow);
+    if (overflow) overset.push(field.dataset.field);
+  }
+  document.documentElement.dataset.fit = overset.length ? 'overflow' : 'fits';
+  document.querySelector('output').textContent = overset.length ? 'Text exceeds frame: ' + overset.join(', ') : '';
+}
+document.addEventListener('input', event => {
+  checkFit();
+});
+document.getElementById('save').onclick = () => {
+  const url = URL.createObjectURL(new Blob(['<!doctype html>\n', document.documentElement.outerHTML], {type:'text/html'}));
+  const download = document.createElement('a');
+  download.href = url;
+  download.download = document.title + ' - filled.html';
+  download.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+window.addEventListener('load', () => {
+  checkFit();
+});
+document.fonts.ready.then(checkFit);
+
+let selectedPicture;
+const chooser = document.getElementById('picture-file');
+document.addEventListener('click', event => {
+  const picture = event.target.closest('.picture');
+  if (!picture) return;
+  selectedPicture = picture;
+  chooser.value = '';
+  chooser.click();
+});
+chooser.onchange = () => {
+  const file = chooser.files[0];
+  if (!file || !file.type.startsWith('image/')) return;
+  const destination = selectedPicture;
+  const reader = new FileReader();
+  reader.onload = () => {
+    const image = new Image();
+    image.alt = destination.getAttribute('aria-label');
+    image.onload = () => destination.replaceChildren(image);
+    image.src = reader.result;
+  };
+  reader.readAsDataURL(file);
+};
+</script>
+</body>
+</html>
