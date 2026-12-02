@@ -122,6 +122,10 @@ For each compliance-critical criterion, identify its applicable instrument/editi
 
 Statuses: `Open`, `Awaiting information`, `Resolved — pending recheck`, `Closed`, `Not checked`. Record severity separately: safety/statutory, functional/buildability or editorial. Open safety/statutory or critical interface issues block affected construction information. A bounded information-only issue needs explicit exclusions and dependency checks so it cannot be mistaken for construction instructions.
 
+### Record the actual issue
+
+After release authorisation, enter the project/package ID, drawing or document ID, authorised revision, issue purpose, authoriser, actual issue date, recipients and transmittal ID in the practice’s register. Check the attachment against the authorised revision. Record acknowledgement by recipient where required. Keep the superseded revision and earlier distribution traceable, flag which issue replaces it and follow up affected recipients. An electronic register can hold checking, release and receipt evidence together. Keep actual issue and acknowledgement fields blank until the corresponding event occurs. [Document control and transmittal source](../../references/hk-office-ims-sources.md#document-control)
+
 ### 6.1 Architectural detail coordination
 
 For roof/parapet, facade/slab edge, wet-area, threshold, movement-joint and penetration details, check:

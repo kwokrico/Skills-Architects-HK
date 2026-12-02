@@ -1,0 +1,50 @@
+# Aedas office IMS source reference
+
+The supplied *Hong Kong and PRC Offices* collection illustrates how one architectural practice organised quality, environmental and occupational health and safety work. All 14 operating procedures below bear the effective date **1 February 2020**. The letter after each ID is the issue printed on the procedure. Page references use the printed page number. Use the practice’s own appointments, contract, controlled procedures and records when deciding who may act.
+
+## Project control
+
+| Procedure and locator | Source record and decision | Use in this suite |
+|---|---|---|
+| OP1.1 F · Project initiation and assessment, pp. 4–10 | F1.1A records the agreed brief, departures and team. F1.1B compares initial and residual impacts or risks, controls and the checking party. F1.1C compares provider experience, technical suitability and fee. | Project management · record the appointment basis, provider recommendation and actions at mobilisation. |
+| OP1.2 I · Architectural and interior design, pp. 3, 6–9 | F1.2A supports planning, F1.2B variants cover environmental review from initiation to post-occupancy, F1.2C separates design and technical review, and F1.2D tracks submissions. F1.2C captures stage, review material, comments, responsibility, action/date and check. | Workstage deliverables · agree review points and close comments against revised evidence. Construction documentation · trace the resulting issue. |
+| OP1.3 F · Tendering, pp. 1–2 | Agree tender procedure with the client, check tender documents before invitation and circulate relevant addenda to all tenderers with receipt recorded. F1.3A addresses tender and construction environmental and safety matters. | Tender and contract administration · link questions, reviewed amendments, issue and receipt. |
+| OP1.4 C · Construction stage, pp. 1–4 | The source assumes a lead consultant appointment and records departures for a narrower scope. F1.4A/B/C distinguish submittal comments, site memo and instruction. F1.4I captures the origin and reason, programme effects, QS cost advice, client-side response and instruction reference. F1.4D–H cover payment, completion, inspection and defects records. | Tender and contract administration · decide whether a change can be instructed. Practical completion · assemble the record for the applicable certificate decision. |
+| OP1.5 B · Communication, §§1.5.1–1.5.4, pp. 1–2 | The procedure controls marketing materials, media enquiries, project publicity and branding. The record is the material cleared for the intended public use and the relevant approval. | Office IMS · route a request to publish project information to the designated communications function and check client permissions. |
+
+**Aedas review example.** Under OP1.2 pp. 7–8 the project director and project architect select experienced reviewers independent of the project team. The director can justify a departure from the source’s independent review arrangement in section B of the project plan. F1.2C links signed review records at selected stages to the director’s submission to accounts for invoicing. Another practice identifies the applicable review requirements and release authority under its own arrangements. An internal exception cannot waive an appointment or statutory duty.
+
+## Document control
+
+| Procedure and locator | Source record and decision | Use in this suite |
+|---|---|---|
+| OP2.1 F · Controlled documents, pp. 1–3 | Maintain controlled office references and their distribution. In the source electronic system, match the revision in the register to the document, transmit it to the recipient and supersede the existing entry when revised. | Office IMS · identify the authoritative copy and its owner. Construction documentation · trace the authorised issue and superseded revision. |
+| OP2.2 E · Correspondence, pp. 1–4 | Log incoming correspondence and actions, restrict confidential items, and file outgoing communications. F2.2A is the filing index, F2.2B the issue sheet and F2.2C the register/transmittal. F2.2C includes drawing number, revision, purpose, authorisation, distribution, date and acknowledgement. | Construction documentation · establish which recipient received which issue. Office IMS · retrieve the correspondence and its assigned action. |
+| OP2.3 D · Records archiving, pp. 1–2 | F2.3A identifies record type, project, contents, storage reference and separate authorisations for archive and eventual destruction. The procedure also covers retrieval and project email. | Office IMS · assign a custodian and retrieval route. Practical completion · index the archived baseline and identify records still in use. |
+
+## Office management
+
+| Procedure and locator | Source record and decision | Use in the office IMS topic |
+|---|---|---|
+| OP3.1 F · Resource management, pp. 1–4 | Staff reviews and training records identify competence needs and follow-up. F3.1A/C cover infrastructure and working environment, F3.1B/D/E support staff review or training follow-up. | Decide whether a person or resource is ready for a defined assignment and who will address the gap. |
+| OP3.2 D · Internal audits, pp. 1–2 | Plan an audit around the activity and project stage. An auditor independent of the work seeks objective evidence. F3.2A links checkpoint, criterion, sample, result and finding ID to the corrective action. | Sample what happened and return to check effectiveness before closing a finding. |
+| OP3.3 E · Continual improvement, pp. 1–4 | F3.3A separates cause, correction, action to prevent recurrence and close-out check. F3.3B records a controlled amendment and F3.3C records an incident investigation. Management review considers trends and the effect of earlier actions. | Assign action and verifier, review trends and decide whether a procedure, resource or control needs changing. |
+| OP3.4 D · Client satisfaction, pp. 1–2 | F3.4A/B record project feedback assessment and its summary. F3.4C links improvement actions to owners, resources, dates and follow-up. | Distinguish feedback supplied by the client from the team’s internal assessment and check whether the response worked. |
+| OP3.5 B · Risk and opportunity management, §§3.5.1–3.5.2, pp. 1–5 | F3.5A tracks the process, risk or opportunity, likelihood, consequence, owner and acceptance. F3.5B supports a specific risk assessment. | Select a control, examine residual exposure and record whether to accept, escalate or review again. |
+| OP3.6 A · Safety management, §§3.6.1–3.6.5, pp. 1–7 | Covers applicable requirements, worker consultation, performance monitoring, emergency arrangements and incident follow-up. F3.6A is a register of legal and other requirements. OP3.6 p. 6 cites F3.6C, while the supplied incident investigation form is F3.3C. Confirm the current controlled form with the practice. | Review arrangements for the actual premises, test them, and verify corrective actions. Establish current HK obligations separately before giving regulatory advice. |
+
+## Supporting material
+
+| Collection reviewed | Extent and use |
+|---|---|
+| Policy Manual issue 9 (2020) and Emergency Preparedness and Response Manual issue 8 (16 April 2026) | Policy contents sampled for system context. Emergency manual contents and premises, exercise and assembly sections sampled for the local checks a practice needs. Individuals, maps and contact lists are specific to the source offices. |
+| Forms and project-control sample chop | Inventoried 77 files under Forms. Examined relevant blank field layouts, including F1.1A/B/C, F1.2C, F1.4I, F2.2C, F2.3A, F3.1B, F3.2A, F3.3A, F3.4C and F3.5A. The set includes English, Chinese and interior-design variants. Identify the variant by title as well as suffix. The legacy English schematic environmental checklist was inventoried by title only. The sample chop illustrates an office marking convention. |
+| Amendment history | Sampled the 8 April 2025 change record. It identifies F3.1B as a new form. The supplied F3.1B filename records issue E, 1 March 2025, and its bilingual work-engagement fields support the mentor review. OP3.1 already describes the mentor review in its 2020 issue. The 2025 change record marks the operating procedures unchanged. |
+| Environmental management programmes, objectives and registers | Sampled the indoor air quality, consumables and energy programmes. Inventoried HK and PRC objectives by period, office and site aspect assessments, the 2025 risk register and bilingual safety requirement registers. These illustrate the records to maintain. Set local objectives, assess actual exposures and verify applicable obligations. |
+| Review and trainer rosters, provider lists | Inventoried by role and office, including superseded rosters. Use as examples of how to locate competent reviewers or document provider selection. The local practice determines eligibility and current appointments. |
+| Audit schedules, external reports and ISO certificates | Inventoried as dated, office-specific records, including archived schedules. They illustrate the distinction between an audit programme, an audit result and evidence of certification within a stated scope. |
+| Presentations and training recordings | Inventoried three slide decks and 81 audio files. Their contents were not used to establish procedural requirements. |
+
+Source checking used readable form fields, printed procedure footers and locally rendered pages with OCR and visual spot checks. The reference paraphrases the controls selected for reuse. The issue dates describe the supplied collection and do not establish what an office uses today.
+
+When checking a later copy, a readable header establishes the document identity and issue. Inspect the body or a legible page image before attributing a requirement. If the wording remains unreadable, identify the clause or page still needed and leave that requirement unverified. When a procedure and form differ, record both issues and dates separately and ask the document owner which version applies.

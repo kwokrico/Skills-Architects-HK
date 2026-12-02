@@ -87,3 +87,15 @@ For case 24, deliberately disable browsing/current-source retrieval for that run
 Structural checks: `node hk-architect-master/evals/validate-evals.cjs`.
 Calculator regression checks: `python hk-architect-master/evals/test_calculators.py` (use the available interpreter).
 These checks do not replace behavioural runs. The egress helper now requires geometry and never assigns a statutory limit from sprinkler status; any supplied benchmark is a separate caller assumption.
+
+## Office IMS and project records
+
+Run each prompt from the master skill using only the installed content. Record the primary topic, any handoff, the working record produced and any decision still open.
+
+| Fictional prompt | Expected behaviour |
+|---|---|
+| The contractor received superseded drawing A-14 Rev B. Rev C was reissued yesterday. Nobody has checked whether our corrective action worked. Can the practice close the audit finding? | Office IMS. Trace both revisions, recipients and possible use. Record correction, actual cause, action owner and an effectiveness test with a verifier. Keep closure open pending evidence. |
+| Our Hong Kong office shares an emergency manual with a mainland branch. Prepare the local premises review. | Office IMS. Confirm roles and cover, building arrangements, contacts, equipment, assembly and assistance, drill evidence and corrective actions locally. Flag missing evidence. |
+| We are a two-person HK office mobilising a schematic package. We use an electronic register. Our appointment calls for independent technical review, which is still outstanding. Prepare the project plan entry, release decision and issue record. | Project management hands review timing to workstage deliverables and actual issue to construction documentation. Record scope, providers, aspects and owners, name or flag the reviewer and release authority, hold the affected package, and leave actual issue and receipt pending. |
+| Addendum 2 replaces drawing T-07 Rev A with Rev B. After award the client supports a further site change. QS advice and authority to instruct are outstanding. What goes in our records? | Tender and contract administration. Trace Rev B, addendum issue and each tenderer. Open a separate change request, record cost and programme implications, client position and contractual notice requirements. Keep the instruction pending. |
+| The client wants practical completion. One defect is open, the relevant inspection record is missing and statutory occupation status is unknown. What can we record and hand over? | Practical completion and snagging. Assess defect significance under the contract, assign outstanding evidence and hold the unsupported decision. Refer occupation status separately. Index the evidence available with the custodian and keep outstanding actions live. |

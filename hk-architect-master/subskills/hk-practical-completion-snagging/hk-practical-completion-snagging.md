@@ -214,6 +214,8 @@ Final Certificate (after final account agreed)
 - Confirm DLP start date and retention release mechanics per contract.
 - Notify QS for valuation adjustment if contract ties payment to PC.
 
+Record the inspected scope and date, evidence references, unresolved defects with owner and target, missing inspection evidence, and the certifier’s decision under the executed contract. Assess how each defect affects the intended use and the contract’s completion criteria. Where essential inspection evidence is missing, leave the decision pending and identify who must supply it. Check statutory occupation status separately through the [occupation-permit topic](../hk-op-submission-strategy/hk-op-submission-strategy.md). [Construction-stage certificate sources](../../references/hk-office-ims-sources.md#project-control)
+
 ### 10.3 Defect lists during DLP
 - Compile and issue defect lists after inspections (initial, periodic, final).
 - Use defect IDs linked to snag register; track contractor response and re-inspection.
@@ -261,6 +263,8 @@ Pre-issue checklist:
 ## 11. Operational readiness and aftercare handoff
 
 Use to coordinate occupation transition and the evidence handed to client/FM. Operational readiness, contractual PC/defect certification and statutory permission to occupy are separate decisions. Apply the executed contract and actual authority requirements; neither a handover meeting nor an OP automatically establishes all three. This workflow does not authorise occupation or waive outstanding duties.
+
+At handover, link the inspection evidence, certificate decision and open defects register to the archive index. Record the custodian, storage reference, access restrictions and retention review basis. Identify the live record owner for each outstanding item. Add subsequent reinspection and certificate evidence to the indexed history. [Archive data sheet and authorisations](../../references/hk-office-ims-sources.md#document-control)
 
 **Inputs:** scope/zone and proposed occupation sequence; actual statutory status; contract completion requirements; as-built register; agreed tests and outstanding results; O&M, warranties, spares and training evidence; access/replacement reviews; unresolved defects; named operator/maintenance responsibilities. Record missing records rather than marking a folder's existence as complete evidence.
 

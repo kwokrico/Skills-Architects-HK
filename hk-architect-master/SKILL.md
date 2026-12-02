@@ -4,7 +4,7 @@ description: >
   Answers Hong Kong architecture, planning, and construction questions on the
   Buildings Ordinance (Cap. 123), PNAP, GFA, plot ratio, OZP, HKPSG, fire safety,
   FSD submissions, barrier-free access, BEAM Plus, occupation permits, minor works,
-  lease conditions, Hong Kong procurement and contract administration, and the
+  lease conditions, architectural office IMS procedures, procurement and contract administration, and the
   HKIA/ARB Professional Assessment. Use when the user asks about a Hong Kong
   building, site, statutory submission, a construction-stage architect decision,
   or the Professional Assessment.
@@ -113,6 +113,7 @@ The routes below apply only to the architectural scope remaining after the role 
 - Lease conditions and Lands Department submissions: [hk-lease-compliance](subskills/hk-lease-compliance/hk-lease-compliance.md). Circulars and practice notes: [lands-documents](references/catalogues/lands-documents.md). Source circulars: [lands-circulars](references/statutory/lands-circulars/). Source practice notes: [lands-practice-notes](references/statutory/lands-practice-notes/).
 - Cost and quantity surveying: [hk-cost-consultancy](subskills/hk-cost-consultancy/hk-cost-consultancy.md).
 - Site health and safety (not the building fire code): [hk-construction-health-safety](subskills/hk-construction-health-safety/hk-construction-health-safety.md). Practice-note rows: [pnap-hk-construction-health-safety](references/catalogues/pnap-hk-construction-health-safety.md). Source summaries: [pnap](references/statutory/pnap/). Contractor notes: [pnrc-hk-construction-health-safety](references/catalogues/pnrc-hk-construction-health-safety.md). Source contractor notes: [pnrc](references/statutory/pnrc/).
+- Office integrated management system (IMS), controlled procedures, audit findings, corrective action and premises emergency reviews: [hk-office-ims](subskills/hk-office-ims/hk-office-ims.md). For a live package release, contract instruction or certificate decision, use the corresponding project topic.
 - Project management and client delivery: [hk-project-management](subskills/hk-project-management/hk-project-management.md).
 - Employment, wage disputes, compensation, occupational deafness, workplace duties, builders' lifts and tower working platforms: [hk-construction-health-safety](subskills/hk-construction-health-safety/hk-construction-health-safety.md). Chapter workflows: [labour-safety-legislation](references/hk-labour-safety-legislation.md).
 - Boilers and pressure vessels, radiation apparatus, main watercourses: [hk-building-services](subskills/hk-building-services/hk-building-services.md). Applicability and evidence: [specialist-plant-drainage](references/hk-specialist-plant-drainage.md).
