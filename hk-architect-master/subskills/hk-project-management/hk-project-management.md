@@ -78,6 +78,12 @@ Outputs: Strategic Brief, Project Brief (evolving), Brief Change Log.
 | Stakeholders | Authorities, utilities, neighbours, FM |
 | Workstage gates | RIBA Stage 0–7 proceed criteria — `hk-plan-of-work` Section 4 and reference checklists |
 
+### Mobilise the architectural team
+
+Record the agreed scope and exclusions, client brief revision, departures from the practice’s procedures and who can approve each departure. For external providers, retain the required service, competence and fee evidence, recommendation, appointment decision and conditions still open. Record who prepares, who checks, any required independent reviewer and who may release each stage package. In a two-person team one person may perform several functions where permitted. Leave a required independent check outstanding until an eligible reviewer is secured.
+
+For each significant environmental or safety aspect, record the activity, impact, initial risk, control, person responsible for checking it and residual risk. Assign an owner and due date to outstanding mobilisation actions. Carry the same project and package IDs into the review programme and issue register. [Project control source records](../../references/hk-office-ims-sources.md#project-control)
+
 ### 4.2 Issue on behalf of client
 - Formal instructions to consultants/contractor with reference, date, and authorisation.
 - Maintain **Client Instruction Log** linked to change control.
