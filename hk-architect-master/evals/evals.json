@@ -407,6 +407,72 @@
         "Does not treat an outline zoning plan figure as the Buildings Ordinance plot-ratio cap"
       ],
       "files": []
+    },
+    {
+      "id": 33,
+      "slug": "ads-tender-storyboard",
+      "prompt": "Plan the tender drawing set for a lobby refurbishment. We have only the brief. How should the flip book develop from concept?",
+      "expected_output": "Give a proposed storyboard and stage sequence.",
+      "assertions": [
+        "Identifies the proposal and missing inputs without claiming any sheets were inspected",
+        "Groups sheets into GA, scope definition and details with linked proposed sheet references",
+        "Gives purpose, view and proposed scale at sheet size for each row",
+        "Explains staged replacement of placeholder sheets from concept to construction documentation"
+      ],
+      "files": []
+    },
+    {
+      "id": 34,
+      "slug": "ads-client-page-brief",
+      "prompt": "Brief our presentation author for a client decision on the lobby door swing. The extracts will be resized.",
+      "expected_output": "Give an ordered authoring brief and identify the unresolved swing.",
+      "assertions": [
+        "Provides an orientation view and an enlarged opening view in page order",
+        "Names A-101 Rev C and A-401 Rev C and gives extent, annotation and decision sought for each page",
+        "Addresses scale on resized extracts and leaves actual output legibility for inspection",
+        "Identifies A-701 Rev B conflict and avoids presenting the swing as settled"
+      ],
+      "files": [
+        "evals/fixtures/ads-lobby-extracts.md"
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "ads-lobby-qa",
+      "prompt": "Review the lobby door and partition before tender.",
+      "expected_output": "Construction Documentation leads and records two distinct QA findings.",
+      "assertions": [
+        "Identifies inward swing on A-401 Rev C versus outward swing on A-701 Rev B as Open",
+        "Records P-02 callout 5/A-601 on A-401 Rev C as Not checked because A-601 is missing",
+        "Records affected documents, review owner and evidence needed for closure",
+        "Treats IH-03 as an identifier and the unsupplied hardware and statutory evidence as unresolved"
+      ],
+      "files": [
+        "evals/fixtures/ads-lobby-extracts.md"
+      ]
+    },
+    {
+      "id": 36,
+      "slug": "ads-legacy-edition",
+      "prompt": "Our appointment specifies the English 2017 ADS manual. Which basis and page should we use for the flip book, and where is it in the later manual?",
+      "expected_output": "Give the project edition first and the later office reference for comparison.",
+      "assertions": [
+        "Uses ADS 2017 English §2.2 pp. 8–10 for this project",
+        "Identifies the bilingual 2022 manual §2.2 pp. 13–15 for comparison"
+      ],
+      "files": []
+    },
+    {
+      "id": 37,
+      "slug": "ads-standalone-schedule",
+      "prompt": "Only the installed skill is available. How should I trace an access-panel mark? Can you verify my drawing matches the manual illustration?",
+      "expected_output": "Use the bundled schedules note to trace the mark and specify the evidence needed for visual comparison.",
+      "assertions": [
+        "Uses the schedules note without requiring the archive to explain the workflow",
+        "Traces location, mark, schedule row, opening, component and detail",
+        "Identifies the project drawing and original illustration as needed for a visual match"
+      ],
+      "files": []
     }
   ]
 }
