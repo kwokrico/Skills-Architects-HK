@@ -135,7 +135,7 @@ Reference note for this sub-skill:
 During tender period:
 1. Receive and log tender queries.
 2. Coordinate technical responses with consultants/QS.
-3. Issue addenda in controlled revisions to all tenderers.
+3. Issue addenda in controlled revisions to all tenderers. Link the query or amendment decision to the reviewed drawing number and revision, replaced revision, addendum ID, actual issue date and each recipient. Record or chase acknowledgement as required by the tender procedure. This identifies which package each tenderer was asked to price. [Tender source](../../references/hk-office-ims-sources.md#project-control)
 
 Assessment support:
 - Check compliance against mandatory technical requirements.
@@ -190,8 +190,8 @@ Deliverables baseline:
 Variation workflow:
 1. Identify and define change scope.
 2. Confirm reason (client change, statutory requirement, coordination issue, unforeseen condition).
-3. Issue formal instruction/change record.
-4. Obtain valuation input (typically QS-led) and track time/cost effect.
+3. Open a change request. Record origin, reason, scope, affected revision, QS cost advice or outstanding estimate, programme impact and the client’s decision within their authority.
+4. Check who can instruct, the required form and notice deadlines under the executed contract. Issue only under that authority and record instruction ID, date, recipients and linked change request. Client support alone leaves the instruction pending. If the contract allows instruction before valuation is agreed, record the outstanding valuation and follow its procedure. [Construction-stage change record](../../references/hk-office-ims-sources.md#project-control)
 5. Update contract sum/time records and maintain audit trail.
 
 Risk controls:
