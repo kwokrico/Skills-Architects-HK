@@ -7,7 +7,8 @@ description: >
   lease conditions, architectural office IMS procedures, procurement and contract administration, and the
   HKIA/ARB Professional Assessment. Use when the user asks about a Hong Kong
   building, site, statutory submission, a construction-stage architect decision,
-  or the Professional Assessment.
+  architectural drawing packages, sheet-by-sheet presentation briefs, drawing and
+  schedule coordination, or the Professional Assessment.
 ---
 
 # HK Architect Master Suite
@@ -78,7 +79,8 @@ The routes below apply only to the architectural scope remaining after the role 
 - HVAC, plumbing, drainage, electrical, fire-services installations: [hk-building-services](subskills/hk-building-services/hk-building-services.md). Practice-note rows: [pnap-hk-building-services](references/catalogues/pnap-hk-building-services.md). Source summaries: [pnap](references/statutory/pnap/).
 - Structure, wind code, transfer slab, foundation: [hk-structural-systems](subskills/hk-structural-systems/hk-structural-systems.md). Practice-note rows: [pnap-hk-structural-systems](references/catalogues/pnap-hk-structural-systems.md). Source summaries: [pnap](references/statutory/pnap/).
 - Area programme, unit mix, space brief: [hk-building-programming](subskills/hk-building-programming/hk-building-programming.md).
-- Submission stages, appointments, occupation permit, specifications: [hk-construction-documentation](subskills/hk-construction-documentation/hk-construction-documentation.md). Practice-note rows: [pnap-hk-construction-documentation](references/catalogues/pnap-hk-construction-documentation.md). Source summaries: [pnap](references/statutory/pnap/).
+- Drawing-set planning, architectural presentation briefs, sheet setup, and tracing a mark through views, schedules, details and specifications: [hk-ads-drawing-package](subskills/hk-ads-drawing-package/hk-ads-drawing-package.md). For a concept decision use Concept Design, for a pre-issue technical review or statutory submission use Construction Documentation, and for an issue or transmittal decision use Deliverables by Workstage.
+- Submission stages, appointments, occupation permit, pre-issue technical QA and specification requirements: [hk-construction-documentation](subskills/hk-construction-documentation/hk-construction-documentation.md). Practice-note rows: [pnap-hk-construction-documentation](references/catalogues/pnap-hk-construction-documentation.md). Source summaries: [pnap](references/statutory/pnap/).
 - Concept design and massing: [hk-concept-design](subskills/hk-concept-design/hk-concept-design.md).
 - Acoustics and noise: [hk-acoustic-design](subskills/hk-acoustic-design/hk-acoustic-design.md). Practice-note rows: [pnap-hk-acoustic-design](references/catalogues/pnap-hk-acoustic-design.md). Source summaries: [pnap](references/statutory/pnap/).
 - Daylight and regulation 30: [hk-daylighting-design](subskills/hk-daylighting-design/hk-daylighting-design.md). Practice-note rows: [pnap-hk-daylighting-design](references/catalogues/pnap-hk-daylighting-design.md). Source summaries: [pnap](references/statutory/pnap/).
@@ -141,7 +143,7 @@ Open the primary topic file first.
 | Contract administrator | Tenders, contract execution, change control | [hk-tender-contract-administration](subskills/hk-tender-contract-administration/hk-tender-contract-administration.md) | cost, practical completion |
 | Contract administrator | Instructions, progress reports, variations, certificates | [hk-tender-contract-administration](subskills/hk-tender-contract-administration/hk-tender-contract-administration.md) | project management, procurement, cost, practical completion, fire-services licensing, site supervision |
 | Cost consultant | Budget, cost plan, tender, valuation, final account | [hk-cost-consultancy](subskills/hk-cost-consultancy/hk-cost-consultancy.md) | deliverables, tender administration |
-| Designer | Design development and production information | [hk-concept-design](subskills/hk-concept-design/hk-concept-design.md) | deliverables, construction documentation |
+| Designer | Design development and production information | [hk-concept-design](subskills/hk-concept-design/hk-concept-design.md) | [drawing-package planning and presentation briefs](subskills/hk-ads-drawing-package/hk-ads-drawing-package.md), deliverables, construction documentation |
 | Designer | Site establishment and checking contractor work | [hk-site-establishment](subskills/hk-site-establishment/hk-site-establishment.md) | consent, traffic, telecom, site supervision, practical completion, construction programme |
 | Health and safety advisor | Strategy, accidents, contractor safety documents | [hk-construction-health-safety](subskills/hk-construction-health-safety/hk-construction-health-safety.md) | site supervision, project management |
 | Lead consultant | Coordination, stage freeze, value management | [hk-deliverables-workstages](subskills/hk-deliverables-workstages/hk-deliverables-workstages.md) | project management, procurement, tender administration, fees, cost |

@@ -6,6 +6,14 @@ from calculators import run_calculation
 
 
 SKILL_REFERENCES = {
+    "hk-ads-drawing-package": [
+        "ads/index.md",
+        "ads/drawing-setup.md",
+        "ads/partitions.md",
+        "ads/doors-and-ironmongery.md",
+        "ads/schedules.md",
+        "ads/drawing-specification-links.md",
+    ],
     "hk-construction-programme": ["hk-construction-sequence-swimlanes.md"],
     "hk-design-theory": ["hk-human-scale-dimensions.md"],
     "hk-heritage-conservation": ["hia-starter-checklist.md"],
@@ -26,6 +34,7 @@ SKILL_REFERENCES = {
 
 class HKSkillsDispatcher:
     VALID_SKILLS = [
+        "hk-ads-drawing-package",
         "hk-accessibility-design", "hk-acoustic-design", "hk-architect-calculator",
         "hk-architect-foundations",
         "hk-building-codes", "hk-building-envelope", "hk-building-programming",
