@@ -24,8 +24,21 @@ class AdsDispatcherTest(unittest.TestCase):
         ]
         with tempfile.TemporaryDirectory() as temp:
             skill_copy = Path(temp) / "hk-architect-master"
-            shutil.copytree(source, skill_copy)
-            topic_file = skill_copy / "subskills" / skill_id / f"{skill_id}.md"
+            topic_path = Path("subskills") / skill_id / f"{skill_id}.md"
+            files = [
+                Path("SKILL.md"),
+                Path("scripts/dispatcher.py"),
+                Path("scripts/calculators.py"),
+                topic_path,
+                *(Path("references") / name for name in expected_refs),
+            ]
+            for relative in files:
+                installed_file = skill_copy / relative
+                installed_file.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(source / relative, installed_file)
+            topic_file = skill_copy / topic_path
+            with topic_file.open("a", encoding="utf-8") as installed:
+                installed.write("\nInstalled-copy marker.\n")
             response = subprocess.run(
                 [sys.executable, "-I", str(source / "main.py")],
                 input=json.dumps({"tool": "load_sub_skill", "arguments": {"skill_id": skill_id}}),
