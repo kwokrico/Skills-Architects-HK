@@ -1,8 +1,6 @@
 # HK Architect Skills
 
-### A Tier 2 professional skill suite for Hong Kong architectural practice
-
-`Skills-Architects-HK` is a localized architecture skill built around one master router (`hk-architect-master`) and **47** specialist topic files. It follows the [FUNC_Skills_Guideline](FUNC_Skills_Guideline/GUIDELINE.md) canonical layout: `SKILL.md`, `subskills/`, `references/`, `scripts/`, and `evals/`.
+`Skills-Architects-HK` gives architects and project teams Hong Kong-specific guidance on statutory submissions, design, construction and contract administration. The master skill routes questions to topic files, statutory references and calculators. HKIA/ARB Professional Assessment candidates can also use the bilingual Revision Atlas.
 
 ---
 
@@ -25,44 +23,40 @@
 
 ## Quick Start
 
-### Option 1: Claude Code or Cursor skill
+### Claude Code
 
-The entrance is `hk-architect-master/SKILL.md`. The agent reads a linked topic or catalogue file. It does not load topic text through `load_sub_skill`.
-
-Claude Code discovers a skill only when `SKILL.md` sits in `.claude/skills/<name>/` or `~/.claude/skills/<name>/`. This repo links the skill folder rather than copying it:
+From the repository root in Windows PowerShell, link the skill folder into Claude Code's project skills directory. Run these commands when the junction is missing.
 
 ```powershell
 New-Item -ItemType Directory -Force -Path .claude/skills
 New-Item -ItemType Junction -Path .claude/skills/hk-architect-master -Target (Resolve-Path ./hk-architect-master)
 ```
 
-For a user-wide install, point the junction at the same folder from `~/.claude/skills/hk-architect-master`. Recreate the junction on a machine where it is missing. Do not copy the folder.
+Open Claude Code in the repository and try `/hk-architect-master What OZP and lease constraints should I validate before concept massing?` Expect a checklist of controls to verify and project information to collect.
 
-### Option 2: Calculator package
+For a user-wide install, create the junction at `~/.claude/skills/hk-architect-master` with the same target. The entry point is [the master skill](hk-architect-master/SKILL.md).
 
-From the repo root:
+### Cursor
 
-```bash
-pip install -e .
-echo '{"tool":"run_hk_calculator","arguments":{"calc_type":"gfa_aggregator","data":{"floors":[{"area":500,"is_exempt":false}]}}}' | python hk-architect-master/main.py
+Open the repository and ask Cursor to follow the [master skill](hk-architect-master/SKILL.md) for the same question. The project also includes an optional [Cursor activation rule](.cursor/rules/hk-architect-skills.mdc).
+
+### Run a calculator
+
+From the repository root in PowerShell with Python 3.10 or later, run the GFA example directly from the checkout.
+
+```powershell
+'{"tool":"run_hk_calculator","arguments":{"calc_type":"gfa_aggregator","data":{"floors":[{"area":500,"is_exempt":false}]}}}' | python hk-architect-master/main.py
 ```
 
-Override the content root with `HK_ARCHITECT_SKILLS_ROOT` if needed. An older `load_sub_skill` call still returns a topic file for existing scripts. The skill instructions do not use that call.
+The JSON response reports `accountable_gfa` as `500` and `exempt_gfa` as `0`. To install the `hk-architect-skills` command or import the package from another project, run `python -m pip install -e .` from the repository root. Set `HK_ARCHITECT_SKILLS_ROOT` if the content folder is stored elsewhere. Existing scripts can still use `load_sub_skill` to retrieve topic text.
 
-### Option 3: Use directly in Claude Desktop
+### HKIA/ARB Professional Assessment
 
-1. Install the module: `pip install -e .`
-2. Point Claude at the plugin folder:
+Start with the [Hong Kong Architecture Revision Atlas](HTML/README.md) for lessons, worked examples and practice questions in English and Traditional Chinese. Its quick start includes a two-question occupation permit exercise.
 
-```bash
-claude --plugin-dir "./hk-architect-master"
-```
+### Architect Desk-HK
 
-3. Plugin `main.py` delegates to `hk_architect_skills`.
-
-### Option 4: Full HK Architect Desk (vault + RAG)
-
-Use the separate **Architect Desk-HK** application repo, which installs this package as a dependency:
+Use the separate **Architect Desk-HK** application for the project vault, site facts and massing briefs. It uses this Python package as a dependency. With both repositories checked out, replace the example paths with their local paths.
 
 ```bash
 pip install -e /path/to/Skills-Architects-HK
@@ -73,8 +67,7 @@ pip install -e /path/to/Architect-Desk-HK
 
 ## What You Get
 
-- **1 master router skill**: `hk-architect-master` in `hk-architect-master/SKILL.md`
-- **47 subskills** across compliance, design, engineering, and delivery
+- **Master router** for architectural practice and assessment questions in [`hk-architect-master/SKILL.md`](hk-architect-master/SKILL.md)
 - **Built-in quick-reference layer** in `hk-architect-master/references/foundation.md`
 - **Calculation support** via `hk-architect-master/scripts/calculators.py`
 - **Routing by file link** from `SKILL.md` to one topic file and, when needed, one catalogue file
@@ -89,7 +82,7 @@ The system follows a progressive flow:
    The master skill reads `references/foundation.md` for a routine table (travel distances, baseline zoning, envelope rules).
 
 2. **Open one topic file**  
-   For a workflow or an edge case, it reads the `subskills/<slug>/<slug>.md` file linked from `SKILL.md`. Catalogue rows (minor-works items, practice notes, Lands documents, Fire Services Department circulars) stay in `references/catalogues/` and are opened only when a row is needed. `references/statutory/` is a copy of those Critical Summaries, and `hk_s_reference` remains the archive. These copies are not updated automatically.
+   For a workflow or an edge case, it reads the `subskills/<slug>/<slug>.md` file linked from `SKILL.md`. Catalogue rows cover minor works, practice notes, Lands documents and Fire Services Department circulars. The agent opens a row as needed. `references/statutory/` holds copies of Critical Summaries from the `hk_s_reference/` archive. These copies are updated manually. See the [statutory reading guide](hk_s_reference/STATUTORY_READING_GUIDE.md) for the archive.
 
 3. **Run computations for numeric checks**  
    For calculation tasks, it calls `run_hk_calculator`, implemented in `scripts/calculators.py`.
@@ -100,67 +93,7 @@ This keeps routine queries fast while preserving deep, domain-specific responses
 
 ## Skill Map
 
-### 1) Regulatory and Statutory
-
-- `hk-building-codes`
-- `hk-spatial-planning`
-- `hk-fire-life-safety`
-- `hk-accessibility-design`
-- `hk-minor-works`
-- `hk-mandatory-inspection`
-- `hk-consent-scheduling`
-- `hk-alterations-additions`
-- `hk-lease-compliance`
-- `hk-unauthorised-building-works`
-- `hk-fsd-licensing-compliance`
-- `hk-certificate-of-compliance`
-
-### 2) Technical and Performance Design
-
-- `hk-building-sustainability`
-- `hk-building-envelope`
-- `hk-building-services`
-- `hk-structural-systems`
-- `hk-acoustic-design`
-- `hk-daylighting-design`
-- `hk-material-selection`
-- `hk-building-programming`
-- `hk-building-typology`
-- `hk-mic-dfma`
-
-### 3) Design and Documentation
-
-- `hk-concept-design`
-- `hk-construction-documentation`
-- `hk-design-theory`
-- `hk-architect-calculator`
-
-### 4) Delivery, Contract, and Practice Operations
-
-- `hk-site-supervision`
-- `hk-procurement-strategy`
-- `hk-tender-contract-administration`
-- `hk-fee-proposal-strategy`
-- `hk-cashflow-debt-recovery`
-- `hk-project-resource-levelling`
-- `hk-professional-indemnity`
-- `hk-professional-conduct`
-- `hk-op-submission-strategy`
-- `hk-practical-completion-snagging`
-- `hk-heritage-conservation`
-- `hk-cost-consultancy`
-- `hk-construction-health-safety`
-- `hk-construction-programme`
-- `hk-project-management`
-- `hk-deliverables-workstages`
-- `hk-plan-of-work`
-- `hk-architect-foundations`
-
----
-
-## Verification
-
-See [hk-architect-master/VERIFICATION.md](hk-architect-master/VERIFICATION.md) for golden prompts. Formal eval cases: [hk-architect-master/evals/evals.json](hk-architect-master/evals/evals.json).
+Use the [master skill's routing table](hk-architect-master/SKILL.md#routing) to find a topic and its related references. For responsibilities by project role, use the [role coverage table](hk-architect-master/SKILL.md#role-coverage).
 
 ---
 
@@ -180,9 +113,9 @@ OTTV, MOE exit width, and occupant load formulas live in `hk-architect-calculato
 
 ```text
 Skills-Architects-HK/
-├── hk-architect-master/           # Tier 2 skill (GUIDELINE.md layout)
+├── hk-architect-master/           # Skill content
 │   ├── SKILL.md                   # Master router: hk-architect-master
-│   ├── main.py                    # Claude plugin stdin entry
+│   ├── main.py                    # JSON stdin entry point
 │   ├── subskills/                 # specialist modules
 │   ├── references/
 │   │   ├── foundation.md          # Routine lookup tables
@@ -203,19 +136,20 @@ Skills-Architects-HK/
 │   ├── dispatcher.py
 │   ├── paths.py
 │   └── core/calculators.py        # Re-export shim → scripts/
-└── hk-architect-master-workspace/ # Eval outputs (gitignored)
+├── hk-architect-master-workspace/ # Eval outputs (gitignored)
+├── hk_s_reference/               # Statutory source archive
+└── HTML/                         # Bilingual Revision Atlas
 ```
-
-`.claude/skills/hk-architect-master` is a directory junction to `hk-architect-master/` so Claude Code can discover `SKILL.md`. Recreate it with the Quick Start command if it is missing.
-
-For **Cursor**, optional activation rule: [`.cursor/rules/hk-architect-skills.mdc`](.cursor/rules/hk-architect-skills.mdc).
 
 ### Breaking change (v2.1 layout)
 
-The skill folder was renamed from `Claude Desktop/` to `hk-architect-master/` to match `references/config.json` → `skill_metadata.name`. Update install paths:
+The skill folder was renamed from `Claude Desktop/` to `hk-architect-master/` to match `skill_metadata.name` in `references/config.json`. Update existing paths to the new folder.
 
-- `pip install -e .` (repo root)
-- `claude --plugin-dir "./hk-architect-master"`
+---
+
+## Verification
+
+See the [verification prompts](hk-architect-master/VERIFICATION.md) and [formal eval cases](hk-architect-master/evals/evals.json).
 
 ---
 
@@ -250,3 +184,5 @@ Always verify project-specific conditions (OZP notes, lease clauses, and authori
 ## Credits
 
 This project is a Hong Kong localization and expansion of the original [Skills-Architects](https://github.com/Amanbh997/Skills-Architects) framework by Abhinav Bhardwaj, adapted for local regulations, workflow realities, and delivery practice.
+
+The project uses the [MIT License](LICENSE).
